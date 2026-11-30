@@ -1,0 +1,1161 @@
+{
+ "schema": "lanova-wikipedia-source-verification-v1",
+ "method": "scripts/markets/verify_wikipedia_sources.mjs — independent of verify_wikipedia_results.py; from committed bytes only",
+ "revisions": [
+  {
+   "revid": 1387135459,
+   "page": "2026–27 Premier League",
+   "file": "lanova/markets/data/sources/wikipedia/en-2026-27-premier-league-1387135459.wikitext",
+   "bytes": 76201,
+   "sha1": "189360730c9c5c8cdbb6c994b367e5add14cf636",
+   "sha256": "c50aca302d50e1060468b9d56037be5dab139e5d56c136fc70e48cd2354c2e09",
+   "retrievals": 2,
+   "routes": [
+    "MediaWiki Action API (action=query, rvprop=content|sha1)",
+    "index.php raw (action=raw&oldid)"
+   ],
+   "checks": {
+    "sha1EqualsMediaWiki": true,
+    "sizeEqualsMediaWiki": true,
+    "selectionNamesThisRevision": true,
+    "retrievalsIdentical": true,
+    "evidenceHashesEqual": true
+   }
+  },
+  {
+   "revid": 1378085900,
+   "page": "2024–25 La Liga",
+   "file": "lanova/markets/data/sources/wikipedia/en-2024-25-la-liga-1378085900.wikitext",
+   "bytes": 88680,
+   "sha1": "d23d93f335c03038d3866b44800f01d795464698",
+   "sha256": "d4ea94783f531f8d379dc7e4be21f1b16381f5c82c24093c2df8440b11de4af3",
+   "retrievals": 3,
+   "routes": [
+    "index.php raw (action=raw&oldid)",
+    "MediaWiki Action API (action=query, rvprop=content|sha1)"
+   ],
+   "checks": {
+    "sha1EqualsMediaWiki": true,
+    "sizeEqualsMediaWiki": true,
+    "selectionNamesThisRevision": true,
+    "retrievalsIdentical": true,
+    "evidenceHashesEqual": true
+   }
+  }
+ ],
+ "summary": {
+  "records": 69,
+  "confirmed": 69,
+  "evidenceAgrees": 69,
+  "problems": []
+ },
+ "rows": [
+  {
+   "matchId": 3178570,
+   "revid": 1378085900,
+   "cell": "match_BET_VAL",
+   "line": 641,
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3178571,
+   "revid": 1378085900,
+   "cell": "match_RMA_RSO",
+   "line": 840,
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3178572,
+   "revid": 1378085900,
+   "cell": "match_LEG_VLL",
+   "line": 763,
+   "scoreInRevision": [
+    3,
+    0
+   ],
+   "scoreInRecord": [
+    3,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3178573,
+   "revid": 1378085900,
+   "cell": "match_ESP_LPA",
+   "line": 674,
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3178574,
+   "revid": 1378085900,
+   "cell": "match_ALA_OSA",
+   "line": 556,
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3178575,
+   "revid": 1378085900,
+   "cell": "match_GET_CEL",
+   "line": 691,
+   "scoreInRevision": [
+    1,
+    2
+   ],
+   "scoreInRecord": [
+    1,
+    2
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "RC Celta de Vigo = Celta de Vigo (Q8749)"
+   ]
+  },
+  {
+   "matchId": 3178576,
+   "revid": 1378085900,
+   "cell": "match_RAY_MLL",
+   "line": 817,
+   "scoreInRevision": [
+    0,
+    0
+   ],
+   "scoreInRecord": [
+    0,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3178577,
+   "revid": 1378085900,
+   "cell": "match_GIR_ATM",
+   "line": 708,
+   "scoreInRevision": [
+    0,
+    4
+   ],
+   "scoreInRecord": [
+    0,
+    4
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3178578,
+   "revid": 1378085900,
+   "cell": "match_VIL_SEV",
+   "line": 942,
+   "scoreInRevision": [
+    4,
+    2
+   ],
+   "scoreInRecord": [
+    4,
+    2
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3178579,
+   "revid": 1378085900,
+   "cell": "match_ATH_BAR",
+   "line": 567,
+   "scoreInRevision": [
+    0,
+    3
+   ],
+   "scoreInRecord": [
+    0,
+    3
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3191903,
+   "revid": 1387135459,
+   "cell": "match_ARS_LEE",
+   "line": 527,
+   "scoreInRevision": [
+    2,
+    1
+   ],
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3191904,
+   "revid": 1387135459,
+   "cell": "match_SUN_BHA",
+   "line": 880,
+   "scoreInRevision": [
+    0,
+    2
+   ],
+   "scoreInRecord": [
+    0,
+    2
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3191905,
+   "revid": 1387135459,
+   "cell": "match_CHE_BOU",
+   "line": 618,
+   "scoreInRevision": [
+    5,
+    1
+   ],
+   "scoreInRecord": [
+    5,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3191906,
+   "revid": 1387135459,
+   "cell": "match_IPS_FUL",
+   "line": 745,
+   "scoreInRevision": [
+    2,
+    1
+   ],
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3191907,
+   "revid": 1387135459,
+   "cell": "match_AVL_BRE",
+   "line": 538,
+   "scoreInRevision": [
+    2,
+    2
+   ],
+   "scoreInRecord": [
+    2,
+    2
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3191908,
+   "revid": 1387135459,
+   "cell": "match_MUN_TOT",
+   "line": 834,
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3191909,
+   "revid": 1387135459,
+   "cell": "match_HUL_EVE",
+   "line": 724,
+   "scoreInRevision": [
+    2,
+    2
+   ],
+   "scoreInRecord": [
+    2,
+    2
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3191910,
+   "revid": 1387135459,
+   "cell": "match_CRY_NFO",
+   "line": 672,
+   "scoreInRevision": [
+    3,
+    1
+   ],
+   "scoreInRecord": [
+    3,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3191911,
+   "revid": 1387135459,
+   "cell": "match_LIV_MCI",
+   "line": 789,
+   "scoreInRevision": [
+    0,
+    3
+   ],
+   "scoreInRecord": [
+    0,
+    3
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3191912,
+   "revid": 1387135459,
+   "cell": "match_COV_NEW",
+   "line": 651,
+   "scoreInRevision": [
+    4,
+    1
+   ],
+   "scoreInRecord": [
+    4,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3191913,
+   "revid": 1387135459,
+   "cell": "match_EVE_CHE",
+   "line": 681,
+   "scoreInRevision": [
+    0,
+    2
+   ],
+   "scoreInRecord": [
+    0,
+    2
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3191914,
+   "revid": 1387135459,
+   "cell": "match_FUL_HUL",
+   "line": 705,
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3191915,
+   "revid": 1387135459,
+   "cell": "match_MCI_IPS",
+   "line": 807,
+   "scoreInRevision": [
+    3,
+    2
+   ],
+   "scoreInRecord": [
+    3,
+    2
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3191916,
+   "revid": 1387135459,
+   "cell": "match_BRE_LIV",
+   "line": 588,
+   "scoreInRevision": [
+    1,
+    2
+   ],
+   "scoreInRecord": [
+    1,
+    2
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3191917,
+   "revid": 1387135459,
+   "cell": "match_NEW_AVL",
+   "line": 837,
+   "scoreInRevision": [
+    0,
+    1
+   ],
+   "scoreInRecord": [
+    0,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3191918,
+   "revid": 1387135459,
+   "cell": "match_BOU_SUN",
+   "line": 573,
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3191919,
+   "revid": 1387135459,
+   "cell": "match_LEE_MUN",
+   "line": 770,
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3191920,
+   "revid": 1387135459,
+   "cell": "match_BHA_CRY",
+   "line": 602,
+   "scoreInRevision": [
+    5,
+    0
+   ],
+   "scoreInRecord": [
+    5,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3191921,
+   "revid": 1387135459,
+   "cell": "match_NFO_ARS",
+   "line": 856,
+   "scoreInRevision": [
+    0,
+    1
+   ],
+   "scoreInRecord": [
+    0,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3191922,
+   "revid": 1387135459,
+   "cell": "match_TOT_COV",
+   "line": 902,
+   "scoreInRevision": [
+    3,
+    1
+   ],
+   "scoreInRecord": [
+    3,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3191923,
+   "revid": 1387135459,
+   "cell": "match_IPS_NFO",
+   "line": 752,
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3191924,
+   "revid": 1387135459,
+   "cell": "match_AVL_MCI",
+   "line": 549,
+   "scoreInRevision": [
+    2,
+    1
+   ],
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3191925,
+   "revid": 1387135459,
+   "cell": "match_ARS_EVE",
+   "line": 523,
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3191926,
+   "revid": 1387135459,
+   "cell": "match_COV_FUL",
+   "line": 644,
+   "scoreInRevision": [
+    0,
+    1
+   ],
+   "scoreInRecord": [
+    0,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3191927,
+   "revid": 1387135459,
+   "cell": "match_CHE_TOT",
+   "line": 634,
+   "scoreInRevision": [
+    0,
+    2
+   ],
+   "scoreInRecord": [
+    0,
+    2
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3191928,
+   "revid": 1387135459,
+   "cell": "match_LIV_BHA",
+   "line": 780,
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3191929,
+   "revid": 1387135459,
+   "cell": "match_CRY_NEW",
+   "line": 671,
+   "scoreInRevision": [
+    0,
+    2
+   ],
+   "scoreInRecord": [
+    0,
+    2
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3191930,
+   "revid": 1387135459,
+   "cell": "match_MUN_BOU",
+   "line": 818,
+   "scoreInRevision": [
+    0,
+    3
+   ],
+   "scoreInRecord": [
+    0,
+    3
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3191931,
+   "revid": 1387135459,
+   "cell": "match_HUL_BRE",
+   "line": 719,
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3191932,
+   "revid": 1387135459,
+   "cell": "match_SUN_LEE",
+   "line": 888,
+   "scoreInRevision": [
+    0,
+    0
+   ],
+   "scoreInRecord": [
+    0,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3191933,
+   "revid": 1387135459,
+   "cell": "match_CHE_MUN",
+   "line": 630,
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3191934,
+   "revid": 1387135459,
+   "cell": "match_MCI_BHA",
+   "line": 800,
+   "scoreInRevision": [
+    0,
+    1
+   ],
+   "scoreInRecord": [
+    0,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3191935,
+   "revid": 1387135459,
+   "cell": "match_BOU_LEE",
+   "line": 567,
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3191936,
+   "revid": 1387135459,
+   "cell": "match_COV_SUN",
+   "line": 653,
+   "scoreInRevision": [
+    3,
+    1
+   ],
+   "scoreInRecord": [
+    3,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3191937,
+   "revid": 1387135459,
+   "cell": "match_HUL_IPS",
+   "line": 726,
+   "scoreInRevision": [
+    2,
+    2
+   ],
+   "scoreInRecord": [
+    2,
+    2
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3191938,
+   "revid": 1387135459,
+   "cell": "match_BRE_NFO",
+   "line": 592,
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3191939,
+   "revid": 1387135459,
+   "cell": "match_TOT_CRY",
+   "line": 903,
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3191940,
+   "revid": 1387135459,
+   "cell": "match_AVL_FUL",
+   "line": 544,
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3191941,
+   "revid": 1387135459,
+   "cell": "match_LIV_ARS",
+   "line": 776,
+   "scoreInRevision": [
+    0,
+    1
+   ],
+   "scoreInRecord": [
+    0,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3191942,
+   "revid": 1387135459,
+   "cell": "match_NEW_EVE",
+   "line": 844,
+   "scoreInRevision": [
+    0,
+    1
+   ],
+   "scoreInRecord": [
+    0,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3191943,
+   "revid": 1387135459,
+   "cell": "match_ARS_HUL",
+   "line": 525,
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3191944,
+   "revid": 1387135459,
+   "cell": "match_NFO_MCI",
+   "line": 870,
+   "scoreInRevision": [
+    3,
+    1
+   ],
+   "scoreInRecord": [
+    3,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3191945,
+   "revid": 1387135459,
+   "cell": "match_LEE_TOT",
+   "line": 774,
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3191946,
+   "revid": 1387135459,
+   "cell": "match_FUL_NEW",
+   "line": 711,
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3191947,
+   "revid": 1387135459,
+   "cell": "match_EVE_COV",
+   "line": 682,
+   "scoreInRevision": [
+    3,
+    1
+   ],
+   "scoreInRecord": [
+    3,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3191948,
+   "revid": 1387135459,
+   "cell": "match_CRY_LIV",
+   "line": 668,
+   "scoreInRevision": [
+    1,
+    3
+   ],
+   "scoreInRecord": [
+    1,
+    3
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3191949,
+   "revid": 1387135459,
+   "cell": "match_SUN_CHE",
+   "line": 881,
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3191950,
+   "revid": 1387135459,
+   "cell": "match_IPS_BOU",
+   "line": 738,
+   "scoreInRevision": [
+    1,
+    2
+   ],
+   "scoreInRecord": [
+    1,
+    2
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3191951,
+   "revid": 1387135459,
+   "cell": "match_BHA_BRE",
+   "line": 599,
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3191952,
+   "revid": 1387135459,
+   "cell": "match_MUN_AVL",
+   "line": 817,
+   "scoreInRevision": [
+    4,
+    4
+   ],
+   "scoreInRecord": [
+    4,
+    4
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3191953,
+   "revid": 1387135459,
+   "cell": "match_CHE_LEE",
+   "line": 627,
+   "scoreInRevision": [
+    1,
+    4
+   ],
+   "scoreInRecord": [
+    1,
+    4
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3191954,
+   "revid": 1387135459,
+   "cell": "match_MCI_FUL",
+   "line": 805,
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3191955,
+   "revid": 1387135459,
+   "cell": "match_AVL_SUN",
+   "line": 553,
+   "scoreInRevision": [
+    0,
+    0
+   ],
+   "scoreInRecord": [
+    0,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3191956,
+   "revid": 1387135459,
+   "cell": "match_LIV_MUN",
+   "line": 790,
+   "scoreInRevision": [
+    4,
+    0
+   ],
+   "scoreInRecord": [
+    4,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3191957,
+   "revid": 1387135459,
+   "cell": "match_HUL_BHA",
+   "line": 720,
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3191958,
+   "revid": 1387135459,
+   "cell": "match_BOU_NFO",
+   "line": 572,
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3191959,
+   "revid": 1387135459,
+   "cell": "match_TOT_IPS",
+   "line": 907,
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3191961,
+   "revid": 1387135459,
+   "cell": "match_COV_CRY",
+   "line": 642,
+   "scoreInRevision": [
+    3,
+    2
+   ],
+   "scoreInRecord": [
+    3,
+    2
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3191962,
+   "revid": 1387135459,
+   "cell": "match_NEW_ARS",
+   "line": 836,
+   "scoreInRevision": [
+    2,
+    2
+   ],
+   "scoreInRecord": [
+    2,
+    2
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  }
+ ]
+}

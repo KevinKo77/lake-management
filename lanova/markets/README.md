@@ -85,13 +85,16 @@ Changing the policy, or any file it pins, needs an independent GitHub review (`p
 ## 6. Reproduce
 ```bash
 python3 scripts/markets/extract_ofb_matches.py --ofb <OpenFootballBase data-1.24.6 dir> --check   # pinned input, byte for byte
-python3 scripts/markets/verify_wikipedia_results.py --revisions <dir with the two revisions> --check   # Wikipedia evidence
+python3 scripts/markets/verify_wikipedia_results.py --check                                         # Wikipedia evidence, from the committed revisions
+node scripts/markets/verify_wikipedia_sources.mjs --check                                          # independent source verification (69/69)
 node scripts/markets/build_markets.mjs --check                                                    # published data, byte for byte
 node scripts/markets/check_markets.mjs                                                             # publication check (CI)
 node scripts/markets/propose_policy.mjs --check                                                    # policy pins the current files
 node --test tests/markets.test.mjs tests/markets-gate.test.mjs                                     # incl. adversarial tests
 node tests/markets-e2e.mjs out/markets                                                            # desktop + iPhone 13
 ```
+
+Integration with PR #31 and the merge sequence: [INTEGRATION.md](INTEGRATION.md).
 
 ## 7. Blockers and next steps
 1. **Club financial data:** rights review per source, then a sourced manual import.

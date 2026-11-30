@@ -10,7 +10,7 @@ wikitext. It then reads the results matrix of that revision ({{#invoke:Sports re
 The fetched revisions are NOT committed (anyone can re-read them by revision id); only facts and hashes are stored.
 
 Fetch the two revisions first (MediaWiki API, revision current at the release time; see the README). Then:
-  python3 scripts/markets/verify_wikipedia_results.py --revisions DIR [--check]
+  python3 scripts/markets/verify_wikipedia_results.py [--revisions DIR] [--check]   (default: the committed revisions)
 where DIR holds either <key>.text.json (action=query&revids=...&prop=revisions&rvprop=ids|timestamp|sha1|content&rvslots=main)
 or <key>.rev.json (revision metadata, incl. SHA-1) and <key>.raw.txt (index.php?oldid=<revid>&action=raw). In both cases the
 SHA-1 of the text must equal the SHA-1 MediaWiki publishes for the revision, or the page's results stay unconfirmed.
@@ -20,6 +20,7 @@ import argparse, hashlib, json, os, re, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 IN = os.path.join(ROOT, 'lanova/markets/data/inputs/ofb-results-2012-2027.cc-by-sa.json')
 OUT = os.path.join(ROOT, 'lanova/markets/data/inputs/wikipedia-results-evidence.json')
+LOG = os.path.join(ROOT, 'lanova/markets/data/sources/wikipedia/retrievals.json')
 ES = os.path.join(ROOT, 'lanova/cases/spain-data/clubs-2026-27.cc-by-sa.json')   # verified identities and aliases (Wikidata QID)
 PAGES = {('en-premier-league', '2026/27'): ('en', '2026–27 Premier League', 'epl2627'), ('es-laliga', '2024/25'): ('en', '2024–25 La Liga', 'll2425')}
 DASH = re.compile(r'^\s*(\d+)\s*[–-]\s*(\d+)\s*$')
@@ -37,18 +38,23 @@ def matrix(text):
 
 
 def main():
-    ap = argparse.ArgumentParser(); ap.add_argument('--revisions', required=True); ap.add_argument('--check', action='store_true'); a = ap.parse_args()
+    ap = argparse.ArgumentParser(); ap.add_argument('--revisions', help='directory of fetched revisions; default: the committed revisions (lanova/markets/data/sources/wikipedia)'); ap.add_argument('--check', action='store_true'); a = ap.parse_args()
     data = json.load(open(IN)); cols = data['columns']; ix = {c: i for i, c in enumerate(cols)}
     docs, rows, problems = [], [], []
     es_alias = {c['wikidataQid']: set([c['name'], *c.get('aliases', [])]) for c in json.load(open(ES, encoding='utf-8'))['clubs']}
     for (comp, season), (lang, page, key) in sorted(PAGES.items()):
-        path, raw = os.path.join(a.revisions, f'{key}.text.json'), os.path.join(a.revisions, f'{key}.raw.txt')
         got = None
+        if not a.revisions:   # committed bytes + retrieval log (as reviewed)
+            log = {r['key']: r for r in json.load(open(LOG, encoding='utf-8'))['revisions']}[key]
+            r = {k: log[k] for k in ('revid', 'timestamp')}; r['sha1'] = log['mediawikiSha1']
+            got = (log['page'], r, open(os.path.join(ROOT, log['file']), encoding='utf-8', newline='').read())
+        path = os.path.join(a.revisions or '', f'{key}.text.json'); raw = os.path.join(a.revisions or '', f'{key}.raw.txt')
         try: json.load(open(path))
         except (OSError, ValueError): path = path + '.unreadable'   # missing or not JSON (e.g. an HTTP error page)
-        if os.path.exists(path):
+        if got: pass
+        elif a.revisions and os.path.exists(path):
             rev = json.load(open(path))['query']['pages'][0]; r = rev['revisions'][0]; got = (rev['title'], r, r['slots']['main']['content'])
-        elif os.path.exists(raw):   # metadata from the API (<key>.rev.json), text from index.php?oldid=<revid>&action=raw
+        elif a.revisions and os.path.exists(raw):   # metadata from the API (<key>.rev.json), text from index.php?oldid=<revid>&action=raw
             rev = json.load(open(os.path.join(a.revisions, f'{key}.rev.json')))['query']['pages'][0]; r = rev['revisions'][0]
             got = (rev['title'], r, open(raw, encoding='utf-8', newline='').read())
         if got and hashlib.sha1(got[2].encode('utf-8')).hexdigest() != got[1]['sha1']:

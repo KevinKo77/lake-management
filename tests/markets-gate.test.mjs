@@ -9,7 +9,8 @@ import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {createHash} from 'node:crypto';
 import {checkMarkets, POLICY} from '../scripts/markets/check_markets.mjs';
-import {analyseChange, decide, baseApprovers} from '../scripts/markets/publication_approval.mjs';
+import {analyseChange, decide, baseApprovers, APPROVAL_WORKFLOW, CONTROL_FILES} from '../scripts/markets/publication_approval.mjs';
+import {verifySources, readMatrix, RECORD as WP_RECORD} from '../scripts/markets/verify_wikipedia_sources.mjs';
 import {validateFinancial, loadDictionary} from '../lanova/markets/financial-schema.js';
 import {validateDatapoint, checkRegistry} from '../lanova/markets/schema.js';
 
@@ -178,6 +179,85 @@ test('approval: only an independent GitHub review on the exact head commit autho
   assert.equal(analyseChange({basePolicy: null, headPolicy: null, changed: ['index.html']}).authorisationChange, false);
   assert.equal(analyseChange({basePolicy, headPolicy: basePolicy, changed: ['index.html', 'lanova/markets/app.js']}).authorisationChange, false);
   assert.equal(analyseChange({basePolicy, headPolicy: basePolicy, changed: [`${D}/new.json`]}).authorisationChange, true);
+});
+
+// ------------------------------------------------------------------------------------------ approval workflow (final re-audit)
+const WF = APPROVAL_WORKFLOW, wfText = readFileSync(WF, 'utf8');
+const noReview = a => decide({analysis: a, reviews: [], headSha: 'h1', approvers: basePolicy.approvers, author: 'author'});
+const selfReview = a => decide({analysis: a, reviews: [{user: {login: 'KevinKo77'}, state: 'APPROVED', commit_id: 'h1', submitted_at: 't'}], headSha: 'h1', approvers: basePolicy.approvers, author: 'KevinKo77'});
+
+test('the approval workflow is pinned by the policy and is a publication-control file', () => {
+  assert.equal(basePolicy.artifacts[WF], sha(readFileSync(WF)));
+  assert.ok(CONTROL_FILES.includes(WF) && CONTROL_FILES.includes('.github/CODEOWNERS') && CONTROL_FILES.includes('.github/workflows/lanova-v3-validation.yml'));
+});
+
+test('workflow-only modification: refused by the pinned hash and classified as an authorisation change needing independent review', () => {
+  const weakened = wfText.replace('pull_request_target:', 'workflow_dispatch:').replace(/node scripts\/markets\/publication_approval\.mjs[^\n]*/, 'echo PASS');
+  assert.ok(has(run({[WF]: weakened}), /markets-publication-approval\.yml: SHA-256 differs from the policy/));
+  const a = analyseChange({basePolicy, headPolicy: basePolicy, changed: [WF]});
+  assert.equal(a.authorisationChange, true); assert.ok(a.reasons.some(r => /publication-control files changed: .*markets-publication-approval\.yml/.test(r)));
+  assert.equal(noReview(a).authorised, false); assert.equal(selfReview(a).authorised, false);
+  // deleting the workflow is the same change
+  assert.ok(has(checkMarkets({read: p => { if (p === WF) throw new Error('deleted'); return readFileSync(p); }}).problems, /markets-publication-approval\.yml: pinned by the policy but missing/));
+  // other control files too, even when no policy exists on either side (e.g. a pull request to main before Markets)
+  for (const f of ['.github/CODEOWNERS', '.github/workflows/lanova-v3-validation.yml', 'scripts/markets/publication_approval.mjs'])
+    assert.equal(analyseChange({basePolicy: null, headPolicy: null, changed: [f]}).authorisationChange, true, f);
+});
+
+test('coordinated workflow + policy modification (hash re-pinned, or workflow unpinned): the gate passes the hashes but approval is still required', () => {
+  const weakened = wfText.replace(/node scripts\/markets\/publication_approval\.mjs[^\n]*/, 'echo PASS');
+  const mods = coordinated({[WF]: weakened});
+  assert.ok(!has(run(mods), /markets-publication-approval\.yml/), 'hash now matches the rewritten policy');
+  const head = JSON.parse(mods[POLICY]), a = analyseChange({basePolicy, headPolicy: head, changed: [WF, POLICY]});
+  assert.ok(a.authorisationChange && a.reasons.some(r => /policy is changed/.test(r)) && a.reasons.some(r => /control files/.test(r)));
+  assert.equal(noReview(a).authorised, false); assert.equal(selfReview(a).authorised, false);
+  // approval by an approver the PR itself adds is ignored: approvers come from the BASE policy
+  const add = {...head, approvers: [...head.approvers, 'accomplice']}, a2 = analyseChange({basePolicy, headPolicy: add, changed: [WF, POLICY]});
+  assert.ok(a2.widened.some(w => /approvers/.test(w)));
+  assert.equal(decide({analysis: a2, reviews: [{user: {login: 'accomplice'}, state: 'APPROVED', commit_id: 'h1', submitted_at: 't'}], headSha: 'h1', approvers: baseApprovers(basePolicy, null), author: 'author'}).authorised, false);
+  // unpinning the workflow from the policy
+  const un = structuredClone(basePolicy); delete un.artifacts[WF];
+  const a3 = analyseChange({basePolicy, headPolicy: un, changed: [WF, POLICY]});
+  assert.ok(a3.widened.some(w => /approval workflow is no longer pinned/.test(w))); assert.equal(noReview(a3).authorised, false);
+});
+
+test('the authoritative approval job runs from the base branch and never executes pull-request code', () => {
+  const job = wfText.slice(wfText.indexOf('\n  approval:'), wfText.indexOf('\n  report:'));
+  assert.match(wfText, /\n  pull_request_target:\n/); assert.match(job, /if: github\.event_name == 'pull_request_target'/);
+  assert.match(job, /ref: \$\{\{ github\.event\.pull_request\.base\.sha \}\}/); assert.doesNotMatch(job, /head\.sha \}\}\n\s*persist/);
+  assert.doesNotMatch(job, /npm |npx |pip |make |\.\/|RUNNER_TEMP|git (checkout|switch|merge|reset)/, 'nothing from the pull request is installed or executed');
+  assert.match(job, /persist-credentials: false/); assert.match(job, /node scripts\/markets\/publication_approval\.mjs --base "\$BASE" --head "\$HEAD_SHA"/);
+  assert.doesNotMatch(job, /--report-only/);
+  assert.match(wfText, /permissions:\n  contents: read\n  pull-requests: read\n/); assert.doesNotMatch(wfText, /:\s*write\b|write-all|secrets\./);
+  const rep = wfText.slice(wfText.indexOf('\n  report:'));
+  assert.match(rep, /if: github\.event_name != 'pull_request_target'/); assert.match(rep, /--report-only/); assert.match(rep, /name: Markets publication approval \(report — not authoritative\)/);
+});
+
+// ------------------------------------------------------------------------------------------ Wikipedia sources (final re-audit)
+test('Wikipedia sources: committed revision bytes reproduce the recorded hashes and confirm all 69 retained records', () => {
+  const v = verifySources();
+  assert.deepEqual(v.problems, []); assert.equal(v.text, readFileSync(WP_RECORD, 'utf8'));
+  assert.deepEqual([v.record.summary.records, v.record.summary.confirmed, v.record.summary.evidenceAgrees], [69, 69, 69]);
+  assert.deepEqual(v.record.revisions.map(r => [r.revid, r.sha1]), [[1387135459, '189360730c9c5c8cdbb6c994b367e5add14cf636'], [1378085900, 'd23d93f335c03038d3866b44800f01d795464698']]);
+  for (const r of v.record.revisions) assert.ok(Object.values(r.checks).every(Boolean) && r.retrievals >= 2, r.revid);
+});
+
+test('Wikipedia sources: altered revision bytes, a forged retrieval or a changed cell are caught', () => {
+  const W = 'lanova/markets/data/sources/wikipedia', LL = `${W}/en-2024-25-la-liga-1378085900.wikitext`, LOG = `${W}/retrievals.json`;
+  const ll = readFileSync(LL, 'utf8'), cell = ll.match(/\| match_RMA_RSO = [^\n]*/)[0];
+  const swapped = ll.replace(cell, '| match_RMA_RSO = 0–2');   // a different score in the "revision"
+  const p = verifySources(reader({[LL]: swapped})).problems;
+  assert.ok(p.some(x => /1378085900: sha1EqualsMediaWiki failed/.test(x)) && p.some(x => /not confirmed by revision 1378085900/.test(x)));
+  assert.ok(has(run(coordinated({[LL]: swapped})), /Wikipedia source verification/));   // even with every hash re-pinned
+  const log = J(LOG); log.revisions[1].retrievals[1].sha256 = '0'.repeat(64);
+  assert.ok(verifySources(reader({[LOG]: S(log)})).problems.some(x => /1378085900: retrievalsIdentical failed/.test(x)));
+  const log2 = J(LOG); log2.revisions[0].mediawikiSha1 = 'f'.repeat(40);   // claimed MediaWiki SHA-1 changed
+  assert.ok(verifySources(reader({[LOG]: S(log2)})).problems.some(x => /1387135459: sha1EqualsMediaWiki failed/.test(x)));
+  const rec = J(WP_RECORD); rec.summary.confirmed = 70;
+  assert.ok(has(run(coordinated({[WP_RECORD]: S(rec)})), /does not reproduce from the committed revisions/));
+  // the independent parser reads both layouts ("|match_X_Y=[[…|2–1]]" and "| match_X_Y = 1–1")
+  const m = readMatrix('|name_AAA=[[A F.C.|A]]\n| name_BBB = {{nobr|[[B]]}}\n|match_AAA_BBB=[[A–B rivalry|2–1]]\n| match_BBB_AAA = 1–1<ref>x</ref>\n|match_AAA_CCC=\n');
+  assert.deepEqual([m.names.AAA, m.names.BBB, m.cells.AAA_BBB, m.cells.BBB_AAA, m.cells.AAA_CCC], ['A F.C.', 'B', [2, 1], [1, 1], null]);
 });
 
 // ------------------------------------------------------------------------------------------ financial schema (fictional values, tests only)

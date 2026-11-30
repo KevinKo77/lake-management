@@ -22,6 +22,7 @@ import {fileURLToPath} from 'node:url';
 import {checkRegistry, validateDatapoint} from '../../lanova/markets/schema.js';
 import {loadDictionary} from '../../lanova/markets/financial-schema.js';
 import {computeTable} from '../../lanova/markets/standings.js';
+import {verifySources, RECORD as WP_RECORD} from './verify_wikipedia_sources.mjs';
 
 export const POLICY = 'lanova/markets/publication-policy.json';
 const DATA = 'lanova/markets/data';
@@ -51,7 +52,13 @@ export function checkMarkets({read = readPlain, list = null} = {}) {
   const input = P(`${DATA}/inputs/ofb-results-2012-2027.cc-by-sa.json`), wpev = P(`${DATA}/inputs/wikipedia-results-evidence.json`);
   const ix = Object.fromEntries(input.columns.map((c, i) => [c, i])), rowsById = new Map(input.matches.map(m => [m[ix.matchId], m]));
   const wdocs = new Set(wpev.documents.filter(d => Number.isInteger(d.revid) && /^[0-9a-f]{64}$/.test(d.wikitextSha256) && /^[0-9a-f]{40}$/.test(d.mediawikiSha1) && d.url === `https://${d.lang}.wikipedia.org/w/index.php?oldid=${d.revid}`).map(d => d.id));
-  const confirmed = new Set(wpev.rows.filter(r => {
+  // Wikipedia sources: the committed revision bytes are re-hashed and every Wikipedia-sourced record is reconciled
+  // against its matrix cell by an independent parser; the result must equal the committed verification record.
+  let ws; try { ws = verifySources(read); } catch (e) { ws = {problems: [`source verification failed: ${e.message}`], text: null}; }
+  for (const p of ws.problems) problems.push(`Wikipedia source verification: ${p}`);
+  if (ws.text !== null && txt(WP_RECORD) !== ws.text) problems.push(`${WP_RECORD}: does not reproduce from the committed revisions`);
+  const verifiedRows = new Set((ws.record?.rows ?? []).filter(r => r.confirmed && r.evidenceAgrees).map(r => r.matchId));
+  const confirmed = new Set(wpev.rows.filter(r => verifiedRows.has(r.matchId)).filter(r => {
     const m = rowsById.get(r.matchId);
     const ok = r.agrees && m && wdocs.has(r.document) && /^match_[A-Z0-9]+_[A-Z0-9]+$/.test(r.locator ?? '') && JSON.stringify(r.scoreInRevision) === JSON.stringify([m[ix.homeGoals], m[ix.awayGoals]]) && JSON.stringify(r.scoreInRecord) === JSON.stringify(r.scoreInRevision);
     if (r.agrees && !ok) problems.push(`Wikipedia evidence for match ${r.matchId} is inconsistent (document, cell or score)`);
@@ -107,11 +114,11 @@ export function checkMarkets({read = readPlain, list = null} = {}) {
   }
   for (const c of financials.clubs) for (const m of Object.values(c.metrics)) if (m.value !== null && m.nature !== 'REPORTED' && m.nature !== 'DERIVED') problems.push(`financials ${c.club}.${m.metric}: only REPORTED (or DERIVED from reported) values may be published`);
   for (const it of P(`${DATA}/feed.json`).items) if (!policy.approvedSources.includes(it.source?.id)) problems.push(`feed item ${it.id}: source not approved by the publication policy`);
-  return {datapoints: count, withValue, problems};
+  return {datapoints: count, withValue, problems, wikipedia: ws.record?.summary ?? null};
 }
 
 if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
   const r = checkMarkets();
   if (r.problems.length) { console.error(`FAIL markets check: ${r.problems.length} problem(s)\n` + r.problems.slice(0, 25).join('\n')); process.exit(1); }
-  console.log(`PASS markets check: every file has its approved hash; ${r.datapoints} data points validated, ${r.withValue} with a value — each re-verified from its evidence (documents, records, recomputed tables)`);
+  console.log(`PASS markets check: every file has its approved hash; ${r.datapoints} data points validated, ${r.withValue} with a value — each re-verified from its evidence (documents, records, recomputed tables); Wikipedia sources: ${r.wikipedia.confirmed}/${r.wikipedia.records} records confirmed from the committed revision bytes`);
 }

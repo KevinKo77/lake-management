@@ -13,14 +13,19 @@ independent anchors are GitHub's own records (reviews, branch protection) and th
 | `source-registry.json` | No | Pinned by the policy, and a source publishes only if the **policy** lists it in `approvedSources` *and* its registry entry has the reviewed hash (`registryEntries`). Flipping `rights.status` to `verified` changes nothing. |
 | Labels `REPORTED` / `OBSERVED` / `DERIVED` | No | A non-null value needs evidence (document + SHA-256, record locator, transformation) that `check_markets.mjs` re-reads: club facts and identities are read back from the source record, every league table is recomputed from the listed results, every Wikipedia-sourced result needs a confirmed revision cell. Evidence of a kind the checker cannot re-verify is refused. Financial values are refused until a reviewed verifier for them exists. |
 | `publication-policy.json` | Only through review | Anyone can edit it. A pull request that changes it, or any file it pins, is an **authorisation change**: `publication_approval.mjs` requires an APPROVED GitHub review on the exact head commit, by an approver listed on the **base** branch, other than the author. Text inside the policy (`approval` block) cannot approve itself. |
-| `check_markets.mjs`, `schema.js`, generators | Only through review | They are pinned by the policy, so changing them is an authorisation change too. The approval check itself is run from the **base** branch copy. |
+| `check_markets.mjs`, `schema.js`, generators | Only through review | They are pinned by the policy, so changing them is an authorisation change too. |
+| Approval workflow, validation workflow, `CODEOWNERS`, the approval and check scripts | Only through review | They are **publication-control files** (`CONTROL_FILES` in `publication_approval.mjs`): any change to them is an authorisation change, whatever the policies say. The approval workflow is also pinned by the policy. The authoritative job runs on `pull_request_target`, so GitHub takes the workflow and the script from the **base** branch, and the pull request's commits are only read as data. |
 
 ### Tools
 
 - `scripts/markets/check_markets.mjs`: the independent check, fail closed. Run in CI as "Markets publication check".
-- `scripts/markets/publication_approval.mjs`: the approval check. Workflow `.github/workflows/markets-publication-approval.yml`.
-  - It enforces approval (exit 1) for pull requests into `main`.
-  - For other bases it reports only, because those bases are not published.
+- `scripts/markets/publication_approval.mjs`: the approval check. Workflow `.github/workflows/markets-publication-approval.yml`, which has two jobs:
+  - **"Markets publication approval (independent review)"** — authoritative, `pull_request_target`, base-branch code only.
+    - It enforces approval (exit 1) for pull requests into `main`, and reports for other bases.
+    - It exists for a pull request only once the workflow is on that pull request's base (see [INTEGRATION.md](INTEGRATION.md)).
+    - After a review, re-run it: GitHub offers no review event that runs base-branch code.
+  - "Markets publication approval (report — not authoritative)" — `pull_request` / `pull_request_review`. Informative; it never blocks and must not be made a required check.
+- `scripts/markets/verify_wikipedia_sources.mjs`: independent verification of the Wikipedia sources from the committed revision bytes (section 4).
 - `scripts/markets/propose_policy.mjs`: writes a policy *proposal* with the current hashes. It never approves.
 - `tests/markets-gate.test.mjs`: adversarial tests for every bypass reported by the audit.
 
@@ -31,7 +36,7 @@ The following hold **only if** `main` has branch protection with all of the foll
 - "Require a pull request before merging" (no direct push), applied to administrators too;
 - "Require review from Code Owners" (`.github/CODEOWNERS` covers `lanova/markets/`, `scripts/markets/`, `lanova/cases/spain-data/`, `lanova/cases/ranking.js` and `.github/`);
 - required status checks:
-  - "Markets publication approval (independent review)";
+  - "Markets publication approval (independent review)" (the `pull_request_target` job);
   - "Markets publication check (fail closed)";
   - the other "LANOVA V3 validation" jobs;
 - "Dismiss stale approvals when new commits are pushed".
@@ -40,7 +45,7 @@ The following hold **only if** `main` has branch protection with all of the foll
 
 - the owner, or anyone with write access, can push to `main` directly;
 - a merge can ignore failing checks;
-- the workflow files can be changed in the same pull request.
+- the workflow files can be changed in the same pull request. The approval check still classifies this as an authorisation change, but nothing forces anyone to wait for it.
 
 In that state, every guarantee in section 1 reduces to "CI reports the problem". Nothing blocks publication.
 
@@ -54,7 +59,8 @@ What remains entirely human:
 
 - whether a source's licence really permits public display (the registry records the evidence; a reviewer judges it);
 - whether a committed document (for future financial accounts: a PDF) is genuine;
-- the selection of the Wikipedia revision. The checker verifies the cells against the recorded wikitext hash only when the revision is re-fetched. CI does not fetch: the hash and revision id let anyone re-check.
+- the selection of the Wikipedia revision ("latest at or before the release time"). The query and its answer are logged; CI cannot re-ask Wikipedia.
+- that the committed revision bytes are what Wikipedia served. Two retrievals were logged, and their SHA-1 equals MediaWiki's; CI re-checks the committed bytes against those logged values. Anyone can re-fetch `?oldid=<revid>&action=raw` and compare.
 
 ## 3. Previews and access
 
@@ -71,6 +77,33 @@ Consequences:
 - The **whole `lake-management` repository is public**. Every committed file, on every branch, including draft pull requests and earlier commits, is publicly reachable.
 - So an unpublished or unapproved dataset must **never be committed**, not even on a development branch "for preview". The Markets data in this pull request contain only data from rights-verified sources (`approvedSources`: OpenFootballBase data-1.24.6 and the LANOVA Spain data). Financial figures are absent: every one is `null` with its reason.
 - The policy refuses any file under `lanova/markets/data/` that it does not list. This catches an unapproved file in CI. It cannot "unpublish" it: once pushed, a file stays in the public history.
+
+### Exposure of the development preview (assessment, 30 Nov 2026)
+
+**What is exposed.** The branch, every commit of PR #32 and the githack preview are public. rawcdn.githack.com caches each commit's files permanently. They contain:
+
+- the Markets page, unfinished and not linked from the site;
+- league results and tables;
+- club identities and infobox facts;
+- the source registry;
+- the two Wikipedia revisions (CC BY-SA 4.0, attributed).
+
+All of this comes from sources whose publication rights are verified, and reuse is permitted with attribution. The page contains no financial figure, no personal data, no customer data and no secret.
+
+**Risk.** Low for rights and privacy. The real exposure is **premature publicity**:
+
+- a product page visible before the founder's decision;
+- unreviewed wording;
+- data that may still change.
+
+Search engines may also index the JSON files, which `noindex` does not cover, if someone links to them.
+
+**Proposed access controls** (none applied: each needs a founder decision; none costs money):
+
+1. **Now (no setup).** Stop sharing githack URLs outside the review. For confidential review, use local previews: the test server on 127.0.0.1, or screenshots. Keep the rule: nothing unapproved is ever committed (enforced for `lanova/markets/data/`).
+2. **Access-controlled hosted preview.** Build previews from a **private** repository or fork onto a host with an authentication gate. Example: Cloudflare Pages behind Cloudflare Access (free tier, allow-list of reviewer emails). GitHub Pages on a private repository needs a paid plan. This needs a founder account; there is no change to Railway or to the public site.
+3. **Long term.** Serve pre-release Markets views inside the authenticated LANOVA app, which already has accounts and organisation isolation. That is a Railway change, outside this PR.
+4. **Not a control.** `noindex`, `robots.txt` and unguessable URLs are advisory or obscurity only.
 
 ## 4. Wikipedia-derived results (CC BY-SA 4.0)
 
@@ -95,3 +128,25 @@ The output is `data/inputs/wikipedia-results-evidence.json`.
 - Otherwise the score is excluded and the table says so.
 - Attribution, per revision, is in that file and in the `attribution` of the published files: "Wikipedia contributors, page, revision, timestamp; CC BY-SA 4.0".
 - Tables built with these results are published under CC BY-SA 4.0.
+
+### Independent source verification (final re-audit)
+
+The two revisions are committed **byte for byte** as received, in `data/sources/wikipedia/`:
+
+- `en-2026-27-premier-league-1387135459.wikitext`;
+- `en-2024-25-la-liga-1378085900.wikitext`.
+
+They are CC BY-SA 4.0 Wikipedia content, redistributed unchanged as evidence, with attribution. `retrievals.json` logs every retrieval: route, URL, time, HTTP status, Last-Modified, size, SHA-1 and SHA-256.
+
+| Revision | Retrievals (30 Nov 2026) | SHA-1 = MediaWiki's | SHA-256 |
+|---|---|---|---|
+| 1387135459 | Action API content (14:48 UTC) and `index.php?action=raw` (16:14 UTC): identical | yes | `c50aca30…4c2e09` |
+| 1378085900 | `index.php?action=raw` twice (15:04 and 16:14 UTC) and Action API content (16:20 UTC, after HTTP 429 refusals): identical | yes | `d4ea9478…de4af3` |
+
+`scripts/markets/verify_wikipedia_sources.mjs` is a second implementation: JavaScript, line-by-line parser, no network. It is independent of the Python generator. It:
+
+- recomputes both hashes;
+- reconciles **all 69 retained records** against the exact cells: **69/69 confirmed**, and 69/69 equal to the evidence file;
+- writes `data/inputs/wikipedia-source-verification.json`, reproducible byte for byte.
+
+`check_markets.mjs` runs it in CI. Altered bytes, a forged retrieval or a changed cell fail the check, even if every hash in the policy is rewritten. The Python generator also reproduces the evidence file from the committed bytes (`verify_wikipedia_results.py --check`).

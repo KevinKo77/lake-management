@@ -6,11 +6,13 @@
  *   - state APPROVED, given on the exact head commit (a later push voids it);
  *   - by an approver listed in the policy of the BASE branch (already reviewed), never by the pull request's author;
  *   - and not superseded by a later "changes requested" or a dismissal from the same reviewer.
- * The CI workflow runs the copy of this script from the base branch, so a pull request cannot weaken the check that
- * judges it. Enforced (exit 1) when the base is main — the branch GitHub Pages publishes; reported otherwise.
+ * The authoritative CI job runs on pull_request_target: GitHub takes the workflow AND this script from the base branch,
+ * and the pull request's commits are only read as data (git diff / git show), never executed — so a pull request can
+ * neither change the check that judges it nor skip it by editing the workflow. Changes to the workflow, CODEOWNERS or
+ * this script are themselves authorisation changes (CONTROL_FILES). Enforced (exit 1) when the base is main.
  * If the reviews cannot be read, the result is NOT AUTHORISED (fail closed).
  * Trust anchor: GitHub's review record and branch protection — not cryptography. See PUBLICATION-AND-ACCESS.md.
- * Usage: node publication_approval.mjs --base <branch> [--head <sha>] [--pr <n>] [--repo owner/name] [--enforce] [--offline]
+ * Usage: node publication_approval.mjs --base <branch> [--head <sha>] [--pr <n>] [--repo owner/name] [--enforce|--report-only] [--offline]
  */
 import {execFileSync} from 'node:child_process';
 import {readFileSync} from 'node:fs';
@@ -18,18 +20,25 @@ import {fileURLToPath} from 'node:url';
 
 export const POLICY = 'lanova/markets/publication-policy.json';
 export const DATA_PREFIX = 'lanova/markets/data/';
+// Files that control who may authorise publication. A change to any of them is an authorisation change whatever the
+// policies say (the list lives in this script, which CI takes from the base branch, so a pull request cannot shorten it).
+export const APPROVAL_WORKFLOW = '.github/workflows/markets-publication-approval.yml';
+export const CONTROL_FILES = Object.freeze([APPROVAL_WORKFLOW, '.github/workflows/lanova-v3-validation.yml', '.github/CODEOWNERS', 'scripts/markets/publication_approval.mjs', 'scripts/markets/check_markets.mjs']);
 
 /** What a pull request changes, from the point of view of publication authority. */
 export function analyseChange({basePolicy, headPolicy, changed}) {
   const reasons = [], widened = [];
-  if (!basePolicy && !headPolicy) {   // Markets not present on either side: only an attempt to add data is a change
+  const control = changed.filter(f => CONTROL_FILES.includes(f));
+  if (control.length) reasons.push(`publication-control files changed: ${control.join(', ')}`);
+  if (!basePolicy && !headPolicy) {   // Markets not present on either side: data or control files are still changes
     const data = changed.filter(f => f.startsWith(DATA_PREFIX));
-    return {bootstrap: false, authorisationChange: data.length > 0, widened, reasons: data.length ? [`Markets data added without a publication policy: ${data.slice(0, 12).join(', ')}`] : []};
+    if (data.length) reasons.push(`Markets data added without a publication policy: ${data.slice(0, 12).join(', ')}`);
+    return {bootstrap: false, authorisationChange: reasons.length > 0, widened, reasons};
   }
-  if (!basePolicy) return {bootstrap: true, authorisationChange: true, widened, reasons: ['the base branch has no reviewed Markets publication policy: the whole policy is introduced by this pull request']};
+  if (!basePolicy) return {bootstrap: true, authorisationChange: true, widened, reasons: [...reasons, 'the base branch has no reviewed Markets publication policy: the whole policy is introduced by this pull request']};
   const pinned = new Set([...Object.keys(basePolicy.artifacts ?? {}), ...Object.keys(headPolicy?.artifacts ?? {})]);
   if (changed.includes(POLICY)) reasons.push('the publication policy is changed');
-  const touched = changed.filter(f => f !== POLICY && (pinned.has(f) || f.startsWith(DATA_PREFIX)));
+  const touched = changed.filter(f => f !== POLICY && !CONTROL_FILES.includes(f) && (pinned.has(f) || f.startsWith(DATA_PREFIX)));
   if (touched.length) reasons.push(`approved artifacts changed: ${touched.slice(0, 12).join(', ')}${touched.length > 12 ? ` (+${touched.length - 12})` : ''}`);
   if (!headPolicy) widened.push('the publication policy is deleted');
   else {
@@ -38,6 +47,7 @@ export function analyseChange({basePolicy, headPolicy, changed}) {
     if (added.length) widened.push(`sources newly approved for publication: ${added.join(', ')}`);
     const unpinned = Object.keys(basePolicy.artifacts ?? {}).filter(f => !(f in (headPolicy.artifacts ?? {})));
     if (unpinned.length) widened.push(`files no longer pinned: ${unpinned.join(', ')}`);
+    if ((basePolicy.artifacts ?? {})[APPROVAL_WORKFLOW] && !(headPolicy.artifacts ?? {})[APPROVAL_WORKFLOW]) widened.push('the approval workflow is no longer pinned');
     if (JSON.stringify([...(headPolicy.approvers ?? [])].sort()) !== JSON.stringify([...(basePolicy.approvers ?? [])].sort())) widened.push('the list of approvers is changed');
   }
   return {bootstrap: false, authorisationChange: reasons.length > 0 || widened.length > 0, widened, reasons};
@@ -89,11 +99,11 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
     }
   }
   const d = decide({analysis, reviews, reviewsError, headSha: head, approvers, author: pr.user?.login ?? arg('--author')});
-  const enforce = process.argv.includes('--enforce') || base === 'main';
+  const enforce = !process.argv.includes('--report-only') && (process.argv.includes('--enforce') || base === 'main');
   console.log(`base ${base} (${mb.slice(0, 12)}) → head ${head.slice(0, 12)}; ${changed.length} changed file(s)${analysis.bootstrap ? '; BOOTSTRAP: no reviewed policy on the base' : ''}`);
   for (const r of analysis.reasons) console.log(`  authorisation change: ${r}`);
   for (const w of analysis.widened) console.log(`  WIDENS publication authority: ${w}`);
   if (d.authorised) console.log(`PASS publication approval: ${d.message}`);
   else if (enforce) { console.error(`FAIL publication approval: ${d.message}`); process.exit(1); }
-  else console.log(`PASS (report only — base "${base}" is not published) publication approval: ${d.message}`);
+  else console.log(`PASS (report only — ${process.argv.includes('--report-only') ? 'informative run, the authoritative check runs from the base branch' : `base "${base}" is not published`}) publication approval: ${d.message}`);
 }
