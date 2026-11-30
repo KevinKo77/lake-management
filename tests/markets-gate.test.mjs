@@ -6,7 +6,7 @@
 // Fictional financial values appear ONLY in this test file, never in data.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {readFileSync} from 'node:fs';
+import {readFileSync, readdirSync} from 'node:fs';
 import {createHash} from 'node:crypto';
 import {checkMarkets, POLICY} from '../scripts/markets/check_markets.mjs';
 import {analyseChange, decide, baseApprovers, APPROVAL_WORKFLOW, CONTROL_FILES} from '../scripts/markets/publication_approval.mjs';
@@ -222,15 +222,27 @@ test('coordinated workflow + policy modification (hash re-pinned, or workflow un
 });
 
 test('the authoritative approval job runs from the base branch and never executes pull-request code', () => {
-  const job = wfText.slice(wfText.indexOf('\n  approval:'), wfText.indexOf('\n  report:'));
-  assert.match(wfText, /\n  pull_request_target:\n/); assert.match(job, /if: github\.event_name == 'pull_request_target'/);
-  assert.match(job, /ref: \$\{\{ github\.event\.pull_request\.base\.sha \}\}/); assert.doesNotMatch(job, /head\.sha \}\}\n\s*persist/);
+  const job = wfText.slice(wfText.indexOf('\n  approval:'));
+  assert.match(wfText, /\non:\n  pull_request_target:\n    types: \[[^\]]*\]\n\npermissions:/, 'pull_request_target is the ONLY trigger');
+  assert.match(job, /ref: \$\{\{ github\.event\.pull_request\.base\.sha \}\}/); assert.doesNotMatch(job, /pull_request\.head\.sha \}\}\n\s*persist/);
   assert.doesNotMatch(job, /npm |npx |pip |make |\.\/|RUNNER_TEMP|git (checkout|switch|merge|reset)/, 'nothing from the pull request is installed or executed');
   assert.match(job, /persist-credentials: false/); assert.match(job, /node scripts\/markets\/publication_approval\.mjs --base "\$BASE" --head "\$HEAD_SHA"/);
-  assert.doesNotMatch(job, /--report-only/);
-  assert.match(wfText, /permissions:\n  contents: read\n  pull-requests: read\n/); assert.doesNotMatch(wfText, /:\s*write\b|write-all|secrets\./);
-  const rep = wfText.slice(wfText.indexOf('\n  report:'));
-  assert.match(rep, /if: github\.event_name != 'pull_request_target'/); assert.match(rep, /--report-only/); assert.match(rep, /name: Markets publication approval \(report — not authoritative\)/);
+  assert.doesNotMatch(job, /--report-only|\bif:/);
+  for (const t of [wfText, readFileSync('.github/workflows/markets-publication-approval-report.yml', 'utf8')]) {
+    assert.match(t, /permissions:\n  contents: read\n  pull-requests: read\n/); assert.doesNotMatch(t, /:\s*write\b|write-all|secrets\./);
+  }
+});
+
+test('no other workflow can report the required check name (a skipped job with that name would count as passed)', () => {
+  const NAME = 'Markets publication approval (independent review)';
+  const files = readdirSync('.github/workflows').map(f => `.github/workflows/${f}`);
+  const withName = files.filter(f => readFileSync(f, 'utf8').includes(`name: ${NAME}`));
+  assert.deepEqual(withName, [WF]);
+  const rep = readFileSync('.github/workflows/markets-publication-approval-report.yml', 'utf8');
+  assert.match(rep, /name: Markets publication approval \(report — not authoritative\)/); assert.match(rep, /--report-only/); assert.doesNotMatch(rep, /^\s*pull_request_target:/m);
+  // a new or edited workflow file anywhere is a publication-control change
+  for (const f of ['.github/workflows/new-spoof.yml', '.github/workflows/markets-publication-approval-report.yml', 'docs/CODEOWNERS'])
+    assert.ok(analyseChange({basePolicy, headPolicy: basePolicy, changed: [f]}).authorisationChange, f);
 });
 
 // ------------------------------------------------------------------------------------------ Wikipedia sources (final re-audit)

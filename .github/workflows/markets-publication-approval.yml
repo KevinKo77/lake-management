@@ -4,13 +4,14 @@
 # its exact head commit, by an approver listed on the BASE branch, other than the author. Enforced for pull requests to
 # main (the published branch); reported for other bases.
 #
-# Two jobs:
+# This file holds ONLY the authoritative job, on pull_request_target only. It must stay alone: a job with the same name
+# that is merely skipped in a pull_request run would report "skipped", which branch protection counts as satisfied.
+# The informative copy is markets-publication-approval-report.yml, under another name.
 #   approval — AUTHORITATIVE. Runs on pull_request_target, so GitHub takes this workflow and the script from the BASE
 #              branch: a pull request cannot edit or skip the check that judges it. The pull request's commits are
 #              fetched and read as data only (git diff / git show); nothing from the pull request is executed.
 #              Because it runs from the base branch, it exists only once this file is on the base (integration
 #              sequence in lanova/markets/INTEGRATION.md). After a review is submitted, re-run this job.
-#   report   — informative copy on pull_request / pull_request_review events; never blocks; must not be made required.
 # Read-only: the only credential is the read-only GITHUB_TOKEN (contents, pull-requests: read); no write, no deployment.
 # Effective only if "Markets publication approval (independent review)" is a REQUIRED check on main.
 name: Markets publication approval
@@ -18,22 +19,17 @@ name: Markets publication approval
 on:
   pull_request_target:
     types: [opened, synchronize, reopened, ready_for_review]
-  pull_request:
-    types: [opened, synchronize, reopened, ready_for_review]
-  pull_request_review:
-    types: [submitted, dismissed, edited]
 
 permissions:
   contents: read
   pull-requests: read
 
 concurrency:
-  group: markets-approval-${{ github.event_name }}-${{ github.event.pull_request.number }}
+  group: markets-approval-target-${{ github.event.pull_request.number }}
   cancel-in-progress: true
 
 jobs:
   approval:
-    if: github.event_name == 'pull_request_target'
     name: Markets publication approval (independent review)
     runs-on: ubuntu-24.04
     timeout-minutes: 5
@@ -64,31 +60,3 @@ jobs:
           node scripts/markets/publication_approval.mjs --base "$BASE" --head "$HEAD_SHA" 2>&1 | tee approval.log
           { echo '### Markets publication approval (authoritative)'; echo '```'; cat approval.log; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
 
-  report:
-    if: github.event_name != 'pull_request_target'
-    name: Markets publication approval (report — not authoritative)
-    runs-on: ubuntu-24.04
-    timeout-minutes: 5
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          ref: ${{ github.event.pull_request.head.sha }}
-          persist-credentials: false
-          fetch-depth: 0
-      - uses: actions/setup-node@v4
-        with:
-          node-version: '22'
-      - name: Report publication approval (script from the base branch when it exists)
-        env:
-          GITHUB_TOKEN: ${{ github.token }}
-          BASE: ${{ github.event.pull_request.base.ref }}
-        run: |
-          set -o pipefail
-          if git show "origin/$BASE:scripts/markets/publication_approval.mjs" > "$RUNNER_TEMP/publication_approval.mjs" 2>/dev/null; then
-            echo "Using the base-branch copy of publication_approval.mjs ($BASE)"
-          else
-            echo "BOOTSTRAP: the base branch has no publication_approval.mjs; using the pull request's copy"
-            cp scripts/markets/publication_approval.mjs "$RUNNER_TEMP/publication_approval.mjs"
-          fi
-          node "$RUNNER_TEMP/publication_approval.mjs" --base "$BASE" --report-only 2>&1 | tee approval.log
-          { echo '### Markets publication approval (report — not authoritative)'; echo '```'; cat approval.log; echo '```'; } >> "$GITHUB_STEP_SUMMARY"

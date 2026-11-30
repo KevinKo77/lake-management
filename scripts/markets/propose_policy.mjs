@@ -13,7 +13,7 @@ const POLICY = 'lanova/markets/publication-policy.json', DATA = 'lanova/markets/
 // pinned: they cannot add data, and app.js refuses any data file whose hash differs from the policy.
 export const PINNED_CODE = ['scripts/markets/extract_ofb_matches.py', 'scripts/markets/verify_wikipedia_results.py', 'scripts/markets/build_markets.mjs', 'scripts/markets/check_markets.mjs',
   'scripts/markets/publication_approval.mjs', 'scripts/markets/propose_policy.mjs', 'lanova/markets/schema.js', 'lanova/markets/financial-schema.js', 'lanova/markets/standings.js', 'lanova/markets/contract.js', 'lanova/cases/ranking.js',
-  'scripts/markets/verify_wikipedia_sources.mjs', '.github/workflows/markets-publication-approval.yml'];
+  'scripts/markets/verify_wikipedia_sources.mjs', '.github/workflows/markets-publication-approval.yml', '.github/workflows/markets-publication-approval-report.yml'];
 export const PINNED_INPUTS = ['lanova/cases/spain-data/clubs-2026-27.cc-by-sa.json', 'lanova/cases/spain-data/results-laliga-2026-27.cc-by-sa.json'];
 const sha = b => createHash('sha256').update(b).digest('hex');
 const walk = d => readdirSync(d).flatMap(f => { const p = `${d}/${f}`, s = lstatSync(p); if (s.isSymbolicLink()) throw new Error(`${p}: symbolic link refused`); return s.isDirectory() ? walk(p) : [p]; });

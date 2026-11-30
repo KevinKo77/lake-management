@@ -14,17 +14,18 @@ independent anchors are GitHub's own records (reviews, branch protection) and th
 | Labels `REPORTED` / `OBSERVED` / `DERIVED` | No | A non-null value needs evidence (document + SHA-256, record locator, transformation) that `check_markets.mjs` re-reads: club facts and identities are read back from the source record, every league table is recomputed from the listed results, every Wikipedia-sourced result needs a confirmed revision cell. Evidence of a kind the checker cannot re-verify is refused. Financial values are refused until a reviewed verifier for them exists. |
 | `publication-policy.json` | Only through review | Anyone can edit it. A pull request that changes it, or any file it pins, is an **authorisation change**: `publication_approval.mjs` requires an APPROVED GitHub review on the exact head commit, by an approver listed on the **base** branch, other than the author. Text inside the policy (`approval` block) cannot approve itself. |
 | `check_markets.mjs`, `schema.js`, generators | Only through review | They are pinned by the policy, so changing them is an authorisation change too. |
-| Approval workflow, validation workflow, `CODEOWNERS`, the approval and check scripts | Only through review | They are **publication-control files** (`CONTROL_FILES` in `publication_approval.mjs`): any change to them is an authorisation change, whatever the policies say. The approval workflow is also pinned by the policy. The authoritative job runs on `pull_request_target`, so GitHub takes the workflow and the script from the **base** branch, and the pull request's commits are only read as data. |
+| Any workflow file, `CODEOWNERS`, the approval and check scripts | Only through review | They are **publication-control files** (`isControlFile` in `publication_approval.mjs`, which covers every `.github/workflows/*` file): any change to them is an authorisation change, whatever the policies say. Both approval workflows are also pinned by the policy. The authoritative job runs on `pull_request_target`, so GitHub takes the workflow and the script from the **base** branch, and the pull request's commits are only read as data. |
 
 ### Tools
 
 - `scripts/markets/check_markets.mjs`: the independent check, fail closed. Run in CI as "Markets publication check".
-- `scripts/markets/publication_approval.mjs`: the approval check. Workflow `.github/workflows/markets-publication-approval.yml`, which has two jobs:
-  - **"Markets publication approval (independent review)"** — authoritative, `pull_request_target`, base-branch code only.
+- `scripts/markets/publication_approval.mjs`: the approval check. It runs in two workflow files, kept apart on purpose:
+  - **"Markets publication approval (independent review)"**, in `markets-publication-approval.yml` — authoritative; `pull_request_target` is its only trigger; base-branch code only.
+    - No other workflow may define a job with this name. A job skipped by an `if:` still reports a "skipped" check, and branch protection counts that as satisfied. A test enforces this.
     - It enforces approval (exit 1) for pull requests into `main`, and reports for other bases.
     - It exists for a pull request only once the workflow is on that pull request's base (see [INTEGRATION.md](INTEGRATION.md)).
     - After a review, re-run it: GitHub offers no review event that runs base-branch code.
-  - "Markets publication approval (report — not authoritative)" — `pull_request` / `pull_request_review`. Informative; it never blocks and must not be made a required check.
+  - "Markets publication approval (report — not authoritative)", in `markets-publication-approval-report.yml` — `pull_request` / `pull_request_review`. Informative; it never blocks and must not be made a required check.
 - `scripts/markets/verify_wikipedia_sources.mjs`: independent verification of the Wikipedia sources from the committed revision bytes (section 4).
 - `scripts/markets/propose_policy.mjs`: writes a policy *proposal* with the current hashes. It never approves.
 - `tests/markets-gate.test.mjs`: adversarial tests for every bypass reported by the audit.
@@ -59,6 +60,7 @@ What remains entirely human:
 
 - whether a source's licence really permits public display (the registry records the evidence; a reviewer judges it);
 - whether a committed document (for future financial accounts: a PDF) is genuine;
+- residual risk: a pull request that adds a workflow reporting a check under the required name. Such a pull request is a publication-control change, and under protection it also needs code-owner review of `.github/`. GitHub cannot restrict a required check to one workflow file: "expected source" only distinguishes apps.
 - the selection of the Wikipedia revision ("latest at or before the release time"). The query and its answer are logged; CI cannot re-ask Wikipedia.
 - that the committed revision bytes are what Wikipedia served. Two retrievals were logged, and their SHA-1 equals MediaWiki's; CI re-checks the committed bytes against those logged values. Anyone can re-fetch `?oldid=<revid>&action=raw` and compare.
 

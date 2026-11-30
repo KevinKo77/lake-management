@@ -38,7 +38,7 @@ Prepared on 30 Nov 2026. **Nothing here has been merged or deployed.** Each merg
    - dismiss stale approvals when new commits are pushed;
    - apply to administrators;
    - required status checks:
-     - "Markets publication approval (independent review)" — the `pull_request_target` job, **not** the "report" job;
+     - "Markets publication approval (independent review)" — the `pull_request_target` job in `markets-publication-approval.yml`, **not** the "report" job;
      - "Markets publication check (fail closed)";
      - "Publication gate · Player Intelligence (fail closed)";
      - the other "LANOVA V3 validation" jobs.
@@ -48,7 +48,7 @@ Prepared on 30 Nov 2026. **Nothing here has been merged or deployed.** Each merg
 | Step | Action | Check |
 |---|---|---|
 | 0 | Prerequisites 1–2 | Branch protection visible through the API (`branches/main/protection` no longer returns 404) |
-| 1 | **Bootstrap the publication controls on `main`** with a code-only PR containing no data: `.github/workflows/markets-publication-approval.yml`, `scripts/markets/publication_approval.mjs` and the CODEOWNERS entries. Reviewed by the independent reviewer. | The authoritative job runs on `pull_request_target`, so it only exists for pull requests **after** the workflow is on the base. Before this step, the authoritative check cannot run for PRs to `main`. |
+| 1 | **Bootstrap the publication controls on `main`** with a code-only PR containing no data: the two `markets-publication-approval*.yml` workflows, `scripts/markets/publication_approval.mjs` and the CODEOWNERS entries. Reviewed by the independent reviewer. | The authoritative job runs on `pull_request_target`, so it only exists for pull requests **after** the workflow is on the base. Before this step, the authoritative check cannot run for PRs to `main`. |
 | 2 | Re-audit, then merge **PR #31** into `main`. | PI gate and PI suites green on the merge commit. |
 | 3 | Retarget **PR #32** to `main`. GitHub does this when the PI branch is deleted after step 2; otherwise edit the base. Update the branch by **merging** `main` into it (no rebase, no force-push) only if `main` moved. | `node scripts/markets/propose_policy.mjs --check` passes. If a merge changed a pinned file, regenerate the policy proposal: that is an authorisation change, reviewed in step 4. |
 | 4 | The authoritative job runs from `main`. With no policy on `main`, it classifies the PR as a bootstrap: the whole policy is introduced. The independent reviewer approves the **exact head commit**, then re-runs the job. | "Markets publication approval (independent review)" reports `AUTHORISED by <reviewer> at <sha>`. |

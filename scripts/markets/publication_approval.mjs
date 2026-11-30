@@ -23,12 +23,14 @@ export const DATA_PREFIX = 'lanova/markets/data/';
 // Files that control who may authorise publication. A change to any of them is an authorisation change whatever the
 // policies say (the list lives in this script, which CI takes from the base branch, so a pull request cannot shorten it).
 export const APPROVAL_WORKFLOW = '.github/workflows/markets-publication-approval.yml';
-export const CONTROL_FILES = Object.freeze([APPROVAL_WORKFLOW, '.github/workflows/lanova-v3-validation.yml', '.github/CODEOWNERS', 'scripts/markets/publication_approval.mjs', 'scripts/markets/check_markets.mjs']);
+export const CONTROL_FILES = Object.freeze([APPROVAL_WORKFLOW, '.github/workflows/markets-publication-approval-report.yml', '.github/workflows/lanova-v3-validation.yml', '.github/CODEOWNERS', 'scripts/markets/publication_approval.mjs', 'scripts/markets/check_markets.mjs']);
+// Any workflow file (a new one could report a check under the required name) and any CODEOWNERS location.
+export const isControlFile = f => CONTROL_FILES.includes(f) || f.startsWith('.github/workflows/') || /(^|\/)CODEOWNERS$/.test(f);
 
 /** What a pull request changes, from the point of view of publication authority. */
 export function analyseChange({basePolicy, headPolicy, changed}) {
   const reasons = [], widened = [];
-  const control = changed.filter(f => CONTROL_FILES.includes(f));
+  const control = changed.filter(isControlFile);
   if (control.length) reasons.push(`publication-control files changed: ${control.join(', ')}`);
   if (!basePolicy && !headPolicy) {   // Markets not present on either side: data or control files are still changes
     const data = changed.filter(f => f.startsWith(DATA_PREFIX));
@@ -38,7 +40,7 @@ export function analyseChange({basePolicy, headPolicy, changed}) {
   if (!basePolicy) return {bootstrap: true, authorisationChange: true, widened, reasons: [...reasons, 'the base branch has no reviewed Markets publication policy: the whole policy is introduced by this pull request']};
   const pinned = new Set([...Object.keys(basePolicy.artifacts ?? {}), ...Object.keys(headPolicy?.artifacts ?? {})]);
   if (changed.includes(POLICY)) reasons.push('the publication policy is changed');
-  const touched = changed.filter(f => f !== POLICY && !CONTROL_FILES.includes(f) && (pinned.has(f) || f.startsWith(DATA_PREFIX)));
+  const touched = changed.filter(f => f !== POLICY && !isControlFile(f) && (pinned.has(f) || f.startsWith(DATA_PREFIX)));
   if (touched.length) reasons.push(`approved artifacts changed: ${touched.slice(0, 12).join(', ')}${touched.length > 12 ? ` (+${touched.length - 12})` : ''}`);
   if (!headPolicy) widened.push('the publication policy is deleted');
   else {

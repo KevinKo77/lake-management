@@ -14,7 +14,8 @@
   "ofb-data-1.24.6": "a4a77420ba25233dee527da767da1aa758175110663b3c14f997b13dfd65d6c9"
  },
  "artifacts": {
-  ".github/workflows/markets-publication-approval.yml": "116d2a15dd0e753d13d12a662e84c0c6eb00c0ccb407a86ef8524c45e3886204",
+  ".github/workflows/markets-publication-approval-report.yml": "030b4e539fc15fa801b4230ede7f46723b01e887ffa4a4e63e5fa17c0c258783",
+  ".github/workflows/markets-publication-approval.yml": "4863a6dd1119c1bed7724f765edc331efcbc7e14a9a262ad035cff83742ccc97",
   "lanova/cases/ranking.js": "dc8818d0524e361884024293dc60dfa1767aeaa195e936da2ac4274107ec9d54",
   "lanova/cases/spain-data/clubs-2026-27.cc-by-sa.json": "9eeac9a193b4b40b9da0c1d9dc0109536d8c1c946a967cfbc34db3c726200e77",
   "lanova/cases/spain-data/results-laliga-2026-27.cc-by-sa.json": "a9013d1be2a5199801f7170b2afaa2dbfe2db489b507cd3c3bbbfae0c943adcb",
@@ -40,8 +41,8 @@
   "scripts/markets/build_markets.mjs": "7d4a17567902c4e1f69509da43605d8779cdc84c88ad89f31cb4e397c471f6b0",
   "scripts/markets/check_markets.mjs": "44b4dff4caccf6167059eea9573eaf932ee025d650a0eadfe90e51ac5da0f468",
   "scripts/markets/extract_ofb_matches.py": "d9ec0f9148390642e7b51febc11ef6ad8f9e339cb225a76a544a4b73857abf39",
-  "scripts/markets/propose_policy.mjs": "7bb100233671d387d4a2923efed0dc4fa64aa0edbe53f2aff1f621b91c415f37",
-  "scripts/markets/publication_approval.mjs": "f19e75f0fdeca06f313bc3d9bfc835859141c93227f7868022885b45fbb2b8bb",
+  "scripts/markets/propose_policy.mjs": "28978b8cd4cad3d9d033ec94e236506184ab7fe85baa616e05a55de480b10508",
+  "scripts/markets/publication_approval.mjs": "362cfefa1ebd71491ed078f0ce06513be48b2fad00ae8d3c35deba8d73585669",
   "scripts/markets/verify_wikipedia_results.py": "d31aa240f45385a96de9cec7c4058299583d214013559a38b78d889335aa5772",
   "scripts/markets/verify_wikipedia_sources.mjs": "9e6ab64d8d85e532f5743dc33621b036afbdad7d9c103a7a8f718201cc293c33"
  },
