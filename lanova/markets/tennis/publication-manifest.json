@@ -1,0 +1,22 @@
+{
+ "schema": "lanova-tennis-publication-manifest-v1",
+ "defaultDecision": "DENY",
+ "approvedSources": [],
+ "note": "Tennis values are published only from these sources, verified for public display in lanova/markets/tennis/source-registry.json. Empty: no tennis value is published. Any pinned file with another hash fails the gate (scripts/markets/tennis/check_tennis.mjs).",
+ "artifacts": {
+  "lanova/markets/schema.js": "c43955a6f33ceb701e02a4d27d343810a79720df8fda122fbbc5e679c9f5421b",
+  "lanova/markets/tennis/contracts.js": "3aedd2c4022a27c4902cb93a7d3ace8c0e7b842128b59a60f616e7b1a7fe0e21",
+  "lanova/markets/tennis/rights.js": "95fa26362053a7870e7d1573e588287e6c884ec486866913079f8f07cf2f848b",
+  "lanova/markets/tennis/source-registry.json": "9db22c0c86b2346f056e4de144ceacc648731db0cfd76dd11e5f2d5ef66a285a",
+  "lanova/markets/tennis/data/tennis.json": "22fef066f60af04a88c8a2c7c153657996ded6e726a8c2d5f1dfa0b96eb0f1a5",
+  "scripts/markets/tennis/build_tennis.mjs": "f6f8173947b8a73e81b8a3758399762ddd029fd36362d62ccabd24e6f4197088",
+  "scripts/markets/tennis/check_tennis.mjs": "7125379ac9117b355499b513e3d6107cc7627de03179b07a4f48df3cf5611e2a",
+  "scripts/markets/tennis/ingest.mjs": "4f0417d3cd0897410e34dd23cc0f7c0880bb1e27be01498be0f25facee82f534",
+  "scripts/markets/tennis/propose_manifest.mjs": "d65e7200deb8052378ff99c8ba225c050b3c82cc1c901882f0c38decce2315b1",
+  ".gitignore": "00b741be54741c8b74869a671fddd898e5b7da9ecaa851a7eb93c344e74b17b6"
+ },
+ "approval": {
+  "status": "PENDING_INDEPENDENT_REVIEW",
+  "note": "Information only; the authoritative approval is a GitHub review by an independent code owner."
+ }
+}
