@@ -13,7 +13,7 @@
    "content": "League results 2012/13–2026/27 (ENG-PL, ESP-LL, ESP-SD), club identities and infobox facts",
    "integrity": "archive SHA-256 16539db3ce2b28ef3c0e4500ac31c24d90995a02eafab57daf4cef8b6b8680f9; 91/91 manifest hashes checked by scripts/spain/verify_ofb_archive.py",
    "rights": {"status": "verified", "permittedUses": ["public-display", "derived-datasets", "commercial-display-with-attribution"], "conditions": "attribution; share-alike for derived files (CC BY-SA 4.0)", "evidence": "lanova/cases/spain-data/source-feasibility.json (source A: accepted under CC BY-SA 4.0 with conditions)", "reviewedOn": "2026-11-24"},
-   "limits": "Results single-sourced unless cross-checked; club facts read from Wikipedia infoboxes, unverified; no financial data."
+   "limits": "Results single-sourced unless cross-checked; club facts read from Wikipedia infoboxes, unverified; no financial data. Results the release took from Wikipedia results matrices name only the openfootball fixture file in the release; their page, revision and cell are restored in lanova/markets/data/inputs/wikipedia-results-evidence.json, and a result whose cell does not confirm it is not used. Wikipedia attribution: per revision, in that file (CC BY-SA 4.0)."
   },
   {
    "id": "lanova-spain-data-v1",

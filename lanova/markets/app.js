@@ -157,7 +157,20 @@ root.addEventListener('click', e => {
 });
 addEventListener('hashchange', render);
 
-Promise.all(['clubs.cc-by-sa.json', 'standings.cc-by-sa.json', 'financials.json', 'feed.json', 'coverage.json', 'source-registry.json', 'competitions.json'].map(f => fetch(`data/${f}`).then(r => { if (!r.ok) throw new Error(`${f}: HTTP ${r.status}`); return r.json(); })))
+// Every data file must have the exact SHA-256 pinned by the reviewed publication policy; otherwise nothing is shown
+// (fail closed). This protects the page against a data file changed without the policy, not against a changed policy.
+const hex = buf => [...new Uint8Array(buf)].map(x => x.toString(16).padStart(2, '0')).join('');
+const getBytes = f => fetch(f, {cache: 'no-cache'}).then(r => { if (!r.ok) throw new Error(`${f}: HTTP ${r.status}`); return r.arrayBuffer(); });
+const FILES = ['clubs.cc-by-sa.json', 'standings.cc-by-sa.json', 'financials.json', 'feed.json', 'coverage.json', 'source-registry.json', 'competitions.json'];
+getBytes('publication-policy.json').then(b => JSON.parse(new TextDecoder().decode(b))).then(policy => {
+  if (policy.defaultDecision !== 'DENY' || !policy.artifacts) throw new Error('publication policy invalid');
+  if (!globalThis.crypto?.subtle) throw new Error('integrity cannot be verified in this browser (no Web Crypto)');
+  return Promise.all(FILES.map(f => getBytes(`data/${f}`).then(async b => {
+    const want = policy.artifacts[`lanova/markets/data/${f}`];
+    if (!want || hex(await crypto.subtle.digest('SHA-256', b)) !== want) throw new Error(`${f}: not the approved version`);
+    return JSON.parse(new TextDecoder().decode(b));
+  })));
+})
   .then(([clubs, standings, financials, feed, coverage, registry, comps]) => {
     Object.assign(S, {clubs, standings, financials, feed, coverage, registry, comps: comps.competitions, sources: checkRegistry(registry)}); render();
   }).catch(e => { root.innerHTML = `<p class="notice warn" role="alert">Markets data could not be loaded (${esc(e.message)}).</p>`; });

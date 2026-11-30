@@ -1,0 +1,1011 @@
+{
+ "schema": "lanova-market-wikipedia-evidence-v1",
+ "purpose": "record-level provenance of results taken from Wikipedia results matrices by the OpenFootballBase release",
+ "licence": "facts and hashes only; the documents are CC BY-SA 4.0 (attribution below)",
+ "documents": [
+  {
+   "id": "wikipedia:en:2026–27 Premier League@1387135459",
+   "lang": "en",
+   "page": "2026–27 Premier League",
+   "revid": 1387135459,
+   "timestamp": "2026-11-22T18:52:30Z",
+   "mediawikiSha1": "189360730c9c5c8cdbb6c994b367e5add14cf636",
+   "wikitextSha256": "c50aca302d50e1060468b9d56037be5dab139e5d56c136fc70e48cd2354c2e09",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387135459",
+   "licence": "CC BY-SA 4.0",
+   "attribution": "Wikipedia contributors, \"2026–27 Premier League\", revision 1387135459 (2026-11-22T18:52:30Z)",
+   "textCheck": "SHA-1 of the wikitext equals the SHA-1 published by MediaWiki for this revision",
+   "selection": "revision current at 2026-11-23T13:49:13Z (OpenFootballBase data-1.24.6 generated)"
+  },
+  {
+   "id": "wikipedia:en:2024–25 La Liga@1378085900",
+   "lang": "en",
+   "page": "2024–25 La Liga",
+   "revid": 1378085900,
+   "timestamp": "2026-10-02T22:06:25Z",
+   "mediawikiSha1": "d23d93f335c03038d3866b44800f01d795464698",
+   "wikitextSha256": "d4ea94783f531f8d379dc7e4be21f1b16381f5c82c24093c2df8440b11de4af3",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1378085900",
+   "licence": "CC BY-SA 4.0",
+   "attribution": "Wikipedia contributors, \"2024–25 La Liga\", revision 1378085900 (2026-10-02T22:06:25Z)",
+   "textCheck": "SHA-1 of the wikitext equals the SHA-1 published by MediaWiki for this revision",
+   "selection": "revision current at 2026-11-23T13:49:13Z (OpenFootballBase data-1.24.6 generated)"
+  }
+ ],
+ "rows": [
+  {
+   "matchId": 3178570,
+   "document": "wikipedia:en:2024–25 La Liga@1378085900",
+   "locator": "match_BET_VAL",
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3178571,
+   "document": "wikipedia:en:2024–25 La Liga@1378085900",
+   "locator": "match_RMA_RSO",
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3178572,
+   "document": "wikipedia:en:2024–25 La Liga@1378085900",
+   "locator": "match_LEG_VLL",
+   "scoreInRevision": [
+    3,
+    0
+   ],
+   "scoreInRecord": [
+    3,
+    0
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3178573,
+   "document": "wikipedia:en:2024–25 La Liga@1378085900",
+   "locator": "match_ESP_LPA",
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3178574,
+   "document": "wikipedia:en:2024–25 La Liga@1378085900",
+   "locator": "match_ALA_OSA",
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3178575,
+   "document": "wikipedia:en:2024–25 La Liga@1378085900",
+   "locator": "match_GET_CEL",
+   "scoreInRevision": [
+    1,
+    2
+   ],
+   "scoreInRecord": [
+    1,
+    2
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"RC Celta de Vigo\" = \"Celta de Vigo\" (Q8749, alias in lanova/cases/spain-data/clubs-2026-27.cc-by-sa.json)"
+   ]
+  },
+  {
+   "matchId": 3178576,
+   "document": "wikipedia:en:2024–25 La Liga@1378085900",
+   "locator": "match_RAY_MLL",
+   "scoreInRevision": [
+    0,
+    0
+   ],
+   "scoreInRecord": [
+    0,
+    0
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3178577,
+   "document": "wikipedia:en:2024–25 La Liga@1378085900",
+   "locator": "match_GIR_ATM",
+   "scoreInRevision": [
+    0,
+    4
+   ],
+   "scoreInRecord": [
+    0,
+    4
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3178578,
+   "document": "wikipedia:en:2024–25 La Liga@1378085900",
+   "locator": "match_VIL_SEV",
+   "scoreInRevision": [
+    4,
+    2
+   ],
+   "scoreInRecord": [
+    4,
+    2
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3178579,
+   "document": "wikipedia:en:2024–25 La Liga@1378085900",
+   "locator": "match_ATH_BAR",
+   "scoreInRevision": [
+    0,
+    3
+   ],
+   "scoreInRecord": [
+    0,
+    3
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3191903,
+   "document": "wikipedia:en:2026–27 Premier League@1387135459",
+   "locator": "match_ARS_LEE",
+   "scoreInRevision": [
+    2,
+    1
+   ],
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3191904,
+   "document": "wikipedia:en:2026–27 Premier League@1387135459",
+   "locator": "match_SUN_BHA",
+   "scoreInRevision": [
+    0,
+    2
+   ],
+   "scoreInRecord": [
+    0,
+    2
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3191905,
+   "document": "wikipedia:en:2026–27 Premier League@1387135459",
+   "locator": "match_CHE_BOU",
+   "scoreInRevision": [
+    5,
+    1
+   ],
+   "scoreInRecord": [
+    5,
+    1
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3191906,
+   "document": "wikipedia:en:2026–27 Premier League@1387135459",
+   "locator": "match_IPS_FUL",
+   "scoreInRevision": [
+    2,
+    1
+   ],
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3191907,
+   "document": "wikipedia:en:2026–27 Premier League@1387135459",
+   "locator": "match_AVL_BRE",
+   "scoreInRevision": [
+    2,
+    2
+   ],
+   "scoreInRecord": [
+    2,
+    2
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3191908,
+   "document": "wikipedia:en:2026–27 Premier League@1387135459",
+   "locator": "match_MUN_TOT",
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3191909,
+   "document": "wikipedia:en:2026–27 Premier League@1387135459",
+   "locator": "match_HUL_EVE",
+   "scoreInRevision": [
+    2,
+    2
+   ],
+   "scoreInRecord": [
+    2,
+    2
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3191910,
+   "document": "wikipedia:en:2026–27 Premier League@1387135459",
+   "locator": "match_CRY_NFO",
+   "scoreInRevision": [
+    3,
+    1
+   ],
+   "scoreInRecord": [
+    3,
+    1
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3191911,
+   "document": "wikipedia:en:2026–27 Premier League@1387135459",
+   "locator": "match_LIV_MCI",
+   "scoreInRevision": [
+    0,
+    3
+   ],
+   "scoreInRecord": [
+    0,
+    3
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3191912,
+   "document": "wikipedia:en:2026–27 Premier League@1387135459",
+   "locator": "match_COV_NEW",
+   "scoreInRevision": [
+    4,
+    1
+   ],
+   "scoreInRecord": [
+    4,
+    1
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3191913,
+   "document": "wikipedia:en:2026–27 Premier League@1387135459",
+   "locator": "match_EVE_CHE",
+   "scoreInRevision": [
+    0,
+    2
+   ],
+   "scoreInRecord": [
+    0,
+    2
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3191914,
+   "document": "wikipedia:en:2026–27 Premier League@1387135459",
+   "locator": "match_FUL_HUL",
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3191915,
+   "document": "wikipedia:en:2026–27 Premier League@1387135459",
+   "locator": "match_MCI_IPS",
+   "scoreInRevision": [
+    3,
+    2
+   ],
+   "scoreInRecord": [
+    3,
+    2
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3191916,
+   "document": "wikipedia:en:2026–27 Premier League@1387135459",
+   "locator": "match_BRE_LIV",
+   "scoreInRevision": [
+    1,
+    2
+   ],
+   "scoreInRecord": [
+    1,
+    2
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3191917,
+   "document": "wikipedia:en:2026–27 Premier League@1387135459",
+   "locator": "match_NEW_AVL",
+   "scoreInRevision": [
+    0,
+    1
+   ],
+   "scoreInRecord": [
+    0,
+    1
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3191918,
+   "document": "wikipedia:en:2026–27 Premier League@1387135459",
+   "locator": "match_BOU_SUN",
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3191919,
+   "document": "wikipedia:en:2026–27 Premier League@1387135459",
+   "locator": "match_LEE_MUN",
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3191920,
+   "document": "wikipedia:en:2026–27 Premier League@1387135459",
+   "locator": "match_BHA_CRY",
+   "scoreInRevision": [
+    5,
+    0
+   ],
+   "scoreInRecord": [
+    5,
+    0
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3191921,
+   "document": "wikipedia:en:2026–27 Premier League@1387135459",
+   "locator": "match_NFO_ARS",
+   "scoreInRevision": [
+    0,
+    1
+   ],
+   "scoreInRecord": [
+    0,
+    1
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3191922,
+   "document": "wikipedia:en:2026–27 Premier League@1387135459",
+   "locator": "match_TOT_COV",
+   "scoreInRevision": [
+    3,
+    1
+   ],
+   "scoreInRecord": [
+    3,
+    1
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3191923,
+   "document": "wikipedia:en:2026–27 Premier League@1387135459",
+   "locator": "match_IPS_NFO",
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3191924,
+   "document": "wikipedia:en:2026–27 Premier League@1387135459",
+   "locator": "match_AVL_MCI",
+   "scoreInRevision": [
+    2,
+    1
+   ],
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3191925,
+   "document": "wikipedia:en:2026–27 Premier League@1387135459",
+   "locator": "match_ARS_EVE",
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3191926,
+   "document": "wikipedia:en:2026–27 Premier League@1387135459",
+   "locator": "match_COV_FUL",
+   "scoreInRevision": [
+    0,
+    1
+   ],
+   "scoreInRecord": [
+    0,
+    1
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3191927,
+   "document": "wikipedia:en:2026–27 Premier League@1387135459",
+   "locator": "match_CHE_TOT",
+   "scoreInRevision": [
+    0,
+    2
+   ],
+   "scoreInRecord": [
+    0,
+    2
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3191928,
+   "document": "wikipedia:en:2026–27 Premier League@1387135459",
+   "locator": "match_LIV_BHA",
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3191929,
+   "document": "wikipedia:en:2026–27 Premier League@1387135459",
+   "locator": "match_CRY_NEW",
+   "scoreInRevision": [
+    0,
+    2
+   ],
+   "scoreInRecord": [
+    0,
+    2
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3191930,
+   "document": "wikipedia:en:2026–27 Premier League@1387135459",
+   "locator": "match_MUN_BOU",
+   "scoreInRevision": [
+    0,
+    3
+   ],
+   "scoreInRecord": [
+    0,
+    3
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3191931,
+   "document": "wikipedia:en:2026–27 Premier League@1387135459",
+   "locator": "match_HUL_BRE",
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3191932,
+   "document": "wikipedia:en:2026–27 Premier League@1387135459",
+   "locator": "match_SUN_LEE",
+   "scoreInRevision": [
+    0,
+    0
+   ],
+   "scoreInRecord": [
+    0,
+    0
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3191933,
+   "document": "wikipedia:en:2026–27 Premier League@1387135459",
+   "locator": "match_CHE_MUN",
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3191934,
+   "document": "wikipedia:en:2026–27 Premier League@1387135459",
+   "locator": "match_MCI_BHA",
+   "scoreInRevision": [
+    0,
+    1
+   ],
+   "scoreInRecord": [
+    0,
+    1
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3191935,
+   "document": "wikipedia:en:2026–27 Premier League@1387135459",
+   "locator": "match_BOU_LEE",
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3191936,
+   "document": "wikipedia:en:2026–27 Premier League@1387135459",
+   "locator": "match_COV_SUN",
+   "scoreInRevision": [
+    3,
+    1
+   ],
+   "scoreInRecord": [
+    3,
+    1
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3191937,
+   "document": "wikipedia:en:2026–27 Premier League@1387135459",
+   "locator": "match_HUL_IPS",
+   "scoreInRevision": [
+    2,
+    2
+   ],
+   "scoreInRecord": [
+    2,
+    2
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3191938,
+   "document": "wikipedia:en:2026–27 Premier League@1387135459",
+   "locator": "match_BRE_NFO",
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3191939,
+   "document": "wikipedia:en:2026–27 Premier League@1387135459",
+   "locator": "match_TOT_CRY",
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3191940,
+   "document": "wikipedia:en:2026–27 Premier League@1387135459",
+   "locator": "match_AVL_FUL",
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3191941,
+   "document": "wikipedia:en:2026–27 Premier League@1387135459",
+   "locator": "match_LIV_ARS",
+   "scoreInRevision": [
+    0,
+    1
+   ],
+   "scoreInRecord": [
+    0,
+    1
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3191942,
+   "document": "wikipedia:en:2026–27 Premier League@1387135459",
+   "locator": "match_NEW_EVE",
+   "scoreInRevision": [
+    0,
+    1
+   ],
+   "scoreInRecord": [
+    0,
+    1
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3191943,
+   "document": "wikipedia:en:2026–27 Premier League@1387135459",
+   "locator": "match_ARS_HUL",
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3191944,
+   "document": "wikipedia:en:2026–27 Premier League@1387135459",
+   "locator": "match_NFO_MCI",
+   "scoreInRevision": [
+    3,
+    1
+   ],
+   "scoreInRecord": [
+    3,
+    1
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3191945,
+   "document": "wikipedia:en:2026–27 Premier League@1387135459",
+   "locator": "match_LEE_TOT",
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3191946,
+   "document": "wikipedia:en:2026–27 Premier League@1387135459",
+   "locator": "match_FUL_NEW",
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3191947,
+   "document": "wikipedia:en:2026–27 Premier League@1387135459",
+   "locator": "match_EVE_COV",
+   "scoreInRevision": [
+    3,
+    1
+   ],
+   "scoreInRecord": [
+    3,
+    1
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3191948,
+   "document": "wikipedia:en:2026–27 Premier League@1387135459",
+   "locator": "match_CRY_LIV",
+   "scoreInRevision": [
+    1,
+    3
+   ],
+   "scoreInRecord": [
+    1,
+    3
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3191949,
+   "document": "wikipedia:en:2026–27 Premier League@1387135459",
+   "locator": "match_SUN_CHE",
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3191950,
+   "document": "wikipedia:en:2026–27 Premier League@1387135459",
+   "locator": "match_IPS_BOU",
+   "scoreInRevision": [
+    1,
+    2
+   ],
+   "scoreInRecord": [
+    1,
+    2
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3191951,
+   "document": "wikipedia:en:2026–27 Premier League@1387135459",
+   "locator": "match_BHA_BRE",
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3191952,
+   "document": "wikipedia:en:2026–27 Premier League@1387135459",
+   "locator": "match_MUN_AVL",
+   "scoreInRevision": [
+    4,
+    4
+   ],
+   "scoreInRecord": [
+    4,
+    4
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3191953,
+   "document": "wikipedia:en:2026–27 Premier League@1387135459",
+   "locator": "match_CHE_LEE",
+   "scoreInRevision": [
+    1,
+    4
+   ],
+   "scoreInRecord": [
+    1,
+    4
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3191954,
+   "document": "wikipedia:en:2026–27 Premier League@1387135459",
+   "locator": "match_MCI_FUL",
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3191955,
+   "document": "wikipedia:en:2026–27 Premier League@1387135459",
+   "locator": "match_AVL_SUN",
+   "scoreInRevision": [
+    0,
+    0
+   ],
+   "scoreInRecord": [
+    0,
+    0
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3191956,
+   "document": "wikipedia:en:2026–27 Premier League@1387135459",
+   "locator": "match_LIV_MUN",
+   "scoreInRevision": [
+    4,
+    0
+   ],
+   "scoreInRecord": [
+    4,
+    0
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3191957,
+   "document": "wikipedia:en:2026–27 Premier League@1387135459",
+   "locator": "match_HUL_BHA",
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3191958,
+   "document": "wikipedia:en:2026–27 Premier League@1387135459",
+   "locator": "match_BOU_NFO",
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3191959,
+   "document": "wikipedia:en:2026–27 Premier League@1387135459",
+   "locator": "match_TOT_IPS",
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3191961,
+   "document": "wikipedia:en:2026–27 Premier League@1387135459",
+   "locator": "match_COV_CRY",
+   "scoreInRevision": [
+    3,
+    2
+   ],
+   "scoreInRecord": [
+    3,
+    2
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3191962,
+   "document": "wikipedia:en:2026–27 Premier League@1387135459",
+   "locator": "match_NEW_ARS",
+   "scoreInRevision": [
+    2,
+    2
+   ],
+   "scoreInRecord": [
+    2,
+    2
+   ],
+   "agrees": true
+  }
+ ],
+ "summary": {
+  "rows": 69,
+  "agree": 69,
+  "problems": []
+ }
+}

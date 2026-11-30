@@ -12,8 +12,10 @@ import {checkMarkets} from '../scripts/markets/check_markets.mjs';
 const D = 'lanova/markets/data', J = f => JSON.parse(readFileSync(`${D}/${f}`, 'utf8'));
 const REG = J('source-registry.json'), SRC = checkRegistry(REG), CLUBS = J('clubs.cc-by-sa.json'), ST = J('standings.cc-by-sa.json'), FIN = J('financials.json'), FEED = J('feed.json'), COV = J('coverage.json');
 const IN = J('inputs/ofb-results-2012-2027.cc-by-sa.json'), ES = JSON.parse(readFileSync('lanova/cases/spain-data/clubs-2026-27.cc-by-sa.json', 'utf8'));
+const IX = Object.fromEntries(IN.columns.map((c, i) => [c, i])), col = (m, c) => m[IX[c]], WPEV = J('inputs/wikipedia-results-evidence.json');
 const table = (c, s) => ST.tables.find(t => t.competition === c && t.season === s), row = (t, name) => t.rows.find(r => r.name.startsWith(name));
-const read = '2026-11-30', good = {metric: 'x', value: 1, unit: 'count', nature: 'OBSERVED', quality: 'SINGLE_SOURCE', period: {label: '2025/26'}, updated: {read}, source: {id: 'ofb-data-1.24.6', ref: 'r'}};
+const read = '2026-11-30', good = {metric: 'x', value: 1, unit: 'count', nature: 'OBSERVED', quality: 'SINGLE_SOURCE', period: {label: '2025/26'}, updated: {read}, source: {id: 'ofb-data-1.24.6', ref: 'r'},
+  evidence: {document: {id: 'doc', path: 'lanova/markets/data/inputs/x.json', sha256: '0'.repeat(64)}, locator: {matchId: 1}, transformation: 'copied'}};
 
 test('source registry: verified sources carry licence, evidence, review date and public-display; others publish nothing', () => {
   assert.equal(REG.sources.length, 10);
@@ -39,6 +41,11 @@ test('data-point contract is fail closed: simulated values, unverified rights, m
   const u = unavailable({metric: 'revenue', unit: 'money', currency: 'EUR', period: {label: 'FY'}, reason: 'r', read});
   assert.deepEqual(validateDatapoint(u, SRC), []); assert.ok(validateDatapoint({...u, value: 0}, SRC).some(p => /never 0/.test(p))); assert.ok(validateDatapoint({...u, reason: ''}, SRC).some(p => /states why/.test(p)));
   assert.ok(validateDatapoint({...good, updated: {read: 'yesterday'}}, SRC).some(p => /ISO date/.test(p)));
+  // Evidence: document (with SHA-256), record-level locator and transformation are each required for a value.
+  assert.ok(validateDatapoint({...good, evidence: undefined}, SRC).some(p => /evidence\.document/.test(p)));
+  assert.ok(validateDatapoint({...good, evidence: {...good.evidence, document: {id: 'doc', path: 'p'}}}, SRC).some(p => /sha256/.test(p)));
+  assert.ok(validateDatapoint({...good, evidence: {...good.evidence, locator: {}}}, SRC).some(p => /locator/.test(p)));
+  assert.ok(validateDatapoint({...good, evidence: {...good.evidence, transformation: ''}}, SRC).some(p => /transformation/.test(p)));
 });
 
 test('club directory: 62 clubs of 2026/27 (20 Premier League, 20 LaLiga, 22 LaLiga 2); Spanish ids are the LANOVA registry ids', () => {
@@ -48,7 +55,7 @@ test('club directory: 62 clubs of 2026/27 (20 Premier League, 20 LaLiga, 22 LaLi
   assert.deepEqual(new Set([...by('es-laliga'), ...by('es-laliga-2')].map(c => c.id)), new Set(ES.clubs.map(c => c.id)));
   for (const c of [...by('es-laliga'), ...by('es-laliga-2')]) assert.equal(c.wikidataQid, ES.clubs.find(x => x.id === c.id).wikidataQid);
   // Premier League 2026/27 = the 20 clubs of the source's 2026/27 fixtures; a few identities checked independently.
-  const epl = new Set(IN.matches.filter(m => m[0] === 'en-premier-league' && m[1] === '2026/27').flatMap(m => [m[4], m[5]]));
+  const epl = new Set(IN.matches.filter(m => col(m, 'competition') === 'en-premier-league' && col(m, 'season') === '2026/27').flatMap(m => [col(m, 'home'), col(m, 'away')]));
   assert.equal(epl.size, 20); assert.deepEqual(new Set(by('en-premier-league').map(c => c.aliases[0])), epl);
   assert.equal(CLUBS.clubs.find(c => c.id === 'en-arsenal').wikidataQid, 'Q9617'); assert.equal(CLUBS.clubs.find(c => c.id === 'en-liverpool').wikidataQid, 'Q1130849');
   assert.equal(CLUBS.clubs.find(c => c.id === 'es-malaga-cf').wikidataQid, 'Q8857');
@@ -62,7 +69,7 @@ test('standings: computed from results; a complete season matches independently 
   assert.deepEqual([row(t, 'Manchester City').position, row(t, 'Arsenal').position, row(t, 'Liverpool').position], [1, 2, 3]);
   // Independent recount: every played match gives 3 points (decisive) or 2 (draw).
   for (const tt of ST.tables.filter(x => x.status === 'complete')) {
-    const ms = IN.matches.filter(m => m[0] === tt.competition && m[1] === tt.season && m[6] !== null), pts = ms.reduce((s, m) => s + (m[6] === m[7] ? 2 : 3), 0);
+    const ms = IN.matches.filter(m => col(m, 'competition') === tt.competition && col(m, 'season') === tt.season && col(m, 'homeGoals') !== null), pts = ms.reduce((s, m) => s + (col(m, 'homeGoals') === col(m, 'awayGoals') ? 2 : 3), 0);
     assert.equal(tt.rows.reduce((s, r) => s + r.points, 0), pts, `${tt.competition} ${tt.season}`);
     assert.equal(tt.rows.reduce((s, r) => s + r.goalsFor, 0), tt.rows.reduce((s, r) => s + r.goalsAgainst, 0));
   }
@@ -78,7 +85,16 @@ test('standings: LaLiga 2026/27 uses the approved LANOVA dataset (Málaga 13 pla
   for (const s of ['2021/22', '2022/23', '2023/24']) assert.equal(table('es-laliga-2', s).status, 'unavailable');
   for (const s of ['2014/15', '2015/16', '2024/25', '2025/26']) { const x = table('es-laliga-2', s); assert.equal(x.status, 'incomplete-source'); assert.match(x.note, /not a final table/); }
   assert.equal(table('en-premier-league', '2026/27').status, 'in-progress');
-  assert.deepEqual(COV.competitions.map(c => [c.competition, c.completeSeasons, c.seasons]), [['en-premier-league', 14, 15], ['es-laliga', 14, 15], ['es-laliga-2', 7, 15]]);
+  // LaLiga 2024/25: 10 results came from Wikipedia. Complete only if every one is confirmed by the archived revision;
+  // otherwise they are excluded and the table says so (fail closed).
+  const ll = IN.matches.filter(m => col(m, 'competition') === 'es-laliga' && col(m, 'season') === '2024/25' && col(m, 'resultOrigin') === 'wikipedia');
+  const ok = ll.every(m => WPEV.rows.find(r => r.matchId === col(m, 'matchId'))?.agrees), t2425 = table('es-laliga', '2024/25');
+  assert.equal(ll.length, 10);
+  const epl = IN.matches.filter(m => col(m, 'competition') === 'en-premier-league' && col(m, 'resultOrigin') === 'wikipedia');
+  assert.equal(epl.length, 59); assert.ok(epl.every(m => WPEV.rows.find(r => r.matchId === col(m, 'matchId'))?.agrees), 'all 59 Premier League 2026/27 results confirmed cell by cell');
+  assert.equal(IN.matches.filter(m => col(m, 'competition') === 'es-laliga' && col(m, 'season') === '2026/27').length, 0, 'LaLiga 2026/27 comes from the approved Spain dataset only');
+  if (ok) assert.equal(t2425.status, 'complete'); else { assert.equal(t2425.status, 'incomplete-source'); assert.match(t2425.note, /10 Wikipedia-sourced result\(s\) excluded: provenance not confirmed/); assert.equal(t2425.matchesPlayed, 370); }
+  assert.deepEqual(COV.competitions.map(c => [c.competition, c.completeSeasons, c.seasons]), [['en-premier-league', 14, 15], ['es-laliga', ok ? 14 : 13, 15], ['es-laliga-2', 7, 15]]);
 });
 
 test('Premier League ranking rule: points, goal difference, goals scored; remaining ties are shared, never guessed', () => {
@@ -103,12 +119,13 @@ test('financial profiles: no figure published until a rights-verified source exi
 test('publication check and reproducibility: published files validate, hashes match, a tampered or unverified value is caught', () => {
   const r = checkMarkets(); assert.deepEqual(r.problems, []); assert.ok(r.datapoints > 700);
   assert.match(execFileSync('node', ['scripts/markets/build_markets.mjs', '--check']).toString(), /markets data reproduced exactly/);
-  // Tamper in memory: a financial value from a pending source, and a file edited after the build.
+  // Tamper in memory: a financial value from a pending source, and a file edited after the build (hash pinned by the policy).
+  const FP = `${D}/financials.json`, FE = `${D}/feed.json`;
   const fin = structuredClone(FIN); Object.assign(fin.clubs[0].metrics.revenue, {value: 500e6, nature: 'REPORTED', quality: 'SINGLE_SOURCE', source: {id: 'companies-house-uk', ref: 'x'}, currency: 'GBP', accountingBasis: 'UK GAAP'});
-  const fake = f => (f === 'financials.json' ? JSON.stringify(fin) : readFileSync(`${D}/${f}`, 'utf8'));
-  const bad = checkMarkets(fake).problems; assert.ok(bad.some(p => /pending-review.*value refused/.test(p))); assert.ok(bad.some(p => /differs from the manifest/.test(p)));
+  const bad = checkMarkets({read: p => (p === FP ? Buffer.from(JSON.stringify(fin)) : readFileSync(p))}).problems; assert.ok(bad.some(p => /financials\.json: SHA-256 differs from the policy/.test(p)));
   const feed = structuredClone(FEED); feed.items.push({id: 'n1', source: {id: 'transfermarkt'}});
-  assert.ok(checkMarkets(f => (f === 'feed.json' ? JSON.stringify(feed) : readFileSync(`${D}/${f}`, 'utf8'))).problems.some(p => /feed item n1/.test(p)));
+  assert.ok(checkMarkets({read: p => (p === FE ? Buffer.from(JSON.stringify(feed)) : readFileSync(p))}).problems.some(p => /feed\.json: SHA-256 differs/.test(p)));
+  // The detailed adversarial cases (coordinated rewrites of data, manifest and policy) are in tests/markets-gate.test.mjs.
 });
 
 test('integration contract: club context for Finance, Player Intelligence, Advantage Lab and the Decision Workspace', () => {

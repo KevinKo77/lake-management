@@ -20,6 +20,7 @@ export const NATURES = Object.freeze(['REPORTED', 'OBSERVED', 'DERIVED', 'ESTIMA
 export const QUALITIES = Object.freeze(['VERIFIED', 'SINGLE_SOURCE', 'UNVERIFIED', 'UNAVAILABLE']);
 export const RIGHTS = Object.freeze(['verified', 'pending-review', 'blocked', 'excluded']);
 const ISO = /^\d{4}-\d{2}-\d{2}$/;
+import {validateFinancial} from './financial-schema.js';
 
 /** Validate the source registry. Throws on structural errors (fail closed). */
 export function checkRegistry(reg) {
@@ -37,7 +38,7 @@ export function checkRegistry(reg) {
 }
 
 /** Returns the list of problems of one data point ([] = publishable). */
-export function validateDatapoint(dp, sources) {
+export function validateDatapoint(dp, sources, fin = {}) {
   const p = [];
   if (!dp || typeof dp !== 'object') return ['not an object'];
   if (!dp.metric) p.push('metric missing');
@@ -45,6 +46,7 @@ export function validateDatapoint(dp, sources) {
   if (!QUALITIES.includes(dp.quality)) p.push(`quality "${dp.quality}" not allowed`);
   if (!dp.period?.label) p.push('period missing');
   if (!dp.updated?.read || !ISO.test(dp.updated.read)) p.push('updated.read must be an ISO date');
+  if (dp.domain === 'financial' && fin.dictionary && !fin.dictionary.has(dp.metric)) p.push(`financial metric "${dp.metric}" is not in the normalised dictionary`);
   if (dp.nature === 'UNAVAILABLE') {
     if (dp.value !== null) p.push('an unavailable data point has value null, never 0 or a placeholder');
     if (!dp.reason) p.push('an unavailable data point states why');
@@ -59,12 +61,20 @@ export function validateDatapoint(dp, sources) {
     if (src.rights.status !== 'verified') p.push(`source ${src.id} has publication rights "${src.rights.status}": value refused`);
     if (!dp.source.ref) p.push('source reference (file, page, revision) missing');
   }
+  // Evidence: the exact document (file of a pinned release, archived revision…), its SHA-256, a record-level locator
+  // and the transformation applied. Without it a value is refused, whatever its source and rights say.
+  const ev = dp.evidence;
+  if (!ev?.document?.id || !(ev.document.path || ev.document.url)) p.push('evidence.document (id and path or url) missing');
+  else if (!/^[0-9a-f]{64}$/.test(ev.document.sha256 ?? '')) p.push('evidence.document.sha256 missing');
+  if (!ev?.locator || (typeof ev.locator === 'object' && !Object.keys(ev.locator).length)) p.push('evidence.locator (record-level) missing');
+  if (!ev?.transformation) p.push('evidence.transformation missing');
   if (dp.nature === 'DERIVED' && !dp.method) p.push('a derived value states its formula (method)');
   if (dp.nature === 'ESTIMATED' && !dp.method) p.push('an estimate states its model (method)');
   if (dp.unit === 'money') {
     if (!/^[A-Z]{3}$/.test(dp.currency ?? '')) p.push('money needs an ISO currency');
     if (!dp.accountingBasis) p.push('money needs an accounting basis (standard, reporting entity, gross/net)');
   }
+  if (dp.domain === 'financial') p.push(...validateFinancial(dp, fin));
   return p;
 }
 

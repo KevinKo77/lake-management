@@ -1,0 +1,46 @@
+{
+ "schema": "lanova-markets-publication-policy-v1",
+ "defaultDecision": "DENY",
+ "note": "Reviewed list of what Markets may publish: exact SHA-256 of every input, configuration, generator, checker and output, and the sources approved for publication. Any file under lanova/markets/data/ not listed here is refused; any listed file with another hash is refused. This file authorises nothing until a pull request containing it is approved by an independent code owner (GitHub review recorded at the exact head commit) — see lanova/markets/PUBLICATION-AND-ACCESS.md.",
+ "approvers": [
+  "KevinKo77"
+ ],
+ "approvedSources": [
+  "lanova-spain-data-v1",
+  "ofb-data-1.24.6"
+ ],
+ "registryEntries": {
+  "lanova-spain-data-v1": "9677479dc3359b1d2dab0057fbf8fa361677825d6cb60da9a3e5b5b7e9c36cb8",
+  "ofb-data-1.24.6": "a4a77420ba25233dee527da767da1aa758175110663b3c14f997b13dfd65d6c9"
+ },
+ "artifacts": {
+  "lanova/cases/ranking.js": "dc8818d0524e361884024293dc60dfa1767aeaa195e936da2ac4274107ec9d54",
+  "lanova/cases/spain-data/clubs-2026-27.cc-by-sa.json": "9eeac9a193b4b40b9da0c1d9dc0109536d8c1c946a967cfbc34db3c726200e77",
+  "lanova/cases/spain-data/results-laliga-2026-27.cc-by-sa.json": "a9013d1be2a5199801f7170b2afaa2dbfe2db489b507cd3c3bbbfae0c943adcb",
+  "lanova/markets/contract.js": "155de0554b81d5615329ade489dc6528e889d2227923b0b196394e0263650ed4",
+  "lanova/markets/data/clubs.cc-by-sa.json": "4f9ed2b5025eadd7f67704a88915f5578653caf82774b8cc6661d397f87b4feb",
+  "lanova/markets/data/competitions.json": "f47149d2e9024d8bb151236a29ada109af10ef4ba9cbaaeea43166c66b63daf8",
+  "lanova/markets/data/coverage.json": "0c426bf85601b2f86c27fb11926867e33db29da6c81a989947ab851950a215e4",
+  "lanova/markets/data/feed.json": "ff9e1b249a85b1f4afbf59683459fb4caa12919f7cd6b34196fbb259e4d3089e",
+  "lanova/markets/data/financial-metrics.json": "9a26f8a2eecf865498127477e55960e029b2b68b584b0459ee0b41ba39527c9f",
+  "lanova/markets/data/financials.json": "ad87c64f54110a9dba1f16e11bbe978c357d213c3f99ddf7ca805dd0f6daf973",
+  "lanova/markets/data/inputs/ofb-results-2012-2027.cc-by-sa.json": "7381696e9fe08024e30502759747320d6b63411a37ac5247bba81d2bff6272f2",
+  "lanova/markets/data/inputs/wikipedia-results-evidence.json": "6ff96b28ffecd708f39d181a91c737e5b0472e4ce0a9f89d07b20f81a5b99262",
+  "lanova/markets/data/manifest.json": "3e44ba564ef0fcfe16e6ca7486d23bd5a13a2deb6c8f15f34226481e600f26b1",
+  "lanova/markets/data/source-registry.json": "0769eba54907690c591c6dfb37b25d9d0fae4e835431b909b3d19c496f20fa24",
+  "lanova/markets/data/standings.cc-by-sa.json": "3b446d97107720194ff4f0c1b708eeeea192d1d8d7f50cffe69efddced004a43",
+  "lanova/markets/financial-schema.js": "f9d6ce52db3783db1935284b6bde90a7045a23c2400651f0d271e1f446413092",
+  "lanova/markets/schema.js": "c43955a6f33ceb701e02a4d27d343810a79720df8fda122fbbc5e679c9f5421b",
+  "lanova/markets/standings.js": "dd277615fe2ac7e310bcc5dabfe0a11cb1a335573651436da92288775e733997",
+  "scripts/markets/build_markets.mjs": "7d4a17567902c4e1f69509da43605d8779cdc84c88ad89f31cb4e397c471f6b0",
+  "scripts/markets/check_markets.mjs": "a6b93a05c778a18afd14a9e8f866ab04f33fc74c4d431ab8e7d0912f82dc9e89",
+  "scripts/markets/extract_ofb_matches.py": "d9ec0f9148390642e7b51febc11ef6ad8f9e339cb225a76a544a4b73857abf39",
+  "scripts/markets/propose_policy.mjs": "c19160d5e91a7629b7d89f4cb6c02f83a01b3f8def560b78071d356602e08448",
+  "scripts/markets/publication_approval.mjs": "4b19c01664afc81a079a1ffa23eda1d8824cce20f429bdead859803ae485d606",
+  "scripts/markets/verify_wikipedia_results.py": "97ef3d5351652ab55ca87a19a8c21cc49c0847a693ac562b10b8a8cfbf8b7c58"
+ },
+ "approval": {
+  "status": "PENDING_INDEPENDENT_REVIEW",
+  "note": "Recorded here for information only. The authoritative approval is a GitHub review checked by scripts/markets/publication_approval.mjs; text in this file cannot approve itself."
+ }
+}

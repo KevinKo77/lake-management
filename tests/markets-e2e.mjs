@@ -108,7 +108,16 @@ await t('8 · phone (iPhone 13, touch): no horizontal overflow on any view; tabs
   await c.close();
 });
 
-await t('9 · no page error and no request to any other site', async () => { assert.deepEqual(errors, []); assert.deepEqual(offsite, []); });
+await t('9 · integrity: a data file that differs from the publication policy is refused in the browser — nothing is shown', async () => {
+  const c = await browser.newContext({viewport: {width: 1440, height: 900}});
+  await c.route(/fonts\.(googleapis|gstatic)\.com|railway\.app/, r => r.abort());
+  await c.route(/\/lanova\/markets\/data\/standings\.cc-by-sa\.json$/, async r => { const res = await r.fetch(); const b = (await res.text()).replace('"points": 91', '"points": 94'); await r.fulfill({response: res, body: b}); });
+  const ph = await c.newPage(); await ph.goto(`${URL0}#overview`);
+  await ph.waitForSelector('[role="alert"]'); assert.match(await ph.innerText('[role="alert"]'), /standings\.cc-by-sa\.json: not the approved version/);
+  assert.equal(await ph.locator('[data-comp]').count(), 0); await c.close();
+});
+
+await t('10 · no page error and no request to any other site', async () => { assert.deepEqual(errors, []); assert.deepEqual(offsite, []); });
 await desk.close(); await browser.close(); server.close();
 writeFileSync(join(out, 'markets-e2e-results.json'), JSON.stringify({generatedAt: new Date().toISOString(), checks}, null, 2));
 const failed = checks.filter(c => c.status === 'FAIL'); console.log(`\n${checks.length - failed.length}/${checks.length} checks passed`); process.exit(failed.length ? 1 : 0);

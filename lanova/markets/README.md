@@ -2,7 +2,7 @@
 
 Public, read-only market intelligence for clubs and competitions, built into the LANOVA Sports site. It extends the platform and does not replace any product.
 
-**Status:** development preview. The page is `noindex` and has no navigation link yet. Draft PR, stacked on Player Intelligence (PR #31).
+**Status:** development preview, **not approved for publication**. The page is `noindex` (not access control: see [PUBLICATION-AND-ACCESS.md](PUBLICATION-AND-ACCESS.md)) and has no navigation link yet. Draft PR, stacked on Player Intelligence (PR #31). P1 remediation of 30 Nov 2026: publication trust boundary, evidence for every value, Wikipedia provenance, financial schema.
 
 ## 1. Audit summary (30 November 2026)
 | Asset | Where | Reused here |
@@ -39,10 +39,14 @@ Public, read-only market intelligence for clubs and competitions, built into the
 |---|---|
 | `data/source-registry.json` | Each source with its licence, `rights.status` (`verified`, `pending-review`, `blocked`, `excluded`), permitted uses, evidence and review date |
 | `data/competitions.json` | Competition definitions: sport, country, tier, clubs, matches per season, ranking rule, default currency, fiscal-year note. A new sport or league is added here. |
-| `data/inputs/ofb-results-2012-2027.cc-by-sa.json` | Pinned input extracted from OpenFootballBase. Each row records its origin: `openfootball` (CC0) or `wikipedia` (CC BY-SA). |
+| `data/inputs/ofb-results-2012-2027.cc-by-sa.json` | Pinned input extracted from OpenFootballBase. Each row has the release `matchId` (record locator), its origin (`openfootball`, CC0, or `wikipedia`, CC BY-SA) and the release's `sourceRef`. LaLiga 2026/27 is not extracted (the approved Spain dataset is used). |
+| `data/inputs/wikipedia-results-evidence.json` | For every Wikipedia-sourced result: page, revision id, timestamp, SHA-1 and wikitext SHA-256, matrix cell, agreement. Built by `scripts/markets/verify_wikipedia_results.py`. |
+| `data/financial-metrics.json` | Normalised financial metrics dictionary (definitions, mapping from UK GAAP / IFRS / Spanish PGC captions, whitelisted formulas) |
+| `publication-policy.json` | **The reviewed publication policy**: SHA-256 of every input, generator, checker and output; approved sources; approvers. Deny by default. |
 | `data/clubs.cc-by-sa.json`, `standings.cc-by-sa.json`, `financials.json`, `feed.json`, `coverage.json` | Published outputs |
-| `data/manifest.json` | SHA-256 of the inputs and outputs |
+| `data/manifest.json` | SHA-256 of the inputs and outputs, written by the build (informative; the policy is the reference) |
 | `schema.js` | The **data-point contract** `lanova-market-datapoint-v1` |
+| `financial-schema.js` | Financial data points: legal reporting entity, consolidated/standalone scope, accounting standard and reported currency, structured period, normalised metric with the printed caption, exact document (type, version, date, URL or archive, SHA-256), restatement history, derived calculations checked by recomputation |
 
 Each published data point carries:
 - its **source** (registry id and exact reference);
@@ -51,13 +55,17 @@ Each published data point carries:
 - its **unit**, plus **currency and accounting basis** for money;
 - its **nature**: `REPORTED`, `OBSERVED`, `DERIVED` (formula given), `ESTIMATED` (model named) or `UNAVAILABLE` (value `null`, reason given). `SIMULATED` is refused: simulations belong to user scenarios, never to Markets data;
 - its **quality**;
-- the **publication rights** copied from the registry.
+- the **publication rights** copied from the registry;
+- its **evidence**: the exact document (release file, pinned input, archived revision) with its SHA-256, a record-level locator (match ids, club record, matrix cell) and the transformation applied.
 
-**Fail closed.** These cases are rejected by the build (`build_markets.mjs`) and again by the CI check (`check_markets.mjs`):
-- a value from a source whose rights are not `verified`;
-- money without currency and accounting basis;
+**Fail closed.** These cases are rejected by the build (`build_markets.mjs`) and again, independently, by the CI check (`check_markets.mjs`):
+- a value from a source whose rights are not `verified`, or that the **policy** does not approve;
+- a value without evidence, or whose evidence does not lead back to the value (records re-read, tables recomputed, Wikipedia cells confirmed);
+- money without currency and accounting basis; a financial value (no reviewed verifier exists yet);
 - a 0 standing in for a missing value;
-- a file edited after the build.
+- any file whose SHA-256 differs from the policy, and any unlisted file in `data/`.
+
+Changing the policy, or any file it pins, needs an independent GitHub review (`publication_approval.mjs`). What this rests on, and what it does not guarantee, is in [PUBLICATION-AND-ACCESS.md](PUBLICATION-AND-ACCESS.md).
 
 ## 4. Computed tables: what they are and are not
 - Tables are computed by LANOVA from match results:
@@ -77,9 +85,11 @@ Each published data point carries:
 ## 6. Reproduce
 ```bash
 python3 scripts/markets/extract_ofb_matches.py --ofb <OpenFootballBase data-1.24.6 dir> --check   # pinned input, byte for byte
+python3 scripts/markets/verify_wikipedia_results.py --revisions <dir with the two revisions> --check   # Wikipedia evidence
 node scripts/markets/build_markets.mjs --check                                                    # published data, byte for byte
 node scripts/markets/check_markets.mjs                                                             # publication check (CI)
-node --test tests/markets.test.mjs
+node scripts/markets/propose_policy.mjs --check                                                    # policy pins the current files
+node --test tests/markets.test.mjs tests/markets-gate.test.mjs                                     # incl. adversarial tests
 node tests/markets-e2e.mjs out/markets                                                            # desktop + iPhone 13
 ```
 
@@ -91,6 +101,7 @@ node tests/markets-e2e.mjs out/markets                                          
 2. **News and transactions:** no source with verified publication rights. Scraping is excluded, and items will be written by LANOVA from rights-cleared sources.
 3. **LaLiga 2 results:** 2021–24 and 2026/27 are missing from every verified source.
 4. **Governance:**
-   - `main` of `lake-management` is not branch-protected.
+   - `main` of `lake-management` is not branch-protected (checked 30 Nov 2026): the guarantees of the publication gate are then reports, not blocks.
+   - An independent second reviewer is needed to approve any authorisation change (an author cannot approve their own PR).
    - `lake-intelligence` (private, free plan) cannot protect branches.
    - A navigation link from the public site is a founder decision.

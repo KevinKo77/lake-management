@@ -1,0 +1,18 @@
+{
+ "schema": "lanova-financial-metrics-v1",
+ "note": "Normalised financial metrics for club accounts. A reported line item is mapped to one of these ids; the caption as printed is kept with the figure. Definitions follow the documents; differences between standards are noted, not adjusted.",
+ "metrics": [
+  {"id": "revenue", "label": "Revenue (turnover)", "unit": "money", "definition": "Total operating revenue of the reporting entity (matchday, broadcasting, commercial and other operating income), excluding profit on disposal of player registrations.", "mapping": "UK GAAP: Turnover; IFRS: Revenue; Spanish PGC: Importe neto de la cifra de negocios (plus other operating income only if the document classifies it as revenue — state it in lineItem)."},
+  {"id": "matchdayRevenue", "label": "Matchday revenue", "unit": "money", "definition": "Ticketing and other matchday income as disclosed in the revenue analysis note.", "mapping": "Revenue analysis note; null when not disclosed."},
+  {"id": "broadcastingRevenue", "label": "Broadcasting revenue", "unit": "money", "definition": "Central and other media rights income as disclosed.", "mapping": "Revenue analysis note; null when not disclosed."},
+  {"id": "commercialRevenue", "label": "Commercial revenue", "unit": "money", "definition": "Sponsorship, merchandising and other commercial income as disclosed.", "mapping": "Revenue analysis note; null when not disclosed."},
+  {"id": "staffCosts", "label": "Staff costs (wages and salaries)", "unit": "money", "definition": "Total staff costs including social security and pension costs, as reported.", "mapping": "UK GAAP / IFRS: Staff costs; Spanish PGC: Gastos de personal."},
+  {"id": "staffCostRatio", "label": "Staff costs / revenue", "unit": "ratio", "formula": "staffCosts / revenue", "definition": "Derived: staff costs divided by revenue for the same entity, scope and period."},
+  {"id": "playerAmortisation", "label": "Amortisation of player registrations", "unit": "money", "definition": "Amortisation and impairment of intangible player registrations, as reported."},
+  {"id": "profitOnPlayerSales", "label": "Profit on disposal of player registrations", "unit": "money", "definition": "Net profit or loss on disposal of player registrations, as reported."},
+  {"id": "operatingResult", "label": "Operating result", "unit": "money", "definition": "Operating profit or loss as reported (sign as printed; losses negative)."},
+  {"id": "netResult", "label": "Net result", "unit": "money", "definition": "Profit or loss for the financial year after tax (losses negative)."},
+  {"id": "netDebt", "label": "Net debt", "unit": "money", "definition": "Borrowings less cash, only as defined and disclosed by the entity; null when the entity discloses no net debt figure (LANOVA does not compute it from the balance sheet)."},
+  {"id": "equity", "label": "Equity", "unit": "money", "definition": "Total equity (shareholders' funds) at the period end."}
+ ]
+}

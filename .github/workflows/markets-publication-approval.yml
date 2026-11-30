@@ -1,0 +1,50 @@
+# Markets publication approval (see lanova/markets/PUBLICATION-AND-ACCESS.md).
+# A pull request that changes the Markets publication policy or any file it pins needs an APPROVED GitHub review on its
+# exact head commit, by an approver listed on the BASE branch, other than the author. Enforced for pull requests to main
+# (the published branch); reported for other bases. The script is taken from the base branch when it exists there, so a
+# pull request cannot weaken the check that judges it. Read-only: no secret beyond the read-only GITHUB_TOKEN, no write.
+# Effective only if this check is REQUIRED by branch protection on main and .github/ is code-owner protected.
+name: Markets publication approval
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, ready_for_review]
+  pull_request_review:
+    types: [submitted, dismissed, edited]
+
+permissions:
+  contents: read
+  pull-requests: read
+
+concurrency:
+  group: markets-approval-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  approval:
+    name: Markets publication approval (independent review)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check publication approval (script from the base branch)
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          BASE: ${{ github.event.pull_request.base.ref }}
+        run: |
+          set -o pipefail
+          if git show "origin/$BASE:scripts/markets/publication_approval.mjs" > "$RUNNER_TEMP/publication_approval.mjs" 2>/dev/null; then
+            echo "Using the base-branch copy of publication_approval.mjs ($BASE)"
+          else
+            echo "BOOTSTRAP: the base branch has no publication_approval.mjs; using the pull request's copy"
+            cp scripts/markets/publication_approval.mjs "$RUNNER_TEMP/publication_approval.mjs"
+          fi
+          node "$RUNNER_TEMP/publication_approval.mjs" --base "$BASE" 2>&1 | tee approval.log
+          { echo '### Markets publication approval'; echo '```'; cat approval.log; echo '```'; } >> "$GITHUB_STEP_SUMMARY"

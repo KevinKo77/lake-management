@@ -3,16 +3,18 @@
  "updated": "2026-11-30",
  "builder": "scripts/markets/build_markets.mjs",
  "inputs": {
-  "lanova/markets/data/inputs/ofb-results-2012-2027.cc-by-sa.json": "abfdd8d22c8337734a8b4160dce305de1e78de932c3795ae198cbf454af8630d",
-  "lanova/markets/data/source-registry.json": "d9b23d157fbc40b3050e963ac79a5e15e8ffbd1116430cca2aee8d8ae746e85f",
+  "lanova/markets/data/inputs/ofb-results-2012-2027.cc-by-sa.json": "7381696e9fe08024e30502759747320d6b63411a37ac5247bba81d2bff6272f2",
+  "lanova/markets/data/inputs/wikipedia-results-evidence.json": "6ff96b28ffecd708f39d181a91c737e5b0472e4ce0a9f89d07b20f81a5b99262",
+  "lanova/markets/data/financial-metrics.json": "9a26f8a2eecf865498127477e55960e029b2b68b584b0459ee0b41ba39527c9f",
+  "lanova/markets/data/source-registry.json": "0769eba54907690c591c6dfb37b25d9d0fae4e835431b909b3d19c496f20fa24",
   "lanova/markets/data/competitions.json": "f47149d2e9024d8bb151236a29ada109af10ef4ba9cbaaeea43166c66b63daf8",
   "lanova/cases/spain-data/clubs-2026-27.cc-by-sa.json": "9eeac9a193b4b40b9da0c1d9dc0109536d8c1c946a967cfbc34db3c726200e77",
   "lanova/cases/spain-data/results-laliga-2026-27.cc-by-sa.json": "a9013d1be2a5199801f7170b2afaa2dbfe2db489b507cd3c3bbbfae0c943adcb"
  },
  "outputs": {
-  "lanova/markets/data/clubs.cc-by-sa.json": "6d676d3c1cb48de34d200a2dfec66861650aa6fc7370f0eb8936e0082e196222",
-  "lanova/markets/data/standings.cc-by-sa.json": "f41d9c44bc94109dbce859034ea9425a78810b3633e823b5404bc4ec71cc1f02",
-  "lanova/markets/data/financials.json": "3a2ab60ba8dd4ff2821c5063fc2f825d9f342a7e41163f1119c240da8ef778a8",
+  "lanova/markets/data/clubs.cc-by-sa.json": "4f9ed2b5025eadd7f67704a88915f5578653caf82774b8cc6661d397f87b4feb",
+  "lanova/markets/data/standings.cc-by-sa.json": "3b446d97107720194ff4f0c1b708eeeea192d1d8d7f50cffe69efddced004a43",
+  "lanova/markets/data/financials.json": "ad87c64f54110a9dba1f16e11bbe978c357d213c3f99ddf7ca805dd0f6daf973",
   "lanova/markets/data/feed.json": "ff9e1b249a85b1f4afbf59683459fb4caa12919f7cd6b34196fbb259e4d3089e",
   "lanova/markets/data/coverage.json": "0c426bf85601b2f86c27fb11926867e33db29da6c81a989947ab851950a215e4"
  }
