@@ -45,3 +45,9 @@
 }
 .mk-gap { margin-top: 14px; }
 .legend i.c0 { background: #2346a3; } .legend i.c1 { background: #0b6b4e; } .legend i.c2 { background: #b3541e; } .legend i.c3 { background: #7a3fb0; }
+
+/* Tennis decision workspace: status tags */
+.st-eligible, .st-verified, .st-actionable, .st-available { background: #e3f3ea; color: #0b6b4e; }
+.st-uncertain, .st-unverified { background: #fff4dc; color: #8a5a00; }
+.st-blocked, .st-ineligible, .st-not-actionable, .st-no-validated-model { background: #fbe6e3; color: #a1301e; }
+#ws-mode[data-classification="hypothetical"] { font-weight: 600; }

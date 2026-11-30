@@ -8,7 +8,8 @@ import {readFileSync, writeFileSync, existsSync} from 'node:fs';
 import {createHash} from 'node:crypto';
 const MANIFEST = 'lanova/markets/tennis/publication-manifest.json';
 export const PINNED = ['lanova/markets/schema.js', 'lanova/markets/tennis/contracts.js', 'lanova/markets/tennis/rights.js', 'lanova/markets/tennis/source-registry.json', 'lanova/markets/tennis/data/tennis.json',
-  'scripts/markets/tennis/build_tennis.mjs', 'scripts/markets/tennis/check_tennis.mjs', 'scripts/markets/tennis/ingest.mjs', 'scripts/markets/tennis/propose_manifest.mjs', '.gitignore'];
+  'scripts/markets/tennis/build_tennis.mjs', 'scripts/markets/tennis/check_tennis.mjs', 'scripts/markets/tennis/ingest.mjs', 'scripts/markets/tennis/propose_manifest.mjs', '.gitignore',
+  'lanova/markets/tennis/decision/contracts.js', 'lanova/markets/tennis/decision/engine-interface.js', 'lanova/markets/tennis/decision/approved-models.json', 'lanova/markets/tennis/decision/hash.js'];
 const old = existsSync(MANIFEST) ? JSON.parse(readFileSync(MANIFEST, 'utf8')) : null, i = process.argv.indexOf('--sources');
 const approvedSources = (i > 0 ? process.argv[i + 1] : old?.approvedSources?.join(',') ?? '').split(',').filter(Boolean).sort();
 const m = {schema: 'lanova-tennis-publication-manifest-v1', defaultDecision: 'DENY', approvedSources,
