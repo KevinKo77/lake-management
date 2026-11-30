@@ -82,6 +82,282 @@
      "laliga-economic-reports"
     ]
    }
+  },
+  {
+   "competition": "it-serie-a",
+   "name": "Serie A",
+   "clubs": 20,
+   "seasons": 15,
+   "completeSeasons": 14,
+   "incompleteSeasons": [],
+   "unavailableSeasons": [],
+   "current": {
+    "season": "2026/27",
+    "status": "in-progress",
+    "matchesPlayed": 119,
+    "matchesExpected": 380,
+    "lastResult": "2026-11-23"
+   },
+   "financialCoverage": {
+    "clubsWithReportedFigures": 0,
+    "clubs": 20,
+    "pendingSources": [
+     "it-club-annual-accounts"
+    ]
+   },
+   "identities": {
+    "verified": 19,
+    "singleSource": 1
+   },
+   "officialNames": 8,
+   "squads": {
+    "available": 0,
+    "reason": "no squad source with verified publication rights"
+   },
+   "pointsAdjustments": {
+    "seasonsVerified": [
+     "2012/13",
+     "2013/14",
+     "2014/15",
+     "2015/16",
+     "2016/17",
+     "2017/18",
+     "2018/19",
+     "2019/20",
+     "2020/21",
+     "2021/22",
+     "2022/23",
+     "2023/24",
+     "2024/25",
+     "2025/26",
+     "2026/27"
+    ],
+    "seasonsNotVerified": [],
+    "applied": [
+     {
+      "season": "2012/13",
+      "club": "UC Sampdoria",
+      "points": -1
+     },
+     {
+      "season": "2012/13",
+      "club": "Atalanta BC",
+      "points": -2
+     },
+     {
+      "season": "2012/13",
+      "club": "Torino F.C.",
+      "points": -1
+     },
+     {
+      "season": "2012/13",
+      "club": "S.S. Robur Siena",
+      "points": -6
+     },
+     {
+      "season": "2014/15",
+      "club": "Parma FC",
+      "points": -7
+     },
+     {
+      "season": "2018/19",
+      "club": "AC ChievoVerona",
+      "points": -3
+     },
+     {
+      "season": "2022/23",
+      "club": "Juventus FC",
+      "points": -10
+     }
+    ]
+   },
+   "externalCheck": {
+    "complete": 14,
+    "withDifferences": [],
+    "notCompared": []
+   }
+  },
+  {
+   "competition": "en-championship",
+   "name": "EFL Championship",
+   "clubs": 24,
+   "seasons": 15,
+   "completeSeasons": 14,
+   "incompleteSeasons": [],
+   "unavailableSeasons": [],
+   "current": {
+    "season": "2026/27",
+    "status": "in-progress",
+    "matchesPlayed": 95,
+    "matchesExpected": 552,
+    "lastResult": "2026-09-20"
+   },
+   "financialCoverage": {
+    "clubsWithReportedFigures": 0,
+    "clubs": 24,
+    "pendingSources": [
+     "companies-house-uk"
+    ]
+   },
+   "identities": {
+    "verified": 24,
+    "singleSource": 0
+   },
+   "officialNames": 22,
+   "squads": {
+    "available": 0,
+    "reason": "no squad source with verified publication rights"
+   },
+   "pointsAdjustments": {
+    "seasonsVerified": [
+     "2012/13",
+     "2013/14",
+     "2014/15",
+     "2015/16",
+     "2016/17",
+     "2017/18",
+     "2018/19",
+     "2019/20",
+     "2020/21",
+     "2021/22",
+     "2022/23",
+     "2023/24",
+     "2024/25",
+     "2025/26",
+     "2026/27"
+    ],
+    "seasonsNotVerified": [],
+    "applied": [
+     {
+      "season": "2014/15",
+      "club": "Rotherham United F.C.",
+      "points": -3
+     },
+     {
+      "season": "2018/19",
+      "club": "Birmingham City F.C.",
+      "points": -9
+     },
+     {
+      "season": "2019/20",
+      "club": "Wigan Athletic F.C.",
+      "points": -12
+     },
+     {
+      "season": "2020/21",
+      "club": "Sheffield Wednesday F.C.",
+      "points": -6
+     },
+     {
+      "season": "2021/22",
+      "club": "Reading F.C.",
+      "points": -6
+     },
+     {
+      "season": "2021/22",
+      "club": "Derby County F.C.",
+      "points": -21
+     },
+     {
+      "season": "2022/23",
+      "club": "Reading F.C.",
+      "points": -6
+     },
+     {
+      "season": "2022/23",
+      "club": "Wigan Athletic F.C.",
+      "points": -6
+     },
+     {
+      "season": "2024/25",
+      "club": "Sheffield United F.C.",
+      "points": -2
+     },
+     {
+      "season": "2025/26",
+      "club": "West Bromwich Albion F.C.",
+      "points": -2
+     },
+     {
+      "season": "2025/26",
+      "club": "Leicester City F.C.",
+      "points": -6
+     },
+     {
+      "season": "2025/26",
+      "club": "Sheffield Wednesday F.C.",
+      "points": -18
+     },
+     {
+      "season": "2026/27",
+      "club": "Southampton F.C.",
+      "points": -4
+     }
+    ]
+   },
+   "externalCheck": {
+    "complete": 14,
+    "withDifferences": [],
+    "notCompared": []
+   }
+  },
+  {
+   "competition": "de-bundesliga",
+   "name": "Bundesliga",
+   "clubs": 18,
+   "seasons": 15,
+   "completeSeasons": 14,
+   "incompleteSeasons": [],
+   "unavailableSeasons": [],
+   "current": {
+    "season": "2026/27",
+    "status": "in-progress",
+    "matchesPlayed": 79,
+    "matchesExpected": 306,
+    "lastResult": "2026-11-22"
+   },
+   "financialCoverage": {
+    "clubsWithReportedFigures": 0,
+    "clubs": 18,
+    "pendingSources": [
+     "de-unternehmensregister"
+    ]
+   },
+   "identities": {
+    "verified": 17,
+    "singleSource": 1
+   },
+   "officialNames": 7,
+   "squads": {
+    "available": 0,
+    "reason": "no squad source with verified publication rights"
+   },
+   "pointsAdjustments": {
+    "seasonsVerified": [
+     "2012/13",
+     "2013/14",
+     "2014/15",
+     "2015/16",
+     "2016/17",
+     "2017/18",
+     "2018/19",
+     "2019/20",
+     "2020/21",
+     "2021/22",
+     "2022/23",
+     "2023/24",
+     "2024/25",
+     "2025/26",
+     "2026/27"
+    ],
+    "seasonsNotVerified": [],
+    "applied": []
+   },
+   "externalCheck": {
+    "complete": 14,
+    "withDifferences": [],
+    "notCompared": []
+   }
   }
  ],
  "sources": [
@@ -114,6 +390,10 @@
    "status": "blocked"
   },
   {
+   "id": "openfootball-england-championship",
+   "status": "pending-review"
+  },
+  {
    "id": "deloitte-money-league",
    "status": "excluded"
   },
@@ -124,6 +404,18 @@
   {
    "id": "api-football",
    "status": "excluded"
+  },
+  {
+   "id": "wikipedia-en-season-pages",
+   "status": "verified"
+  },
+  {
+   "id": "it-club-annual-accounts",
+   "status": "pending-review"
+  },
+  {
+   "id": "de-unternehmensregister",
+   "status": "pending-review"
   }
  ],
  "feedItems": 0

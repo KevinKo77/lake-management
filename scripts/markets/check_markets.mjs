@@ -23,6 +23,8 @@ import {checkRegistry, validateDatapoint} from '../../lanova/markets/schema.js';
 import {loadDictionary} from '../../lanova/markets/financial-schema.js';
 import {computeTable} from '../../lanova/markets/standings.js';
 import {verifySources, RECORD as WP_RECORD} from './verify_wikipedia_sources.mjs';
+import {seasonTables, OUT as ST_OUT} from './wikipedia_season_tables.mjs';
+import {seasonResults, OUT as SR_OUT} from './wikipedia_season_results.mjs';
 
 export const POLICY = 'lanova/markets/publication-policy.json';
 const DATA = 'lanova/markets/data';
@@ -57,6 +59,13 @@ export function checkMarkets({read = readPlain, list = null} = {}) {
   let ws; try { ws = verifySources(read); } catch (e) { ws = {problems: [`source verification failed: ${e.message}`], text: null}; }
   for (const p of ws.problems) problems.push(`Wikipedia source verification: ${p}`);
   if (ws.text !== null && txt(WP_RECORD) !== ws.text) problems.push(`${WP_RECORD}: does not reproduce from the committed revisions`);
+  let st; try { st = seasonTables(read); } catch (e) { st = null; problems.push(`season tables: ${e.message}`); }
+  if (st && txt(ST_OUT) !== st.text) problems.push(`${ST_OUT}: does not reproduce from the committed revisions`);
+  const seasonPages = st?.out.pages ?? [];
+  // seasons absent from the release: re-extracted from the committed revision bytes, must equal the committed file
+  let sr; try { sr = seasonResults(read); } catch (e) { sr = null; problems.push(`season results: ${e.message}`); }
+  if (sr && txt(SR_OUT) !== sr.text) problems.push(`${SR_OUT}: does not reproduce from the committed revisions`);
+  const gapPages = (sr?.out.pages ?? []).filter(p => p.usable);
   const verifiedRows = new Set((ws.record?.rows ?? []).filter(r => r.confirmed && r.evidenceAgrees).map(r => r.matchId));
   const confirmed = new Set(wpev.rows.filter(r => verifiedRows.has(r.matchId)).filter(r => {
     const m = rowsById.get(r.matchId);
@@ -68,6 +77,7 @@ export function checkMarkets({read = readPlain, list = null} = {}) {
   const fileSha = p => { if (!docSha.has(p)) { try { docSha.set(p, sha(read(p))); } catch { docSha.set(p, null); } } return docSha.get(p); };
   const at = (o, keys) => keys.reduce((x, k) => (x == null ? undefined : x[k]), o);
   let count = 0, withValue = 0;
+  const WDATA = `${DATA}/inputs/wikidata-clubs.cc0.json`, wdEntities = P(WDATA).entities;
   const INPUT = `${DATA}/inputs/ofb-results-2012-2027.cc-by-sa.json`, ES_CLUBS = 'lanova/cases/spain-data/clubs-2026-27.cc-by-sa.json';
   // kind: 'record' (a value read from a source record) or 'table' (a league table, recomputed below). Any value whose
   // evidence is not of a kind this checker can re-verify is refused (fail closed).
@@ -81,6 +91,12 @@ export function checkMarkets({read = readPlain, list = null} = {}) {
     if (ev.supporting && (!(ev.supporting.path in policy.artifacts) || fileSha(ev.supporting.path) !== ev.supporting.sha256)) problems.push(`${where}: supporting evidence ${ev.supporting.path} is not a pinned file with the recorded SHA-256`);
     if (dp.domain === 'financial') { problems.push(`${where}: no reviewed verifier exists yet for financial values — refused until one is approved`); return; }
     if (kind === 'table') return;
+    if (ev.crossCheck) {   // a VERIFIED identity must be confirmed by the pinned Wikidata extract: football club, competition country, same page
+      const e = wdEntities[dp.value], title = ev.locator?.wikipedia_title, fold = x => (x ?? '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]/g, '');
+      const ok = !!e && e.instanceOf.some(x => ['Q476028', 'Q103229495'].includes(x)) && (e.enwiki === title || fold(e.enwiki) === fold(title));
+      if (ev.crossCheck.document?.path !== WDATA || fileSha(WDATA) !== ev.crossCheck.document?.sha256) problems.push(`${where}: Wikidata cross-check document is not the pinned extract`);
+      if (dp.quality === 'VERIFIED' && !ok) problems.push(`${where}: identity marked VERIFIED but Wikidata does not confirm it`);
+    }
     if (ev.via) { if (ev.via.path !== INPUT || doc.id !== 'ofb:data-1.24.6:club' || at(input, ev.via.key) !== dp.value) problems.push(`${where}: value differs from the source record ${(ev.via.key ?? []).join('.')}`); }
     else if (doc.id === 'lanova:spain-data:clubs-2026-27' && doc.path === ES_CLUBS) { const c = P(doc.path).clubs.find(x => x.id === ev.locator?.clubs?.id); if (!c || ev.locator.field !== 'wikidataQid' || c[ev.locator.field] !== dp.value) problems.push(`${where}: value not found at ${doc.path} ${ev.locator?.clubs?.id}.${ev.locator?.field}`); }
     else problems.push(`${where}: evidence of a kind this checker cannot re-verify — refused`);
@@ -92,12 +108,22 @@ export function checkMarkets({read = readPlain, list = null} = {}) {
   for (const t of standings.tables) {
     const where = `standings ${t.competition} ${t.season}`; verify(t.provenance, where, 'table');
     if (t.status === 'unavailable') { if (t.rows.length) problems.push(`${where}: unavailable table with rows`); continue; }
-    const loc = t.provenance.evidence?.locator ?? {}, rule = comps.find(c => c.id === t.competition).country === 'ES' ? 'rfef' : 'points-gd-gf';
+    const comp = comps.find(c => c.id === t.competition), loc = t.provenance.evidence?.locator ?? {}, rule = comp.rule;
+    if (!rule) { problems.push(`${where}: competition without a ranking rule`); continue; }
     let fixtures, teams;
     if (t.provenance.evidence?.document?.id === 'lanova:spain-data:results-laliga-2026-27' && t.provenance.evidence.document.path === 'lanova/cases/spain-data/results-laliga-2026-27.cc-by-sa.json' && t.competition === 'es-laliga' && t.season === '2026/27') {
       const res = P(t.provenance.evidence.document.path), ok = new Set(loc.ids);
       fixtures = res.matches.map(m => ({h: m.home, a: m.away, hg: ok.has(m.id) && m.status === 'completed' ? m.score[0] : null, ag: ok.has(m.id) && m.status === 'completed' ? m.score[1] : null}));
       teams = [...new Set(res.matches.flatMap(m => [m.home, m.away]))].sort();
+    } else if (t.provenance.evidence?.document?.path === SR_OUT) {
+      const gp = gapPages.find(p => p.competition === t.competition && p.season === t.season), ids = new Set(loc.matchIds ?? []);
+      if (!gp || loc.page !== gp.document || t.provenance.evidence.supporting?.path !== gp.file || t.provenance.evidence.supporting?.sha256 !== gp.sha256 || fileSha(gp.file) !== gp.sha256) { problems.push(`${where}: results matrix evidence is not a usable, committed season revision`); continue; }
+      if (input.matches.some(m => m[ix.competition] === t.competition && m[ix.season] === t.season)) { problems.push(`${where}: a release season may not be replaced by a Wikipedia matrix`); continue; }
+      if (ids.size !== gp.matches.length || gp.matches.some(m => !ids.has(m.matchId))) { problems.push(`${where}: evidence does not list exactly the results of the matrix`); continue; }
+      teams = [...new Set(gp.clubs.map(c => c.club))].sort(); fixtures = gp.matches.map(m => ({h: m.home, a: m.away, hg: m.homeGoals, ag: m.awayGoals}));
+      const two = gp.crossCheck && gp.crossCheck.agree === gp.matches.length && !gp.crossCheck.differ.length && !gp.crossCheck.unmatched, ss = t.provenance.evidence.secondSource;
+      if (t.provenance.quality === 'VERIFIED' && !two) problems.push(`${where}: marked VERIFIED without full agreement of the second source`);
+      if (ss && (!two || ss.path !== gp.crossCheck.file || ss.sha256 !== gp.crossCheck.sha256 || fileSha(ss.path) !== ss.sha256 || !(ss.path in policy.artifacts))) problems.push(`${where}: second-source evidence is not the pinned, agreeing openfootball file`);
     } else {
       if (t.provenance.evidence?.document?.path !== INPUT) { problems.push(`${where}: table evidence is not the pinned results input`); continue; }
       const ids = loc.matchIds ?? [], ms = ids.map(id => rowsById.get(id));
@@ -106,7 +132,15 @@ export function checkMarkets({read = readPlain, list = null} = {}) {
       const all = input.matches.filter(m => m[ix.competition] === t.competition && m[ix.season] === t.season);
       teams = [...new Set(all.flatMap(m => [m[ix.home], m[ix.away]]))].sort(); fixtures = ms.map(m => ({h: m[ix.home], a: m[ix.away], hg: m[ix.homeGoals], ag: m[ix.awayGoals]}));
     }
-    const re = computeTable(rule, teams, fixtures).rows.map(r => [idOf.get(r.team) ?? (clubs.clubs.some(c => c.id === r.team) ? r.team : null), r.position, r.played, r.points, r.gf, r.ga]);
+    // Points adjustments: only those of a usable season page, re-extracted from the committed revision bytes.
+    const adj = t.provenance.evidence?.adjustments, page = seasonPages.find(x => x.competition === t.competition && x.season === t.season);
+    let adjust = {};
+    if (adj) {
+      if (!comp.adjustments || !page?.usable || adj.page !== page.document || JSON.stringify(adj.items) !== JSON.stringify(page.adjustments.map(a => ({club: a.club, points: a.points, locator: a.locator})))) problems.push(`${where}: points adjustments do not match the verified season revision`);
+      else adjust = Object.fromEntries(adj.items.map(a => [a.club, a.points]));
+    } else if (comp.adjustments && page?.usable) problems.push(`${where}: a usable season revision exists but its adjustments were not applied`);
+    if (!comp.adjustments && t.rows.some(r => r.pointsAdjustment)) problems.push(`${where}: adjustment in a competition that takes none`);
+    const re = computeTable(rule, teams, fixtures, adjust, {season: t.season}).rows.map(r => [idOf.get(r.team) ?? (clubs.clubs.some(c => c.id === r.team) ? r.team : null), r.position, r.played, r.points, r.gf, r.ga]);
     const pub = t.rows.map(r => [r.club, r.position, r.played, r.points, r.goalsFor, r.goalsAgainst]);
     if (JSON.stringify(re) !== JSON.stringify(pub)) problems.push(`${where}: the published table does not match a recomputation from its evidence`);
     const played = fixtures.filter(f => f.hg !== null).length;

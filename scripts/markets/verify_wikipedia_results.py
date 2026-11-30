@@ -15,14 +15,17 @@ where DIR holds either <key>.text.json (action=query&revids=...&prop=revisions&r
 or <key>.rev.json (revision metadata, incl. SHA-1) and <key>.raw.txt (index.php?oldid=<revid>&action=raw). In both cases the
 SHA-1 of the text must equal the SHA-1 MediaWiki publishes for the revision, or the page's results stay unconfirmed.
 """
-import argparse, hashlib, json, os, re, sys
+import argparse, hashlib, json, os, re, sys, unicodedata
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 IN = os.path.join(ROOT, 'lanova/markets/data/inputs/ofb-results-2012-2027.cc-by-sa.json')
 OUT = os.path.join(ROOT, 'lanova/markets/data/inputs/wikipedia-results-evidence.json')
 LOG = os.path.join(ROOT, 'lanova/markets/data/sources/wikipedia/retrievals.json')
-ES = os.path.join(ROOT, 'lanova/cases/spain-data/clubs-2026-27.cc-by-sa.json')   # verified identities and aliases (Wikidata QID)
+ES = os.path.join(ROOT, 'lanova/cases/spain-data/clubs-2026-27.cc-by-sa.json')
+WD = os.path.join(ROOT, 'lanova/markets/data/inputs/wikidata-clubs.cc0.json')   # verified identities and aliases (Wikidata QID)
 PAGES = {('en-premier-league', '2026/27'): ('en', '2026–27 Premier League', 'epl2627'), ('es-laliga', '2024/25'): ('en', '2024–25 La Liga', 'll2425')}
+MATCH = re.compile(r'\|\s*match_[A-Z0-9]{2,4}_[A-Z0-9]{2,4}\s*=')
+NORM = lambda s: ''.join(c for c in unicodedata.normalize('NFKD', s).lower() if c.isalnum())
 DASH = re.compile(r'^\s*(\d+)\s*[–-]\s*(\d+)\s*$')
 
 
@@ -42,13 +45,24 @@ def main():
     data = json.load(open(IN)); cols = data['columns']; ix = {c: i for i, c in enumerate(cols)}
     docs, rows, problems = [], [], []
     es_alias = {c['wikidataQid']: set([c['name'], *c.get('aliases', [])]) for c in json.load(open(ES, encoding='utf-8'))['clubs']}
-    for (comp, season), (lang, page, key) in sorted(PAGES.items()):
+    wd = json.load(open(WD, encoding='utf-8'))['entities'] if os.path.exists(WD) else {}
+    logs = json.load(open(LOG, encoding='utf-8'))['revisions'] if os.path.exists(LOG) else []
+    pages = dict(PAGES)   # every competition/season with Wikipedia-sourced results; its revision from the log (or none → unconfirmed)
+    for m in data['matches']:
+        cs = (m[ix['competition']], m[ix['season']])
+        if m[ix['resultOrigin']] == 'wikipedia' and cs not in pages:
+            cand = [r for r in logs if r.get('competition') == cs[0] and r.get('season') == cs[1]]   # the season page, or its transcluded table template
+            e = next((r for r in cand if MATCH.search(open(os.path.join(ROOT, r['file']), encoding='utf-8').read())), cand[0] if cand else None)
+            pages[cs] = ('en', e['page'], e['key']) if e else ('en', f'{cs[0]} {cs[1]}', None)
+    for (comp, season), (lang, page, key) in sorted(pages.items()):
         got = None
         if not a.revisions:   # committed bytes + retrieval log (as reviewed)
-            log = {r['key']: r for r in json.load(open(LOG, encoding='utf-8'))['revisions']}[key]
-            r = {k: log[k] for k in ('revid', 'timestamp')}; r['sha1'] = log['mediawikiSha1']
-            got = (log['page'], r, open(os.path.join(ROOT, log['file']), encoding='utf-8', newline='').read())
+            log = {r['key']: r for r in logs}.get(key)
+            if log:
+                r = {k: log[k] for k in ('revid', 'timestamp')}; r['sha1'] = log['mediawikiSha1']
+                got = (log['page'], r, open(os.path.join(ROOT, log['file']), encoding='utf-8', newline='').read())
         path = os.path.join(a.revisions or '', f'{key}.text.json'); raw = os.path.join(a.revisions or '', f'{key}.raw.txt')
+        if not key: path = raw = '/nonexistent'
         try: json.load(open(path))
         except (OSError, ValueError): path = path + '.unreadable'   # missing or not JSON (e.g. an HTTP error page)
         if got: pass
@@ -78,7 +92,12 @@ def main():
             q = data['clubs'].get(title, {}).get('wikidataQid')
             for ab, t in names.items():
                 if q and t in es_alias.get(q, ()): via.append(f'"{t}" = "{title}" ({q}, alias in lanova/cases/spain-data/clubs-2026-27.cc-by-sa.json)'); return ab
+            for ab, t in names.items():
+                if q and wd.get(q, {}).get('enwiki') == t: via.append(f'"{t}" = "{title}" ({q}, Wikidata enwiki sitelink, inputs/wikidata-clubs.cc0.json)'); return ab
+            hits = [ab for ab, t in names.items() if NORM(t) == NORM(title)]
+            if len(hits) == 1 and sum(NORM(x) == NORM(title) for x in season_titles) == 1: via.append(f'"{names[hits[0]]}" = "{title}" (same title up to punctuation, unique in the season)'); return hits[0]
             return None
+        season_titles = {x for mm in data['matches'] if mm[ix['competition']] == comp and mm[ix['season']] == season for x in (mm[ix['home']], mm[ix['away']])}
         for m in data['matches']:
             if m[ix['competition']] != comp or m[ix['season']] != season or m[ix['resultOrigin']] != 'wikipedia': continue
             via = []; h, aw = abbr(m[ix['home']], via), abbr(m[ix['away']], via)

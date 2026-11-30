@@ -1,0 +1,1670 @@
+{{Short description|16th season of the Football League Championship}}
+{{Use dmy dates|date=May 2020}}
+{{Use British English|date=May 2026}}
+{{Infobox football league season
+| competition = [[EFL Championship]]
+| season = [[2019–20 in English football|2019–20]]
+| dates = 2 August 2019 – <br /> 4 August 2020
+| winners = [[Leeds United F.C.|Leeds United]] <br>1st Championship title<br>4th [[List of winners of the EFL Championship and predecessors|2nd tier]] title
+| promoted = [[Leeds United F.C.|Leeds United]]<br>[[West Bromwich Albion F.C.|West Bromwich Albion]]<br>[[Fulham F.C.|Fulham]]
+| relegated = [[Charlton Athletic F.C.|Charlton Athletic]]<br> [[Wigan Athletic F.C.|Wigan Athletic]] <br> [[Hull City A.F.C.|Hull City]]
+| matches = 552
+| total goals = 1457
+| league topscorer = [[Aleksandar Mitrović]]<br/> {{small|([[Fulham F.C.|Fulham]])}}<br/>(26 goals)
+| biggest home win = [[Wigan Athletic F.C.|Wigan Athletic]] [[Wigan Athletic F.C. 8–0 Hull City A.F.C.|8–0]] [[Hull City A.F.C.|Hull City]] <br/> {{small| (14 July 2020)}}
+| biggest away win = [[Sheffield Wednesday F.C.|Sheffield Wednesday]] 0–5 [[Blackburn Rovers F.C.|Blackburn Rovers]] <br/> {{small|(18 January 2020)}} <br/> [[Luton Town F.C.|Luton Town]] 0–5 [[Reading F.C.|Reading]] <br/> {{small|(4 July 2020)}}
+| highest scoring = [[Birmingham City F.C.|Birmingham City]] 4–5 [[Leeds United F.C.|Leeds United]] <br/> {{small|(29 December 2019)}}
+| longest wins = [[Brentford F.C.|Brentford]] <br/>(8 matches)
+| longest unbeaten = [[West Bromwich Albion F.C.|West Bromwich Albion]] <br> (14 matches)
+| longest winless = [[Barnsley F.C.|Barnsley]] <br> (17 matches)
+| longest losses = [[Huddersfield Town A.F.C.|Huddersfield Town]]<br/> [[Hull City A.F.C.|Hull City]] <br> (6 matches each)
+| highest attendance = 36,514 <br/> [[Leeds United F.C.|Leeds United]] 2–0 [[Huddersfield Town A.F.C.|Huddersfield Town]] <br/> {{small|(7 March 2020)}}
+| lowest attendance = 8,965 <br/> [[Wigan Athletic F.C.|Wigan Athletic]] 1–3 [[Reading F.C.|Reading]] <br/> {{small|(30 November 2019)}}<ref name="ESPN">{{cite web |url=https://www.espn.co.uk/football/stats/_/league/ENG.2/season/2019/view/performance |publisher=ESPN |title=English League Championship Performance Stats – 2019–20 |access-date=14 August 2018}}</ref>
+| average attendance = 18,585<ref name="ESPN"/>
+| attendance = 8,251,897<ref name="ESPN"/>
+| prevseason = [[2018–19 EFL Championship|2018–19]]
+| nextseason = [[2020–21 EFL Championship|2020–21]]
+}}
+
+The '''2019–20 EFL Championship''' (referred to as the '''[[Sky Betting and Gaming|Sky Bet]] Championship''' for sponsorship reasons) was the 4th season of the [[EFL Championship]] under its current title and the 28th season under its current league division format. [[Leeds United F.C.|Leeds United]] won the title, with [[West Bromwich Albion F.C.|West Bromwich Albion]] following in second. [[Brentford F.C.|Brentford]] finished closely in third, only to lose in the playoff final to 4th placed [[Fulham F.C.|Fulham]], a narrow [[2020 EFL Championship play-off Final|2–1 victory at Wembley]].
+
+==Effects of the COVID-19 pandemic==
+
+The season was halted, following a decision on 13 March 2020 to suspend the league after a number of players and other club staff became ill due to the [[COVID-19 pandemic in the United Kingdom|COVID-19 pandemic]]. The initial suspension was until 4 April, which was then extended until 30 April.<ref>{{Cite news |url=https://www.telegraph.co.uk/football/2020/03/13/premier-league-efl-suspended-april-3-due-coronavirus-outbreak/ |title=Premier League and EFL suspended until after April 3 due to coronavirus outbreak |date=13 March 2020 |website=[[Telegraph.co.uk]]}}</ref><ref>{{Cite news |url=https://www.bbc.co.uk/sport/football/51962751 |title=Coronavirus: English football suspension extended until at least 30 April |work=BBC Sport |date=19 March 2020 }}</ref> On 13 May, following a meeting, the clubs decided to continue with the season with plans for players to return to training on 25 May.<ref>{{Cite web |url=http://www.theguardian.com/football/2020/may/13/championship-football-coronavirus-clubs-train-25-may-physical-distancing |title=Championship clubs aim to train from 25 May before finishing season |date=13 May 2020 |website=The Guardian}}</ref>
+
+In May, 1014 tests were carried out across all of the English Football League and funded by the clubs. Two people from [[Hull City A.F.C.|Hull City]] returned positive results.<ref>{{Cite news |url=https://www.bbc.co.uk/sport/football/52789239|title=Hull City: Two people from Championship club test positive for Covid-19|work=BBC Sport |date=24 May 2020}}</ref> Later in May, [[Elliott Bennett]] of Blackburn Rovers tested positive for the virus as did two unnamed players from Fulham.<ref>{{Cite news |url=https://www.bbc.co.uk/sport/football/52775851|title=Blackburn's Elliott Bennett & two Fulham players among coronavirus positive tests|work=BBC Sport |date=28 May 2020}}</ref> In further tests, [[Jayden Stockley]] of Preston North End tested positive as did one unnamed person from both [[Cardiff City F.C.|Cardiff City]] and [[Middlesbrough F.C.|Middlesbrough]].<ref>{{Cite news |url=https://www.bbc.co.uk/sport/football/52864659 |title=Coronavirus: Jayden Stockley among 10 positive tests in Championship; seven in League Two|work=BBC Sport |date=30 May 2020 }}</ref> On 31 May, the EFL stated plans to restart the league on 20 June, with the play-off final being scheduled for around 30 July, subject to safety requirements and government approval being met.<ref>{{Cite news |url=https://www.bbc.co.uk/sport/football/52834579 |title=Championship season set to restart on 20 June as coronavirus lockdown eases |work=BBC Sport |date=31 May 2020 }}</ref>
+
+On 7 June, two Championship clubs reported one person each to have tested positive of coronavirus, during the latest round of testing. A total of 1,179 people were tested in the duration of four days and those tested positive were required to self-isolate, as per EFL guidelines.<ref>{{cite news |url=https://www.bbc.co.uk/sport/football/52957647|title=Championship coronavirus testing: Two people test positive|work=BBC Sport |access-date=7 June 2020}}</ref> On 8 June, the first round of fixtures was released. The first set of fixtures following the restart was scheduled for 20 June with the first fixture being [[Fulham F.C.|Fulham]] against [[Brentford F.C.|Brentford]] with a 12:30pm kick-off.<ref>{{Cite news |url=https://www.bbc.co.uk/sport/football/52964728 |title=Championship: Fulham v Brentford set to be first match on 20 June return |work=BBC Sport |date=8 June 2020 }}</ref> In a further round of testing on 8 June, [[Stoke City F.C.|Stoke City]] manager [[Michael O'Neill (footballer)|Michael O'Neill]] tested positive for the virus having tested negative in five previous rounds of testing. A practice game between Stoke and [[Manchester United F.C.|Manchester United]] was called off at short notice with the Stoke players already in United's [[Trafford Training Centre|Carrington]] training ground.<ref>{{Cite news |url=https://www.bbc.co.uk/sport/football/52986959 |title=Michael O'Neill: Stoke City manager tests positive for Covid-19|work=BBC Sport |date=9 June 2020 }}</ref>
+
+==Team changes==
+The following teams have changed division since the 2018–19 season.
+{{column
+|1=
+
+===To Championship===
+'''Promoted from [[2018–19 EFL League One|League One]]'''
+* [[Luton Town F.C.|Luton Town]]
+* [[Barnsley F.C.|Barnsley]]
+* [[Charlton Athletic F.C.|Charlton Athletic]]
+
+'''Relegated from [[2018–19 Premier League|Premier League]]'''
+* [[Cardiff City F.C.|Cardiff City]]
+* [[Fulham F.C.|Fulham]]
+* [[Huddersfield Town A.F.C.|Huddersfield Town]]
+|2=
+
+===From Championship===
+'''Promoted to [[2019–20 Premier League|Premier League]]'''
+* [[Norwich City F.C.|Norwich City]]
+* [[Sheffield United F.C.|Sheffield United]]
+* [[Aston Villa F.C.|Aston Villa]]
+
+'''Relegated to [[2019–20 EFL League One|League One]]'''
+* [[Rotherham United F.C.|Rotherham United]]
+* [[Bolton Wanderers F.C.|Bolton Wanderers]]
+* [[Ipswich Town F.C.|Ipswich Town]]
+}}
+
+==Stadiums==
+<!--Only add teams that have been confirmed to remain in the Championship (i.e. teams that mathematically cannot be in the promotion and relegation zones by the end of season), to be relegated from the Premier League or to be promoted from League One.-->
+{{location map+ |England |float=right |width=450 |caption=Locations of the 2019–20 EFL Championship teams |places=
+{{location map~ |England |lat=51.5155|long=-0.0922|label=[[London]]|mark=Blue pog.svg|label_size=85|position=bottom}}
+{{location map~ |England |lat=53.5517 |long=-1.4682 |label=[[Barnsley F.C.|Barnsley]] |label_size=85 |position=right}}
+{{Location map~ |England |lat=52.475703|long=-1.868189|label=[[Birmingham City F.C.|{{nowrap|Birmingham City}}]]|label_size=85 |position=right}}
+{{location map~ |England |lat=53.7286 |long=-2.4892 |label=<div style="position:relative;top:6px;">[[Blackburn Rovers F.C.|{{nowrap|Blackburn Rovers}}]]</div>|label_size=85 |position=left}}
+{{location map~ |England |lat=51.4401 |long=-2.6203 |label=[[Bristol City F.C.|{{nowrap|Bristol City}}]] |label_size=85 |position=bottom}}
+{{location map~ |England |lat=51.4728 |long=-3.2030 |label_size=80|label=[[Cardiff City F.C.|Cardiff City]]|position=left}}
+{{location map~ |England |lat=52.9149 |long=-1.4472 |label=[[Derby County F.C.|{{nowrap|Derby&nbsp;County}}]]|label_size=85 |position=bottom}}
+{{location map~ |England |lat=53.6543 |long=-1.7684 |label_size=85|label=[[Huddersfield Town A.F.C.|Huddersfield&nbsp;Town]]|position=right}}
+{{location map~ |England |lat=53.746111 |long=-0.367778 |label=[[Hull City A.F.C.|{{nowrap|Hull City}}]] |label_size=85 |position=top}}
+{{location map~ |England |lat=53.7778 |long=-1.5722 |label=[[Leeds United F.C.|{{nowrap|Leeds United}}]] |label_size=85 |position=top}}
+{{location map~ |England |lat=51.8842 |long=-0.4317 |label=[[Luton Town F.C.|{{nowrap|Luton Town}}]] |label_size=85 |position=right}}
+{{location map~ |England |lat=54.578333 |long=-1.216944 |label=[[Middlesbrough F.C.|Middlesbrough]]|label_size=85 |position=left}}
+{{location map~ |England |lat=52.9399 |long=-1.1329 |label=[[Nottingham Forest F.C.|{{nowrap|Nottingham Forest}}]] |label_size=85 |position=right}}
+{{location map~ |England |lat=53.7722 |long=-2.6884 |label=<div style="position:relative;top:-6px;">[[Preston North End F.C.|{{nowrap|Preston North End}}]]</div>|label_size=85 |position=left}}
+{{location map~ |England |lat=51.4224 |long=-0.9826 |label=[[Reading F.C.|Reading]] |label_size=85 |position=left}}
+{{location map~ |England |lat=53.4114 |long=-1.5007 |label=[[Sheffield Wednesday F.C.|{{nowrap|Sheffield Wednesday}}]] |label_size=85 |position=bottom}}
+{{location map~ |England |lat=51.642752 |long=-3.934588 |label=[[Swansea City A.F.C.|{{nowrap|Swansea City}}]]|label_size=85 |position=left}}
+{{location map~ |England |lat=52.9884 |long=-2.1754 |label=[[Stoke City F.C.|{{nowrap|Stoke City}}]]|label_size=85 |position=left}}
+{{location map~ |England |lat=52.50916667 |long=-1.96388889  |label=[[West Bromwich Albion F.C.|{{nowrap|West Bromwich Albion}}]] |label_size=85 |position=left}}
+{{location map~ |England |lat=53.547778 |long=-2.653889  |label=[[Wigan Athletic F.C.|{{nowrap|Wigan Athletic}}]] |label_size=85 |position=bottom}}
+<!--DISPLAY OF LONDON TEAMS IN BOTTOM RIGHT CORNER-->
+{{Location map~ |England |mark=TransparentPlaceholder.png |marksize=1 |lat=50.7 |long=-0.5 |label_size=80|label='''[[Football in London|London]]&nbsp;teams'''<br>
+[[Brentford F.C.|Brentford]]<br>
+[[Charlton Athletic F.C.|Charlton Athletic]]<br>
+[[Fulham F.C.|Fulham]]<br>
+[[Millwall F.C.|Millwall]]<br>
+{{nowrap|[[Queens Park Rangers F.C.|Queens Park Rangers]]}}
+|position=right}}
+}}
+
+{{Location map+|Greater London
+ |width=370
+ |float=right
+ |caption=Greater London Championship football clubs
+ |places =
+ {{location map~ |Greater London |lat=51.4882 |long=-0.3026 |mark=Blue 000080 pog.svg |label=[[Brentford F.C.|Brentford]] |label_size=85 |position=left}}
+ {{location map~ |Greater London |lat=51.4749 |long=-0.2216 |mark=Blue 000080 pog.svg |label=[[Fulham F.C.|Fulham]] |label_size=85 |position=bottom}}
+ {{location map~ |Greater London |lat=51.4859 |long=-0.0509 |mark=Blue 000080 pog.svg |label=[[Millwall F.C.|Millwall]] |label_size=85 |position=bottom}}
+ {{location map~ |Greater London |lat=51.5093 |long=-0.2321 |mark=Blue 000080 pog.svg |label=[[Queens Park Rangers F.C.|{{nowrap|Queens Park Rangers}}]] |label_size=85 |position=top}}
+ {{location map~ |Greater London |lat=51.4865 |long=0.0365 |mark=Blue 000080 pog.svg |label=[[Charlton Athletic F.C.|{{nowrap|Charlton Athletic}}]] |label_size=85 |position=right}}
+}}
+
+{| class="wikitable sortable"
+|-
+! Team<ref>{{cite web |url=https://www.doogal.co.uk/FootballStadiums.php|title=UK football stadiums |website=www.doogal.co.uk}}</ref>
+! Location
+! Stadium 
+! Capacity
+|-
+| [[Barnsley F.C.|Barnsley]] || [[Barnsley]] 
+| [[Oakwell]] || style="text-align:center;"| 23,287
+|-
+| [[Birmingham City F.C.|Birmingham City]] || [[Birmingham]]
+| [[St Andrew's (stadium)|St Andrew's]] || style="text-align:center;"| 29,409
+|-
+| [[Blackburn Rovers F.C.|Blackburn Rovers]] || [[Blackburn]]
+| [[Ewood Park]] || style="text-align:center;"| 31,367
+|-
+| [[Brentford F.C.|Brentford]] || [[London]] {{small|([[Brentford]])}}
+| [[Griffin Park]] || style="text-align:center;"| 12,300
+|-
+| [[Bristol City F.C.|Bristol City]] || [[Bristol]]
+| [[Ashton Gate Stadium|Ashton Gate]] || align="center"| 27,000
+|-
+|[[Cardiff City F.C.|Cardiff City]] || [[Cardiff]]
+|[[Cardiff City Stadium]] ||style="text-align:center"| 33,316
+|-
+| [[Charlton Athletic F.C.|Charlton Athletic]] || London {{small|([[Charlton, London|Charlton]])}} || [[The Valley (London)|The Valley]] ||align="center" | 27,111
+|-
+| [[Derby County F.C.|Derby County]] || [[Derby]]
+| [[Pride Park Stadium]] ||align="center"| 33,600
+|-
+| [[Fulham F.C.|Fulham]] || London {{small|([[Fulham]])}}
+| [[Craven Cottage]] || style="text-align:center;"| 19,000
+|-
+| [[Huddersfield Town A.F.C.|Huddersfield Town]] || [[Huddersfield]]
+| [[Kirklees Stadium]] || style="text-align:center;"| 24,121
+|-
+| [[Hull City A.F.C.|Hull City]] || [[Kingston upon Hull]]
+| [[KCOM Stadium]] || style="text-align:center;"| 25,586
+|-
+| [[Leeds United F.C.|Leeds United]] || [[Leeds]]
+| [[Elland Road]] ||align="center"| 37,890
+|-
+|-
+| [[Luton Town F.C.|Luton Town]] || [[Luton]] 
+| [[Kenilworth Road]] ||align="center"| 10,336
+|-
+| [[Middlesbrough F.C.|Middlesbrough]] || [[Middlesbrough]]
+| [[Riverside Stadium]] ||align="center"| 34,000
+|-
+| [[Millwall F.C.|Millwall]] ||  London {{small|([[South Bermondsey]])}}
+| [[The Den]] ||align="center"| 20,146
+|-
+| [[Nottingham Forest F.C.|Nottingham Forest]] || [[West Bridgford]]
+| [[City Ground]] || style="text-align:center;"| 30,445
+|-
+| [[Preston North End F.C.|Preston North End]] || [[Preston, Lancashire|Preston]]
+| [[Deepdale]] || style="text-align:center;"| 23,408
+|-
+| [[Queens Park Rangers F.C.|Queens Park Rangers]] || London {{small|([[White City, London|White City]])}}
+| [[Loftus Road|Kiyan Prince Foundation Stadium]] || style="text-align:center;"| 18,439
+|-
+| [[Reading F.C.|Reading]] || [[Reading, Berkshire|Reading]]
+| [[Madejski Stadium]] ||align="center"| 24,161
+|-
+| [[Sheffield Wednesday F.C.|Sheffield Wednesday]] || [[Sheffield]]
+| [[Hillsborough Stadium]] ||align="center"| 39,752
+|-
+| [[Stoke City F.C.|Stoke City]] || [[Stoke-on-Trent]]
+| [[Bet365 Stadium]] || style="text-align:center;"| 30,089
+|-
+| [[Swansea City A.F.C.|Swansea City]] ||[[Swansea]]
+| [[Liberty Stadium]] ||align="center"| 21,088
+|-
+| [[West Bromwich Albion F.C.|West Bromwich Albion]] || [[West Bromwich]]
+| [[The Hawthorns]] ||align="center"| 26,850
+|-
+| [[Wigan Athletic F.C.|Wigan Athletic]] || [[Wigan]]
+| [[DW Stadium]] || style="text-align:center;"| 25,133
+|}
+
+* <small><sup>1</sup> The capacity of Craven Cottage will be reduced from 25,700 to 19,000 for the 2019–20 and 2020–21 seasons due to the redevelopment of the Riverside Stand which will increase the capacity to 29,600.</small><ref>{{cite web |title=Riverside Transition Plans Confirmed |date=22 May 2019 |url=https://www.fulhamfc.com/news/2019/may/22/riverside-transition-plans-confirmed |publisher=Fulham FC |access-date=2 June 2019}}</ref>
+
+==Personnel and sponsoring==
+<!--Only add teams that have been confirmed to remain in the Championship (i.e. teams that mathematically cannot be in the promotion and relegation zones by the end of season), to be relegated from the Premier League or to be promoted from League One.-->
+
+{| class="wikitable sortable" style="text-align: left;"
+|-
+! Team
+! Manager
+! Captain
+! Kit manufacturer
+! Sponsor
+|-
+|[[Barnsley F.C.|Barnsley]] 
+|{{flagicon|AUT}} [[Gerhard Struber]]
+|{{flagicon|GER}} [[Mike-Steven Bähre]]<ref name="Barnsley Football Club">[https://www.barnsleyfc.co.uk/teams/first-team/goalkeeper/adam-davies/ Barnsley F.C. Adam Davis] {{Webarchive|url=https://web.archive.org/web/20180907182939/https://www.barnsleyfc.co.uk/teams/first-team/goalkeeper/adam-davies/ |date=7 September 2018 }} Barnsleyfc.co.uk. [[Barnsley Football Club]]. Adam Davis. Retrieved 7 September 2018.</ref> 
+|{{flagicon|GER}} [[Puma (brand)|Puma]] 
+|  C.K. Beckett<ref>{{cite web |url=http://www.barnsleyfc.co.uk/news/article/barnsley-football-club-extends-partnership-with-principal-sponsor-ck-beckett-200614-1651038.aspx |title=Barnsley Football Club Extends Partnership with Principal Sponsor CK Beckett |publisher=Barnsley FC |access-date=31 May 2016|archive-url=https://web.archive.org/web/20161220205236/http://www.barnsleyfc.co.uk/news/article/barnsley-football-club-extends-partnership-with-principal-sponsor-ck-beckett-200614-1651038.aspx|archive-date=20 December 2016 |url-status=dead}}</ref>
+|-
+|[[Birmingham City F.C.|Birmingham City]]
+|{{flagicon|ESP}} [[Pep Clotet]]
+|{{flagicon|ENG}} [[Harlee Dean]]<ref>{{cite web |url=https://www.bcfc.com/news/articles/2019/harlee-dean-named-blues-new-captain/ |title=HARLEE DEAN NAMED BLUES NEW CAPTAIN |date=26 July 2019 |access-date=1 August 2019 |publisher=Birmingham City F.C. |archive-date=26 July 2019 |archive-url=https://web.archive.org/web/20190726151247/https://www.bcfc.com/news/articles/2019/harlee-dean-named-blues-new-captain/ |url-status=dead }}</ref>
+|{{flagicon|GER}} [[Adidas]]
+|[[BoyleSports]]<ref>{{cite web|url= https://www.bcfc.com/news/articles/2019/blues-agree-principal-partnership-with-boylesports/|title= BLUES AGREE PRINCIPAL PARTNERSHIP WITH BOYLESPORTS|date= 3 June 2019|publisher= Birmingham City F.C.|access-date= 5 June 2019|archive-date= 4 June 2019|archive-url= https://web.archive.org/web/20190604110708/https://www.bcfc.com/news/articles/2019/blues-agree-principal-partnership-with-boylesports/|url-status= dead}}</ref>
+|-
+|[[Blackburn Rovers F.C.|Blackburn Rovers]]
+|{{flagicon|ENG}} [[Tony Mowbray]]
+|{{flagicon|ENG}} [[Elliott Bennett]]
+|{{flagicon|ENG}} [[Umbro]]
+|10bet<ref>{{cite web|url=https://www.lancashirebusinessview.co.uk/blackburn-rovers-scores-10bet-deal-105430/|title=Blackburn Rovers scores 10Bet deal – Lancashire Business View|date=19 July 2018|access-date=19 April 2019|archive-date=19 April 2019|archive-url=https://web.archive.org/web/20190419160938/https://www.lancashirebusinessview.co.uk/blackburn-rovers-scores-10bet-deal-105430/|url-status=dead}}</ref>
+|-
+|[[Brentford F.C.|Brentford]]
+|{{flagicon|DEN}} [[Thomas Frank (football manager)|Thomas Frank]]
+|{{flagicon|SWE}} [[Pontus Jansson]]
+|{{flagicon|ENG}} Umbro
+|[[EcoWorld]]
+|-
+|[[Bristol City F.C.|Bristol City]]
+|{{flagicon|ENG}} [[Dean Holden]]
+|{{TableTBA|TBA{{ref|2|2}}}}
+|{{flagicon|ENG}} Bristol Sport
+|Dunder<ref>{{cite web|url=https://www.bcfc.co.uk/news/city-reveal-online-casino-company-dunder-as-new-front-of-shirt-sponsor/|title=City reveals Dunder as new shirt sponsor|website=Bristol City|date=June 2018 }}</ref>
+|-
+|[[Cardiff City F.C.|Cardiff City]]
+|{{flagicon|ENG}} [[Neil Harris (footballer, born 1977)|Neil Harris]]
+|{{flagicon|ENG}} {{sortname|Sean|Morrison|dab=footballer}}
+|{{flagicon|GER}} Adidas
+|[[Tourism Malaysia]]
+|-
+| [[Charlton Athletic F.C.|Charlton Athletic]] 
+|{{flagicon|ENG}} {{sortname|Lee|Bowyer}}
+| {{flagicon|ENG}} [[Chris Solly]]
+| {{flagicon|DEN}} [[Hummel International|Hummel]] 
+| [[Children with Cancer UK]]
+|-
+|[[Derby County F.C.|Derby County]]
+|{{flagicon|NED}} [[Phillip Cocu]]
+|{{flagicon|ENG}} [[Wayne Rooney]]{{ref|3|3}}
+|{{flagicon|ENG}} Umbro<ref>{{cite web|title=Derby County Announce Umbro Kit Deal|url=http://www.footyheadlines.com/2017/06/derby-county-extend-umbro-kit-deal.html|access-date=12 June 2017}}</ref>
+|[[32Red]]
+|-
+|[[Fulham F.C.|Fulham]]
+|{{flagicon|ENG}} [[Scott Parker]]
+|{{flagicon|SCO}} [[Tom Cairney]]
+|{{flagicon|GER}} Adidas
+|[[Dafabet]]
+|-
+|[[Huddersfield Town A.F.C.|Huddersfield Town]]
+|{{flagicon|SPA}} [[Carlos Corberán]]
+|{{flagicon|GER}} [[Christopher Schindler]]
+|{{flagicon|ENG}} Umbro
+|[[Paddy Power]] (unbranded)<ref>{{Cite web|url=https://www.examinerlive.co.uk/sport/football/news/new-huddersfield-town-kit-isnt-16368168|title=New Huddersfield Town kit: why it isn't out yet and what we know|first=Steven|last=Chicken|date=3 June 2019|website=YorkshireLive}}</ref>{{ref|4|4}}
+|-
+|[[Hull City A.F.C.|Hull City]]
+|{{flagicon|NIR}} [[Grant McCann]]
+|{{flagicon|USA}} [[Eric Lichaj]]
+|{{flagicon|ENG}} Umbro
+|[[SportPesa]]
+|-
+|[[Leeds United F.C.|Leeds United]]
+|{{flagicon|ARG}} [[Marcelo Bielsa]]
+|{{flagicon|SCO}} [[Liam Cooper]]
+|{{flagicon|ITA}} [[Kappa (company)|Kappa]]<ref>{{cite web |title=KAPPA: NEW KIT DEAL ANNOUNCED |date=16 June 2015 |url=http://www.leedsunited.com/news/article/15hi4yx8buh8j1skbb8cqsqdwb/title/kappa-new-kit-deal-announced |archive-url=https://web.archive.org/web/20150618231107/http://www.leedsunited.com/news/article/15hi4yx8buh8j1skbb8cqsqdwb/title/kappa-new-kit-deal-announced |url-status=dead |archive-date=18 June 2015 |publisher=Leeds United FC |access-date=31 May 2016}}</ref>
+|[[32Red]]<ref>{{cite web |title=UNITED ANNOUNCE NEW SHIRT SPONSOR|date=13 May 2016 |url=http://www.leedsunited.com/news/article/noyxd5aejlkb1pvlojcyix7xq/title/united-announce-new-shirt-sponsor|archive-url=https://web.archive.org/web/20160516131004/http://www.leedsunited.com/news/article/noyxd5aejlkb1pvlojcyix7xq/title/united-announce-new-shirt-sponsor|url-status=dead|archive-date=16 May 2016|publisher=Leeds United FC|access-date=31 May 2016}}</ref>
+|-
+| [[Luton Town F.C.|Luton Town]] 
+|{{flagicon|WAL}} [[Nathan Jones (Welsh footballer)|Nathan Jones]]
+|{{flagicon|ENG}} [[Sonny Bradley]]
+|{{flagicon|GER}} Puma
+|Indigo Residential (home)<br>Star Platforms (away)<br>Ryebridge (third)
+|-
+|[[Middlesbrough F.C.|Middlesbrough]]
+|{{flagicon|ENG}} [[Neil Warnock]]
+|{{flagicon|ENG}} [[George Friend]]
+|{{flagicon|DEN}} Hummel
+|[[32Red]]
+|-
+|[[Millwall F.C.|Millwall]]
+|{{flagicon|ENG}} [[Gary Rowett]]
+|{{flagicon|IRE}} [[Alex Pearce (footballer, born 1988)|Alex Pearce]]
+|{{flagicon|ITA}} [[Macron (sportswear)|Macron]]
+|Huski Chocolate<ref>{{cite web|title=Millwall announce Huski Chocolate as new principal partner|url=https://www.millwallfc.co.uk/news/2019/june/millwall-announce-huski-chocolate-as-new-principal-partner/|publisher=Millwall FC|access-date=21 June 2019}}</ref>
+|-
+|[[Nottingham Forest F.C.|Nottingham Forest]]
+|{{flagicon|FRA}} [[Sabri Lamouchi]]
+|{{flagicon|ENG}} [[Michael Dawson (footballer)|Michael Dawson]]
+|{{flagicon|ITA}} Macron
+|[[Football Index]]<ref>{{cite web|title=Nottingham Forest announce landmark deal with BetBright|url=https://www.sportspro.com/news/nottingham-forest-football-index-shirt-sponsorship/|access-date=13 June 2018|work=Nottingham Forest}}</ref>
+|-
+|[[Preston North End F.C.|Preston North End]]
+|{{flagicon|SCO}} [[Alex Neil (footballer)|Alex Neil]]
+|{{flagicon|ENG}} [[Tom Clarke (footballer, born 1987)|Tom Clarke]]
+|{{flagicon|USA}} [[Nike, Inc.|Nike]]
+|[[32Red]]
+|-
+|[[Queens Park Rangers F.C.|Queens Park Rangers]]
+|{{flagicon|ENG}} [[Mark Warburton]]
+|{{flagicon|ENG}} [[Grant Hall]]<ref>{{cite web|url=https://www.qpr.co.uk/news/club-news/warburton-we-have-done-our-work/|title=Warburton: We have done our work|publisher=QPR}}</ref> 
+|{{flagicon|ITA}} [[Erreà]]
+|[[Bet UK]]<ref>{{Cite web|url=https://www.qpr.co.uk/news/club-news/betukcom-strikes-sponsorship-deal-with-qpr/|title=BetUK.com strikes sponsorship deal with QPR|website=QPR}}</ref>{{ref|5|5}}
+|-
+|[[Reading F.C.|Reading]]
+|{{flagicon|WAL}} [[Mark Bowen (footballer)|Mark Bowen]]
+|{{flagicon|ENG}} [[Liam Moore]]
+|{{flagicon|ITA}} Macron
+|Casumo<ref>{{cite web|url=https://www.readingfc.co.uk/news/2019/june/casumo-signs-two-year-partnership-deal-with-reading-football-club/|title=Casumo signs two-year partnership deal with Reading Football Club}}</ref> 
+|-
+|[[Sheffield Wednesday F.C.|Sheffield Wednesday]]
+|{{flagicon|ENG}} {{sortname|Garry|Monk}}
+|{{flagicon|ENG}} [[Tom Lees]]
+|{{flagicon|ENG}} Elev8
+|[[Dejphon Chansiri|Chansiri]]
+|-
+|[[Stoke City F.C.|Stoke City]]
+|{{flagicon|NIR}} [[Michael O'Neill (footballer)|Michael O'Neill]]
+|{{flagicon|ENG}} [[Ryan Shawcross]]
+|{{flagicon|ITA}} Macron
+|[[bet365]]
+|-
+|[[Swansea City A.F.C.|Swansea City]]
+|{{flagicon|WAL}} [[Steve Cooper (football manager)|Steve Cooper]]
+|{{flagicon|ENG}} [[Matt Grimes]]<ref>{{cite news|url=https://www.walesonline.co.uk/sport/football/football-news/swansea-city-name-new-club-16670761 |title=Swansea City name new club captain for 2019/20 season |publisher=Wales Online |date=30 July 2019 |access-date=30 July 2019}}</ref>
+|{{flagicon|ESP}} [[Joma]]<ref>{{cite web |title=Swans sign Joma for new campaign |url=http://www.swanseacity.com/news/article/swans-sign-joma-for-new-campaign-3092687.aspx |website=swanseacity.com |access-date=3 May 2016 |archive-url=https://web.archive.org/web/20160604105108/http://www.swanseacity.com/news/article/swans-sign-joma-for-new-campaign-3092687.aspx |archive-date=4 June 2016 |url-status=dead }}</ref>
+|YOBET<ref>{{cite web|title=YOBET debuts as Swansea City's new front of shirt sponsor |url=https://www.swanseacity.com/news/yobet-debuts-swansea-citys-new-front-shirt-sponsor |website=swanseacity.com |date= 2 July 2019 |access-date=2 July 2019}}</ref><br>[[Swansea University]] (back-of-shirt & training kit sponsor)<ref>{{cite news|url=https://www.swanseacity.com/news/swansea-university-extends-swans-partnership |title=Swansea University extends Swans partnership |date=26 June 2019 |access-date=2 July 2019}}</ref>
+|-
+|[[West Bromwich Albion F.C.|West Bromwich Albion]]
+|{{flagicon|CRO}} [[Slaven Bilić]]
+|{{flagicon|NIR}} [[Chris Brunt]]
+|{{flagicon|GER}} Puma<ref>{{cite web|title=Albion team up with PUMA |url=https://www.wba.co.uk/news/2018/may/albion-team-up-with-puma/|publisher=West Bromwich Albion F.C.|access-date=23 May 2018|date=23 May 2018}}</ref>
+|Ideal Boilers
+|-
+|[[Wigan Athletic F.C.|Wigan Athletic]]
+|{{flagicon|ENG}} [[Paul Cook (footballer)|Paul Cook]]
+|{{flagicon|EGY}} [[Sam Morsy]]
+|{{flagicon|GER}} Puma
+|KB88<ref>{{cite web|url=https://www.wiganathletic.com/news/2019/july/wigan-athletic-partner-with-kb88-as-first-team-kit-and-training-wear-sponsor/|title=WIGAN ATHLETIC PARTNER WITH KB88 AS FIRST TEAM KIT AND TRAINING WEAR SPONSOR|date=2 July 2019 |access-date=6 July 2019}}</ref> 
+|-
+|}
+
+{{refbegin}}
+# {{note|1}} Clotet was initially appointed as [[caretaker manager]] before he was appointed on a permanent basis on 4 December 2019.<ref>{{Cite news |url=https://www.bbc.co.uk/sport/football/50657446 |title=Pep Clotet: Birmingham City appoint Spanish caretaker boss as head coach at St Andrew's |work=BBC Sport |date=4 December 2019}}</ref>
+# {{note|2}} Bristol City's captain was [[Bailey Wright]] in the first half of the season, but he left on 21 January to join [[Sunderland A.F.C.|Sunderland]] on loan.<ref>{{Cite web|url=https://www.bcfc.co.uk/news/wright-joins-sunderland-on-loan/|title=Wright joins Sunderland on loan|website=Bristol City|date=21 January 2020 }}</ref> Vice-captain [[Josh Brownhill]] served in this position between 21 and 30 January when he left for [[Burnley F.C.|Burnley]], no replacement has been named as of 30 January.
+# {{note|3}} Derby County's captain was [[Richard Keogh]] until his contract was terminated on 30 October 2019,<ref>{{cite news|url=https://www.bbc.co.uk/sport/football/50242841|title=Richard Keogh: Derby County sack captain for 'gross misconduct'|date=30 October 2019|work=[[BBC News]]|access-date=30 October 2019}}</ref> with [[Curtis Davies]] acting in this position from 30 October until 1 January 2020.
+# {{note|4}} Huddersfield Town's shirt does not display Paddy Power's logo as part of the bookmakers' "Save Our Shirt" campaign.
+# {{note|5}} Queens Park Rangers' shirt sponsor was Royal Panda until 29 January 2020 when they decided to leave the United Kingdom market.
+{{refend}}
+
+==Managerial changes==
+{| class="wikitable"
+|-
+! scope="col" | Team
+! scope="col" | Outgoing manager
+! scope="col" | Manner of departure
+! scope="col" | Date of vacancy
+! scope="col" | Position in table
+! scope="col" | Incoming manager
+! scope="col" | Date of appointment
+|-
+|[[Luton Town F.C.|Luton Town]]
+|{{flagicon|England}} [[Mick Harford]]<ref name="Jones to Luton"/>
+|rowspan=3|End of caretaker spell
+|4 May 2019
+|rowspan=10|''Pre-season''
+|{{flagicon|England}} [[Graeme Jones]]<ref name="Jones to Luton">{{cite news |title=Jones named Luton boss for next season |work=BBC Sport |url=https://www.bbc.co.uk/sport/football/48133972 |access-date=2 May 2019}}</ref>
+|7 May 2019
+|-
+|[[Queens Park Rangers F.C.|Queens Park Rangers]]
+|{{flagicon|England}} [[John Eustace]]<ref>{{cite news|url=https://www.hitc.com/en-gb/2019/04/14/tt-caretaker-boss-john-eustace-rules-himself-out-of-running-for/|title=Caretaker boss John Eustace rules himself out of running for Queens Park Rangers job|publisher=HITC Sport|access-date=5 May 2019|date=15 April 2019}}</ref>
+|5 May 2019
+|{{flagicon|ENG}} [[Mark Warburton]]<ref>{{cite web|title=Mark Warburton named QPR manager|url=https://www.qpr.co.uk/news/club-news/mark-warburton-named-qpr-manager/|access-date=8 May 2019|work=Queens Park Rangers}}</ref>
+|8 May 2019
+|-
+|[[West Bromwich Albion F.C.|West Bromwich Albion]]
+|{{flagicon|England}} [[James Shan]]<ref>{{cite web|url=https://www.bbc.co.uk/sport/football/48182254|title=Aston Villa beat West Bromwich Albion to reach Championship play-off final|publisher=[[BBC Sport]]|date=14 May 2019|access-date=17 May 2019}}</ref>
+|14 May 2019
+|{{flagicon|CRO}} [[Slaven Bilić]]<ref>{{cite news|url=https://www.bbc.co.uk/sport/football/48621629|title=Slaven Bilic: West Bromwich Albion name ex-West Ham manager as head coach|date=13 June 2019|work=BBC Sport|publisher=BBC|access-date=13 June 2019}}</ref>
+|13 June 2019
+|-
+|[[Middlesbrough F.C.|Middlesbrough]]
+|{{flagicon|Wales}} [[Tony Pulis]]<ref>{{cite web|url=https://www.bbc.co.uk/sport/football/48255942|title=Tony Pulis: Middlesbrough part with boss after missing out on play-offs|publisher=[[BBC Sport]]|date=17 May 2019|access-date=17 May 2019}}</ref>
+|End of contract
+|17 May 2019
+|{{flagicon|ENG}} [[Jonathan Woodgate]]<ref>{{cite news |title=Jonathan Woodgate: Middlesbrough confirm ex-England defender as head coach |work=BBC Sport |url=https://www.bbc.co.uk/sport/football/48621624 |access-date=14 June 2019}}</ref>
+|14 June 2019
+|-
+|[[Swansea City A.F.C.|Swansea City]]
+|{{flagicon|ENG}} [[Graham Potter]]<ref>{{cite web|url=https://www.bbc.co.uk/sport/football/48340989|title=Graham Potter appointed new Brighton manager after leaving Swansea|access-date=20 May 2019|date=13 May 2019|publisher=BBC Sport}}</ref>
+|Signed by [[Brighton & Hove Albion F.C.|Brighton & Hove Albion]]
+|20 May 2019
+|{{flagicon|WAL}} [[Steve Cooper (football manager)|Steve Cooper]]<ref>{{cite news|url=https://www.bbc.co.uk/sport/football/48612914|title=England Under-17 coach Steve Cooper named Swansea City boss|date=13 June 2019|work=BBC Sport|publisher=BBC|access-date=13 June 2019}}</ref>
+|13 June 2019
+|-
+|[[Hull City A.F.C.|Hull City]]
+|{{flagicon|ENG}} [[Nigel Adkins]]<ref>{{cite news|url=https://www.bbc.co.uk/sport/football/48567210|title=Nigel Adkins: Hull City boss to leave club at end of contract|date=8 June 2019|work=BBC Sport|publisher=BBC|access-date=8 June 2019}}</ref>
+|End of contract
+|8 June 2019
+|{{flagicon|NIR}} [[Grant McCann]]<ref>{{cite web|url=https://www.bbc.co.uk/sport/football/48726207|title=Grant McCann: Hull City appoint Doncaster Rovers boss as head coach|access-date=22 June 2019|date=21 June 2019|publisher=BBC Sport}}</ref>
+|21 June 2019
+|-
+|[[Birmingham City F.C.|Birmingham City]]
+|{{flagicon|ENG}} [[Garry Monk]]<ref>{{cite news|url=https://www.bbc.co.uk/sport/football/48682048|title=Garry Monk: Birmingham City sack manager|date=18 June 2019|work=BBC Sport|publisher=BBC|access-date=18 June 2019}}</ref>
+|rowspan=2|Sacked
+|18 June 2019
+|{{flagicon|ESP}} [[Pep Clotet]]<ref>{{cite news |url=https://www.bbc.co.uk/sport/football/50657446 |title=Pep Clotet: Birmingham City appoint caretaker as new head coach |website=BBC Sport |date=4 December 2019 |access-date=19 December 2019}}</ref>
+|4 December 2019
+|-
+|[[Nottingham Forest F.C.|Nottingham Forest]]
+|{{flagicon|NIR}} [[Martin O'Neill]]<ref>{{cite web|url=https://www.nottinghamforest.co.uk/news/2019/june/club-statement/|title=Club Statement|publisher=Nottingham Forest F.C.|date=28 June 2019|access-date=28 June 2019}}</ref>
+|28 June 2019
+|{{flagicon|FRA}} [[Sabri Lamouchi]]<ref>{{cite web|url=https://www.nottinghamforest.co.uk/news/2019/june/sabri-lamouchi-appointed-as-head-coach/|title=Sabri Lamouchi appointed as head coach|publisher=Nottingham Forest F.C.|date=28 June 2019|access-date=28 June 2019}}</ref>
+|28 June 2019
+|-
+|[[Derby County F.C.|Derby County]]
+|{{flagicon|ENG}} [[Frank Lampard]]<ref>{{cite news |url=https://www.chelseafc.com/en/news/2019/07/04/frank-lampard-returns-to-chelsea |title=Frank Lampard returns to Chelsea |publisher=Chelsea F.C. |date=4 July 2019 |access-date=4 July 2019}}</ref>
+|Signed by [[Chelsea F.C.|Chelsea]]
+|4 July 2019
+|{{flagicon|NED}} [[Phillip Cocu]]<ref>{{Cite web|url=https://www.dcfc.co.uk/news/2019/07/introducing-phillip-cocu|title=Introducing Phillip Cocu|date=5 July 2019|website=www.dcfc.co.uk}}</ref>
+|5 July 2019
+|-
+|[[Sheffield Wednesday F.C.|Sheffield Wednesday]]
+|{{flagicon|ENG}} [[Steve Bruce]]<ref>{{Cite news|url=https://www.bbc.co.uk/sport/football/48989831|title=Steve Bruce: Sheffield Wednesday boss resigns amid Newcastle United interest|date=15 July 2019|access-date=15 July 2019|language=en-GB}}</ref>
+|Resigned<!--Do not change reason and date. Bruce announced his resignation on 15 July 2019, going on to join Newcastle United on 17 July 2019-->
+|15 July 2019
+|{{flagicon|ENG}} [[Garry Monk]]<ref>{{Cite news|url=https://www.bbc.co.uk/sport/football/49610317|title=Garry Monk: Sheffield Wednesday appoint ex-Birmingham City boss as manager|work=BBC Sport |date=6 September 2019}}</ref>
+|6 September 2019
+|-
+|[[Huddersfield Town A.F.C.|Huddersfield Town]]
+|{{flagicon|GER}} [[Jan Siewert]]<ref>{{Cite news|url=https://www.bbc.co.uk/sport/football/49319183|title=Jan Siewert: Huddersfield sack manager after 7 months in charge|publisher=BBC Sport|access-date=30 August 2019}}</ref> 
+|Sacked
+|16 August 2019
+|20th
+|{{flagicon|ENG}} [[Danny Cowley]]<ref>{{Cite news|url=https://www.bbc.co.uk/sport/football/49634696|title=Danny Cowley: Huddersfield Town appoint Lincoln City boss as manager|work=BBC Sport |date=9 September 2019}}</ref>
+|9 September 2019
+|-
+|[[Millwall F.C.|Millwall]]
+|{{flagicon|ENG}} [[Neil Harris (footballer, born 1977)|Neil Harris]]<ref>{{Cite news|url=https://www.bbc.co.uk/sport/football/49923743|title=Neil Harris: Millwall boss steps down from Championship club|work=BBC Sport |date=3 October 2019}}</ref>
+|Resigned
+|3 October 2019
+|18th
+|{{flagicon|ENG}} [[Gary Rowett]]<ref>{{Cite web|url=https://www.millwallfc.co.uk/news/2019/october/millwall-appoint-rowett-as-new-manager/|title=Millwall appoint Rowett as new manager|website=www.millwallfc.co.uk}}</ref>
+|21 October 2019
+|-
+|[[Barnsley F.C.|Barnsley]]
+|{{flagicon|GER}} [[Daniel Stendel]]<ref>{{Cite news|url=https://www.theguardian.com/football/2019/oct/08/barnsley-sack-manager-daniel-stendel|title=Barnsley sack manager Daniel Stendel|newspaper=The Guardian |date=8 October 2019|via=www.theguardian.com}}</ref>
+|rowspan=3|Sacked
+|8 October 2019
+|23rd
+|{{flagicon|AUT}} [[Gerhard Struber]]<ref>{{cite web|url=https://www.bbc.co.uk/sport/football/50487784 |title=Gerhard Struber: Barnsley appoint Wolfsberger AC boss as head coach |publisher=BBC Sport |date=20 November 2019 |access-date=20 November 2019}}</ref>
+|20 November 2019
+|-
+|[[Reading F.C.|Reading]]
+|{{flagicon|POR}} [[José Manuel Gomes|José Gomes]]<ref>{{Cite news|url=https://www.theguardian.com/football/2019/oct/09/reading-sack-manager-jose-gomes|title=Reading sack manager José Gomes after Royals' descent|first=P. A.|last=Media|newspaper=The Guardian |date=9 October 2019|via=www.theguardian.com}}</ref>
+|9 October 2019
+|22nd
+|{{flagicon|WAL}} [[Mark Bowen (footballer)|Mark Bowen]]<ref>{{Cite web|url=https://www.readingfc.co.uk/news/2019/october/reading-football-club-appoint-mark-bowen-as-manager/|title=Reading Football Club appoint Mark Bowen as manager|website=www.readingfc.co.uk}}</ref>
+|14 October 2019
+|-
+|[[Stoke City F.C.|Stoke City]]
+|{{flagicon|WAL}} [[Nathan Jones (Welsh footballer)|Nathan Jones]]<ref>{{cite web |title=Club Statement |url=https://www.stokecityfc.com/news/2019/november/Club-Statement/ |website=Stoke City |date=November 2019 |access-date=2 November 2019}}</ref>
+|1 November 2019
+|24th
+|{{flagicon|NIR}} [[Michael O'Neill (footballer)|Michael O'Neill]]<ref>{{Cite web|url=https://stokecityfc.com/news/2019/november/Official-Michael-takes-the-helm/|title=Stoke City FC – Official – Michael takes the helm|first=Stoke City|last=FC|website=Stoke City FC|access-date=21 May 2020|archive-date=3 October 2020|archive-url=https://web.archive.org/web/20201003004608/https://www.stokecityfc.com/news/2019/november/Official-Michael-takes-the-helm/|url-status=dead}}</ref>
+|8 November 2019
+|-
+|[[Cardiff City F.C.|Cardiff City]]
+|{{flagicon|ENG}} [[Neil Warnock]]<ref>{{Cite news|url=https://www.theguardian.com/football/2019/nov/11/neil-warnock-leaves-cardiff-city-by-mutual-consent|title=Neil Warnock leaves Cardiff City by mutual consent|first=P. A.|last=Media|newspaper=The Guardian |date=11 November 2019|via=www.theguardian.com}}</ref>
+|rowspan=2|Mutual consent
+|11 November 2019
+|14th
+|{{flagicon|ENG}} [[Neil Harris (footballer, born 1977)|Neil Harris]]<ref>{{Cite web|url=https://www.skysports.com/football/news/11704/11862694/cardiff-announce-neil-harris-as-new-manager|title=Cardiff announce Neil Harris as new manager|website=Sky Sports}}</ref>
+|16 November 2019
+|-
+|[[Luton Town F.C.|Luton Town]]
+|{{flagicon|ENG}} [[Graeme Jones]]<ref>{{cite news |title=Graeme Jones: Luton Town part company with manager |work=BBC Sport |url=https://www.bbc.co.uk/sport/football/52413677 |access-date=24 April 2020}}</ref>
+|24 April 2020
+|23rd
+|{{flagicon|WAL}} [[Nathan Jones (Welsh footballer)|Nathan Jones]]<ref>{{cite news |title=Nathan Jones: Luton Town reappoint former Stoke City manager |work=BBC Sport |url=https://www.bbc.co.uk/sport/football/52830950 |access-date=28 May 2020}}</ref>
+|28 May 2020
+|-
+|[[Middlesbrough F.C.|Middlesbrough]]
+|{{flagicon|ENG}} [[Jonathan Woodgate]]<ref name="Neil Warnock replaces Jonathan Woodgate as Middlesbrough boss">{{cite news |title=Neil Warnock replaces Jonathan Woodgate as Middlesbrough boss  |url=https://www.bbc.co.uk/sport/football/53149667 |website=BBC Sport |date=23 June 2020 |access-date=23 June 2020}}</ref>
+|rowspan=2|Sacked
+|23 June 2020
+|21st
+|{{flagicon|ENG}} [[Neil Warnock]]<ref name="Neil Warnock replaces Jonathan Woodgate as Middlesbrough boss"/>
+|23 June 2020
+|-
+|[[Bristol City F.C.|Bristol City]]
+|{{flagicon|ENG}} [[Lee Johnson (footballer)|Lee Johnson]]<ref>{{cite news|url= https://www.bbc.co.uk/sport/football/53294364|title= Lee Johnson: Bristol City head coach sacked by Championship club |publisher=BBC Sport |access-date=4 July 2020}}</ref>
+|4 July 2020
+|12th
+| {{flagicon|ENG}} [[Dean Holden]]<ref>{{cite news|url= https://www.bbc.co.uk/sport/football/53722079|title= Dean Holden: Bristol City confirm head coach appointment |publisher=BBC Sport |access-date=10 August 2020}}</ref>
+|10 August 2020
+|-
+|[[Birmingham City F.C.|Birmingham City]]
+| {{flagicon|ESP}} [[Pep Clotet]]<ref>{{cite web|url=https://www.bbc.co.uk/sport/football/53343410|title= Pep Clotet: Birmingham City boss leaves club immediately|publisher=BBC Sport |date=8 July 2020 |access-date= 8 July 2020}}</ref>
+|Mutual consent
+|8 July 2020
+|17th
+|{{flagicon|ESP}} [[Aitor Karanka]]<ref>{{cite web|url=https://www.bbc.co.uk/sport/football/53613208|title=Aitor Karanka: Birmingham City confirm Spaniard as new head coach|publisher=BBC Sport |date=31 July 2020 |access-date=31 July 2020}}</ref>
+|31 July 2020
+|-
+|[[Huddersfield Town A.F.C.|Huddersfield Town]]
+| {{flagicon|ENG}} [[Danny Cowley]]<ref>{{cite web |url=https://www.bbc.co.uk/sport/football/53464813 |title=Danny Cowley: Huddersfield Town sack manager after 10 months in charge |publisher=BBC Sport |date=19 July 2020 |access-date=19 July 2020}}</ref>
+|Sacked
+|19 July 2020
+|18th
+|{{flagicon|SPA}} [[Carlos Corberán]]<ref>{{cite web|url=https://www.bbc.co.uk/sport/football/53520013 |title=Carlos Corberan: Huddersfield Town appoint Leeds United assistant as new head coach |publisher=BBC Sport |date=23 July 2020 |access-date=23 July 2020}}</ref>
+| 23 July 2020
+|-
+|}
+{{notelist}}
+
+==League table==
+<onlyinclude>{{#invoke:Sports table|main|style=WDL
+|source=[https://www.efl.com/clubs-and-competitions/sky-bet-championship/league-table/ EFL Official Website]
+
+<!--Update team positions here-->
+|team1=LEE |team2=WBA |team3=BRE |team4=FUL |team5=CAR |team6=SWA |team7=NOT |team8=MIL |team9=PRE |team10=DER |team11=BLA |team12=BRI |team13=QPR |team14=REA |team15=STO |team16=SHW |team17=MID |team18=HUD |team19=LUT |team20=BIR |team21=BAR |team22=CHA |team23=WIG |team24=HUL
+
+<!--Update team qualifications here (defined below)-->
+|result1=PL |result2=PL |result3=POSF |result4=POSF |result5=POSF |result6=POSF |result22=REL |result23=REL |result24=REL
+
+<!--Update team results here and then (if needed) positions above. Don't forget to update the date (update parameter).-->
+|update=complete
+|win_BAR=12|draw_BAR=13|loss_BAR=21|gf_BAR=49|ga_BAR=69<!-- Barnsley -->
+|win_BIR=12|draw_BIR=14|loss_BIR=20|gf_BIR=54|ga_BIR=75<!-- Birmingham City -->
+|win_BLA=17|draw_BLA=12|loss_BLA=17|gf_BLA=66|ga_BLA=63<!-- Blackburn Rovers -->
+|win_BRE=24|draw_BRE=9 |loss_BRE=13|gf_BRE=80|ga_BRE=38<!-- Brentford -->
+|win_BRI=17|draw_BRI=12|loss_BRI=17|gf_BRI=60|ga_BRI=65<!-- Bristol City -->
+|win_CAR=19|draw_CAR=16|loss_CAR=11|gf_CAR=68|ga_CAR=58<!-- Cardiff City -->
+|win_CHA=12|draw_CHA=12|loss_CHA=22|gf_CHA=50|ga_CHA=65<!-- Charlton Athletic -->
+|win_DER=17|draw_DER=13|loss_DER=16|gf_DER=62|ga_DER=64<!-- Derby County -->
+|win_FUL=23|draw_FUL=12|loss_FUL=11|gf_FUL=64|ga_FUL=48<!-- Fulham -->
+|win_HUD=13|draw_HUD=12|loss_HUD=21|gf_HUD=52|ga_HUD=70<!-- Huddersfield Town -->
+|win_HUL=12|draw_HUL=9 |loss_HUL=25|gf_HUL=57|ga_HUL=87<!-- Hull City -->
+|win_LEE=28|draw_LEE=9 |loss_LEE=9 |gf_LEE=77|ga_LEE=35<!-- Leeds United -->
+|win_LUT=14|draw_LUT=9 |loss_LUT=23|gf_LUT=54|ga_LUT=82<!-- Luton Town -->
+|win_MID=13|draw_MID=14|loss_MID=19|gf_MID=48|ga_MID=61<!-- Middlesbrough -->
+|win_MIL=17|draw_MIL=17|loss_MIL=12|gf_MIL=57|ga_MIL=51<!-- Millwall -->
+|win_NOT=18|draw_NOT=16|loss_NOT=12|gf_NOT=58|ga_NOT=50<!-- Nottingham Forest -->
+|win_PRE=18|draw_PRE=12|loss_PRE=16|gf_PRE=59|ga_PRE=54<!-- Preston North End -->
+|win_QPR=16|draw_QPR=10|loss_QPR=20|gf_QPR=67|ga_QPR=76<!-- Queens Park Rangers -->
+|win_REA=15|draw_REA=11|loss_REA=20|gf_REA=59|ga_REA=58<!-- Reading -->
+|win_SHW=15|draw_SHW=11|loss_SHW=20|gf_SHW=58|ga_SHW=66<!-- Sheffield Wednesday -->
+|win_STO=16|draw_STO=8 |loss_STO=22|gf_STO=62|ga_STO=68<!-- Stoke City -->
+|win_SWA=18|draw_SWA=16|loss_SWA=12|gf_SWA=62|ga_SWA=53<!-- Swansea City -->
+|win_WBA=22|draw_WBA=17|loss_WBA=7 |gf_WBA=77|ga_WBA=45<!-- West Bromwich Albion -->
+|win_WIG=15|draw_WIG=14|loss_WIG=17|gf_WIG=57|ga_WIG=56<!-- Wigan Athletic -->
+
+<!--Points deductions-->
+|adjust_points_WIG=-12
+
+<!--Team definitions (wikilinks in table)-->
+|hth_WIG=As a result of Wigan Athletic entering administration, the club was subject to a 12-point deduction. In accordance with EFL regulations, the timing of the sporting sanction was only determined once final league placings in the Championship were determined. Since the club did not finish in the relegation places at the end of season, the sanction was applied to their 2019–20 total and final league standings were amended as appropriate.<ref>{{cite web |url=https://www.efl.com/news/2020/july/efl-statement-wigan-athletic/ |title=EFL statement: Wigan Athletic |publisher=English Football League |date=1 July 2020 |access-date=12 April 2021}}</ref>
+
+|name_BAR = [[Barnsley F.C.|Barnsley]]
+|name_BIR = [[Birmingham City F.C.|Birmingham City]]
+|name_BLA = [[Blackburn Rovers F.C.|Blackburn Rovers]]
+|name_BRE = [[Brentford F.C.|Brentford]]
+|name_BRI = [[Bristol City F.C.|Bristol City]]
+|name_CAR = [[Cardiff City F.C.|Cardiff City]]
+|name_CHA = [[Charlton Athletic F.C.|Charlton Athletic]]
+|name_DER = [[Derby County F.C.|Derby County]]
+|name_FUL = [[Fulham F.C.|Fulham]]
+|name_HUD = [[Huddersfield Town A.F.C.|Huddersfield Town]]
+|name_HUL = [[Hull City A.F.C.|Hull City]]
+|name_LEE = [[Leeds United F.C.|Leeds United]]
+|name_LUT = [[Luton Town F.C.|Luton Town]]
+|name_MID = [[Middlesbrough F.C.|Middlesbrough]]
+|name_MIL = [[Millwall F.C.|Millwall]]
+|name_NOT = [[Nottingham Forest F.C.|Nottingham Forest]]
+|name_PRE = [[Preston North End F.C.|Preston North End]]
+|name_QPR = [[Queens Park Rangers F.C.|Queens Park Rangers]]
+|name_REA = [[Reading F.C.|Reading]]
+|name_SHW = [[Sheffield Wednesday F.C.|Sheffield Wednesday]]
+|name_STO = [[Stoke City F.C.|Stoke City]]
+|name_SWA = [[Swansea City A.F.C.|Swansea City]]
+|name_WBA = [[West Bromwich Albion F.C.|West Bromwich Albion]]
+|name_WIG = [[Wigan Athletic F.C.|Wigan Athletic]]
+
+<!--Team status-->
+|status_LEE=CP
+|status_WBA=P
+|status_FUL=OP
+|status_CHA=R
+|status_WIG=R
+|status_HUL=R
+
+<!--Table settings and rules-->
+|show_limit=6
+|class_rules = 1) Points; 2) Goal difference; 3) Number of goals scored; 4) Head-to-head results; 5) Wins; 6) Away goals; 7) Penalty points (sec 9.5); 8) 12-point sending off offences<ref name="EFL Regulations2019">{{cite web |url=https://www.efl.com/-more/governance/efl-rules--regulations/section-3---the-league/ |title=EFL Regulations Section 3 – The League; subsection 9 – Method of Determining League Positions |publisher=English Football League |access-date=30 July 2019}}</ref>
+
+<!--Qualification and relegation column definitions-->
+|res_col_header=PQR
+|col_PL=green1   |text_PL=Promotion to the [[2020–21 Premier League|Premier League]]
+|col_POSF=yellow1|text_POSF=Qualification for [[2020 English Football League play-offs#Championship|Championship play-offs]]|note_res_POSF=Four teams play for one spot and promotion to the [[2020–21 Premier League|Premier League]].
+|col_REL=red1    |text_REL=Relegation to [[2020–21 EFL League One|EFL League One]]
+}}</onlyinclude>
+
+== Play-offs ==
+{{See also|2020 EFL play-offs}}
+{{4TeamBracket
+| sets=2/1 | aggregate=y | nowrap=y
+ | RD1=Semi-finals
+| RD2=[[2020 EFL Championship play-off Final|Final]]
+| RD1-seed1=3
+| RD1-team1= '''[[Brentford F.C.|Brentford]] '''
+| RD1-score1-1= 0
+| RD1-score1-2= 3
+| RD1-score1-agg= 3
+| RD1-seed2=6
+| RD1-team2= [[Swansea City A.F.C.|Swansea City]]
+| RD1-score2-1= 1
+| RD1-score2-2= 1
+| RD1-score2-agg= 2
+| RD1-seed3=4
+| RD1-team3= '''[[Fulham F.C.|Fulham]]'''
+| RD1-score3-1= 2
+| RD1-score3-2= 1
+| RD1-score3-agg= 3
+| RD1-seed4=5
+| RD1-team4= [[Cardiff City F.C.|Cardiff City]]
+| RD1-score4-1= 0
+| RD1-score4-2= 2
+| RD1-score4-agg= 2
+| RD2-seed1= 3
+| RD2-team1= [[Brentford F.C.|Brentford]]
+| RD2-score1= 1
+| RD2-seed2= 4
+| RD2-team2= '''[[Fulham F.C.|Fulham]]'''
+| RD2-score2= 2
+}}
+
+==Results==
+{{#invoke:sports results|main
+| source = [https://www.efl.com/clubs-and-competitions/sky-bet-championship/fixtures-and-results/results/ EFL Official Website]
+| update = complete
+| matches_style = FBR
+| a_note = yes
+| team1=BAR| team2=BIR |team3=BLB |team4=BRE |team5=BRI |team6=CAR |team7=CHA |team8=DER |team9=FUL |team10=HUD |team11=HUL |team12=LEE |team13=LUT |team14=MID |team15=MIL |team16=NOT |team17=PNE |team18=QPR |team19=REA |team20=SHW |team21=STO |team22=SWA |team23=WBA |team24=WIG
+
+| name_BAR = [[Barnsley F.C.|Barnsley]]
+| name_BIR = [[Birmingham City F.C.|Birmingham City]]
+| name_BLB = [[Blackburn Rovers F.C.|Blackburn Rovers]]
+| name_BRE = [[Brentford F.C.|Brentford]]
+| name_BRI = [[Bristol City F.C.|Bristol City]]
+| name_CAR = [[Cardiff City F.C.|Cardiff City]]
+| name_CHA = [[Charlton Athletic F.C.|Charlton Athletic]]
+| name_DER = [[Derby County F.C.|Derby County]]
+| name_FUL = [[Fulham F.C.|Fulham]]
+| name_HUD = [[Huddersfield Town F.C.|Huddersfield Town]]
+| name_HUL = [[Hull City A.F.C.|Hull City]]
+| name_LEE = [[Leeds United F.C.|Leeds United]]
+| name_LUT = [[Luton Town F.C.|Luton Town]]
+| name_MID = [[Middlesbrough F.C.|Middlesbrough]]
+| name_MIL = [[Millwall F.C.|Millwall]]
+| name_NOT = [[Nottingham Forest F.C.|Nottingham Forest]]
+| name_PNE = [[Preston North End F.C.|Preston North End]]
+| name_QPR = [[Queens Park Rangers F.C.|Queens Park Rangers]]
+| name_REA = [[Reading F.C.|Reading]]
+| name_SHW = [[Sheffield Wednesday F.C.|Sheffield Wednesday]]
+| name_STO = [[Stoke City F.C.|Stoke City]]
+| name_SWA = [[Swansea City A.F.C.|Swansea City]]
+| name_WBA = [[West Bromwich Albion F.C.|West Bromwich Albion]]
+| name_WIG = [[Wigan Athletic F.C.|Wigan Athletic]]
+
+| match_BAR_BIR = 0–1
+| match_BAR_BLB = 2–0
+| match_BAR_BRE = 1–3
+| match_BAR_BRI = 2–2
+| match_BAR_CAR = 0–2
+| match_BAR_CHA = 2–2
+| match_BAR_DER = 2–2
+| match_BAR_FUL = 1–0
+| match_BAR_HUD = 2–1
+| match_BAR_HUL = 3–1
+| match_BAR_LEE = 0–2
+| match_BAR_LUT = 1–3
+| match_BAR_MID = 1–0
+| match_BAR_MIL = 0–0
+| match_BAR_NOT = 1–0
+| match_BAR_PNE = 0–3
+| match_BAR_QPR = 5–3
+| match_BAR_REA = 1–1
+| match_BAR_SHW = 1–1
+| match_BAR_STO = 2–4
+| match_BAR_SWA = 1–1
+| match_BAR_WBA = 1–1
+| match_BAR_WIG = 0–0
+
+| match_BIR_BAR = 2–0
+| match_BIR_BLB = 1–0
+| match_BIR_BRE = 1–1
+| match_BIR_BRI = 1–1
+| match_BIR_CAR = 1–1
+| match_BIR_CHA = 1-1
+| match_BIR_DER = 1-3
+| match_BIR_FUL = 0–1
+| match_BIR_HUD = 0–3
+| match_BIR_HUL = 3–3
+| match_BIR_LEE = 4–5
+| match_BIR_LUT = 2–1
+| match_BIR_MID = 2–1
+| match_BIR_MIL = 1–1
+| match_BIR_NOT = 2–1
+| match_BIR_PNE = 0–1
+| match_BIR_QPR = 0–2
+| match_BIR_REA = 1–3
+| match_BIR_SHW = 3–3
+| match_BIR_STO = 2–1
+| match_BIR_SWA = 1-3
+| match_BIR_WBA = 2–3
+| match_BIR_WIG = 2–3
+
+| match_BLB_BAR = 3–2
+| match_BLB_BIR = 1–1
+| match_BLB_BRE = 1–0
+| match_BLB_BRI = 3–1
+| match_BLB_CAR = 0–0
+| match_BLB_CHA = 1–2
+| match_BLB_DER = 1–0
+| match_BLB_FUL = 0–1
+| match_BLB_HUD = 2–2
+| match_BLB_HUL = 3–0
+| match_BLB_LEE = 1-3
+| match_BLB_LUT = 1–2
+| match_BLB_MID = 1–0
+| match_BLB_MIL = 2–0
+| match_BLB_NOT = 1–1
+| match_BLB_PNE = 1–1
+| match_BLB_QPR = 2–1
+| match_BLB_REA = 4-3
+| match_BLB_SHW = 2–1
+| match_BLB_STO = 0–0
+| match_BLB_SWA = 2–2
+| match_BLB_WBA = 1-1
+| match_BLB_WIG = 0–0
+
+| match_BRE_BAR = 1–2
+| match_BRE_BIR = 0–1
+| match_BRE_BLB = 2–2
+| match_BRE_BRI = 1–1
+| match_BRE_CAR = 2–1
+| match_BRE_CHA = 2-1
+| match_BRE_DER = 3–0
+| match_BRE_FUL = [[West London derby|1–0]]
+| match_BRE_HUD = 0–1
+| match_BRE_HUL = 1–1
+| match_BRE_LEE = 1–1
+| match_BRE_LUT = 7–0
+| match_BRE_MID = 3–2
+| match_BRE_MIL = 3–2
+| match_BRE_NOT = 0–1
+| match_BRE_PNE = 1–0
+| match_BRE_QPR = [[West London derby|3–1]]
+| match_BRE_REA = 1–0
+| match_BRE_SHW = 5–0
+| match_BRE_STO = 0–0
+| match_BRE_SWA = 3–1
+| match_BRE_WBA = 1–0
+| match_BRE_WIG = 3-0
+
+| match_BRI_BAR = 1–0
+| match_BRI_BIR = 1–3
+| match_BRI_BLB = 0–2
+| match_BRI_BRE = 0–4
+| match_BRI_CAR = [[Severnside derby|0-1]]
+| match_BRI_CHA = 2–1
+| match_BRI_DER = 3–2
+| match_BRI_FUL = 1–1
+| match_BRI_HUD = 5–2
+| match_BRI_HUL = 2-1
+| match_BRI_LEE = 1–3
+| match_BRI_LUT = 3–0
+| match_BRI_MID = 2–2
+| match_BRI_MIL = 1–2
+| match_BRI_NOT = 0–0
+| match_BRI_PNE = 1–1
+| match_BRI_QPR = 2–0
+| match_BRI_REA = 1–0
+| match_BRI_SHW = 1–2
+| match_BRI_STO = 1–1
+| match_BRI_SWA = 0–0
+| match_BRI_WBA = 0–3
+| match_BRI_WIG = 2–2
+
+| match_CAR_BAR = 3–2
+| match_CAR_BIR = 4–2
+| match_CAR_BLB = 2–3
+| match_CAR_BRE = 2–2
+| match_CAR_BRI = [[Severnside derby|0–1]]
+| match_CAR_CHA = 0–0
+| match_CAR_DER = 2-1
+| match_CAR_FUL = 1–1
+| match_CAR_HUD = 2–1
+| match_CAR_HUL = 3–0
+| match_CAR_LEE = 2–0
+| match_CAR_LUT = 2–1
+| match_CAR_MID = 1–0
+| match_CAR_MIL = 1–1
+| match_CAR_NOT = 0–1
+| match_CAR_PNE = 0–0
+| match_CAR_QPR = 3–0
+| match_CAR_REA = 1–1
+| match_CAR_SHW = 1–1
+| match_CAR_STO = 1–0
+| match_CAR_SWA = [[South Wales derby|0–0]]
+| match_CAR_WBA = 2–1
+| match_CAR_WIG = 2–2
+
+| match_CHA_BAR = 2–1
+| match_CHA_BIR = 0–1
+| match_CHA_BLB = 0–2
+| match_CHA_BRE = 1–0
+| match_CHA_BRI = 3–2
+| match_CHA_CAR = 2–2
+| match_CHA_DER = 3–0
+| match_CHA_FUL = 0–0
+| match_CHA_HUD = 0–1
+| match_CHA_HUL = 2–2
+| match_CHA_LEE = 1–0
+| match_CHA_LUT = 3–1
+| match_CHA_MID = 0–1
+| match_CHA_MIL = [[South London derby|0–1]]
+| match_CHA_NOT = 1–1
+| match_CHA_PNE = 0–1
+| match_CHA_QPR = 1–0
+| match_CHA_REA = 0–1
+| match_CHA_SHW = 1–3
+| match_CHA_STO = 3–1
+| match_CHA_SWA = 1–2
+| match_CHA_WBA = 2–2
+| match_CHA_WIG = 2–2
+
+| match_DER_BAR = 2–1
+| match_DER_BIR = 3–2
+| match_DER_BLB = 3–0
+| match_DER_BRE = 1–3
+| match_DER_BRI = 1–2
+| match_DER_CAR = 1–1
+| match_DER_CHA = 2–1
+| match_DER_FUL = 1–1
+| match_DER_HUD = 1–1
+| match_DER_HUL = 1–0
+| match_DER_LEE = 1–3
+| match_DER_LUT = 2–0
+| match_DER_MID = 2–0
+| match_DER_MIL = 0–1
+| match_DER_NOT = [[Derby County F.C.-Nottingham Forest F.C. rivalry|1–1]]
+| match_DER_PNE = 1–0
+| match_DER_QPR = 1–1
+| match_DER_REA = 2–1
+| match_DER_SHW = 1–1
+| match_DER_STO = 4–0
+| match_DER_SWA = 0–0
+| match_DER_WBA = 1–1
+| match_DER_WIG = 1–0
+
+| match_FUL_BAR = 0–3
+| match_FUL_BIR = 1-0
+| match_FUL_BLB = 2–0
+| match_FUL_BRE = [[West London derby|0–2]]
+| match_FUL_BRI = 1–2
+| match_FUL_CAR = 2–0
+| match_FUL_CHA = 2–2
+| match_FUL_DER = 3–0
+| match_FUL_HUD = 3–2
+| match_FUL_HUL = 0–3
+| match_FUL_LEE = 2–1
+| match_FUL_LUT = 3–2
+| match_FUL_MID = 1–0
+| match_FUL_MIL = 4–0
+| match_FUL_NOT = 1–2
+| match_FUL_PNE = 2–0
+| match_FUL_QPR = [[West London derby|2–1]]
+| match_FUL_REA = 1–2
+| match_FUL_SHW = 5-3
+| match_FUL_STO = 1–0
+| match_FUL_SWA = 1–0
+| match_FUL_WBA = 1–1
+| match_FUL_WIG = 2–0
+
+| match_HUD_BAR = 2–1
+| match_HUD_BIR = 1–1
+| match_HUD_BLB = 2–1
+| match_HUD_BRE = 0–0
+| match_HUD_BRI = 2–1
+| match_HUD_CAR = 0–3
+| match_HUD_CHA = 4–0
+| match_HUD_DER = 1–2
+| match_HUD_FUL = 1–2
+| match_HUD_HUL = 3–0
+| match_HUD_LEE = [[West Yorkshire derby|0–2]]
+| match_HUD_LUT = 0–2
+| match_HUD_MID = 0–0
+| match_HUD_MIL = 1–1
+| match_HUD_NOT = 2–1
+| match_HUD_PNE = 0-0
+| match_HUD_QPR = 2–0
+| match_HUD_REA = 0–2
+| match_HUD_SHW = 0–2
+| match_HUD_STO = 2–5
+| match_HUD_SWA = 1–1
+| match_HUD_WBA = 2–1
+| match_HUD_WIG = 0–2
+
+| match_HUL_BAR = 0–1
+| match_HUL_BIR = 3–0
+| match_HUL_BLB = 0–1
+| match_HUL_BRE = 1–5
+| match_HUL_BRI = 1–3
+| match_HUL_CAR = 2–2
+| match_HUL_CHA = 0–1
+| match_HUL_DER = 2–0
+| match_HUL_FUL = 0–1
+| match_HUL_HUD = 1–2
+| match_HUL_LEE = 0–4
+| match_HUL_LUT = 0-1
+| match_HUL_MID = 2–1
+| match_HUL_MIL = 0–1
+| match_HUL_NOT = 0–2
+| match_HUL_PNE = 4–0
+| match_HUL_QPR = 2–3
+| match_HUL_REA = 2–1
+| match_HUL_SHW = 1–0
+| match_HUL_STO = 2–1
+| match_HUL_SWA = 4–4
+| match_HUL_WBA = 0–1
+| match_HUL_WIG = 2–2
+
+| match_LEE_BAR = 1–0
+| match_LEE_BIR = 1–0
+| match_LEE_BLB = 2–1
+| match_LEE_BRE = 1–0
+| match_LEE_BRI = 1–0
+| match_LEE_CAR = 3–3
+| match_LEE_CHA = 4–0
+| match_LEE_DER = 1–1
+| match_LEE_FUL = 3–0
+| match_LEE_HUD = [[West Yorkshire derby|2–0]]
+| match_LEE_HUL = 2–0
+| match_LEE_LUT = 1–1
+| match_LEE_MID = 4–0
+| match_LEE_MIL = [[Leeds United F.C.-Millwall F.C. rivalry|3–2]]
+| match_LEE_NOT = 1–1
+| match_LEE_PNE = 1–1
+| match_LEE_QPR = 2–0
+| match_LEE_REA = 1–0
+| match_LEE_SHW = 0–2
+| match_LEE_STO = 5-0
+| match_LEE_SWA = 0–1
+| match_LEE_WBA = 1–0
+| match_LEE_WIG = 0–1
+
+| match_LUT_BAR = 1-1
+| match_LUT_BIR = 1–2
+| match_LUT_BLB = 3–2
+| match_LUT_BRE = 2–1
+| match_LUT_BRI = 3–0
+| match_LUT_CAR = 0–1
+| match_LUT_CHA = 2–1
+| match_LUT_DER = 3–2
+| match_LUT_FUL = 3–3
+| match_LUT_HUD = 2–1
+| match_LUT_HUL = 0–3
+| match_LUT_LEE = 1–2
+| match_LUT_MID = 3–3
+| match_LUT_MIL = 1–1
+| match_LUT_NOT = 1–2
+| match_LUT_PNE = 1–1
+| match_LUT_QPR = 1-1
+| match_LUT_REA = 0-5
+| match_LUT_SHW = 1–0
+| match_LUT_STO = 1–1
+| match_LUT_SWA = 0–1
+| match_LUT_WBA = 1–2
+| match_LUT_WIG = 2–1
+
+| match_MID_BAR = 1–0
+| match_MID_BIR = 1–1
+| match_MID_BLB = 1–1
+| match_MID_BRE = 0–1
+| match_MID_BRI = 1–3
+| match_MID_CAR = 1-3
+| match_MID_CHA = 1–0
+| match_MID_DER = 2–2
+| match_MID_FUL = 0–0
+| match_MID_HUD = 1–0
+| match_MID_HUL = 2–2
+| match_MID_LEE = 0–1
+| match_MID_LUT = 0–1
+| match_MID_MIL = 1–1
+| match_MID_NOT = 2–2
+| match_MID_PNE = 1–1
+| match_MID_QPR = 0–1
+| match_MID_REA = 1–0
+| match_MID_SHW = 1–4
+| match_MID_STO = 2–1
+| match_MID_SWA = 0–3
+| match_MID_WBA = 0–1
+| match_MID_WIG = 1–0
+
+| match_MIL_BAR = 1–2
+| match_MIL_BIR = 0–0
+| match_MIL_BLB = 1-0
+| match_MIL_BRE = 1–0
+| match_MIL_BRI = 1–1
+| match_MIL_CAR = 2–2
+| match_MIL_CHA = [[South London derby|2–1]]
+| match_MIL_DER = 2–3
+| match_MIL_FUL = 1–1
+| match_MIL_HUD = 4–1
+| match_MIL_HUL = 1–1
+| match_MIL_LEE = [[Leeds United F.C.-Millwall F.C. rivalry|2–1]]
+| match_MIL_LUT = 3–1
+| match_MIL_MID = 0–2
+| match_MIL_NOT = 2–2
+| match_MIL_PNE = 1–0
+| match_MIL_QPR = 1–2
+| match_MIL_REA = 2–0
+| match_MIL_SHW = 1–0
+| match_MIL_STO = 2–0
+| match_MIL_SWA = 1–1
+| match_MIL_WBA = 0–2
+| match_MIL_WIG = 2–2
+
+| match_NOT_BAR = 1–0
+| match_NOT_BIR = 3–0
+| match_NOT_BLB = 3–2
+| match_NOT_BRE = 1–0
+| match_NOT_BRI = 1–0
+| match_NOT_CAR = 0–1
+| match_NOT_CHA = 0–1
+| match_NOT_DER = [[Derby County F.C.-Nottingham Forest F.C. rivalry|1–0]]
+| match_NOT_FUL = 0-1
+| match_NOT_HUD = 3–1
+| match_NOT_HUL = 1–2
+| match_NOT_LEE = 2–0
+| match_NOT_LUT = 3–1
+| match_NOT_MID = 1–1
+| match_NOT_MIL = 0–3
+| match_NOT_PNE = 1–1
+| match_NOT_QPR = 0–0
+| match_NOT_REA = 1–1
+| match_NOT_SHW = 0–4
+| match_NOT_STO = 1–4
+| match_NOT_SWA = 2-2
+| match_NOT_WBA = 1–2
+| match_NOT_WIG = 1–0
+
+| match_PNE_BAR = 5–1
+| match_PNE_BIR = 2-0
+| match_PNE_BLB = 3–2
+| match_PNE_BRE = 2–0
+| match_PNE_BRI = 3–3
+| match_PNE_CAR = 1–3
+| match_PNE_CHA = 2–1
+| match_PNE_DER = 0–1
+| match_PNE_FUL = 2–1
+| match_PNE_HUD = 3–1
+| match_PNE_HUL = 2–1
+| match_PNE_LEE = 1–1
+| match_PNE_LUT = 2–1
+| match_PNE_MID = 0–2
+| match_PNE_MIL = 0–1
+| match_PNE_NOT = 1–1
+| match_PNE_QPR = 1–3
+| match_PNE_REA = 0–2
+| match_PNE_SHW = 2–1
+| match_PNE_STO = 3–1
+| match_PNE_SWA = 1–1
+| match_PNE_WBA = 0–1
+| match_PNE_WIG = 3–0
+
+| match_QPR_BAR = 0–1
+| match_QPR_BIR = 2–2
+| match_QPR_BLB = 4–2
+| match_QPR_BRE = [[West London derby|1–3]]
+| match_QPR_BRI = 0–1
+| match_QPR_CAR = 6–1
+| match_QPR_CHA = 2–2
+| match_QPR_DER = 2–1
+| match_QPR_FUL = [[West London derby|1–2]]
+| match_QPR_HUD = 1–1
+| match_QPR_HUL = 1–2
+| match_QPR_LEE = 1–0
+| match_QPR_LUT = 3–2
+| match_QPR_MID = 2–2
+| match_QPR_MIL = 4-3
+| match_QPR_NOT = 0–4
+| match_QPR_PNE = 2–0
+| match_QPR_REA = 2–2
+| match_QPR_SHW = 0–3
+| match_QPR_STO = 4–2
+| match_QPR_SWA = 1–3
+| match_QPR_WBA = 0–2
+| match_QPR_WIG = 3–1
+
+| match_REA_BAR = 2–0
+| match_REA_BIR = 2–3
+| match_REA_BLB = 1–2
+| match_REA_BRE = 0–3
+| match_REA_BRI = 0–1
+| match_REA_CAR = 3–0
+| match_REA_CHA = 0–2
+| match_REA_DER = 3–0
+| match_REA_FUL = 1–4
+| match_REA_HUD = 0-0
+| match_REA_HUL = 1–1
+| match_REA_LEE = 0–1
+| match_REA_LUT = 3–0
+| match_REA_MID = 1–2
+| match_REA_MIL = 2–1
+| match_REA_NOT = 1–1
+| match_REA_PNE = 1–0
+| match_REA_QPR = 1–0
+| match_REA_SHW = 1–3
+| match_REA_STO = 1–1
+| match_REA_SWA = 1–4
+| match_REA_WBA = 1–2
+| match_REA_WIG = 0–3
+
+| match_SHW_BAR = 2–0
+| match_SHW_BIR = 1–1
+| match_SHW_BLB = 0–5
+| match_SHW_BRE = 2–1
+| match_SHW_BRI = 1–0
+| match_SHW_CAR = 1–2
+| match_SHW_CHA = 1–0
+| match_SHW_DER = 1–3
+| match_SHW_FUL = 1–1
+| match_SHW_HUD = 0-0
+| match_SHW_HUL = 0–1
+| match_SHW_LEE = 0–0
+| match_SHW_LUT = 1–0
+| match_SHW_MID = 1–2
+| match_SHW_MIL = 0–0
+| match_SHW_NOT = 1–1
+| match_SHW_PNE = 1–3
+| match_SHW_QPR = 1–2
+| match_SHW_REA = 0–3
+| match_SHW_STO = 1–0
+| match_SHW_SWA = 2–2
+| match_SHW_WBA = 0–3
+| match_SHW_WIG = 1–0
+
+| match_STO_BAR = 4-0
+| match_STO_BIR = 2–0
+| match_STO_BLB = 1–2
+| match_STO_BRE = 1–0
+| match_STO_BRI = 1–2
+| match_STO_CAR = 2–0
+| match_STO_CHA = 3–1
+| match_STO_DER = 2–2
+| match_STO_FUL = 2–0
+| match_STO_HUD = 0–1
+| match_STO_HUL = 5–1
+| match_STO_LEE = 0–3
+| match_STO_LUT = 3–0
+| match_STO_MID = 0–2
+| match_STO_MIL = 0–0
+| match_STO_NOT = 2–3
+| match_STO_PNE = 0–2
+| match_STO_QPR = 1–2
+| match_STO_REA = 0–0
+| match_STO_SHW = 3–2
+| match_STO_SWA = 2–0
+| match_STO_WBA = 0–2
+| match_STO_WIG = 2–1
+
+| match_SWA_BAR = 0–0
+| match_SWA_BIR = 3–0
+| match_SWA_BLB = 1–1
+| match_SWA_BRE = 0–3
+| match_SWA_BRI = 1-0
+| match_SWA_CAR = [[South Wales derby|1–0]]
+| match_SWA_CHA = 1–0
+| match_SWA_DER = 2–3
+| match_SWA_FUL = 1–2
+| match_SWA_HUD = 3–1
+| match_SWA_HUL = 2–1
+| match_SWA_LEE = 0-1
+| match_SWA_LUT = 0–1
+| match_SWA_MID = 3–1
+| match_SWA_MIL = 0–1
+| match_SWA_NOT = 0–1
+| match_SWA_PNE = 3–2
+| match_SWA_QPR = 0–0
+| match_SWA_REA = 1–1
+| match_SWA_SHW = 2–1
+| match_SWA_STO = 1–2
+| match_SWA_WBA = 0–0
+| match_SWA_WIG = 2–1
+
+| match_WBA_BAR = 2–2
+| match_WBA_BIR = 0–0
+| match_WBA_BLB = 3–2
+| match_WBA_BRE = 1–1
+| match_WBA_BRI = 4–1
+| match_WBA_CAR = 4–2
+| match_WBA_CHA = 2–2
+| match_WBA_DER = 2-0
+| match_WBA_FUL = 0-0
+| match_WBA_HUD = 4–2
+| match_WBA_HUL = 4-2
+| match_WBA_LEE = 1–1
+| match_WBA_LUT = 2–0
+| match_WBA_MID = 0–2
+| match_WBA_MIL = 1–1
+| match_WBA_NOT = 2–2
+| match_WBA_PNE = 2–0
+| match_WBA_QPR = 2–2
+| match_WBA_REA = 1–1
+| match_WBA_SHW = 2–1
+| match_WBA_STO = 0–1
+| match_WBA_SWA = 5–1
+| match_WBA_WIG = 0–1
+
+| match_WIG_BAR = 0–0
+| match_WIG_BIR = 1–0
+| match_WIG_BLB = 2–0
+| match_WIG_BRE = 0–3
+| match_WIG_BRI = 0–2
+| match_WIG_CAR = 3–2
+| match_WIG_CHA = 2–0
+| match_WIG_DER = 1–1
+| match_WIG_FUL = 1–1
+| match_WIG_HUD = 1–1
+| match_WIG_HUL = [[Wigan Athletic F.C. 8–0 Hull City A.F.C.|8–0]]
+| match_WIG_LEE = 0–2
+| match_WIG_LUT = 0–0
+| match_WIG_MID = 2–2
+| match_WIG_MIL = 1–0
+| match_WIG_NOT = 1–0
+| match_WIG_PNE = 1–2
+| match_WIG_QPR = 1-0
+| match_WIG_REA = 1–3
+| match_WIG_SHW = 2–1
+| match_WIG_STO = 3–0
+| match_WIG_SWA = 1–2
+| match_WIG_WBA = 1–1
+}}
+
+== Season statistics ==
+===Top scorers===
+{| class="wikitable" style="text-align:center"
+|-
+! Rank
+! Player
+! Club
+! Goals<ref name="topscorer">{{cite news|url=https://www.bbc.co.uk/sport/football/championship/top-scorers |title= Championship Top Scorers |work= BBC Sport |access-date=12 January 2019}}</ref>
+|-
+|1
+|align="left"|{{flagicon|SRB}} [[Aleksandar Mitrović]]
+|align="left"|Fulham
+|26
+|-
+|2
+|align="left"|{{flagicon|ENG}} [[Ollie Watkins]]
+|align="left"|Brentford
+|25
+|-
+|3
+|align="left"|{{flagicon|ENG}} [[Lewis Grabban]]
+|align="left"|Nottingham Forest
+|20
+|-
+|4
+|align="left"|{{flagicon|ENG}} [[Karlan Grant]]
+|align="left"|Huddersfield Town
+|19
+|-
+|5
+|align="left"|{{flagicon|BER}} [[Nahki Wells]]
+|align="left"|Queens Park Rangers / Bristol City
+|18
+|-
+|6
+|align="left"|{{flagicon|ALG}} [[Saïd Benrahma]]
+|align="left"|Brentford
+|17
+|-
+|rowspan=3|7
+|align="left"|{{flagicon|ENG}} [[Adam Armstrong (footballer)|Adam Armstrong]]
+|align="left"|Blackburn Rovers
+|rowspan=3|16
+|-
+|align="left"|{{flagicon|ENG}} [[Patrick Bamford]]
+|align="left"|Leeds United
+|-
+|align="left"|{{flagicon|ENG}} [[Jarrod Bowen]]{{efn|Bowen joined [[Premier League]] club [[West Ham United F.C.|West Ham United]] on 31 January 2020.<ref>{{Cite news|url=https://www.bbc.co.uk/sport/football/51323082|title=Jarrod Bowen: West Ham sign forward from Hull on five-and-a-half year deal|work=BBC Sport |date=31 January 2020}}</ref>}}
+|align="left"|Hull City
+|-
+|rowspan=8|10
+|align="left"|{{flagicon|GHA}} [[André Ayew]]
+|align="left"|Swansea City 
+|rowspan=8|15
+|-
+|align="left"|{{flagicon|ENG}} [[Lukas Jutkiewicz]]
+|align="left"|Birmingham City
+|-
+|align="left"|{{flagicon|CMR}} [[Bryan Mbeumo]]
+|align="left"|Brentford
+|-
+|align="left"|{{flagicon|SCO}} [[Steven Fletcher (footballer)|Steven Fletcher]]
+|align="left"|Sheffield Wednesday
+|-
+|align="left"|{{flagicon|ENG}} [[Martyn Waghorn]]
+|align="left"|Derby County
+|-
+|align="left"|{{flagicon|IRE}} [[James Collins (footballer, born 1990)|James Collins]]
+|align="left"|Luton Town
+|-
+|align="left"|{{flagicon|ENG}} [[Jed Wallace]]
+|align="left"|Millwall 
+|-
+|align="left"|{{flagicon|ENG}} [[Cauley Woodrow]]
+|align="left"|Barnsley
+|}
+{{notelist}}
+
+===Top assists===
+{| class="wikitable" style="text-align:center"
+|-
+! Rank
+! Player
+! Club
+! Assists<ref name="topscorer"/>
+|-
+|1
+|align="left"|{{flagicon|BRA}} [[Matheus Pereira (footballer, born 1996)|Matheus Pereira]]
+|align="left"|West Bromwich Albion 
+|16
+|-
+|2
+|align="left"|{{flagicon|ENG}} [[Jed Wallace]]
+|align="left"|Millwall
+|13
+|-
+|3
+|align="left"|{{flagicon|SWE}} [[Niclas Eliasson]]
+|align="left"|Bristol City 
+|12
+|-
+|rowspan=2|4
+|align="left"|{{flagicon|ENG}} [[John Swift (footballer, born 1995)|John Swift]]
+|align="left"|Reading  
+|rowspan=2|10
+|-
+|align="left"|{{flagicon|ENG}} [[Lee Tomlin]]
+|align="left"|Cardiff City 
+|-
+|rowspan=2|6
+|align="left"|{{flagicon|SCO}} [[Jacob Brown (footballer)|Jacob Brown]]
+|align="left"|Barnsley
+|rowspan=2|9
+|-
+|align="left"|{{flagicon|SPA}} [[Pablo Hernández (footballer, born 1985)|Pablo Hernández]]
+|align="left"|Leeds United
+|-
+|rowspan=11|8
+|align="left"|{{flagicon|ENG}} [[Sammy Ameobi]]
+|align="left"|Nottingham Forest
+|rowspan=11|8
+|-
+|align="left"|{{flagicon|SCO}} [[Barry Bannan]]
+|align="left"|Sheffield Wednesday
+|-
+|align="left"|{{flagicon|ALG}} [[Saïd Benrahma]]
+|align="left"|Brentford
+|-
+|align="left"|{{flagicon|ENG}} [[Stewart Downing]]
+|align="left"|Blackburn Rovers
+|-
+|align="left"|{{flagicon|ENG}} [[Eberechi Eze]]
+|align="left"|Queens Park Rangers
+|-
+|align="left"|{{flagicon|ENG}} [[Conor Gallagher]]
+|align="left"|Swansea
+|-
+|align="left"|{{flagicon|POL}} [[Kamil Grosicki]]
+|align="left"|Hull City / West Bromwich Albion 
+|-
+|align="left"|{{flagicon|ENG}} [[Jack Harrison (footballer, born 1996)|Jack Harrison]]
+|align="left"|Leeds United
+|-
+|align="left"|{{flagicon|ENG}} [[Joe Lolley]]
+|align="left"|Nottingham Forest
+|-
+|align="left"|{{flagicon|ENG}} [[Alex Mowatt]]
+|align="left"|Barnsley
+|-
+|align="left"|{{flagicon|NGA}} [[Bright Osayi-Samuel]]
+|align="left"|Queens Park Rangers
+|}
+
+===Hat-tricks===
+{{main|List of EFL Championship hat-tricks}}
+{| class="wikitable"
+|-
+!Player
+!For
+!Against
+!Result
+!Date
+!Ref
+|-
+|{{flagicon|ENG}} [[Ollie Watkins]]
+|Brentford
+|Barnsley
+|3–1 (A)
+|29 September 2019
+|<ref>{{Cite web|url=https://www.bbc.co.ul/sport/football/49785334|title=Barnsley 1–3 Brentford: Ollie Watkins hat-trick ends poor away run for Bees|date=29 September 2019|website=BBC Sport}}{{Dead link|date=March 2021 |bot=InternetArchiveBot |fix-attempted=yes }}</ref>
+|-
+|{{flagicon|SRB}} [[Aleksandar Mitrović]]
+|Fulham
+|Luton Town
+|3–2 (H)
+|23 October 2019
+|<ref>{{Cite web|url=https://www.bbc.com/sport/football/50064659|title=Fulham 3–2 Luton Town: Aleksandar Mitrović hat-trick too good for Hatters|date=23 October 2019|website=BBC Sport}}</ref>
+|-
+|{{flagicon|ENG}} [[Joe Ralls]]
+|Cardiff City
+|Birmingham City
+|4–2 (H)
+|2 November 2019
+|<ref>{{Cite web|url=https://www.bbc.com/sport/football/50190746|title=Cardiff City 4–2 Birmingham City:Joe Ralls hat-trick inspires Bluebirds|date=2 November 2019|website=BBC Sport}}</ref>
+|-
+|{{flagicon|ENG}} [[Josh Dasilva]]
+|Brentford
+|Luton Town
+|7–0 (H)
+|30 November 2019
+|<ref>{{Cite web|url=https://www.bbc.com/sport/football/50526514|title=Brentford 7–0 Luton Town: Josh Dasilva hits hat-trick in Bees' biggest win in 25 years|date=30 November 2019|website=BBC Sport}}</ref>
+|-
+|{{flagicon|ROM}} [[George Pușcaș]]
+|Reading
+|Wigan Athletic
+|3–1 (A)
+|30 November 2019
+|<ref>{{Cite web|url=https://www.bbc.com/sport/football/50526506|title=Wigan Athletic 1–3 Reading: George Pușcaș scores five-minute hat-trick in Royals' win|date=30 November 2019|website=BBC Sport}}</ref>
+|-
+|{{flagicon|ENG}} [[Conor Chaplin]]
+|Barnsley
+|Queens Park Rangers
+|5–3 (H)
+|14 December 2019
+|<ref>{{cite web|url=https://www.bbc.co.uk/sport/football/50696223|title=Barnsley 5–3 Queens Park Rangers: Conor Chaplin grabs hat-trick in Tykes' third win of the season|date=14 December 2019|website=BBC Sport}}</ref>
+|-
+|{{flagicon|SCO}} [[Jordan Rhodes]]
+|Sheffield Wednesday 
+|Nottingham Forest 
+|4–0 (A)
+|14 December 2019
+|<ref>{{cite web|url=https://www.bbc.co.uk/sport/football/50696225|title=Nottingham Forest 0–4 Sheffield Wednesday: Jordan Rhodes hat-trick sets Owls for victory|date=14 November 2019|website=BBC Sport}}</ref>
+|-
+|{{flagicon|BER}} [[Nahki Wells]]
+|Queens Park Rangers 
+|Cardiff City
+|6–1 (H)
+|1 January 2020
+|<ref>{{cite web|url=https://www.bbc.co.uk/sport/football/50908494|title=QPR 6–1 Cardiff: Bright Osayi-Samuel and Nahki Wells helped Queen's Park Rangers end a four-match winless streak with an emphatic home victory over Cardiff City|date=1 January 2020|website=BBC Sport}}</ref>
+|-
+|{{flagicon|ALG}} [[Saïd Benrahma]]
+|Brentford 
+|Hull City
+|5–1 (A)
+|1 February 2020
+|<ref>{{cite web|url=https://www.bbc.co.uk/sport/football/51246232|title=Hull City 1–5 Brentford: Said Benrahma scores hat-trick as Bees win|date=1 February 2020|website=BBC Sport}}</ref>
+|-
+|{{flagicon|ENG}} [[Matt Smith (footballer, born 1989)|Matt Smith]]
+|Millwall 
+|Nottingham Forest
+|3–0 (A)
+|6 March 2020
+|<ref>{{cite web|url=https://www.bbc.co.uk/sport/football/51669219|title=Nottingham Forest 0–3 Millwall: Matt Smith scores hat-trick for Gary Rowett's Lions|date=6 March 2020|website=BBC Sport}}</ref>
+|-
+|{{flagicon|ENG}} [[Louie Sibley]]
+|Derby County 
+|Millwall
+|3–2 (A)
+|20 June 2020
+|<ref>{{cite web|url=https://www.bbc.co.uk/sport/football/51779313|title=Millwall 2–3 Derby County: Jordan Sibley hat-trick earns Rams comeback victory|date=20 June 2020|website=BBC Sport}}</ref>
+|-
+|{{flagicon|CIV}} [[Yakou Méïté]]
+|Reading
+|Luton Town
+|5–0 (A){{Efn|Player scored 4 goals}}
+|4 July 2020
+|<ref>{{cite web|url=https://www.bbc.co.uk/sport/football/52072734|title=Luton 0–5 Reading: Four-goal Méïté shatters Hatters|date=4 July 2020|website=BBC Sport}}</ref>
+|-
+|{{flagicon|ALG}} [[Saïd Benrahma]]
+|Brentford 
+|Wigan Athletic
+|3–0 (H)
+|4 July 2020
+|<ref>{{cite web|url=https://www.bbc.co.uk/sport/football/52072738|title= Brentford 3–0 Wigan Athletic: Said Benrahma scores hat-trick sees off Latics|date=4 July 2020|website=BBC Sport}}</ref>
+|-
+|{{flagicon|ENG}} [[Kieran Dowell]]
+|Wigan Athletic 
+|Hull City
+|[[Wigan Athletic F.C. 8–0 Hull City A.F.C.|8–0]] (H)
+|14 July 2020
+|<ref>{{cite web|url=https://www.bbc.co.uk/sport/football/53316000|title=Wigan Athletic 8–0 Hull City: Wigan score seven goals in first half |date=14 July 2020|website=BBC Sport}}</ref>
+|}
+
+{{Notelist}}
+
+== Awards ==
+
+=== Monthly ===
+{| class="wikitable"
+! rowspan="2" |Month
+! colspan="2" |[[EFL Championship Manager of the Month|Manager of the Month]]
+! colspan="2" |[[EFL Championship Player of the Month|Player of the Month]]
+|-
+!Manager
+!Club
+!Player
+!Club
+|-
+|August
+|{{flagicon|WAL}} [[Steve Cooper (football manager)|Steve Cooper]]
+|[[Swansea City A.F.C.|Swansea City]]
+|{{flagicon|JAM}} [[Daniel Johnson (footballer)|Daniel Johnson]]
+|[[Preston North End F.C.|Preston North End]]
+|-
+|September
+|{{flagicon|FRA}} [[Sabri Lamouchi]]
+|[[Nottingham Forest F.C.|Nottingham Forest]]
+|{{flagicon|ENG}} [[Chey Dunkley]]
+|[[Wigan Athletic F.C.|Wigan Athletic]]
+|-
+|October
+|{{flagicon|ENG}} [[Danny Cowley]]
+|[[Huddersfield Town A.F.C.|Huddersfield Town]]
+|{{flagicon|SRB}} [[Aleksandar Mitrović]]
+|[[Fulham F.C.|Fulham]]
+|-
+|November
+|{{flagicon|ARG}} [[Marcelo Bielsa]]
+|[[Leeds United A.F.C.|Leeds United]]
+|{{flagicon|ENG}} [[Jarrod Bowen]]
+|[[Hull City F.C.|Hull City]]
+|-
+|December
+|{{flagicon|ENG}} [[Jonathan Woodgate]]
+|[[Middlesbrough F.C.|Middlesbrough]]
+|{{flagicon|ENG}} [[Conor Chaplin]]
+|[[Barnsley F.C.|Barnsley]]
+|-
+|January
+|{{flagicon|FRA}} [[Sabri Lamouchi]]
+|[[Nottingham Forest F.C.|Nottingham Forest]]
+|{{flagicon|BER}} [[Nahki Wells]]
+|[[Queens Park Rangers F.C.|Queens Park Rangers]]
+|-
+|February
+|{{flagicon|CRO}} [[Slaven Bilić]]
+|[[West Bromwich Albion F.C.|West Bromwich Albion]]
+|{{flagicon|IRE}} [[Scott Hogan]]
+|[[Birmingham City F.C.|Birmingham City]]
+|-
+|June
+|{{flagicon|DEN}} [[Thomas Frank (football manager)|Thomas Frank]]
+|[[Brentford F.C.|Brentford]]
+|{{flagicon|ENG}} [[Jason Pearce]]
+|[[Charlton Athletic F.C.|Charlton Athletic]]
+|-
+|July
+|{{flagicon|ARG}} [[Marcelo Bielsa]]
+|[[Leeds United A.F.C.|Leeds United]]
+|{{flagicon|ALG}} [[Said Benrahma|Saïd Benrahma]]
+|[[Brentford F.C.|Brentford]]
+|}
+
+=== Annual ===
+{| class="wikitable"
+|-
+!Award
+!Winner
+!Club
+|- 
+!Player of the Season
+|{{flagicon|ENG}} [[Ollie Watkins]]
+|[[Brentford F.C.|Brentford]]
+|- 
+!Young Player of the Season
+|{{flagicon|ENG}} [[Jude Bellingham]]
+|[[Birmingham City F.C.|Birmingham City]]
+|}
+
+=== PFA Championship Team of the Year ===
+
+{| class="wikitable plainrowheaders" style="text-align: left"
+! scope="col" |Pos.
+! scope="col" |Player
+! scope="col" |Club
+|-
+| style="text-align:center" |GK
+! scope="row" |{{flagicon|FRA}} [[Brice Samba]]
+|[[Nottingham Forest F.C.|Nottingham Forest]]
+|-
+| style="text-align:center" |DF
+! scope="row" |{{flagicon|ENG}} [[Luke Ayling]]
+|[[Leeds United F.C.|Leeds United]]
+|-
+| style="text-align:center" |DF
+! scope="row" |{{flagicon|ENG}} [[Ben White (footballer)|Ben White]]
+|[[Leeds United F.C.|Leeds United]]
+|-
+| style="text-align:center" |DF
+! scope="row" |{{flagicon|SCO}} [[Liam Cooper]]
+|[[Leeds United F.C.|Leeds United]]
+|-
+| style="text-align:center" |DF
+! scope="row" |{{flagicon|ENG}} [[Joe Bryan]]
+|[[Fulham F.C.|Fulham]]
+|-
+| style="text-align:center" |MF
+! scope="row" |{{flagicon|SKN}} [[Romaine Sawyers]]
+|[[West Bromwich Albion F.C.|West Bromwich Albion]]
+|-
+| style="text-align:center" |MF
+! scope="row" |{{flagicon|ENG}} [[Kalvin Phillips]]
+|[[Leeds United F.C.|Leeds United]]
+|-
+| style="text-align:center" |MF
+! scope="row" |{{flagicon|ENG}} [[Eberechi Eze]]
+|[[Queens Park Rangers F.C.|Queens Park Rangers]]
+|-
+| style="text-align:center" |FW
+! scope="row" |{{flagicon|ALG}} [[Saïd Benrahma]]
+|[[Brentford F.C.|Brentford]]
+|-
+| style="text-align:center" |FW
+! scope="row" |{{flagicon|ENG}} [[Ollie Watkins]]
+|[[Brentford F.C.|Brentford]]
+|-
+| style="text-align:center" |FW
+! scope="row" |{{flagicon|SRB}} [[Aleksandar Mitrović]]
+|[[Fulham F.C.|Fulham]]
+|}
+
+==References==
+{{Reflist}}
+
+{{Football League Championship seasons}}
+{{Football League Championship play-off Finals}}
+{{2019–20 in English men's football}}
+
+{{DEFAULTSORT:EFL Championship}}
+[[Category:2019–20 EFL Championship| ]]
+[[Category:EFL Championship seasons|2019–20]]
+[[Category:2019–20 English Football League|1]]
+[[Category:2019–20 in European men's second-tier association football leagues|England]]
+[[Category:Association football events postponed due to the COVID-19 pandemic]]

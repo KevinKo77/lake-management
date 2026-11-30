@@ -1,0 +1,5741 @@
+{
+ "schema": "lanova-market-wikidata-clubs-v1",
+ "licence": "CC0 1.0 (Wikidata)",
+ "source": {
+  "api": "https://www.wikidata.org/w/api.php?action=wbgetentities (props labels|aliases|claims|sitelinks; languages en|it|de; sitefilter enwiki)",
+  "retrievedAt": "2026-11-30T17:03:14Z",
+  "rawSha256": "22dcebe01e5cd5544c97daf31b4a31551a94c715a5efce78490a3443ce53cfc3",
+  "extraRetrievedAt": "2026-11-30T21:32:29Z",
+  "extraSha256": "acf592549400e910b607667e4181fd915a5b485aa9a4ecc7f92a89e272514537",
+  "extraNote": "clubs linked by a committed Wikipedia results matrix that the release does not list"
+ },
+ "entities": {
+  "Q101859": {
+   "enwiki": "VfL Wolfsburg",
+   "labels": {
+    "de": "VfL Wolfsburg",
+    "en": "VfL Wolfsburg",
+    "it": "Verein für Leibesübungen Wolfsburg"
+   },
+   "aliases": {
+    "de": [
+     "Eintracht Wolfsburg",
+     "Verein für Leibesübungen Wolfsburg"
+    ],
+    "en": [
+     "Die Wölfe",
+     "The Wolves",
+     "Wolfsburg"
+    ],
+    "it": [
+     "V.f.L. Wolfsburg",
+     "VFL Wolfsburg"
+    ]
+   },
+   "officialNames": [],
+   "instanceOf": [
+    "Q476028",
+    "Q6881511"
+   ],
+   "country": [
+    "Q183"
+   ],
+   "homeVenue": [
+    "Q155603",
+    "Q323718"
+   ],
+   "inception": [
+    "+1945-09-12T00:00:00Z",
+    "+2001-01-16T00:00:00Z"
+   ]
+  },
+  "Q101959": {
+   "enwiki": "Borussia Mönchengladbach",
+   "labels": {
+    "de": "Borussia Mönchengladbach",
+    "en": "Borussia Mönchengladbach",
+    "it": "Borussia Verein für Leibesübungen 1900 Mönchengladbach"
+   },
+   "aliases": {
+    "de": [
+     "Bor. Mönchengladbach",
+     "Borussia M'Gladbach",
+     "Borussia Verein für Leibesübungen 1900 Mönchengladbach",
+     "Borussia VfL 1900",
+     "Fohlen-Elf",
+     "Fohlenelf",
+     "VfTuR München-Gladbach"
+    ],
+    "it": [
+     "Borussia Moenchengladbach",
+     "Borussia Monchengladbach",
+     "Borussia Mönchengladbach",
+     "Borussia Verein für Leibesübungen 1900 e.V. Mönchengladbach",
+     "VfL Borussia Mönchengladbach"
+    ]
+   },
+   "officialNames": [],
+   "instanceOf": [
+    "Q476028"
+   ],
+   "country": [
+    "Q183"
+   ],
+   "homeVenue": [
+    "Q154074"
+   ],
+   "inception": [
+    "+1900-00-00T00:00:00Z"
+   ]
+  },
+  "Q102720": {
+   "enwiki": "Hertha BSC",
+   "labels": {
+    "de": "Hertha BSC",
+    "en": "Hertha BSC",
+    "it": "Hertha Berliner Sport-Club"
+   },
+   "aliases": {
+    "de": [
+     "Alte Dame",
+     "Berliner FC Hertha 1892",
+     "Hertha",
+     "Hertha BSC Berlin",
+     "Hertha BSC e. V.",
+     "Hertha Berlin",
+     "Hertha Berliner Sport-Club e. V.",
+     "SG Gesundbrunnen Berlin"
+    ],
+    "en": [
+     "Hertha",
+     "Hertha Berlin",
+     "Hertha Berliner Sport-Club",
+     "Hertha, Berliner Sport-Club e. V"
+    ],
+    "it": [
+     "Herta Berlin",
+     "Herta Berlino",
+     "Hertha BSC",
+     "Hertha BSC Berlin",
+     "Hertha BSC Berlino",
+     "Hertha Berlin",
+     "Hertha Berlino"
+    ]
+   },
+   "officialNames": [],
+   "instanceOf": [
+    "Q476028"
+   ],
+   "country": [
+    "Q183"
+   ],
+   "homeVenue": [
+    "Q151374"
+   ],
+   "inception": [
+    "+1892-00-00T00:00:00Z"
+   ]
+  },
+  "Q104761": {
+   "enwiki": "Bayer 04 Leverkusen",
+   "labels": {
+    "de": "Bayer 04 Leverkusen",
+    "en": "Bayer 04 Leverkusen",
+    "it": "Bayer 04 Leverkusen Fußball"
+   },
+   "aliases": {
+    "de": [
+     "Bayer 04"
+    ],
+    "en": [
+     "Bayer",
+     "Bayer 04 Football",
+     "Bayer 04 Leverkusen Fußball GmbH",
+     "Bayer 04 Leverkusen Fußball GmbH Soccer",
+     "Bayer Leverkusen",
+     "Die Werkself",
+     "Leverkusen",
+     "The Company XI"
+    ],
+    "it": [
+     "Bayer 04 Leverkusen",
+     "Bayer Leverkusen",
+     "T.S.V. Bayer 04 Leverkusen",
+     "Turn- und Sportverein Bayer 04 Leverkusen"
+    ]
+   },
+   "officialNames": [],
+   "instanceOf": [
+    "Q20639856",
+    "Q476028"
+   ],
+   "country": [
+    "Q183"
+   ],
+   "homeVenue": [
+    "Q156630"
+   ],
+   "inception": [
+    "+1904-00-00T00:00:00Z"
+   ]
+  },
+  "Q104770": {
+   "enwiki": "1. FC Köln",
+   "labels": {
+    "de": "1. FC Köln",
+    "en": "1. FC Köln",
+    "it": "1. Fußball-Club Köln 01/07"
+   },
+   "aliases": {
+    "de": [
+     "1. Fußball-Club Köln 01/07",
+     "1. Fußball-Club Köln 01/07 e. V.",
+     "Effzeh",
+     "FC Köln",
+     "Kölner BC 01",
+     "SpVgg Sülz"
+    ],
+    "en": [
+     "1. FC Cologne",
+     "1. Fußball-Club Köln 01/07 e. V.",
+     "F.C. Koln",
+     "F.C. Köln",
+     "FC Koln",
+     "FC Köln",
+     "FCKoln"
+    ],
+    "it": [
+     "1. FC Colonia",
+     "1. FC Koln",
+     "1. FC Köln",
+     "1.FC Köln",
+     "FC Koln",
+     "FC Köln"
+    ]
+   },
+   "officialNames": [
+    {
+     "text": "1. Fußball-Club Köln 01/07 e. V.",
+     "lang": "de"
+    }
+   ],
+   "instanceOf": [
+    "Q476028"
+   ],
+   "country": [
+    "Q183"
+   ],
+   "homeVenue": [
+    "Q151893"
+   ],
+   "inception": [
+    "+1948-02-13T00:00:00Z"
+   ]
+  },
+  "Q105254": {
+   "enwiki": "1. FSV Mainz 05",
+   "labels": {
+    "de": "1. FSV Mainz 05",
+    "en": "1. FSV Mainz 05",
+    "it": "1. Fußball- und Sportverein Mainz 05"
+   },
+   "aliases": {
+    "de": [
+     "1.Fußball und Sportverein Mainz 05",
+     "FSV Mainz",
+     "FSV Mainz 05",
+     "Mainz",
+     "Mainz 05",
+     "Mainzer FSV"
+    ],
+    "en": [
+     "1. Fußball- und Sportverein Mainz 05 e. V.",
+     "Die Nullfünfer",
+     "FSV Mainz",
+     "Mainz",
+     "Mainz 05",
+     "The Zero-Fivers"
+    ],
+    "it": [
+     "1. FSV Magonza 05",
+     "1. FSV Mainz 05",
+     "FSV Mainz 05",
+     "Mainz 05"
+    ]
+   },
+   "officialNames": [
+    {
+     "text": "1. Fußball- und Sportverein Mainz 05 e. V.",
+     "lang": "de"
+    }
+   ],
+   "instanceOf": [
+    "Q163740",
+    "Q476028",
+    "Q641347",
+    "Q847017"
+   ],
+   "country": [
+    "Q183"
+   ],
+   "homeVenue": [
+    "Q392494"
+   ],
+   "inception": [
+    "+1905-03-16T00:00:00Z"
+   ]
+  },
+  "Q105844": {
+   "enwiki": "Arminia Bielefeld",
+   "labels": {
+    "de": "Arminia Bielefeld",
+    "en": "Arminia Bielefeld",
+    "it": "Deutscher Sportclub Arminia Bielefeld"
+   },
+   "aliases": {
+    "de": [
+     "1. Bielefelder FC Arminia",
+     "DSC Arminia Bielefeld",
+     "Deutscher Sportclub Arminia Bielefeld"
+    ],
+    "it": [
+     "Arminia Bielefeld",
+     "DSC Arminia Bielefeld"
+    ]
+   },
+   "officialNames": [],
+   "instanceOf": [
+    "Q476028"
+   ],
+   "country": [
+    "Q183"
+   ],
+   "homeVenue": [
+    "Q706435"
+   ],
+   "inception": [
+    "+1905-00-00T00:00:00Z"
+   ]
+  },
+  "Q105861": {
+   "enwiki": "VfL Bochum",
+   "labels": {
+    "de": "VfL Bochum",
+    "en": "VfL Bochum",
+    "it": "Verein für Leibesübungen Bochum 1848"
+   },
+   "aliases": {
+    "de": [
+     "KSG Bochum",
+     "Verein für Leibesübungen Bochum",
+     "Verein für Leibesübungen Bochum 1848",
+     "Verein für Leibesübungen Bochum 1848 – Fußballgemeinschaft",
+     "VfL Bochum 1848",
+     "VfL Bochum 1848 FG",
+     "VfL Bochum FG"
+    ],
+    "en": [
+     "VfL Bochum 1848"
+    ],
+    "it": [
+     "Vfl Bochum"
+    ]
+   },
+   "officialNames": [],
+   "instanceOf": [
+    "Q476028"
+   ],
+   "country": [
+    "Q183"
+   ],
+   "homeVenue": [
+    "Q373769"
+   ],
+   "inception": [
+    "+1938-04-14T00:00:00Z"
+   ]
+  },
+  "Q106394": {
+   "enwiki": "SC Freiburg",
+   "labels": {
+    "de": "SC Freiburg",
+    "en": "SC Freiburg",
+    "it": "Sport-Club Freiburg"
+   },
+   "aliases": {
+    "de": [
+     "Sport-Club Freiburg e. V.",
+     "Sportclub Freiburg",
+     "VfL Freiburg"
+    ],
+    "en": [
+     "Die Breisgau-Brasilianer",
+     "S.C. Freiburg",
+     "Sport Club Freiburg",
+     "Sport-Club Freiburg e.V.",
+     "The Breisgau Brazilians"
+    ],
+    "it": [
+     "Freiburg SC",
+     "SC Freiburg",
+     "SC Friburgo"
+    ]
+   },
+   "officialNames": [],
+   "instanceOf": [
+    "Q103229495",
+    "Q163740",
+    "Q476028"
+   ],
+   "country": [
+    "Q183"
+   ],
+   "homeVenue": [
+    "Q311458",
+    "Q64586775"
+   ],
+   "inception": [
+    "+1904-00-00T00:00:00Z"
+   ]
+  },
+  "Q1120838": {
+   "enwiki": "Como 1907",
+   "labels": {
+    "de": "Como 1907",
+    "en": "Como 1907",
+    "it": "Como 1907"
+   },
+   "aliases": {
+    "de": [
+     "Calcio Como",
+     "Como Calcio"
+    ],
+    "en": [
+     "Calcio Como",
+     "Como",
+     "Como Calcio",
+     "F.C. Como"
+    ],
+    "it": [
+     "Associazione Calcio Comense",
+     "Associazione Calcio Como",
+     "Associazione Sportiva Como",
+     "Calcio Como",
+     "Comense",
+     "Como Calcio",
+     "Como Foot-Ball Club",
+     "F.C. Como"
+    ]
+   },
+   "officialNames": [],
+   "instanceOf": [
+    "Q15944511",
+    "Q476028"
+   ],
+   "country": [
+    "Q38"
+   ],
+   "homeVenue": [
+    "Q115372"
+   ],
+   "inception": [
+    "+1907-05-25T00:00:00Z"
+   ]
+  },
+  "Q1128631": {
+   "enwiki": "Leeds United F.C.",
+   "labels": {
+    "de": "Leeds United",
+    "en": "Leeds United F.C.",
+    "it": "Leeds United F.C."
+   },
+   "aliases": {
+    "de": [
+     "Leeds United A.F.C.",
+     "Leeds United F.C.",
+     "Leeds United LFC"
+    ],
+    "en": [
+     "L.U.F.C.",
+     "LUFC",
+     "Leeds",
+     "Leeds United",
+     "Leeds United A.F.C.",
+     "Leeds United AFC",
+     "Leeds United Association Football Club",
+     "Leeds United FC",
+     "Leeds United Football Club",
+     "Leeds Utd",
+     "LeedsUnited",
+     "The Peacocks",
+     "United"
+    ],
+    "it": [
+     "Leeds United",
+     "Leeds United A.F.C.",
+     "Leeds United AFC",
+     "Leeds United Association Football Club",
+     "Leeds United FC",
+     "Leeds United Football Club"
+    ]
+   },
+   "officialNames": [
+    {
+     "text": "Leeds United Football Club",
+     "lang": "en"
+    }
+   ],
+   "instanceOf": [
+    "Q476028"
+   ],
+   "country": [
+    "Q145"
+   ],
+   "homeVenue": [
+    "Q619505"
+   ],
+   "inception": [
+    "+1919-00-00T00:00:00Z"
+   ]
+  },
+  "Q1130849": {
+   "enwiki": "Liverpool F.C.",
+   "labels": {
+    "de": "FC Liverpool",
+    "en": "Liverpool F.C.",
+    "it": "Liverpool FC"
+   },
+   "aliases": {
+    "de": [
+     "F.C. Liverpool",
+     "The Reds"
+    ],
+    "en": [
+     "L.F.C.",
+     "Liverpool",
+     "LiverpoolF.C.",
+     "LiverpoolFC"
+    ]
+   },
+   "officialNames": [
+    {
+     "text": "The Liverpool Football Club and Athletic Grounds Limited",
+     "lang": "en"
+    }
+   ],
+   "instanceOf": [
+    "Q476028"
+   ],
+   "country": [
+    "Q145"
+   ],
+   "homeVenue": [
+    "Q45671"
+   ],
+   "inception": [
+    "+1892-06-03T00:00:00Z"
+   ]
+  },
+  "Q13385": {
+   "enwiki": "Ars et Labor Ferrara Calcio",
+   "labels": {
+    "de": "SPAL Ferrara",
+    "en": "Ars et Labor Ferrara Calcio",
+    "it": "S.P.A.L."
+   },
+   "aliases": {
+    "de": [
+     "SPAL Ferrara",
+     "Società Polisportiva Ars et Labor 1907"
+    ],
+    "it": [
+     "S.P.A.L. Ferrara",
+     "SPAL",
+     "SPAL Ferrara",
+     "Società Polisportiva Ars et Labor"
+    ]
+   },
+   "officialNames": [],
+   "instanceOf": [
+    "Q103229495",
+    "Q476028"
+   ],
+   "country": [
+    "Q38"
+   ],
+   "homeVenue": [
+    "Q1575161"
+   ],
+   "inception": [
+    "+1907-00-00T00:00:00Z",
+    "+2005-00-00T00:00:00Z",
+    "+2012-00-00T00:00:00Z"
+   ]
+  },
+  "Q13391": {
+   "enwiki": "US Lecce",
+   "labels": {
+    "de": "U.S. Lecce",
+    "en": "US Lecce",
+    "it": "US Lecce"
+   },
+   "aliases": {
+    "de": [
+     "US Lecce",
+     "Unione Sportiva Lecce"
+    ],
+    "en": [
+     "Lecce",
+     "Lecce Sports Union",
+     "U.S. Lecce",
+     "U.S.L.",
+     "U.S.Lecce",
+     "USLecce",
+     "Unione Sportiva Lecce"
+    ],
+    "it": [
+     "U.S. Lecce",
+     "U.S.L.",
+     "U.S.Lecce",
+     "USLecce",
+     "Unione Sportiva Lecce"
+    ]
+   },
+   "officialNames": [],
+   "instanceOf": [
+    "Q103229495",
+    "Q476028"
+   ],
+   "country": [
+    "Q38"
+   ],
+   "homeVenue": [
+    "Q684727"
+   ],
+   "inception": [
+    "+1908-00-00T00:00:00Z",
+    "+1923-00-00T00:00:00Z",
+    "+1927-00-00T00:00:00Z",
+    "+1932-00-00T00:00:00Z",
+    "+1934-00-00T00:00:00Z"
+   ]
+  },
+  "Q141971": {
+   "enwiki": "1. FC Union Berlin",
+   "labels": {
+    "de": "1. FC Union Berlin",
+    "en": "1. FC Union Berlin",
+    "it": "1. Fußballclub Union Berlin"
+   },
+   "aliases": {
+    "de": [
+     "1. Fußballclub Union Berlin e. V.",
+     "BSG Motor Oberschöneweide",
+     "FC Olympia Oberschöneweide",
+     "FC Union Berlin",
+     "Motor Oberschöneweide",
+     "Olympia Oberschöneweide",
+     "SC Union Oberschöneweide",
+     "SG Oberschöneweide",
+     "SG Union Oberschöneweide",
+     "Union",
+     "Union Berlin",
+     "Union Oberschöneweide"
+    ],
+    "en": [
+     "1. Fußballclub Union Berlin",
+     "Berlin FC",
+     "Die Eisernen",
+     "FC Berlin",
+     "FC Union Berlin",
+     "The Iron Ones",
+     "Union Berlin"
+    ]
+   },
+   "officialNames": [
+    {
+     "text": "1. Fußballclub Union Berlin e. V.",
+     "lang": "de"
+    }
+   ],
+   "instanceOf": [
+    "Q476028"
+   ],
+   "country": [
+    "Q183"
+   ],
+   "homeVenue": [
+    "Q749172"
+   ],
+   "inception": [
+    "+1966-01-20T00:00:00Z"
+   ]
+  },
+  "Q1422": {
+   "enwiki": "Juventus FC",
+   "labels": {
+    "de": "Juventus Turin",
+    "en": "Juventus FC",
+    "it": "Juventus FC"
+   },
+   "aliases": {
+    "en": [
+     "J.F.C.",
+     "Juventus F.C.",
+     "Juventus Turin",
+     "Juventus of Turin",
+     "JuventusF.C.",
+     "JuventusFC",
+     "JuventusFootballClub"
+    ]
+   },
+   "officialNames": [],
+   "instanceOf": [
+    "Q103229495",
+    "Q476028",
+    "Q4830453",
+    "Q891723"
+   ],
+   "country": [
+    "Q172579",
+    "Q38"
+   ],
+   "homeVenue": [
+    "Q214629",
+    "Q215493",
+    "Q62149"
+   ],
+   "inception": [
+    "+1897-11-01T00:00:00Z"
+   ]
+  },
+  "Q1457": {
+   "enwiki": "UC Sampdoria",
+   "labels": {
+    "de": "Sampdoria Genua",
+    "en": "U.C. Sampdoria",
+    "it": "UC Sampdoria"
+   },
+   "aliases": {
+    "de": [
+     "Sampdoria",
+     "Sampdoria UC",
+     "Sampdoria Unione Calcio",
+     "U.C. Sampdoria",
+     "UC Sampdoria",
+     "UC Sampdoria Genua"
+    ],
+    "en": [
+     "Samp",
+     "Sampdoria Football Union",
+     "Sampdoria of Genoa",
+     "UC Sampdoria",
+     "UCS",
+     "UCS 1946"
+    ],
+    "it": [
+     "Samp",
+     "Sampdoria",
+     "Sampdoria Calcio",
+     "U.C. Sampdoria",
+     "Unione Calcio Sampdoria",
+     "Unione Calcio Sampdoria s.p.a"
+    ]
+   },
+   "officialNames": [],
+   "instanceOf": [
+    "Q103229495",
+    "Q476028"
+   ],
+   "country": [
+    "Q38"
+   ],
+   "homeVenue": [
+    "Q271568"
+   ],
+   "inception": [
+    "+1946-00-00T00:00:00Z"
+   ]
+  },
+  "Q151747": {
+   "enwiki": "Fortuna Düsseldorf",
+   "labels": {
+    "de": "Fortuna Düsseldorf",
+    "en": "Fortuna Düsseldorf",
+    "it": "Düsseldorfer Turn- und Sportverein Fortuna 1895"
+   },
+   "aliases": {
+    "de": [
+     "Düsseldorfer Turn- und Sportverein Fortuna 1895 e. V.",
+     "F95",
+     "Fortuna 95",
+     "Fortuna Düsseldorf 1895",
+     "TSV Fortuna Düsseldorf"
+    ],
+    "en": [
+     "Die Fortuna",
+     "F95",
+     "Fortuna",
+     "Fortuna 95",
+     "Fortuna Dusseldorf"
+    ],
+    "it": [
+     "Fortuna Düsseldorf"
+    ]
+   },
+   "officialNames": [],
+   "instanceOf": [
+    "Q476028"
+   ],
+   "country": [
+    "Q183"
+   ],
+   "homeVenue": [
+    "Q155351"
+   ],
+   "inception": [
+    "+1895-05-05T00:00:00Z"
+   ]
+  },
+  "Q153539": {
+   "enwiki": "SpVgg Greuther Fürth",
+   "labels": {
+    "de": "SpVgg Greuther Fürth",
+    "en": "SpVgg Greuther Fürth",
+    "it": "Spielvereinigung Greuther Fürth"
+   },
+   "aliases": {
+    "de": [
+     "Greuther Fürth",
+     "SpVgg Fürth",
+     "SpVgg. Fürth",
+     "SpVgg. Greuther Fürth",
+     "Spielvereinigung Fürth",
+     "Spielvereinigung Greuther Fürth",
+     "TSV Fürth",
+     "Tuspo Fürth"
+    ],
+    "en": [
+     "Greuther",
+     "Greuther Furth",
+     "Greuther Fürth",
+     "SGF"
+    ],
+    "it": [
+     "Greuther Furth",
+     "Greuther Fürth",
+     "SpVgg Fürth",
+     "SpVgg Greuther Fürth"
+    ]
+   },
+   "officialNames": [],
+   "instanceOf": [
+    "Q163740",
+    "Q476028",
+    "Q847017"
+   ],
+   "country": [
+    "Q183"
+   ],
+   "homeVenue": [
+    "Q684301"
+   ],
+   "inception": [
+    "+1903-09-23T00:00:00Z"
+   ]
+  },
+  "Q154053": {
+   "enwiki": "Eintracht Braunschweig",
+   "labels": {
+    "de": "Eintracht Braunschweig",
+    "en": "Eintracht Braunschweig",
+    "it": "Braunschweiger Turn- und Sportverein Eintracht von 1895"
+   },
+   "aliases": {
+    "de": [
+     "BTSV Eintracht",
+     "TSV Braunschweig"
+    ],
+    "en": [
+     "Braunschweiger Turn- und Sportverein Eintracht von 1895"
+    ],
+    "it": [
+     "Eintracht Braunschweig"
+    ]
+   },
+   "officialNames": [],
+   "instanceOf": [
+    "Q10517054",
+    "Q4498974",
+    "Q476028"
+   ],
+   "country": [
+    "Q183"
+   ],
+   "homeVenue": [
+    "Q662597"
+   ],
+   "inception": [
+    "+1895-00-00T00:00:00Z"
+   ]
+  },
+  "Q1543": {
+   "enwiki": "AC Milan",
+   "labels": {
+    "de": "AC Milan",
+    "en": "AC Milan",
+    "it": "AC Milan"
+   },
+   "aliases": {
+    "de": [
+     "A.C. Milan",
+     "A.C.M.",
+     "AC Mailand",
+     "ACM",
+     "ACMilan",
+     "Associazione Calcio Milan",
+     "Milan"
+    ],
+    "en": [
+     "A.C. Milan",
+     "A.C.M.",
+     "A.C.Milan",
+     "ACM",
+     "ACMilan",
+     "Association Football Milan",
+     "Associazione Calcio Milan",
+     "Milan"
+    ],
+    "it": [
+     "A.C. Milan",
+     "A.C.M.",
+     "A.C.Milan",
+     "ACM",
+     "ACMilan",
+     "Associazione Calcio Milan",
+     "Associazione Milan",
+     "Il Milan",
+     "Milan"
+    ]
+   },
+   "officialNames": [
+    {
+     "text": "Associazione Calcio Milan",
+     "lang": "it"
+    }
+   ],
+   "instanceOf": [
+    "Q103229495",
+    "Q476028"
+   ],
+   "country": [
+    "Q38"
+   ],
+   "homeVenue": [
+    "Q133566"
+   ],
+   "inception": [
+    "+1899-12-16T00:00:00Z"
+   ]
+  },
+  "Q15755": {
+   "enwiki": "FC Augsburg",
+   "labels": {
+    "de": "FC Augsburg",
+    "en": "FC Augsburg",
+    "it": "Fußball-Club Augsburg 1907"
+   },
+   "aliases": {
+    "de": [
+     "Fußball-Club Augsburg 1907 e. V."
+    ],
+    "en": [
+     "Augsburg",
+     "Die Fuggerstädter",
+     "FC Augsburg Football Team",
+     "FC Augsburg Soccer Team",
+     "Fußball-Club Augsburg",
+     "Fußball-Club Augsburg 1907 e. V"
+    ],
+    "it": [
+     "FC Augsburg"
+    ]
+   },
+   "officialNames": [],
+   "instanceOf": [
+    "Q15944511",
+    "Q476028"
+   ],
+   "country": [
+    "Q183"
+   ],
+   "homeVenue": [
+    "Q167418"
+   ],
+   "inception": [
+    "+1907-00-00T00:00:00Z"
+   ]
+  },
+  "Q157828": {
+   "enwiki": "Holstein Kiel",
+   "labels": {
+    "de": "Holstein Kiel",
+    "en": "Holstein Kiel",
+    "it": "Kieler Sportvereinigung Holstein von 1900"
+   },
+   "aliases": {
+    "de": [
+     "KSV Holstein",
+     "Kieler Sportvereinigung Holstein",
+     "Kieler Sportvereinigung Holstein von 1900",
+     "Kieler Sportvereinigung Holstein von 1900 e. V."
+    ],
+    "en": [
+     "Die Störche",
+     "The Storks"
+    ],
+    "it": [
+     "Holstein Kiel"
+    ]
+   },
+   "officialNames": [],
+   "instanceOf": [
+    "Q476028",
+    "Q847017"
+   ],
+   "country": [
+    "Q183"
+   ],
+   "homeVenue": [
+    "Q872915"
+   ],
+   "inception": [
+    "+1900-10-07T00:00:00Z"
+   ]
+  },
+  "Q15786": {
+   "enwiki": "1. FC Nürnberg",
+   "labels": {
+    "de": "1. FC Nürnberg",
+    "en": "1. FC Nürnberg",
+    "it": "1. Fußball-Club Nürnberg Verein für Leibesübungen"
+   },
+   "aliases": {
+    "de": [
+     "1. Fußball-Club Nürnberg, Verein für Leibesübungen e. V.",
+     "Der Club",
+     "FCN"
+    ],
+    "en": [
+     "1. FC Nurnberg",
+     "1. FCN"
+    ],
+    "it": [
+     "1. FC Norimberga",
+     "1. FC Nürnberg",
+     "1. FCN",
+     "FC Norimberga"
+    ]
+   },
+   "officialNames": [],
+   "instanceOf": [
+    "Q10517054",
+    "Q476028",
+    "Q847017"
+   ],
+   "country": [
+    "Q183"
+   ],
+   "homeVenue": [
+    "Q152599"
+   ],
+   "inception": [
+    "+1900-05-04T00:00:00Z"
+   ]
+  },
+  "Q15789": {
+   "enwiki": "FC Bayern Munich",
+   "labels": {
+    "de": "FC Bayern München",
+    "en": "FC Bayern Munich",
+    "it": "Fußball-Club Bayern München"
+   },
+   "aliases": {
+    "de": [
+     "Bayern",
+     "Bayern München",
+     "FC Bayern",
+     "FCB",
+     "Fußball-Club Bayern München e. V."
+    ],
+    "en": [
+     "Bavaria Munich",
+     "Bayern",
+     "Bayern Muenchen",
+     "Bayern Munchen",
+     "Bayern Munich",
+     "Bayern München",
+     "Bayern of Munich",
+     "Die Bayernf",
+     "F.C. Bayern Munich",
+     "FC Bavaria Munich",
+     "FC Bayern Muenchen",
+     "FC Bayern Munchen",
+     "FC Bayern München",
+     "FC Hollywood",
+     "FCB Munich",
+     "FCBM",
+     "FCBM 1900",
+     "Munich"
+    ],
+    "it": [
+     "Bayern Monaco",
+     "Bayern München",
+     "FC Bayern München",
+     "Fußball-Club Bayern München AG"
+    ]
+   },
+   "officialNames": [],
+   "instanceOf": [
+    "Q476028",
+    "Q847017"
+   ],
+   "country": [
+    "Q183"
+   ],
+   "homeVenue": [
+    "Q127429",
+    "Q131610",
+    "Q254903"
+   ],
+   "inception": [
+    "+1900-02-27T00:00:00Z"
+   ]
+  },
+  "Q160532": {
+   "enwiki": "SC Paderborn 07",
+   "labels": {
+    "de": "SC Paderborn 07",
+    "en": "SC Paderborn 07",
+    "it": "Sport-Club Paderborn 07"
+   },
+   "aliases": {
+    "de": [
+     "SC Paderborn",
+     "SV 1907 Schloss Neuhaus",
+     "TuS Schloss Neuhaus"
+    ],
+    "en": [
+     "Die Ostwestfalen",
+     "Paderborn 07",
+     "SCP 07",
+     "Sport-Club Paderborn 07 e.V."
+    ],
+    "it": [
+     "Paderborn 07",
+     "SC Paderborn",
+     "SC Paderborn 07"
+    ]
+   },
+   "officialNames": [],
+   "instanceOf": [
+    "Q476028"
+   ],
+   "country": [
+    "Q183"
+   ],
+   "homeVenue": [
+    "Q567402"
+   ],
+   "inception": [
+    "+1907-00-00T00:00:00Z"
+   ]
+  },
+  "Q162251": {
+   "enwiki": "1. FC Heidenheim",
+   "labels": {
+    "de": "1. FC Heidenheim 1846",
+    "en": "1. FC Heidenheim 1846",
+    "it": "1. Fussballclub Heidenheim 1846"
+   },
+   "aliases": {
+    "de": [
+     "1. FC Heidenheim",
+     "1. Fussballclub Heidenheim 1846",
+     "1. Fussballclub Heidenheim 1846 e. V."
+    ],
+    "en": [
+     "FCH",
+     "Heidenheim"
+    ]
+   },
+   "officialNames": [],
+   "instanceOf": [
+    "Q163740",
+    "Q476028"
+   ],
+   "country": [
+    "Q183"
+   ],
+   "homeVenue": [
+    "Q548138"
+   ],
+   "inception": [
+    "+2007-00-00T00:00:00Z"
+   ]
+  },
+  "Q170117": {
+   "enwiki": "FC Ingolstadt 04",
+   "labels": {
+    "de": "FC Ingolstadt 04",
+    "en": "FC Ingolstadt 04",
+    "it": "Fußball-Club 2004 Ingolstadt"
+   },
+   "aliases": {
+    "de": [
+     "FC Ingolstadt",
+     "Fußball-Club Ingolstadt 04 e.V"
+    ],
+    "it": [
+     "ESV Ingolstadt",
+     "FC Ingolstadt 04",
+     "MTV Ingolstadt"
+    ]
+   },
+   "officialNames": [
+    {
+     "text": "Fußballclub Ingolstadt 04 e.V.",
+     "lang": "de"
+    }
+   ],
+   "instanceOf": [
+    "Q476028"
+   ],
+   "country": [
+    "Q183"
+   ],
+   "homeVenue": [
+    "Q479619"
+   ],
+   "inception": [
+    "+2004-02-05T00:00:00Z"
+   ]
+  },
+  "Q18519": {
+   "enwiki": "Lincoln City F.C.",
+   "labels": {
+    "de": "Lincoln City",
+    "en": "Lincoln City F.C.",
+    "it": "Lincoln City Football Club"
+   },
+   "aliases": {
+    "en": [
+     "City",
+     "L.C.F.C.",
+     "LCFC",
+     "Lincoln",
+     "Lincoln City",
+     "Lincoln City FC",
+     "Lincoln City Football Club",
+     "The Imps"
+    ]
+   },
+   "officialNames": [],
+   "instanceOf": [
+    "Q476028"
+   ],
+   "country": [
+    "Q145"
+   ],
+   "homeVenue": [
+    "Q619105"
+   ],
+   "inception": [
+    "+1884-00-00T00:00:00Z"
+   ]
+  },
+  "Q18520": {
+   "enwiki": "Luton Town F.C.",
+   "labels": {
+    "de": "Luton Town",
+    "en": "Luton Town F.C.",
+    "it": "Luton Town Football Club"
+   },
+   "aliases": {
+    "en": [
+     "LTFC",
+     "Luton",
+     "Luton Town",
+     "Luton Town FC",
+     "Luton Town Football Club",
+     "The Hatters",
+     "Town"
+    ]
+   },
+   "officialNames": [
+    {
+     "text": "Luton Town Football Club",
+     "lang": "en"
+    }
+   ],
+   "instanceOf": [
+    "Q476028"
+   ],
+   "country": [
+    "Q145"
+   ],
+   "homeVenue": [
+    "Q1613767"
+   ],
+   "inception": [
+    "+1885-04-11T00:00:00Z"
+   ]
+  },
+  "Q18529": {
+   "enwiki": "Wrexham A.F.C.",
+   "labels": {
+    "de": "AFC Wrexham",
+    "en": "Wrexham A.F.C.",
+    "it": "Wrexham A.F.C."
+   },
+   "aliases": {
+    "en": [
+     "The Dragons",
+     "WAFC",
+     "WFC",
+     "Wrexham",
+     "Wrexham AFC",
+     "Wrexham Association Football Club",
+     "Wrexham FC",
+     "Wrexham Football Club"
+    ],
+    "it": [
+     "Wrexham AFC",
+     "Wrexham Association Football Club",
+     "Wrexham F.C."
+    ]
+   },
+   "officialNames": [
+    {
+     "text": "Wrexham Association Football Club",
+     "lang": "en"
+    }
+   ],
+   "instanceOf": [
+    "Q476028"
+   ],
+   "country": [
+    "Q145",
+    "Q25"
+   ],
+   "homeVenue": [
+    "Q1202579"
+   ],
+   "inception": [
+    "+1864-00-00T00:00:00Z"
+   ]
+  },
+  "Q18656": {
+   "enwiki": "Manchester United F.C.",
+   "labels": {
+    "de": "Manchester United",
+    "en": "Manchester United F.C.",
+    "it": "Manchester United FC"
+   },
+   "aliases": {
+    "de": [
+     "MUFC",
+     "Man U.",
+     "Man United",
+     "ManU",
+     "ManUtd",
+     "Manchester United F.C.",
+     "Manchester United FC",
+     "Manchester United Football Club",
+     "Manchester Utd.",
+     "Newton Heath F.C.",
+     "Newton Heath FC",
+     "Red Devils",
+     "United"
+    ],
+    "en": [
+     "MUFC",
+     "Man U",
+     "Man United",
+     "Man Utd",
+     "Manchester United",
+     "Manchester United FC",
+     "Manchester United Football Club",
+     "Red Devils"
+    ],
+    "it": [
+     "Manchester United",
+     "Manchester United Football Club"
+    ]
+   },
+   "officialNames": [
+    {
+     "text": "Manchester United Football Club",
+     "lang": "en"
+    },
+    {
+     "text": "Newton Heath Football Club",
+     "lang": "en"
+    },
+    {
+     "text": "Newton Heath LYR Football Club",
+     "lang": "en"
+    }
+   ],
+   "instanceOf": [
+    "Q103229495",
+    "Q476028",
+    "Q4830453",
+    "Q891723"
+   ],
+   "country": [
+    "Q145"
+   ],
+   "homeVenue": [
+    "Q83457"
+   ],
+   "inception": [
+    "+1878-00-00T00:00:00Z"
+   ]
+  },
+  "Q18659": {
+   "enwiki": "Swansea City A.F.C.",
+   "labels": {
+    "de": "Swansea City",
+    "en": "Swansea City A.F.C.",
+    "it": "Swansea City Association Football Club"
+   },
+   "aliases": {
+    "de": [
+     "Swansea City AFC"
+    ],
+    "en": [
+     "City",
+     "SCAFC",
+     "Swansea",
+     "Swansea City",
+     "Swansea City AFC",
+     "Swansea City Association Football Club",
+     "The Jacks",
+     "The Swans"
+    ],
+    "it": [
+     "Swansea City",
+     "Swansea City AFC"
+    ]
+   },
+   "officialNames": [
+    {
+     "text": "Swansea City Association Football Club",
+     "lang": "en"
+    }
+   ],
+   "instanceOf": [
+    "Q476028"
+   ],
+   "country": [
+    "Q145"
+   ],
+   "homeVenue": [
+    "Q580480"
+   ],
+   "inception": [
+    "+1912-00-00T00:00:00Z"
+   ]
+  },
+  "Q18661": {
+   "enwiki": "Middlesbrough F.C.",
+   "labels": {
+    "de": "FC Middlesbrough",
+    "en": "Middlesbrough F.C.",
+    "it": "Middlesbrough Football Club"
+   },
+   "aliases": {
+    "en": [
+     "MFC",
+     "Middlesbrough",
+     "Middlesbrough FC",
+     "Middlesbrough Football Club",
+     "The Boro"
+    ]
+   },
+   "officialNames": [
+    {
+     "text": "Middlesbrough Football Club",
+     "lang": "en"
+    }
+   ],
+   "instanceOf": [
+    "Q476028"
+   ],
+   "country": [
+    "Q145"
+   ],
+   "homeVenue": [
+    "Q822886"
+   ],
+   "inception": [
+    "+1876-00-00T00:00:00Z"
+   ]
+  },
+  "Q18662": {
+   "enwiki": "Cardiff City F.C.",
+   "labels": {
+    "de": "Cardiff City",
+    "en": "Cardiff City F.C.",
+    "it": "Cardiff City Football Club"
+   },
+   "aliases": {
+    "de": [
+     "Cardiff City FC",
+     "Cardiff City Football Club"
+    ],
+    "en": [
+     "CCFC",
+     "Cardiff",
+     "Cardiff City",
+     "Cardiff City FC",
+     "Cardiff City Football Club",
+     "City",
+     "The Bluebirds"
+    ]
+   },
+   "officialNames": [
+    {
+     "text": "Cardiff City Football Club",
+     "lang": "cy"
+    }
+   ],
+   "instanceOf": [
+    "Q476028"
+   ],
+   "country": [
+    "Q145"
+   ],
+   "homeVenue": [
+    "Q867902"
+   ],
+   "inception": [
+    "+1899-00-00T00:00:00Z"
+   ]
+  },
+  "Q18708": {
+   "enwiki": "Fulham F.C.",
+   "labels": {
+    "de": "FC Fulham",
+    "en": "Fulham F.C.",
+    "it": "Fulham Football Club"
+   },
+   "aliases": {
+    "de": [
+     "Fulham Football Club"
+    ],
+    "en": [
+     "FFC",
+     "Fulham",
+     "Fulham FC",
+     "Fulham Football Club",
+     "The Cottagers"
+    ]
+   },
+   "officialNames": [
+    {
+     "text": "Fulham Football Club",
+     "lang": "en"
+    }
+   ],
+   "instanceOf": [
+    "Q476028"
+   ],
+   "country": [
+    "Q145"
+   ],
+   "homeVenue": [
+    "Q318043"
+   ],
+   "inception": [
+    "+1879-00-00T00:00:00Z"
+   ]
+  },
+  "Q18711": {
+   "enwiki": "Aston Villa F.C.",
+   "labels": {
+    "de": "Aston Villa",
+    "en": "Aston Villa F.C.",
+    "it": "Aston Villa F.C."
+   },
+   "aliases": {
+    "de": [
+     "Aston Villa Football Club"
+    ],
+    "en": [
+     "AVFC",
+     "Aston Villa",
+     "Aston Villa FC",
+     "Aston Villa Football Club",
+     "The Villa",
+     "The Villans",
+     "Villa"
+    ],
+    "it": [
+     "AVFC",
+     "Aston Villa",
+     "Aston Villa FC",
+     "Aston Villa Football Club"
+    ]
+   },
+   "officialNames": [
+    {
+     "text": "Aston Villa Football Club",
+     "lang": "en"
+    }
+   ],
+   "instanceOf": [
+    "Q476028"
+   ],
+   "country": [
+    "Q145"
+   ],
+   "homeVenue": [
+    "Q175339"
+   ],
+   "inception": [
+    "+1874-11-21T00:00:00Z"
+   ]
+  },
+  "Q18716": {
+   "enwiki": "Newcastle United F.C.",
+   "labels": {
+    "de": "Newcastle United",
+    "en": "Newcastle United F.C.",
+    "it": "Newcastle United Football Club"
+   },
+   "aliases": {
+    "de": [
+     "Newcastle"
+    ],
+    "en": [
+     "NUFC",
+     "Newcastle",
+     "Newcastle United",
+     "Newcastle United FC",
+     "Newcastle United Football Club",
+     "The Magpies"
+    ],
+    "it": [
+     "Newcastle United F.C."
+    ]
+   },
+   "officialNames": [
+    {
+     "text": "Newcastle United Football Club",
+     "lang": "en"
+    }
+   ],
+   "instanceOf": [
+    "Q476028"
+   ],
+   "country": [
+    "Q145"
+   ],
+   "homeVenue": [
+    "Q191774"
+   ],
+   "inception": [
+    "+1892-12-09T00:00:00Z"
+   ]
+  },
+  "Q18721": {
+   "enwiki": "Norwich City F.C.",
+   "labels": {
+    "de": "Norwich City",
+    "en": "Norwich City F.C.",
+    "it": "Norwich City Football Club"
+   },
+   "aliases": {
+    "de": [
+     "Norwich City Football Club"
+    ],
+    "en": [
+     "City",
+     "NCFC",
+     "Norwich",
+     "Norwich City",
+     "Norwich City FC",
+     "Norwich City Football Club",
+     "The Canaries"
+    ]
+   },
+   "officialNames": [
+    {
+     "text": "Norwich City Football Club",
+     "lang": "en"
+    }
+   ],
+   "instanceOf": [
+    "Q476028"
+   ],
+   "country": [
+    "Q145"
+   ],
+   "homeVenue": [
+    "Q123017"
+   ],
+   "inception": [
+    "+1902-06-17T00:00:00Z"
+   ]
+  },
+  "Q18723": {
+   "enwiki": "Queens Park Rangers F.C.",
+   "labels": {
+    "de": "Queens Park Rangers",
+    "en": "Queens Park Rangers F.C.",
+    "it": "Queens Park Rangers F.C."
+   },
+   "aliases": {
+    "en": [
+     "QPRFC",
+     "Queens Park Rangers",
+     "Queens Park Rangers FC",
+     "Queens Park Rangers Football Club",
+     "The Hoops",
+     "The Rs"
+    ],
+    "it": [
+     "Queens Park Rangers Football Club"
+    ]
+   },
+   "officialNames": [
+    {
+     "text": "Queens Park Rangers Football Club",
+     "lang": "en"
+    }
+   ],
+   "instanceOf": [
+    "Q476028"
+   ],
+   "country": [
+    "Q145"
+   ],
+   "homeVenue": [
+    "Q31670"
+   ],
+   "inception": [
+    "+1882-00-00T00:00:00Z"
+   ]
+  },
+  "Q18729": {
+   "enwiki": "Reading F.C.",
+   "labels": {
+    "de": "FC Reading",
+    "en": "Reading F.C.",
+    "it": "Reading F.C."
+   },
+   "aliases": {
+    "en": [
+     "RFC",
+     "Reading",
+     "Reading FC",
+     "Reading Football Club",
+     "The Royals"
+    ],
+    "it": [
+     "Reading Football Club"
+    ]
+   },
+   "officialNames": [
+    {
+     "text": "Reading Football Club",
+     "lang": "en"
+    }
+   ],
+   "instanceOf": [
+    "Q476028"
+   ],
+   "country": [
+    "Q145"
+   ],
+   "homeVenue": [
+    "Q31656"
+   ],
+   "inception": [
+    "+1871-00-00T00:00:00Z"
+   ]
+  },
+  "Q18732": {
+   "enwiki": "Southampton F.C.",
+   "labels": {
+    "de": "FC Southampton",
+    "en": "Southampton F.C.",
+    "it": "Southampton Football Club"
+   },
+   "aliases": {
+    "en": [
+     "S.F.C.",
+     "SFC",
+     "Southampton",
+     "Southampton FC",
+     "Southampton Football Club",
+     "SouthamptonFC"
+    ]
+   },
+   "officialNames": [
+    {
+     "text": "Southampton Football Club",
+     "lang": "en"
+    }
+   ],
+   "instanceOf": [
+    "Q476028"
+   ],
+   "country": [
+    "Q145"
+   ],
+   "homeVenue": [
+    "Q567339"
+   ],
+   "inception": [
+    "+1885-11-21T00:00:00Z"
+   ]
+  },
+  "Q18736": {
+   "enwiki": "Stoke City F.C.",
+   "labels": {
+    "de": "Stoke City",
+    "en": "Stoke City F.C.",
+    "it": "Stoke City Football Club"
+   },
+   "aliases": {
+    "en": [
+     "City",
+     "SCFC",
+     "Stoke",
+     "Stoke City",
+     "Stoke City FC",
+     "Stoke City Football Club",
+     "The Potters"
+    ]
+   },
+   "officialNames": [
+    {
+     "text": "Stoke City Football Club",
+     "lang": "en"
+    }
+   ],
+   "instanceOf": [
+    "Q476028"
+   ],
+   "country": [
+    "Q145"
+   ],
+   "homeVenue": [
+    "Q500922"
+   ],
+   "inception": [
+    "+1863-00-00T00:00:00Z"
+   ]
+  },
+  "Q18739": {
+   "enwiki": "Sunderland A.F.C.",
+   "labels": {
+    "de": "AFC Sunderland",
+    "en": "Sunderland A.F.C.",
+    "it": "Sunderland A.F.C."
+   },
+   "aliases": {
+    "de": [
+     "Sunderland Association Football Club",
+     "The Black Cats"
+    ],
+    "en": [
+     "SAFC",
+     "Sunderland",
+     "Sunderland AFC",
+     "Sunderland Association Football Club",
+     "The Black Cats"
+    ],
+    "it": [
+     "Sunderland Association Football Club"
+    ]
+   },
+   "officialNames": [
+    {
+     "text": "Sunderland Association Football Club",
+     "lang": "en"
+    }
+   ],
+   "instanceOf": [
+    "Q476028"
+   ],
+   "country": [
+    "Q145"
+   ],
+   "homeVenue": [
+    "Q31969"
+   ],
+   "inception": [
+    "+1879-00-00T00:00:00Z"
+   ]
+  },
+  "Q18741": {
+   "enwiki": "Tottenham Hotspur F.C.",
+   "labels": {
+    "de": "Tottenham Hotspur",
+    "en": "Tottenham Hotspur F.C.",
+    "it": "Tottenham Hotspur F.C."
+   },
+   "aliases": {
+    "de": [
+     "Spurs",
+     "Tottenham Hotspur FC",
+     "Tottenham Hotspur Football Club"
+    ],
+    "en": [
+     "Hotspur",
+     "Spurs",
+     "THFC",
+     "The Lilywhites",
+     "Tottenham",
+     "Tottenham Hotspur",
+     "Tottenham Hotspur FC",
+     "Tottenham Hotspur Football Club"
+    ],
+    "it": [
+     "Spurs",
+     "Tottenham Hotspur FC",
+     "Tottenham Hotspur Football Club"
+    ]
+   },
+   "officialNames": [
+    {
+     "text": "Tottenham Hotspur Football Club",
+     "lang": "en"
+    }
+   ],
+   "instanceOf": [
+    "Q476028"
+   ],
+   "country": [
+    "Q145"
+   ],
+   "homeVenue": [
+    "Q186425",
+    "Q55074091"
+   ],
+   "inception": [
+    "+1882-09-05T00:00:00Z"
+   ]
+  },
+  "Q18744": {
+   "enwiki": "West Bromwich Albion F.C.",
+   "labels": {
+    "de": "West Bromwich Albion",
+    "en": "West Bromwich Albion F.C.",
+    "it": "West Bromwich Albion Football Club"
+   },
+   "aliases": {
+    "en": [
+     "The Albion",
+     "The Baggies",
+     "The Throstles",
+     "WBAFC",
+     "West Brom",
+     "West Bromwich Albion",
+     "West Bromwich Albion FC",
+     "West Bromwich Albion Football Club"
+    ]
+   },
+   "officialNames": [
+    {
+     "text": "West Bromwich Albion Football Club",
+     "lang": "en"
+    }
+   ],
+   "instanceOf": [
+    "Q476028"
+   ],
+   "country": [
+    "Q145"
+   ],
+   "homeVenue": [
+    "Q31678"
+   ],
+   "inception": [
+    "+1878-00-00T00:00:00Z"
+   ]
+  },
+  "Q18747": {
+   "enwiki": "West Ham United F.C.",
+   "labels": {
+    "de": "West Ham United",
+    "en": "West Ham United F.C.",
+    "it": "West Ham Utd FC"
+   },
+   "aliases": {
+    "de": [
+     "West Ham United F.C.",
+     "West Ham United FC",
+     "West Ham United Football Club"
+    ],
+    "en": [
+     "The Hammers",
+     "The Irons",
+     "United",
+     "WHU",
+     "WHUFC",
+     "West Ham",
+     "West Ham United",
+     "West Ham United FC",
+     "West Ham United Football Club"
+    ],
+    "it": [
+     "West Ham United Football Club"
+    ]
+   },
+   "officialNames": [
+    {
+     "text": "West Ham United Football Club",
+     "lang": "en"
+    }
+   ],
+   "instanceOf": [
+    "Q476028"
+   ],
+   "country": [
+    "Q145"
+   ],
+   "homeVenue": [
+    "Q172190"
+   ],
+   "inception": [
+    "+1895-00-00T00:00:00Z"
+   ]
+  },
+  "Q18750": {
+   "enwiki": "Wigan Athletic F.C.",
+   "labels": {
+    "de": "Wigan Athletic",
+    "en": "Wigan Athletic F.C.",
+    "it": "Wigan Athletic Football Club"
+   },
+   "aliases": {
+    "de": [
+     "Wigan Athletic FC"
+    ],
+    "en": [
+     "Athletic",
+     "The Latics",
+     "WAFC",
+     "Wigan",
+     "Wigan Athletic",
+     "Wigan Athletic FC",
+     "Wigan Athletic Football Club"
+    ],
+    "it": [
+     "Wigan Athletic FC"
+    ]
+   },
+   "officialNames": [
+    {
+     "text": "Wigan Athletic Football Club",
+     "lang": "en"
+    }
+   ],
+   "instanceOf": [
+    "Q476028"
+   ],
+   "country": [
+    "Q145"
+   ],
+   "homeVenue": [
+    "Q494388"
+   ],
+   "inception": [
+    "+1932-00-00T00:00:00Z"
+   ]
+  },
+  "Q1886": {
+   "enwiki": "Atalanta BC",
+   "labels": {
+    "de": "Atalanta Bergamo",
+    "en": "Atalanta BC",
+    "it": "Atalanta Bergamasca Calcio"
+   },
+   "aliases": {
+    "en": [
+     "Atalanta",
+     "Atalanta B.C.",
+     "Atalanta Bergamasca Calcio",
+     "Atalanta Bergamo",
+     "AtalantaB.C.",
+     "AtalantaBC"
+    ],
+    "it": [
+     "A.B.C.",
+     "Atalanta",
+     "Atalanta B.C.",
+     "Atalanta BC",
+     "AtalantaB.C.",
+     "AtalantaBC"
+    ]
+   },
+   "officialNames": [
+    {
+     "text": "Atalanta Bergamasca Calcio",
+     "lang": "it"
+    }
+   ],
+   "instanceOf": [
+    "Q103229495",
+    "Q476028"
+   ],
+   "country": [
+    "Q38"
+   ],
+   "homeVenue": [
+    "Q780526"
+   ],
+   "inception": [
+    "+1907-10-17T00:00:00Z",
+    "+1920-03-30T00:00:00Z"
+   ]
+  },
+  "Q1893": {
+   "enwiki": "Bologna FC 1909",
+   "labels": {
+    "de": "FC Bologna",
+    "en": "Bologna F.C. 1909",
+    "it": "Bologna FC 1909"
+   },
+   "aliases": {
+    "de": [
+     "Bologna F.C. 1909"
+    ],
+    "en": [
+     "BFC1909",
+     "Bologna",
+     "Bologna FC 1909",
+     "Bologna Football Club",
+     "Bologna Football Club 1909",
+     "BolognaFC1909"
+    ],
+    "it": [
+     "BFC1909",
+     "Bologna Calcio",
+     "Bologna FC",
+     "Bologna Football Club 1909"
+    ]
+   },
+   "officialNames": [
+    {
+     "text": "Bologna Football Club 1909",
+     "lang": "it"
+    }
+   ],
+   "instanceOf": [
+    "Q103229495",
+    "Q476028"
+   ],
+   "country": [
+    "Q38"
+   ],
+   "homeVenue": [
+    "Q757182"
+   ],
+   "inception": [
+    "+1909-10-03T00:00:00Z",
+    "+1993-00-00T00:00:00Z"
+   ]
+  },
+  "Q1900": {
+   "enwiki": "Cagliari Calcio",
+   "labels": {
+    "de": "Cagliari Calcio",
+    "en": "Cagliari Calcio",
+    "it": "Cagliari Calcio"
+   },
+   "aliases": {
+    "en": [
+     "Cagliari"
+    ],
+    "it": [
+     "Cagliari",
+     "Cagliari Football Club",
+     "Casteddu",
+     "Club Sportivo Cagliari",
+     "Unione Sportiva Cagliari"
+    ]
+   },
+   "officialNames": [],
+   "instanceOf": [
+    "Q103229495",
+    "Q476028"
+   ],
+   "country": [
+    "Q38"
+   ],
+   "homeVenue": [
+    "Q104351532",
+    "Q1086620",
+    "Q24839",
+    "Q30880646",
+    "Q3967740",
+    "Q48804509",
+    "Q754200"
+   ],
+   "inception": [
+    "+1920-00-00T00:00:00Z"
+   ]
+  },
+  "Q19442": {
+   "enwiki": "Barnsley F.C.",
+   "labels": {
+    "de": "FC Barnsley",
+    "en": "Barnsley F.C.",
+    "it": "Barnsley Football Club"
+   },
+   "aliases": {
+    "en": [
+     "BFC",
+     "Barnsley",
+     "Barnsley FC",
+     "Barnsley Football Club",
+     "Barnsley St. Peter's",
+     "The Reds",
+     "The Tykes"
+    ]
+   },
+   "officialNames": [
+    {
+     "text": "Barnsley Football Club",
+     "lang": "en"
+    }
+   ],
+   "instanceOf": [
+    "Q476028"
+   ],
+   "country": [
+    "Q145"
+   ],
+   "homeVenue": [
+    "Q1138270"
+   ],
+   "inception": [
+    "+1887-00-00T00:00:00Z"
+   ]
+  },
+  "Q19444": {
+   "enwiki": "Birmingham City F.C.",
+   "labels": {
+    "de": "Birmingham City",
+    "en": "Birmingham City F.C.",
+    "it": "Birmingham City Football Club"
+   },
+   "aliases": {
+    "de": [
+     "Birmingham City F.C.",
+     "Birmingham City Football Club"
+    ],
+    "en": [
+     "BCFC",
+     "Birmingham",
+     "Birmingham City",
+     "Birmingham City FC",
+     "Birmingham City Football Club",
+     "Blues",
+     "City"
+    ]
+   },
+   "officialNames": [
+    {
+     "text": "Birmingham City Football Club",
+     "lang": "en"
+    }
+   ],
+   "instanceOf": [
+    "Q476028"
+   ],
+   "country": [
+    "Q145"
+   ],
+   "homeVenue": [
+    "Q819179"
+   ],
+   "inception": [
+    "+1875-00-00T00:00:00Z"
+   ]
+  },
+  "Q19446": {
+   "enwiki": "Blackburn Rovers F.C.",
+   "labels": {
+    "de": "Blackburn Rovers",
+    "en": "Blackburn Rovers F.C.",
+    "it": "Blackburn Rovers Football Club"
+   },
+   "aliases": {
+    "en": [
+     "BRFC",
+     "Blackburn",
+     "Blackburn Rovers",
+     "Blackburn Rovers FC",
+     "Blackburn Rovers Football Club",
+     "Rovers"
+    ]
+   },
+   "officialNames": [
+    {
+     "text": "Blackburn Rovers Football Club",
+     "lang": "en"
+    }
+   ],
+   "instanceOf": [
+    "Q476028"
+   ],
+   "country": [
+    "Q145"
+   ],
+   "homeVenue": [
+    "Q245085"
+   ],
+   "inception": [
+    "+1875-00-00T00:00:00Z"
+   ]
+  },
+  "Q19449": {
+   "enwiki": "Blackpool F.C.",
+   "labels": {
+    "de": "FC Blackpool",
+    "en": "Blackpool F.C.",
+    "it": "Blackpool Football Club"
+   },
+   "aliases": {
+    "en": [
+     "BFC",
+     "Blackpool",
+     "Blackpool FC",
+     "Blackpool Football Club",
+     "The Pool",
+     "The Seasiders",
+     "The Tangerines"
+    ]
+   },
+   "officialNames": [
+    {
+     "text": "Blackpool Football Club",
+     "lang": "en"
+    }
+   ],
+   "instanceOf": [
+    "Q476028"
+   ],
+   "country": [
+    "Q145"
+   ],
+   "homeVenue": [
+    "Q870859"
+   ],
+   "inception": [
+    "+1887-07-26T00:00:00Z"
+   ]
+  },
+  "Q19451": {
+   "enwiki": "Bolton Wanderers F.C.",
+   "labels": {
+    "de": "Bolton Wanderers",
+    "en": "Bolton Wanderers F.C.",
+    "it": "Bolton Wanderers FC"
+   },
+   "aliases": {
+    "en": [
+     "BWFC",
+     "Bolton",
+     "Bolton Wanderers",
+     "Bolton Wanderers FC",
+     "Bolton Wanderers Football Club",
+     "The Trotters",
+     "Wanderers"
+    ]
+   },
+   "officialNames": [
+    {
+     "text": "Bolton Wanderers Football Club",
+     "lang": "en"
+    }
+   ],
+   "instanceOf": [
+    "Q476028"
+   ],
+   "country": [
+    "Q145"
+   ],
+   "homeVenue": [
+    "Q242772"
+   ],
+   "inception": [
+    "+1874-00-00T00:00:00Z"
+   ]
+  },
+  "Q19453": {
+   "enwiki": "Brighton & Hove Albion F.C.",
+   "labels": {
+    "de": "Brighton & Hove Albion",
+    "en": "Brighton & Hove Albion F.C.",
+    "it": "Brighton & Hove Albion Football Club"
+   },
+   "aliases": {
+    "de": [
+     "The Seagulls"
+    ],
+    "en": [
+     "Albion",
+     "BHA",
+     "BHAFC",
+     "Brighton",
+     "Brighton & Hove",
+     "Brighton & Hove Albion",
+     "Brighton & Hove Albion FC",
+     "Brighton & Hove Albion Football Club",
+     "Brighton F.C.",
+     "Brighton FC",
+     "Brighton and Hove",
+     "Brighton and Hove Albion",
+     "Brighton and Hove Albion F.C.",
+     "Brighton and Hove Albion FC",
+     "Brighton and Hove Albion Football Club",
+     "The Seagulls"
+    ]
+   },
+   "officialNames": [
+    {
+     "text": "Brighton & Hove Albion Football Club",
+     "lang": "en"
+    }
+   ],
+   "instanceOf": [
+    "Q20639856",
+    "Q476028"
+   ],
+   "country": [
+    "Q145"
+   ],
+   "homeVenue": [
+    "Q619409"
+   ],
+   "inception": [
+    "+1901-06-24T00:00:00Z"
+   ]
+  },
+  "Q19456": {
+   "enwiki": "Bristol City F.C.",
+   "labels": {
+    "de": "Bristol City",
+    "en": "Bristol City F.C.",
+    "it": "Bristol City F.C."
+   },
+   "aliases": {
+    "en": [
+     "BCFC",
+     "Bristol City",
+     "Bristol City FC",
+     "Bristol City Football Club",
+     "City",
+     "The Robins"
+    ],
+    "it": [
+     "Bristol City Football Club"
+    ]
+   },
+   "officialNames": [
+    {
+     "text": "Bristol City Football Club",
+     "lang": "en"
+    }
+   ],
+   "instanceOf": [
+    "Q476028"
+   ],
+   "country": [
+    "Q145"
+   ],
+   "homeVenue": [
+    "Q726370"
+   ],
+   "inception": [
+    "+1897-00-00T00:00:00Z"
+   ]
+  },
+  "Q19458": {
+   "enwiki": "Burnley F.C.",
+   "labels": {
+    "de": "FC Burnley",
+    "en": "Burnley F.C.",
+    "it": "Burnley Football Club"
+   },
+   "aliases": {
+    "en": [
+     "BFC",
+     "Burnley",
+     "Burnley FC",
+     "Burnley Football Club",
+     "The Clarets"
+    ]
+   },
+   "officialNames": [
+    {
+     "text": "Burnley Football Club",
+     "lang": "en"
+    }
+   ],
+   "instanceOf": [
+    "Q476028"
+   ],
+   "country": [
+    "Q145"
+   ],
+   "homeVenue": [
+    "Q683112"
+   ],
+   "inception": [
+    "+1882-00-00T00:00:00Z"
+   ]
+  },
+  "Q19462": {
+   "enwiki": "Charlton Athletic F.C.",
+   "labels": {
+    "de": "Charlton Athletic",
+    "en": "Charlton Athletic F.C.",
+    "it": "Charlton Athletic Football Club"
+   },
+   "aliases": {
+    "en": [
+     "Athletic",
+     "CAFC",
+     "Charlton",
+     "Charlton Athletic",
+     "Charlton Athletic FC",
+     "Charlton Athletic Football Club",
+     "The Addicks"
+    ]
+   },
+   "officialNames": [
+    {
+     "text": "Charlton Athletic Football Club",
+     "lang": "en"
+    }
+   ],
+   "instanceOf": [
+    "Q476028"
+   ],
+   "country": [
+    "Q145"
+   ],
+   "homeVenue": [
+    "Q958319"
+   ],
+   "inception": [
+    "+1905-06-09T00:00:00Z"
+   ]
+  },
+  "Q19467": {
+   "enwiki": "Crystal Palace F.C.",
+   "labels": {
+    "de": "Crystal Palace",
+    "en": "Crystal Palace F.C.",
+    "it": "Crystal Palace Football Club"
+   },
+   "aliases": {
+    "de": [
+     "Crystal Palace F.C.",
+     "Crystal Palace FC",
+     "Crystal Palace Football Club"
+    ],
+    "en": [
+     "CPFC",
+     "Crystal Palace",
+     "Crystal Palace FC",
+     "Crystal Palace Football Club",
+     "Palace",
+     "The Eagles",
+     "The Glaziers"
+    ]
+   },
+   "officialNames": [
+    {
+     "text": "Crystal Palace Football Club",
+     "lang": "en"
+    }
+   ],
+   "instanceOf": [
+    "Q476028"
+   ],
+   "country": [
+    "Q145"
+   ],
+   "homeVenue": [
+    "Q1066373"
+   ],
+   "inception": [
+    "+1861-00-00T00:00:00Z",
+    "+1905-09-10T00:00:00Z"
+   ]
+  },
+  "Q19470": {
+   "enwiki": "Derby County F.C.",
+   "labels": {
+    "de": "Derby County",
+    "en": "Derby County F.C.",
+    "it": "Derby County Football Club"
+   },
+   "aliases": {
+    "en": [
+     "County",
+     "DCFC",
+     "Derby",
+     "Derby County",
+     "Derby County FC",
+     "The Rams"
+    ]
+   },
+   "officialNames": [
+    {
+     "text": "Derby County Football Club",
+     "lang": "en"
+    }
+   ],
+   "instanceOf": [
+    "Q476028"
+   ],
+   "country": [
+    "Q145"
+   ],
+   "homeVenue": [
+    "Q201612"
+   ],
+   "inception": [
+    "+1884-02-05T00:00:00Z"
+   ]
+  },
+  "Q19473": {
+   "enwiki": "Huddersfield Town A.F.C.",
+   "labels": {
+    "de": "Huddersfield Town",
+    "en": "Huddersfield Town A.F.C.",
+    "it": "Huddersfield Town A.F.C."
+   },
+   "aliases": {
+    "en": [
+     "HTAFC",
+     "HTFC",
+     "Huddersfield",
+     "Huddersfield Town",
+     "Huddersfield Town AFC",
+     "Huddersfield Town Association Football Club",
+     "Huddersfield Town FC",
+     "Huddersfield Town Football Club",
+     "The Terriers",
+     "Town"
+    ],
+    "it": [
+     "Huddersfield Town Association Football Club"
+    ]
+   },
+   "officialNames": [
+    {
+     "text": "Huddersfield Town Association Football Club",
+     "lang": "en"
+    }
+   ],
+   "instanceOf": [
+    "Q20639856",
+    "Q476028"
+   ],
+   "country": [
+    "Q145"
+   ],
+   "homeVenue": [
+    "Q619407"
+   ],
+   "inception": [
+    "+1908-08-15T00:00:00Z"
+   ]
+  },
+  "Q19477": {
+   "enwiki": "Hull City A.F.C.",
+   "labels": {
+    "de": "Hull City",
+    "en": "Hull City A.F.C.",
+    "it": "Hull City Association Football Club"
+   },
+   "aliases": {
+    "en": [
+     "City",
+     "HCAFC",
+     "Hull",
+     "Hull City",
+     "Hull City AFC",
+     "Hull City Association Football Club",
+     "The Tigers"
+    ]
+   },
+   "officialNames": [
+    {
+     "text": "Hull City Association Football Club",
+     "lang": "en"
+    }
+   ],
+   "instanceOf": [
+    "Q476028"
+   ],
+   "country": [
+    "Q145"
+   ],
+   "homeVenue": [
+    "Q630160"
+   ],
+   "inception": [
+    "+1904-00-00T00:00:00Z"
+   ]
+  },
+  "Q19481": {
+   "enwiki": "Leicester City F.C.",
+   "labels": {
+    "de": "Leicester City",
+    "en": "Leicester City F.C.",
+    "it": "Leicester City F.C."
+   },
+   "aliases": {
+    "de": [
+     "Leicester City FC",
+     "The Foxes"
+    ],
+    "en": [
+     "City",
+     "L.C.F.C.",
+     "LCFC",
+     "Leicester",
+     "Leicester City",
+     "Leicester City FC",
+     "Leicester City Football Club",
+     "Leicester Fosse",
+     "Leicester Fosse FC",
+     "Leicester Fosse Football Club",
+     "The Foxes"
+    ],
+    "it": [
+     "Leicester City",
+     "Leicester City Football Club"
+    ]
+   },
+   "officialNames": [
+    {
+     "text": "Leicester City Football Club",
+     "lang": "en"
+    }
+   ],
+   "instanceOf": [
+    "Q476028"
+   ],
+   "country": [
+    "Q145"
+   ],
+   "homeVenue": [
+    "Q620031"
+   ],
+   "inception": [
+    "+1884-00-00T00:00:00Z"
+   ]
+  },
+  "Q19487": {
+   "enwiki": "Millwall F.C.",
+   "labels": {
+    "de": "FC Millwall",
+    "en": "Millwall F.C.",
+    "it": "Millwall Football Club"
+   },
+   "aliases": {
+    "en": [
+     "MFC",
+     "Millwall",
+     "Millwall FC",
+     "Millwall Football Club",
+     "The Lions"
+    ]
+   },
+   "officialNames": [
+    {
+     "text": "Millwall Football Club",
+     "lang": "en"
+    }
+   ],
+   "instanceOf": [
+    "Q476028"
+   ],
+   "country": [
+    "Q145"
+   ],
+   "homeVenue": [
+    "Q908481"
+   ],
+   "inception": [
+    "+1885-00-00T00:00:00Z"
+   ]
+  },
+  "Q19490": {
+   "enwiki": "Nottingham Forest F.C.",
+   "labels": {
+    "de": "Nottingham Forest",
+    "en": "Nottingham Forest F.C.",
+    "it": "Nottingham Forest Football Club"
+   },
+   "aliases": {
+    "en": [
+     "Forest",
+     "NFFC",
+     "Nottingham Forest",
+     "Nottingham Forest FC",
+     "Nottingham Forest Football Club",
+     "Nottm Forest",
+     "The Reds",
+     "Tricky Trees"
+    ]
+   },
+   "officialNames": [
+    {
+     "text": "Nottingham Forest Football Club",
+     "lang": "en"
+    }
+   ],
+   "instanceOf": [
+    "Q476028"
+   ],
+   "country": [
+    "Q145"
+   ],
+   "homeVenue": [
+    "Q593446"
+   ],
+   "inception": [
+    "+1865-00-00T00:00:00Z"
+   ]
+  },
+  "Q19495": {
+   "enwiki": "Peterborough United F.C.",
+   "labels": {
+    "de": "Peterborough United",
+    "en": "Peterborough United F.C.",
+    "it": "Peterborough United Football Club"
+   },
+   "aliases": {
+    "en": [
+     "PUFC",
+     "Peterborough",
+     "Peterborough United",
+     "Peterborough United FC",
+     "Peterborough United Football Club",
+     "The Posh",
+     "United"
+    ]
+   },
+   "officialNames": [
+    {
+     "text": "Peterborough United Football Club",
+     "lang": "en"
+    }
+   ],
+   "instanceOf": [
+    "Q476028"
+   ],
+   "country": [
+    "Q145"
+   ],
+   "homeVenue": [
+    "Q1156350"
+   ],
+   "inception": [
+    "+1934-00-00T00:00:00Z"
+   ]
+  },
+  "Q19498": {
+   "enwiki": "Sheffield Wednesday F.C.",
+   "labels": {
+    "de": "Sheffield Wednesday",
+    "en": "Sheffield Wednesday F.C.",
+    "it": "Sheffield Wednesday Football Club"
+   },
+   "aliases": {
+    "en": [
+     "SWFC",
+     "Sheff Wed",
+     "Sheffield Wednesday",
+     "Sheffield Wednesday FC",
+     "Sheffield Wednesday Football Club",
+     "The Owls",
+     "Wednesday"
+    ]
+   },
+   "officialNames": [
+    {
+     "text": "Sheffield Wednesday Football Club",
+     "lang": "en"
+    }
+   ],
+   "instanceOf": [
+    "Q476028"
+   ],
+   "country": [
+    "Q145"
+   ],
+   "homeVenue": [
+    "Q642557"
+   ],
+   "inception": [
+    "+1867-00-00T00:00:00Z"
+   ]
+  },
+  "Q19500": {
+   "enwiki": "Wolverhampton Wanderers F.C.",
+   "labels": {
+    "de": "Wolverhampton Wanderers",
+    "en": "Wolverhampton Wanderers F.C.",
+    "it": "Wolverhampton Wanderers Football Club"
+   },
+   "aliases": {
+    "de": [
+     "Wolverhampton Wanderers FC",
+     "Wolverhampton Wanderers Football Club"
+    ],
+    "en": [
+     "WWFC",
+     "Wanderers",
+     "Wolverhampton",
+     "Wolverhampton FC Wolves",
+     "Wolverhampton Wanderers",
+     "Wolverhampton Wanderers FC",
+     "Wolverhampton Wanderers Football Club",
+     "Wolverhampton Wolves",
+     "Wolverhampton Wolves FC",
+     "Wolves"
+    ]
+   },
+   "officialNames": [],
+   "instanceOf": [
+    "Q103229495",
+    "Q20639856",
+    "Q476028"
+   ],
+   "country": [
+    "Q145"
+   ],
+   "homeVenue": [
+    "Q380823"
+   ],
+   "inception": [
+    "+1877-00-00T00:00:00Z"
+   ]
+  },
+  "Q19568": {
+   "enwiki": "AFC Bournemouth",
+   "labels": {
+    "de": "AFC Bournemouth",
+    "en": "AFC Bournemouth",
+    "it": "AFC Bournemouth"
+   },
+   "aliases": {
+    "en": [
+     "A.F.C. Bournemouth",
+     "AFCB",
+     "Boscombe",
+     "Boscombe F.C.",
+     "Boscombe FC",
+     "Boscombe Football Club",
+     "Bournemouth",
+     "Bournemouth and Boscombe Athletic",
+     "Bournemouth and Boscombe Athletic F.C.",
+     "Bournemouth and Boscombe Athletic FC",
+     "Bournemouth and Boscombe Athletic Football Club",
+     "The Cherries"
+    ]
+   },
+   "officialNames": [
+    {
+     "text": "AFC Bournemouth",
+     "lang": "en"
+    },
+    {
+     "text": "Boscombe Football Club",
+     "lang": "en"
+    },
+    {
+     "text": "Bournemouth and Boscombe Athletic Football Club",
+     "lang": "en"
+    }
+   ],
+   "instanceOf": [
+    "Q476028"
+   ],
+   "country": [
+    "Q145"
+   ],
+   "homeVenue": [
+    "Q619094"
+   ],
+   "inception": [
+    "+1899-00-00T00:00:00Z"
+   ]
+  },
+  "Q19571": {
+   "enwiki": "Brentford F.C.",
+   "labels": {
+    "de": "FC Brentford",
+    "en": "Brentford F.C.",
+    "it": "Brentford Football Club"
+   },
+   "aliases": {
+    "en": [
+     "BFC",
+     "Brentford",
+     "Brentford FC",
+     "Brentford Football Club",
+     "The Bees"
+    ]
+   },
+   "officialNames": [
+    {
+     "text": "Brentford Football Club",
+     "lang": "en"
+    }
+   ],
+   "instanceOf": [
+    "Q476028"
+   ],
+   "country": [
+    "Q145"
+   ],
+   "homeVenue": [
+    "Q1546623"
+   ],
+   "inception": [
+    "+1889-10-10T00:00:00Z"
+   ]
+  },
+  "Q19580": {
+   "enwiki": "Coventry City F.C.",
+   "labels": {
+    "de": "Coventry City",
+    "en": "Coventry City F.C.",
+    "it": "Coventry City Football Club"
+   },
+   "aliases": {
+    "en": [
+     "CCFC",
+     "City",
+     "Coventry",
+     "Coventry City",
+     "Coventry City FC",
+     "Coventry City Football Club",
+     "Sky Blues"
+    ]
+   },
+   "officialNames": [
+    {
+     "text": "Coventry City Football Club",
+     "lang": "en"
+    }
+   ],
+   "instanceOf": [
+    "Q476028"
+   ],
+   "country": [
+    "Q145"
+   ],
+   "homeVenue": [
+    "Q842077"
+   ],
+   "inception": [
+    "+1883-08-13T00:00:00Z"
+   ]
+  },
+  "Q19589": {
+   "enwiki": "Doncaster Rovers F.C.",
+   "labels": {
+    "de": "Doncaster Rovers",
+    "en": "Doncaster Rovers F.C.",
+    "it": "Doncaster Rovers Football Club"
+   },
+   "aliases": {
+    "en": [
+     "DRFC",
+     "Doncaster",
+     "Doncaster Rovers",
+     "Doncaster Rovers FC",
+     "Doncaster Rovers Football Club",
+     "Rovers"
+    ]
+   },
+   "officialNames": [
+    {
+     "text": "Doncaster Rovers Football Club",
+     "lang": "en"
+    }
+   ],
+   "instanceOf": [
+    "Q476028"
+   ],
+   "country": [
+    "Q145"
+   ],
+   "homeVenue": [
+    "Q1336402"
+   ],
+   "inception": [
+    "+1879-00-00T00:00:00Z"
+   ]
+  },
+  "Q19604": {
+   "enwiki": "Portsmouth F.C.",
+   "labels": {
+    "de": "FC Portsmouth",
+    "en": "Portsmouth F.C.",
+    "it": "Portsmouth Football Club"
+   },
+   "aliases": {
+    "en": [
+     "PFC",
+     "Pompey",
+     "Portsmouth",
+     "Portsmouth FC",
+     "Portsmouth Football Club"
+    ]
+   },
+   "officialNames": [
+    {
+     "text": "Portsmouth Football Club",
+     "lang": "en"
+    }
+   ],
+   "instanceOf": [
+    "Q476028"
+   ],
+   "country": [
+    "Q145"
+   ],
+   "homeVenue": [
+    "Q619531"
+   ],
+   "inception": [
+    "+1898-04-05T00:00:00Z"
+   ]
+  },
+  "Q19607": {
+   "enwiki": "Sheffield United F.C.",
+   "labels": {
+    "de": "Sheffield United",
+    "en": "Sheffield United F.C.",
+    "it": "Sheffield United Football Club"
+   },
+   "aliases": {
+    "de": [
+     "Sheffield United F.C.",
+     "Sheffield United FC",
+     "The Blades"
+    ],
+    "en": [
+     "SUFC",
+     "Sheff Utd",
+     "Sheff. Utd.",
+     "Sheffield United",
+     "Sheffield United FC",
+     "Sheffield United Football Club",
+     "The Blades",
+     "United"
+    ],
+    "it": [
+     "Sheffield United",
+     "Sheffield United F.C.",
+     "Sheffield United FC"
+    ]
+   },
+   "officialNames": [
+    {
+     "text": "Sheffield United Football Club",
+     "lang": "en"
+    }
+   ],
+   "instanceOf": [
+    "Q476028"
+   ],
+   "country": [
+    "Q145"
+   ],
+   "homeVenue": [
+    "Q897533"
+   ],
+   "inception": [
+    "+1889-03-22T00:00:00Z"
+   ]
+  },
+  "Q19612": {
+   "enwiki": "Preston North End F.C.",
+   "labels": {
+    "de": "Preston North End",
+    "en": "Preston North End F.C.",
+    "it": "Preston North End Football Club"
+   },
+   "aliases": {
+    "en": [
+     "PNEFC",
+     "Preston",
+     "Preston North End",
+     "Preston North End FC",
+     "Preston North End Football Club",
+     "The Lilywhites"
+    ]
+   },
+   "officialNames": [
+    {
+     "text": "Preston North End Football Club",
+     "lang": "en"
+    }
+   ],
+   "instanceOf": [
+    "Q476028"
+   ],
+   "country": [
+    "Q145"
+   ],
+   "homeVenue": [
+    "Q1141958"
+   ],
+   "inception": [
+    "+1880-00-00T00:00:00Z"
+   ]
+  },
+  "Q19651": {
+   "enwiki": "Yeovil Town F.C.",
+   "labels": {
+    "de": "Yeovil Town",
+    "en": "Yeovil Town F.C.",
+    "it": "Yeovil Town Football Club"
+   },
+   "aliases": {
+    "en": [
+     "The Glovers",
+     "Town",
+     "YTFC",
+     "Yeovil",
+     "Yeovil Town",
+     "Yeovil Town FC",
+     "Yeovil Town Football Club"
+    ]
+   },
+   "officialNames": [
+    {
+     "text": "Yeovil Town Football Club",
+     "lang": "en"
+    }
+   ],
+   "instanceOf": [
+    "Q476028"
+   ],
+   "country": [
+    "Q145"
+   ],
+   "homeVenue": [
+    "Q177206"
+   ],
+   "inception": [
+    "+1895-00-00T00:00:00Z"
+   ]
+  },
+  "Q2018": {
+   "enwiki": "Catania FC",
+   "labels": {
+    "de": "Catania FC",
+    "en": "Catania FC",
+    "it": "Catania Football Club"
+   },
+   "aliases": {
+    "de": [
+     "Catania F.C.",
+     "Catania Football Club"
+    ],
+    "en": [
+     "Catania",
+     "Catania F.C.",
+     "Catania Football Club"
+    ],
+    "it": [
+     "Calcio Catania",
+     "Catania Calcio",
+     "Catania F.C.",
+     "Catania FC"
+    ]
+   },
+   "officialNames": [],
+   "instanceOf": [
+    "Q476028"
+   ],
+   "country": [
+    "Q38"
+   ],
+   "homeVenue": [
+    "Q769462"
+   ],
+   "inception": [
+    "+1908-06-19T00:00:00Z"
+   ]
+  },
+  "Q2037": {
+   "enwiki": "AC ChievoVerona",
+   "labels": {
+    "de": "Chievo Verona",
+    "en": "AC ChievoVerona",
+    "it": "Associazione Calcio ChievoVerona"
+   },
+   "aliases": {
+    "en": [
+     "A.C. ChievoVerona",
+     "Associazione Calcio ChievoVerona",
+     "Chievo",
+     "Chievo Verona",
+     "ChievoVerona"
+    ],
+    "it": [
+     "A.C. Chievo",
+     "A.C. ChievoVerona",
+     "AC Chievo",
+     "AC ChievoVerona",
+     "Associazione Calcio Chievo",
+     "Chievo",
+     "Chievo Calcio",
+     "Chievo Verona",
+     "ChievoVerona"
+    ]
+   },
+   "officialNames": [
+    {
+     "text": "Associazione Calcio ChievoVerona",
+     "lang": "it"
+    }
+   ],
+   "instanceOf": [
+    "Q103229495",
+    "Q476028"
+   ],
+   "country": [
+    "Q38"
+   ],
+   "homeVenue": [
+    "Q737093"
+   ],
+   "inception": [
+    "+1929-00-00T00:00:00Z",
+    "+1948-00-00T00:00:00Z",
+    "+2024-00-00T00:00:00Z"
+   ]
+  },
+  "Q2052": {
+   "enwiki": "ACF Fiorentina",
+   "labels": {
+    "de": "AC Florenz",
+    "en": "ACF Fiorentina",
+    "it": "ACF Fiorentina"
+   },
+   "aliases": {
+    "de": [
+     "A.C. Fiorentina",
+     "A.C.F.",
+     "AC Fiorentina",
+     "ACF",
+     "ACF Fiorentina",
+     "Associazione Calcio Fiorentina",
+     "Fiorentina"
+    ],
+    "en": [
+     "A.C. Fiorentina",
+     "A.C.F.Fiorentina",
+     "AC Fiorentina",
+     "Associazione Calcio Fiorentina",
+     "Fiorentina",
+     "Florentia Viola"
+    ],
+    "it": [
+     "A.C. Fiorentina",
+     "AC Fiorentina",
+     "Associazione Calcio Fiorentina",
+     "Florentia Viola"
+    ]
+   },
+   "officialNames": [],
+   "instanceOf": [
+    "Q103229495",
+    "Q476028"
+   ],
+   "country": [
+    "Q38"
+   ],
+   "homeVenue": [
+    "Q270474"
+   ],
+   "inception": [
+    "+1926-00-00T00:00:00Z",
+    "+2002-00-00T00:00:00Z"
+   ]
+  },
+  "Q2074": {
+   "enwiki": "Genoa CFC",
+   "labels": {
+    "de": "CFC Genua",
+    "en": "Genoa CFC",
+    "it": "Genoa CFC"
+   },
+   "aliases": {
+    "en": [
+     "Genoa",
+     "Genoa C.F.C.",
+     "Genoa Cricket and Football Club s.p.a"
+    ],
+    "it": [
+     "Genoa",
+     "Genoa 1893",
+     "Genoa C.F.C.",
+     "Genoa Calcio",
+     "Genoa Cricket and Athletic Club",
+     "Genoa Cricket and Football Club",
+     "Genova 1893"
+    ]
+   },
+   "officialNames": [
+    {
+     "text": "Genoa Cricket and Football Club",
+     "lang": "it"
+    }
+   ],
+   "instanceOf": [
+    "Q103229495",
+    "Q476028"
+   ],
+   "country": [
+    "Q38"
+   ],
+   "homeVenue": [
+    "Q271568"
+   ],
+   "inception": [
+    "+1893-09-07T00:00:00Z"
+   ]
+  },
+  "Q22707": {
+   "enwiki": "TSG 1899 Hoffenheim",
+   "labels": {
+    "de": "TSG 1899 Hoffenheim",
+    "en": "TSG 1899 Hoffenheim",
+    "it": "Turn- und Sportgemeinschaft 1899 Hoffenheim"
+   },
+   "aliases": {
+    "de": [
+     "1899 Hoffenheim",
+     "TSG Hoffenheim",
+     "Turn- und Sportgemeinschaft Hoffenheim 1899",
+     "Turn- und Sportgemeinschaft Hoffenheim 1899 e. V."
+    ],
+    "en": [
+     "1899 Hoffenheim",
+     "1899 Hoffenheim II",
+     "Die Kraichgauer",
+     "Hoffenheim",
+     "TSG Hoffenheim",
+     "TSG Hoffenheim II",
+     "Turn- und Sportgemeinschaft 1899 Hoffenheim e.V."
+    ],
+    "it": [
+     "1899 Hoffenheim",
+     "TSG 1899 Hoffenheim",
+     "TSG Hoffenheim"
+    ]
+   },
+   "officialNames": [],
+   "instanceOf": [
+    "Q476028"
+   ],
+   "country": [
+    "Q183"
+   ],
+   "homeVenue": [
+    "Q129870"
+   ],
+   "inception": [
+    "+1899-00-00T00:00:00Z"
+   ]
+  },
+  "Q248188": {
+   "enwiki": "Milton Keynes Dons F.C.",
+   "labels": {
+    "de": "Milton Keynes Dons",
+    "en": "Milton Keynes Dons F.C.",
+    "it": "Milton Keynes Dons F.C."
+   },
+   "aliases": {
+    "en": [
+     "MK Dons",
+     "MK Dons F.C.",
+     "MK Dons FC",
+     "MKDFC",
+     "Milton Keynes Dons",
+     "Milton Keynes Dons FC",
+     "Milton Keynes Dons Football Club"
+    ],
+    "it": [
+     "Milton Keynes Dons Football Club"
+    ]
+   },
+   "officialNames": [
+    {
+     "text": "Milton Keynes Dons Football Club",
+     "lang": "en"
+    }
+   ],
+   "instanceOf": [
+    "Q476028"
+   ],
+   "country": [
+    "Q145"
+   ],
+   "homeVenue": [
+    "Q1144973"
+   ],
+   "inception": [
+    "+2004-00-00T00:00:00Z"
+   ]
+  },
+  "Q2609": {
+   "enwiki": "SS Lazio",
+   "labels": {
+    "de": "Lazio Rom",
+    "en": "SS Lazio",
+    "it": "SS Lazio"
+   },
+   "aliases": {
+    "de": [
+     "SS Lazio"
+    ],
+    "en": [
+     "Lazio Calcio",
+     "Lazio Sport Society",
+     "Lazio Sports Society",
+     "S.S. Lazio",
+     "S.S.L.",
+     "S.S.Lazio",
+     "SSL",
+     "SSLazio",
+     "Societa Sportiva Lazio",
+     "Società Sportiva Lazio",
+     "Sport Society Lazio",
+     "Sports Society Lazio"
+    ],
+    "it": [
+     "Lazio",
+     "Lazio Calcio",
+     "Lazio di Roma",
+     "S.S. Lazio",
+     "S.S.L.",
+     "S.S.Lazio",
+     "SSL",
+     "SSLazio",
+     "Societa Sportiva Lazio",
+     "Società Sportiva Lazio"
+    ]
+   },
+   "officialNames": [],
+   "instanceOf": [
+    "Q103229495",
+    "Q476028"
+   ],
+   "country": [
+    "Q38"
+   ],
+   "homeVenue": [
+    "Q159884"
+   ],
+   "inception": [
+    "+1900-01-09T00:00:00Z"
+   ]
+  },
+  "Q2641": {
+   "enwiki": "SSC Napoli",
+   "labels": {
+    "de": "SSC Neapel",
+    "en": "SSC Napoli",
+    "it": "SSC Napoli"
+   },
+   "aliases": {
+    "de": [
+     "SSC Napoli"
+    ],
+    "en": [
+     "Napoli",
+     "S.S.C. Napoli",
+     "S.S.C.N.",
+     "SSC Naples",
+     "SSCN",
+     "Societa Sportiva Calcio Napoli",
+     "Società Sportiva Calcio Napoli"
+    ],
+    "it": [
+     "Napoli",
+     "Napoli Soccer",
+     "S.S.C. Napoli",
+     "S.S.C.N.",
+     "S.S.C.Napoli",
+     "SSCN",
+     "SSCNapoli",
+     "Società Sportiva Calcio Napoli"
+    ]
+   },
+   "officialNames": [
+    {
+     "text": "Società Sportiva Calcio Napoli",
+     "lang": "it"
+    }
+   ],
+   "instanceOf": [
+    "Q476028"
+   ],
+   "country": [
+    "Q38"
+   ],
+   "homeVenue": [
+    "Q82709"
+   ],
+   "inception": [
+    "+1926-00-00T00:00:00Z",
+    "+2004-00-00T00:00:00Z"
+   ]
+  },
+  "Q2674": {
+   "enwiki": "Palermo FC",
+   "labels": {
+    "de": "FC Palermo",
+    "en": "Palermo F.C.",
+    "it": "Palermo FC"
+   },
+   "aliases": {
+    "de": [
+     "AC Palermo",
+     "Anglo Panormitan AFC",
+     "Anglo Panormitan Athletic and Football Club",
+     "Palermo FBC",
+     "Palermo FC",
+     "Palermo Football Club",
+     "Palermo SSD",
+     "Palermo Società Sportiva Dilettantistica",
+     "SSC Palermo",
+     "SSD Palermo",
+     "US Palermo",
+     "US Palermo-Juventina",
+     "Unione Sportiva Città di Palermo"
+    ],
+    "en": [
+     "Palermo FC",
+     "Palermo Football Club",
+     "Palermo Società Sportiva Dilettantistica",
+     "S.S.D. Palermo",
+     "Societa di Calcio Palermo",
+     "Società di Calcio Palermo",
+     "U.S. Città di Palermo",
+     "US Palermo"
+    ],
+    "it": [
+     "Associazione Calcio Palermo",
+     "Città di Palermo",
+     "Palermo",
+     "Palermo Calcio",
+     "Palermo Football Club",
+     "Palermo Juventina",
+     "Palermo S.S.D.",
+     "Società Sportiva Calcio Palermo",
+     "U.S. Città di Palermo",
+     "Unione Sportiva Città di Palermo",
+     "Unione Sportiva Palermo",
+     "Unione Sportiva Palermo Juventina"
+    ]
+   },
+   "officialNames": [
+    {
+     "text": "Palermo Football Club",
+     "lang": "it"
+    }
+   ],
+   "instanceOf": [
+    "Q103229495",
+    "Q476028"
+   ],
+   "country": [
+    "Q38"
+   ],
+   "homeVenue": [
+    "Q28500"
+   ],
+   "inception": [
+    "+1900-00-00T00:00:00Z",
+    "+1920-00-00T00:00:00Z",
+    "+1928-00-00T00:00:00Z",
+    "+1941-00-00T00:00:00Z",
+    "+1987-00-00T00:00:00Z",
+    "+2019-00-00T00:00:00Z"
+   ]
+  },
+  "Q2693": {
+   "enwiki": "Parma Calcio 1913",
+   "labels": {
+    "de": "Parma Calcio 1913",
+    "en": "Parma Calcio 1913",
+    "it": "Parma Calcio 1913"
+   },
+   "aliases": {
+    "de": [
+     "AC Parma",
+     "FC Parma",
+     "Parma Associazione Calcio",
+     "Parma Calcio",
+     "Parma Foot Ball Club",
+     "Società Sportiva Dilettantistica Parma Calcio 1913"
+    ],
+    "en": [
+     "AC Parma",
+     "Crociati",
+     "Parma",
+     "Parma A.C.",
+     "Parma Associazione Calcio",
+     "Parma Associazione Sportiva",
+     "Parma F.C.",
+     "Parma FC",
+     "Parma Foot Ball Club",
+     "Parma Football Club"
+    ],
+    "it": [
+     "Parma",
+     "Parma Associazione Sportiva",
+     "Parma Calcio",
+     "Parma F.C.",
+     "Parma FC",
+     "Parma Football Club"
+    ]
+   },
+   "officialNames": [],
+   "instanceOf": [
+    "Q103229495",
+    "Q476028"
+   ],
+   "country": [
+    "Q38"
+   ],
+   "homeVenue": [
+    "Q610546"
+   ],
+   "inception": [
+    "+1913-00-00T00:00:00Z",
+    "+1969-00-00T00:00:00Z",
+    "+1970-00-00T00:00:00Z",
+    "+2004-00-00T00:00:00Z",
+    "+2015-00-00T00:00:00Z"
+   ]
+  },
+  "Q2710": {
+   "enwiki": "Delfino Pescara 1936",
+   "labels": {
+    "de": "Delfino Pescara 1936",
+    "en": "Delfino Pescara 1936",
+    "it": "Delfino Pescara 1936"
+   },
+   "aliases": {
+    "en": [
+     "Pescara",
+     "Pescara Calcio"
+    ],
+    "it": [
+     "Associazione Sportiva Pescara",
+     "Calcio Pescara",
+     "Delfino Pescara",
+     "Pescara",
+     "Pescara Calcio",
+     "Società Sportiva Pescara"
+    ]
+   },
+   "officialNames": [],
+   "instanceOf": [
+    "Q103229495",
+    "Q476028"
+   ],
+   "country": [
+    "Q38"
+   ],
+   "homeVenue": [
+    "Q1509993"
+   ],
+   "inception": [
+    "+1936-00-00T00:00:00Z"
+   ]
+  },
+  "Q2714": {
+   "enwiki": "Watford F.C.",
+   "labels": {
+    "de": "FC Watford",
+    "en": "Watford F.C.",
+    "it": "Watford Football Club"
+   },
+   "aliases": {
+    "de": [
+     "The Hornets",
+     "Watford FC",
+     "Watford Football Club"
+    ],
+    "en": [
+     "The Hornets",
+     "W.F.C.",
+     "WFC",
+     "Watford",
+     "Watford FC",
+     "Watford Football Club",
+     "WatfordFC",
+     "WatfordFootballClub"
+    ],
+    "it": [
+     "Watford FC"
+    ]
+   },
+   "officialNames": [
+    {
+     "text": "Watford Football Club",
+     "lang": "en"
+    }
+   ],
+   "instanceOf": [
+    "Q476028"
+   ],
+   "country": [
+    "Q145"
+   ],
+   "homeVenue": [
+    "Q10626"
+   ],
+   "inception": [
+    "+1881-01-01T00:00:00Z"
+   ]
+  },
+  "Q2739": {
+   "enwiki": "AS Roma",
+   "labels": {
+    "de": "AS Rom",
+    "en": "AS Roma",
+    "it": "AS Roma"
+   },
+   "aliases": {
+    "de": [
+     "A.S.R",
+     "AS Roma",
+     "Associazione Sportiva Roma",
+     "La Roma"
+    ],
+    "en": [
+     "A.S. Roma",
+     "A.S. Rome",
+     "A.S.R",
+     "A.S.R 1927",
+     "A.S.Roma",
+     "A.S.Rome",
+     "ASR",
+     "ASR 1927",
+     "ASRoma",
+     "Associazione Sportiva Roma",
+     "La Roma",
+     "Rome Sport Association",
+     "The Wolfs"
+    ],
+    "it": [
+     "A.S. Roma",
+     "A.S.R",
+     "A.S.R 1927",
+     "A.S.Roma",
+     "ASR",
+     "ASR 1927",
+     "ASRoma",
+     "Associazione Sportiva Roma",
+     "La Roma",
+     "Roma 1927"
+    ]
+   },
+   "officialNames": [
+    {
+     "text": "Associazione Sportiva Roma",
+     "lang": "it"
+    }
+   ],
+   "instanceOf": [
+    "Q103229495",
+    "Q476028"
+   ],
+   "country": [
+    "Q38"
+   ],
+   "homeVenue": [
+    "Q159884"
+   ],
+   "inception": [
+    "+1927-06-07T00:00:00Z"
+   ]
+  },
+  "Q2756": {
+   "enwiki": "Siena FC",
+   "labels": {
+    "de": "ACR Siena 1904",
+    "en": "Siena FC",
+    "it": "Siena Football Club"
+   },
+   "aliases": {
+    "de": [
+     "A.C. Siena",
+     "A.C.N. Siena",
+     "A.C.N. Siena 1904",
+     "AC Siena",
+     "ACN Siena",
+     "Associazione Calcio Siena",
+     "Robur Siena",
+     "Robur Siena 1904",
+     "SS Robur Siena",
+     "Siena 1904",
+     "Società Sportiva Robur Siena"
+    ],
+    "en": [
+     "A.C. Siena",
+     "AC Siena",
+     "ACR Siena 1904",
+     "Associazione Calcio Siena",
+     "Robur Siena",
+     "Siena 1904",
+     "Siena F.C.",
+     "Siena Football Club",
+     "Siena Robur 1904"
+    ],
+    "it": [
+     "A.C. Siena",
+     "A.C.N. Siena 1904",
+     "A.C.R. Siena 1904",
+     "AC Siena",
+     "ACN Siena 1904",
+     "ACR Siena 1904",
+     "Associazione Calcio Robur Siena 1904",
+     "Associazione Calcio Siena",
+     "Robur Siena",
+     "Robur Siena Società Sportiva Dilettantistica",
+     "Siena 1904",
+     "Siena F.C.",
+     "Siena Robur",
+     "Siena Robur 1904",
+     "Società Sportiva Robur"
+    ]
+   },
+   "officialNames": [],
+   "instanceOf": [
+    "Q476028"
+   ],
+   "country": [
+    "Q38"
+   ],
+   "homeVenue": [
+    "Q778098"
+   ],
+   "inception": [
+    "+1904-00-00T00:00:00Z",
+    "+2014-00-00T00:00:00Z",
+    "+2020-00-00T00:00:00Z",
+    "+2023-00-00T00:00:00Z"
+   ]
+  },
+  "Q2768": {
+   "enwiki": "Torino FC",
+   "labels": {
+    "de": "FC Turin",
+    "en": "Torino FC",
+    "it": "Torino FC"
+   },
+   "aliases": {
+    "de": [
+     "A.C. Torino",
+     "Torino Calcio",
+     "Torino F.C.",
+     "Torino FC",
+     "Torino Football Club",
+     "Torino Football Club 1906 S.p.A."
+    ],
+    "en": [
+     "Torino",
+     "Torino F.C.",
+     "Torino Football Club",
+     "TorinoF.C.",
+     "TorinoFC",
+     "Turin F.C.",
+     "Turin FC",
+     "Turin Football Club"
+    ],
+    "it": [
+     "Torino",
+     "Torino Calcio",
+     "Torino F.C.",
+     "Torino Football Club"
+    ]
+   },
+   "officialNames": [],
+   "instanceOf": [
+    "Q103229495",
+    "Q476028"
+   ],
+   "country": [
+    "Q38"
+   ],
+   "homeVenue": [
+    "Q214629"
+   ],
+   "inception": [
+    "+1906-00-00T00:00:00Z",
+    "+2005-00-00T00:00:00Z"
+   ]
+  },
+  "Q2798": {
+   "enwiki": "Udinese Calcio",
+   "labels": {
+    "de": "Udinese Calcio",
+    "en": "Udinese Calcio",
+    "it": "Udinese Calcio"
+   },
+   "aliases": {
+    "en": [
+     "First Bianconeri of Italy",
+     "Udinese FC",
+     "Udinese Football",
+     "Udinese Football Club"
+    ],
+    "it": [
+     "I Bianconeri",
+     "I Primi Bianconeri d'Italia",
+     "Le Zebrette",
+     "Udinese",
+     "Udinese Football Club"
+    ]
+   },
+   "officialNames": [],
+   "instanceOf": [
+    "Q103229495",
+    "Q476028"
+   ],
+   "country": [
+    "Q38"
+   ],
+   "homeVenue": [
+    "Q640031"
+   ],
+   "inception": [
+    "+1896-00-00T00:00:00Z"
+   ]
+  },
+  "Q289482": {
+   "enwiki": "AC Monza",
+   "labels": {
+    "de": "AC Monza",
+    "en": "AC Monza",
+    "it": "AC Monza"
+   },
+   "aliases": {
+    "de": [
+     "A.C. Monza Brianza 1912",
+     "Associazione Calcio Monza",
+     "Calcio Monza",
+     "Monza Calcio"
+    ],
+    "en": [
+     "A C Monza Brianza 1912",
+     "A. C. Monza Brianza 1912",
+     "A.C. Monza",
+     "A.C. Monza Brianza",
+     "A.C. Monza Brianza 1912",
+     "A.C.M.",
+     "AC Monza Brianza 1912",
+     "ACM",
+     "ACMonza",
+     "Associazione Calcio Monza",
+     "Associazione Calcio Monza Brianza 1912",
+     "Biancorossi",
+     "Monza",
+     "Monza Calcio",
+     "S.S. Monza",
+     "S.S. Monza 1912 Srl",
+     "Società Sportiva Monza 1912",
+     "Società Sportiva Monza 1912 Srl"
+    ],
+    "it": [
+     "A.C. Monza",
+     "A.C. Monza Brianza 1912",
+     "A.C.M",
+     "AC Monza Brianza 1912",
+     "ACM",
+     "ACMonza",
+     "Associazione Calcio Monza 1912",
+     "Associazione Calcio Monza Brianza",
+     "Associazione Calcio Monza Brianza 1912",
+     "Associazione Calcio Monza e Brianza 1912",
+     "Associazione Sportiva Simmenthal Monza",
+     "Calcio Monza",
+     "Monza",
+     "Monza Brianza",
+     "Monza Brianza 1912",
+     "Monza Calcio",
+     "Simmenthal Monza"
+    ]
+   },
+   "officialNames": [
+    {
+     "text": "Associazione Calcio Monza",
+     "lang": "it"
+    }
+   ],
+   "instanceOf": [
+    "Q15944511",
+    "Q476028"
+   ],
+   "country": [
+    "Q38"
+   ],
+   "homeVenue": [
+    "Q1851616"
+   ],
+   "inception": [
+    "+1912-09-01T00:00:00Z",
+    "+2004-00-00T00:00:00Z",
+    "+2015-00-00T00:00:00Z"
+   ]
+  },
+  "Q289613": {
+   "enwiki": "Pisa SC",
+   "labels": {
+    "de": "Pisa SC",
+    "en": "Pisa SC",
+    "it": "Pisa Sporting Club"
+   },
+   "aliases": {
+    "de": [
+     "AC Pisa",
+     "AC Pisa 1909",
+     "Pisa Calcio",
+     "SC Pisa"
+    ],
+    "en": [
+     "A.C. Pisa",
+     "A.C. Pisa 1909",
+     "A.C. Pisa 1909 S.S.D.",
+     "Associazione Calcio Pisa 1909",
+     "Pisa Calcio",
+     "Pisa S.C.",
+     "SC Pisa"
+    ],
+    "it": [
+     "A.C. Pisa",
+     "A.C. Pisa 1909",
+     "AC Pisa",
+     "AC Pisa 1909",
+     "Associazione Calcio Pisa 1909",
+     "Pisa Calcio",
+     "Pisa S.C.",
+     "Pisa SC"
+    ]
+   },
+   "officialNames": [
+    {
+     "text": "Associazione Calcio Pisa 1909",
+     "lang": "it"
+    },
+    {
+     "text": "Pisa Sporting Club",
+     "lang": "it"
+    }
+   ],
+   "instanceOf": [
+    "Q15944511",
+    "Q476028"
+   ],
+   "country": [
+    "Q38"
+   ],
+   "homeVenue": [
+    "Q115970"
+   ],
+   "inception": [
+    "+1909-00-00T00:00:00Z"
+   ]
+  },
+  "Q32494": {
+   "enwiki": "FC Schalke 04",
+   "labels": {
+    "de": "FC Schalke 04",
+    "en": "Schalke 04",
+    "it": "Fußball-Club Gelsenkirchen-Schalke 04"
+   },
+   "aliases": {
+    "de": [
+     "FC Gelsenkirchen-Schalke 04 e. V.",
+     "Königsblau",
+     "S04",
+     "Schalke",
+     "Schalke 04"
+    ],
+    "en": [
+     "F.C. Schalke 04",
+     "FC Gelsenkirchen-Schalke 04",
+     "FC Schalke 04",
+     "S04",
+     "Schalke 0",
+     "Schalke04"
+    ],
+    "it": [
+     "FC Schalke 04",
+     "Schalke"
+    ]
+   },
+   "officialNames": [
+    {
+     "text": "Fußballclub Gelsenkirchen-Schalke 04 e. V.",
+     "lang": "de"
+    }
+   ],
+   "instanceOf": [
+    "Q163740",
+    "Q476028"
+   ],
+   "country": [
+    "Q183"
+   ],
+   "homeVenue": [
+    "Q150961"
+   ],
+   "inception": [
+    "+1904-05-04T00:00:00Z"
+   ]
+  },
+  "Q33748": {
+   "enwiki": "Hannover 96",
+   "labels": {
+    "de": "Hannover 96",
+    "en": "Hannover 96",
+    "it": "Hannoverscher Sportverein von 1896"
+   },
+   "aliases": {
+    "de": [
+     "H96",
+     "HSV",
+     "Hannoverscher Sportverein",
+     "Hannoverscher Sportverein von 1896"
+    ],
+    "en": [
+     "H96",
+     "Hannoveraner",
+     "Hannoverscher Sport-Verein von 1896 e.V."
+    ],
+    "it": [
+     "Hannover 96"
+    ]
+   },
+   "officialNames": [
+    {
+     "text": "Hannoverscher Sportverein von 1896 e. V.",
+     "lang": "de"
+    }
+   ],
+   "instanceOf": [
+    "Q476028",
+    "Q847017"
+   ],
+   "country": [
+    "Q183"
+   ],
+   "homeVenue": [
+    "Q152633"
+   ],
+   "inception": [
+    "+1896-04-12T00:00:00Z"
+   ]
+  },
+  "Q38245": {
+   "enwiki": "Eintracht Frankfurt",
+   "labels": {
+    "de": "Eintracht Frankfurt",
+    "en": "Eintracht Frankfurt",
+    "it": "Eintracht Frankfurt"
+   },
+   "aliases": {
+    "de": [
+     "Eintracht Frankfurt Fußball AG",
+     "Eintracht Frankfurt e. V.",
+     "Frankfurter SG Eintracht",
+     "Frankfurter Sportgemeinde Eintracht",
+     "SG Eintracht Frankfurt",
+     "SGE",
+     "Sportgemeinde „Eintracht“",
+     "eintracht.de"
+    ],
+    "en": [
+     "Die Adler",
+     "Eintracht",
+     "Eintracht Frankfurt e. V.",
+     "Frankfurt",
+     "The Eagles"
+    ],
+    "it": [
+     "Eintracht Francoforte",
+     "Eintracht di Francoforte"
+    ]
+   },
+   "officialNames": [
+    {
+     "text": "Eintracht Frankfurt e. V.",
+     "lang": "de"
+    }
+   ],
+   "instanceOf": [
+    "Q476028",
+    "Q847017"
+   ],
+   "country": [
+    "Q183"
+   ],
+   "homeVenue": [
+    "Q157273"
+   ],
+   "inception": [
+    "+1899-03-08T00:00:00Z"
+   ]
+  },
+  "Q41420": {
+   "enwiki": "Borussia Dortmund",
+   "labels": {
+    "de": "Borussia Dortmund",
+    "en": "Borussia Dortmund",
+    "it": "Borussia Dortmund"
+   },
+   "aliases": {
+    "de": [
+     "BV 09 Borussia Dortmund",
+     "BV Borussia 09 Dortmund",
+     "BV Borussia Dortmund",
+     "BVB",
+     "BVB 09",
+     "BVB 09 Dortmund",
+     "BVB Dortmund",
+     "BVB09",
+     "Ballspiel-Verein Borussia 1909",
+     "Ballspielverein Borussia 09 Dortmund",
+     "Ballspielverein Borussia 09 e. V. Dortmund",
+     "Ballspielverein Borussia Dortmund",
+     "Borussia 09",
+     "Borussia Dortmund GmbH & Co. KGaA"
+    ],
+    "en": [
+     "BVB",
+     "Ballspielverein Borussia 09 e.V. Dortmund",
+     "Die Borussen",
+     "Die Schwarzgelben",
+     "Dortmund",
+     "The Black and Yellows"
+    ],
+    "it": [
+     "BVB",
+     "BVB 09",
+     "Ballspiel-Verein Borussia 09 e. V. Dortmund",
+     "Ballspielverein Borussia 09 Dortmund",
+     "Borussia Dortmund VB"
+    ]
+   },
+   "officialNames": [],
+   "instanceOf": [
+    "Q163740",
+    "Q476028",
+    "Q847017"
+   ],
+   "country": [
+    "Q183"
+   ],
+   "homeVenue": [
+    "Q150928"
+   ],
+   "inception": [
+    "+1909-12-19T00:00:00Z"
+   ]
+  },
+  "Q4512": {
+   "enwiki": "VfB Stuttgart",
+   "labels": {
+    "de": "VfB Stuttgart",
+    "en": "VfB Stuttgart",
+    "it": "Verein für Bewegungsspiele Stuttgart 1893"
+   },
+   "aliases": {
+    "de": [
+     "Verein für Bewegungsspiele Stuttgart 1893 e. V.",
+     "VfB"
+    ],
+    "en": [
+     "Die Schwaben",
+     "The Swabians",
+     "Verein für Bewegungsspiele Stuttgart 1893 e. V."
+    ],
+    "it": [
+     "Stoccarda",
+     "VfB Stoccarda",
+     "VfB Stuttgart",
+     "VfB Stuttgart 1893 e.V."
+    ]
+   },
+   "officialNames": [],
+   "instanceOf": [
+    "Q476028"
+   ],
+   "country": [
+    "Q183"
+   ],
+   "homeVenue": [
+    "Q152349"
+   ],
+   "inception": [
+    "+1893-00-00T00:00:00Z"
+   ]
+  },
+  "Q479351": {
+   "enwiki": "SV Darmstadt 98",
+   "labels": {
+    "de": "SV Darmstadt 98",
+    "en": "SV Darmstadt 98",
+    "it": "Sportverein Darmstadt 1898"
+   },
+   "aliases": {
+    "de": [
+     "Darmstadt 98",
+     "FC Olympia Darmstadt",
+     "SV 98",
+     "SV Darmstadt",
+     "SV98"
+    ],
+    "en": [
+     "S.V. Darmstadt 98"
+    ],
+    "it": [
+     "SV Darmstadt 98"
+    ]
+   },
+   "officialNames": [],
+   "instanceOf": [
+    "Q476028"
+   ],
+   "country": [
+    "Q183"
+   ],
+   "homeVenue": [
+    "Q878622"
+   ],
+   "inception": [
+    "+1898-00-00T00:00:00Z"
+   ]
+  },
+  "Q48929": {
+   "enwiki": "Burton Albion F.C.",
+   "labels": {
+    "de": "Burton Albion",
+    "en": "Burton Albion F.C.",
+    "it": "Burton Albion Football Club"
+   },
+   "aliases": {
+    "en": [
+     "Albion",
+     "BAFC",
+     "Brewers",
+     "Burton",
+     "Burton Albion",
+     "Burton Albion FC",
+     "Burton Albion Football Club"
+    ]
+   },
+   "officialNames": [
+    {
+     "text": "Burton Albion Football Club",
+     "lang": "en"
+    }
+   ],
+   "instanceOf": [
+    "Q476028"
+   ],
+   "country": [
+    "Q145"
+   ],
+   "homeVenue": [
+    "Q619136"
+   ],
+   "inception": [
+    "+1950-00-00T00:00:00Z"
+   ]
+  },
+  "Q48946": {
+   "enwiki": "Oxford United F.C.",
+   "labels": {
+    "de": "Oxford United",
+    "en": "Oxford United F.C.",
+    "it": "Oxford United Football Club"
+   },
+   "aliases": {
+    "de": [
+     "Oxford United F.C."
+    ],
+    "en": [
+     "OUFC",
+     "Oxford United",
+     "Oxford United FC",
+     "Oxford United Football Club",
+     "Oxford Utd",
+     "The U's",
+     "Yellows"
+    ]
+   },
+   "officialNames": [
+    {
+     "text": "Headington United",
+     "lang": "en"
+    },
+    {
+     "text": "Oxford United Football Club",
+     "lang": "en"
+    }
+   ],
+   "instanceOf": [
+    "Q476028"
+   ],
+   "country": [
+    "Q145"
+   ],
+   "homeVenue": [
+    "Q1672134",
+    "Q6751331"
+   ],
+   "inception": [
+    "+1893-00-00T00:00:00Z"
+   ]
+  },
+  "Q48947": {
+   "enwiki": "Plymouth Argyle F.C.",
+   "labels": {
+    "de": "Plymouth Argyle",
+    "en": "Plymouth Argyle F.C.",
+    "it": "Plymouth Argyle Football Club"
+   },
+   "aliases": {
+    "en": [
+     "Argyle",
+     "PAFC",
+     "Plymouth",
+     "Plymouth Argyle",
+     "Plymouth Argyle FC",
+     "Plymouth Argyle Football Club",
+     "The Pilgrims"
+    ]
+   },
+   "officialNames": [
+    {
+     "text": "Plymouth Argyle Football Club",
+     "lang": "en"
+    }
+   ],
+   "instanceOf": [
+    "Q476028"
+   ],
+   "country": [
+    "Q145"
+   ],
+   "homeVenue": [
+    "Q619350"
+   ],
+   "inception": [
+    "+1886-00-00T00:00:00Z"
+   ]
+  },
+  "Q48950": {
+   "enwiki": "Rotherham United F.C.",
+   "labels": {
+    "de": "Rotherham United",
+    "en": "Rotherham United F.C.",
+    "it": "Rotherham Utd. F.C."
+   },
+   "aliases": {
+    "en": [
+     "RUFC",
+     "Rotherham",
+     "Rotherham United",
+     "Rotherham United FC",
+     "Rotherham United Football Club",
+     "The Millers",
+     "United"
+    ],
+    "it": [
+     "Rotherham United Football Club"
+    ]
+   },
+   "officialNames": [
+    {
+     "text": "Rotherham United Football Club",
+     "lang": "en"
+    }
+   ],
+   "instanceOf": [
+    "Q476028"
+   ],
+   "country": [
+    "Q145"
+   ],
+   "homeVenue": [
+    "Q1983118"
+   ],
+   "inception": [
+    "+1925-05-27T00:00:00Z"
+   ]
+  },
+  "Q48953": {
+   "enwiki": "Wycombe Wanderers F.C.",
+   "labels": {
+    "de": "Wycombe Wanderers",
+    "en": "Wycombe Wanderers F.C.",
+    "it": "Wycombe Wanderers F.C."
+   },
+   "aliases": {
+    "en": [
+     "The Chairboys",
+     "WWFC",
+     "Wanderers",
+     "Wycombe",
+     "Wycombe Wanderers",
+     "Wycombe Wanderers FC",
+     "Wycombe Wanderers Football Club"
+    ],
+    "it": [
+     "Wycombe Wanderers Football Club"
+    ]
+   },
+   "officialNames": [
+    {
+     "text": "Wycombe Wanderers Football Club",
+     "lang": "en"
+    }
+   ],
+   "instanceOf": [
+    "Q476028"
+   ],
+   "country": [
+    "Q145"
+   ],
+   "homeVenue": [
+    "Q351946"
+   ],
+   "inception": [
+    "+1887-00-00T00:00:00Z"
+   ]
+  },
+  "Q501245": {
+   "enwiki": "Venezia FC",
+   "labels": {
+    "de": "FC Venedig",
+    "en": "Venezia F.C.",
+    "it": "Venezia FC"
+   },
+   "aliases": {
+    "de": [
+     "SSC Venedig",
+     "Venedig FC",
+     "Venezia FC"
+    ],
+    "en": [
+     "Arancioneroverdi",
+     "VFC",
+     "Venezia FC",
+     "Venezia Football Club",
+     "VeneziaMestre",
+     "VeneziaMestre FC",
+     "Venice FC",
+     "Venice Football Club"
+    ],
+    "it": [
+     "A.C. Venezia",
+     "Associazione Calcio Venezia",
+     "Calcio Venezia-Mestre",
+     "Calcio VeneziaMestre",
+     "F.C. Unione Venezia",
+     "FC Unione Venezia",
+     "Foot Ball Club Unione Venezia",
+     "S.S.C. Venezia",
+     "Società Sportiva Calcio Venezia",
+     "Società Sportiva Venezia",
+     "Unione Venezia",
+     "VFC",
+     "Venezia A.C.",
+     "Venezia Foot-Ball Club",
+     "VeneziaMestre"
+    ]
+   },
+   "officialNames": [],
+   "instanceOf": [
+    "Q476028"
+   ],
+   "country": [
+    "Q38"
+   ],
+   "homeVenue": [
+    "Q588926"
+   ],
+   "inception": [
+    "+1907-12-14T00:00:00Z"
+   ]
+  },
+  "Q50602": {
+   "enwiki": "Manchester City F.C.",
+   "labels": {
+    "de": "Manchester City",
+    "en": "Manchester City F.C.",
+    "it": "Manchester City FC"
+   },
+   "aliases": {
+    "de": [
+     "Manchester City Football Club",
+     "The Citizens"
+    ],
+    "en": [
+     "Citizens",
+     "City",
+     "MCFC",
+     "Man City",
+     "Manchester City",
+     "Manchester City F.C. Soccer",
+     "Manchester City FC",
+     "Manchester City Football Club",
+     "Sky Blues",
+     "The Blues",
+     "The Citizens",
+     "The Sky Blues"
+    ],
+    "it": [
+     "Manchester City Football Club"
+    ]
+   },
+   "officialNames": [
+    {
+     "text": "Manchester City Football Club",
+     "lang": "en"
+    }
+   ],
+   "instanceOf": [
+    "Q476028"
+   ],
+   "country": [
+    "Q145"
+   ],
+   "homeVenue": [
+    "Q48159"
+   ],
+   "inception": [
+    "+1894-04-16T00:00:00Z"
+   ]
+  },
+  "Q51974": {
+   "enwiki": "Hamburger SV",
+   "labels": {
+    "de": "Hamburger SV",
+    "en": "Hamburger SV",
+    "it": "Hamburger Sport-Verein"
+   },
+   "aliases": {
+    "de": [
+     "HSV",
+     "HSV Hamburg",
+     "Hamburger Sport-Verein",
+     "Hamburger Sport-Verein e. V."
+    ],
+    "en": [
+     "H.S.V.",
+     "HSV",
+     "Hamburg",
+     "Hamburg SV",
+     "Hamburg Sport Club",
+     "Hamburger",
+     "Hamburger S.V.",
+     "Hamburger Sport-Verein",
+     "HamburgerSV"
+    ],
+    "it": [
+     "Amburgo SV",
+     "H.S.V.",
+     "HSV",
+     "Hamburger SV",
+     "Hamburger SportVerein",
+     "Hamburger Sportverein"
+    ]
+   },
+   "officialNames": [
+    {
+     "text": "Hamburger Sport-Verein",
+     "lang": "de"
+    }
+   ],
+   "instanceOf": [
+    "Q476028",
+    "Q847017"
+   ],
+   "country": [
+    "Q183"
+   ],
+   "homeVenue": [
+    "Q150933"
+   ],
+   "inception": [
+    "+1887-09-29T00:00:00Z"
+   ]
+  },
+  "Q51976": {
+   "enwiki": "SV Werder Bremen",
+   "labels": {
+    "de": "Werder Bremen",
+    "en": "SV Werder Bremen",
+    "it": "Sport-Verein Werder von 1899"
+   },
+   "aliases": {
+    "de": [
+     "SV Werder Bremen",
+     "Sportverein Werder Bremen",
+     "Sportverein Werder Bremen von 1899 e. V."
+    ],
+    "en": [
+     "Die Grün-Weißen",
+     "Die Werderaner",
+     "The Green-Whites",
+     "Werder",
+     "Werder Bremen"
+    ]
+   },
+   "officialNames": [],
+   "instanceOf": [
+    "Q476028"
+   ],
+   "country": [
+    "Q183"
+   ],
+   "homeVenue": [
+    "Q154475"
+   ],
+   "inception": [
+    "+1899-00-00T00:00:00Z"
+   ]
+  },
+  "Q5794": {
+   "enwiki": "Everton F.C.",
+   "labels": {
+    "de": "FC Everton",
+    "en": "Everton F.C.",
+    "it": "Everton Football Club"
+   },
+   "aliases": {
+    "de": [
+     "Everton Football Club",
+     "The Blues"
+    ],
+    "en": [
+     "EFC",
+     "Everton",
+     "Everton FC",
+     "Everton Football Club",
+     "The Blues",
+     "The Toffees"
+    ]
+   },
+   "officialNames": [
+    {
+     "text": "Everton Football Club",
+     "lang": "en"
+    },
+    {
+     "text": "St. Domingo Football Club",
+     "lang": "en"
+    }
+   ],
+   "instanceOf": [
+    "Q476028"
+   ],
+   "country": [
+    "Q145"
+   ],
+   "homeVenue": [
+    "Q29347805"
+   ],
+   "inception": [
+    "+1878-00-00T00:00:00Z"
+   ]
+  },
+  "Q610621": {
+   "enwiki": "AC Carpi",
+   "labels": {
+    "de": "FC Carpi",
+    "en": "A.C. Carpi",
+    "it": "AC Carpi SSD"
+   },
+   "aliases": {
+    "it": [
+     "AC Carpi",
+     "Calcio Carpi",
+     "Carpi",
+     "Carpi Calcio",
+     "Carpi F.C.",
+     "Carpi F.C. 1909",
+     "Carpi FC",
+     "Carpi FC 1909",
+     "Carpi Football Club"
+    ]
+   },
+   "officialNames": [],
+   "instanceOf": [
+    "Q476028"
+   ],
+   "country": [
+    "Q38"
+   ],
+   "homeVenue": [
+    "Q94646"
+   ],
+   "inception": [
+    "+1909-00-00T00:00:00Z"
+   ]
+  },
+  "Q631": {
+   "enwiki": "Inter Milan",
+   "labels": {
+    "de": "Inter Mailand",
+    "en": "Inter Milan",
+    "it": "FC Inter"
+   },
+   "aliases": {
+    "de": [
+     "FC Internazionale",
+     "FC Internazionale Mailand",
+     "FC Internazionale Milano",
+     "FCIM",
+     "Fußball-Club Inter",
+     "Fußball-Club Inter Mailand",
+     "Fußball-Club Internazionale Mailand",
+     "Inter",
+     "Inter Milano",
+     "Internazionale",
+     "Internazionale Mailand",
+     "Internazionale Milano"
+    ],
+    "en": [
+     "F.C. Inter",
+     "F.C. Inter Milan",
+     "F.C.I.M.",
+     "FC Inter",
+     "FC Internazionale Milano",
+     "FCIM",
+     "FCInter",
+     "Football Club Inter",
+     "Football Club Inter Milan",
+     "Football Club Internazionale Milano",
+     "I M",
+     "IM",
+     "Inter",
+     "Inter Club",
+     "Inter FC",
+     "Inter Football Club",
+     "Inter Milano",
+     "Inter of Milan",
+     "Inter soccer club",
+     "Internazionale",
+     "Internazionale Milano",
+     "The Inter"
+    ],
+    "it": [
+     "FC Internazionale Milano",
+     "Football Club Internazionale Milano",
+     "Inter",
+     "Inter Milan",
+     "Internazionale"
+    ]
+   },
+   "officialNames": [
+    {
+     "text": "Football Club Internazionale Milano",
+     "lang": "it"
+    }
+   ],
+   "instanceOf": [
+    "Q476028"
+   ],
+   "country": [
+    "Q38"
+   ],
+   "homeVenue": [
+    "Q133566"
+   ],
+   "inception": [
+    "+1908-03-09T00:00:00Z"
+   ]
+  },
+  "Q6463": {
+   "enwiki": "FC St. Pauli",
+   "labels": {
+    "de": "FC St. Pauli",
+    "en": "FC St. Pauli",
+    "it": "Fußball-Club St. Pauli von 1910"
+   },
+   "aliases": {
+    "de": [
+     "FCSP",
+     "Fußball-Club St. Pauli von 1910",
+     "Fußball-Club St. Pauli von 1910 e. V."
+    ],
+    "en": [
+     "Die Kiezkicker",
+     "FCSP",
+     "Football Club St. Pauli",
+     "St. Pauli"
+    ]
+   },
+   "officialNames": [],
+   "instanceOf": [
+    "Q476028"
+   ],
+   "country": [
+    "Q183"
+   ],
+   "homeVenue": [
+    "Q339572"
+   ],
+   "inception": [
+    "+1910-05-15T00:00:00Z"
+   ]
+  },
+  "Q652516": {
+   "enwiki": "Benevento Calcio",
+   "labels": {
+    "de": "Benevento Calcio",
+    "en": "Benevento Calcio",
+    "it": "Benevento Calcio"
+   },
+   "aliases": {
+    "en": [
+     "Benevento FC",
+     "Benevento Football Club"
+    ],
+    "it": [
+     "BC1929",
+     "BeneventoCalcio"
+    ]
+   },
+   "officialNames": [],
+   "instanceOf": [
+    "Q15944511",
+    "Q476028"
+   ],
+   "country": [
+    "Q38"
+   ],
+   "homeVenue": [
+    "Q1671970"
+   ],
+   "inception": [
+    "+1929-00-00T00:00:00Z"
+   ]
+  },
+  "Q6651": {
+   "enwiki": "Brescia Calcio",
+   "labels": {
+    "de": "Brescia Calcio",
+    "en": "Brescia Calcio",
+    "it": "Brescia Calcio"
+   },
+   "aliases": {
+    "de": [
+     "AS Brescia"
+    ],
+    "en": [
+     "B.S.F.C.",
+     "BSFC",
+     "Brescia F.C.",
+     "Brescia FC",
+     "Brescia Football Club"
+    ],
+    "it": [
+     "B.S.F.C.",
+     "BSFC",
+     "Brescia F.C.",
+     "Brescia FC",
+     "Brescia Football Club"
+    ]
+   },
+   "officialNames": [],
+   "instanceOf": [
+    "Q103229495",
+    "Q476028"
+   ],
+   "country": [
+    "Q38"
+   ],
+   "homeVenue": [
+    "Q94946"
+   ],
+   "inception": [
+    "+1911-00-00T00:00:00Z"
+   ]
+  },
+  "Q6664": {
+   "enwiki": "AC Cesena",
+   "labels": {
+    "de": "AC Cesena",
+    "en": "AC Cesena",
+    "it": "Cesena Football Club"
+   },
+   "aliases": {
+    "en": [
+     "A.C. Cesena",
+     "Associazione Calcio Cesena",
+     "Cesena AC"
+    ],
+    "it": [
+     "A.C. Cesena",
+     "AC Cesena",
+     "Cesena",
+     "Cesena Calcio"
+    ]
+   },
+   "officialNames": [],
+   "instanceOf": [
+    "Q103229495",
+    "Q476028"
+   ],
+   "country": [
+    "Q38"
+   ],
+   "homeVenue": [
+    "Q94625"
+   ],
+   "inception": [
+    "+1940-00-00T00:00:00Z"
+   ]
+  },
+  "Q6690": {
+   "enwiki": "FC Crotone",
+   "labels": {
+    "de": "FC Crotone",
+    "en": "F.C. Crotone",
+    "it": "FC Crotone"
+   },
+   "aliases": {
+    "en": [
+     "Crotone",
+     "Crotone Calcio",
+     "FC Crotone",
+     "Football Club Crotone"
+    ],
+    "it": [
+     "Crotone",
+     "Football Club Crotone"
+    ]
+   },
+   "officialNames": [],
+   "instanceOf": [
+    "Q103229495",
+    "Q476028"
+   ],
+   "country": [
+    "Q38"
+   ],
+   "homeVenue": [
+    "Q115554"
+   ],
+   "inception": [
+    "+1923-00-00T00:00:00Z"
+   ]
+  },
+  "Q6703": {
+   "enwiki": "Empoli FC",
+   "labels": {
+    "de": "FC Empoli",
+    "en": "Empoli FC",
+    "it": "Empoli Football Club"
+   },
+   "aliases": {
+    "en": [
+     "E.F.C.",
+     "EFC",
+     "Empoli",
+     "Empoli F.C.",
+     "Empoli Football Club",
+     "EmpoliFC"
+    ],
+    "it": [
+     "E.F.C.",
+     "EFC",
+     "Empoli F.C.",
+     "Empoli FC",
+     "EmpoliFC",
+     "L'Empoli"
+    ]
+   },
+   "officialNames": [
+    {
+     "text": "Empoli Football Club",
+     "lang": "it"
+    }
+   ],
+   "instanceOf": [
+    "Q103229495",
+    "Q476028"
+   ],
+   "country": [
+    "Q38"
+   ],
+   "homeVenue": [
+    "Q94633"
+   ],
+   "inception": [
+    "+1920-00-00T00:00:00Z"
+   ]
+  },
+  "Q6767": {
+   "enwiki": "US Livorno 1915",
+   "labels": {
+    "de": "US Livorno 1915",
+    "en": "US Livorno 1915",
+    "it": "US Livorno 1915"
+   },
+   "aliases": {
+    "de": [
+     "AS Livorno Calcio",
+     "Associazione Sportiva Livorno Calcio"
+    ],
+    "en": [
+     "U.S. Livorno",
+     "U.S. Livorno 1915",
+     "U.S.L 1915",
+     "US Livorno",
+     "USL 1915",
+     "Unione Sportiva Livorno 1915"
+    ],
+    "it": [
+     "Livorno Calcio",
+     "U.S. Livorno",
+     "U.S. Livorno 1915",
+     "U.S.L",
+     "U.S.L 1915",
+     "US Livorno",
+     "Unione Sportiva Livorno"
+    ]
+   },
+   "officialNames": [
+    {
+     "text": "Unione Sportiva Livorno 1915",
+     "lang": "it"
+    }
+   ],
+   "instanceOf": [
+    "Q476028"
+   ],
+   "country": [
+    "Q38"
+   ],
+   "homeVenue": [
+    "Q777535"
+   ],
+   "inception": [
+    "+1915-00-00T00:00:00Z",
+    "+1991-00-00T00:00:00Z",
+    "+2021-00-00T00:00:00Z"
+   ]
+  },
+  "Q692691": {
+   "enwiki": "SV Elversberg",
+   "labels": {
+    "de": "SV Elversberg",
+    "en": "SV Elversberg",
+    "it": "SV Elversberg"
+   },
+   "aliases": {
+    "de": [
+     "SV 07 Elversberg",
+     "SV Elversberg 07",
+     "SVE",
+     "Sportvereinigung 07 Elversberg",
+     "Sportvereinigung 07 Elversberg e.V.",
+     "Sportvereinigung Elversberg"
+    ],
+    "en": [
+     "Elversberg",
+     "SV 07 Elversberg"
+    ],
+    "it": [
+     "SpVgg 07 Elversberg Saar",
+     "Sportvereinigung 07 Elversberg Saar"
+    ]
+   },
+   "officialNames": [
+    {
+     "text": "Sportvereinigung 07 Elversberg e.V.",
+     "lang": "de"
+    }
+   ],
+   "instanceOf": [
+    "Q476028"
+   ],
+   "country": [
+    "Q183"
+   ],
+   "homeVenue": [
+    "Q474858"
+   ],
+   "inception": [
+    "+1907-00-00T00:00:00Z"
+   ]
+  },
+  "Q702455": {
+   "enwiki": "RB Leipzig",
+   "labels": {
+    "de": "RB Leipzig",
+    "en": "RB Leipzig",
+    "it": "RB Lipsia"
+   },
+   "aliases": {
+    "de": [
+     "RasenBallsport Leipzig",
+     "RasenBallsport Leipzig e. V.",
+     "RasenBallsport Leipzig e.V.",
+     "Rasenball Leipzig"
+    ],
+    "en": [
+     "Die Roten Bullen",
+     "RasenBallsport Leipzig e.V.",
+     "The Red Bulls"
+    ],
+    "it": [
+     "RB Leipzig",
+     "RasenBallsport Leipzig",
+     "RasenBallsport Leipzig GmbH"
+    ]
+   },
+   "officialNames": [],
+   "instanceOf": [
+    "Q476028"
+   ],
+   "country": [
+    "Q183"
+   ],
+   "homeVenue": [
+    "Q210466"
+   ],
+   "inception": [
+    "+2009-05-19T00:00:00Z"
+   ]
+  },
+  "Q759482": {
+   "enwiki": "US Cremonese",
+   "labels": {
+    "de": "US Cremonese",
+    "en": "US Cremonese",
+    "it": "US Cremonese"
+   },
+   "aliases": {
+    "en": [
+     "Unione Sportiva Cremonese"
+    ],
+    "it": [
+     "Cremonese",
+     "Cremonese Calcio",
+     "U.S. Cremonese",
+     "Unione Sportiva Cremonese"
+    ]
+   },
+   "officialNames": [],
+   "instanceOf": [
+    "Q476028"
+   ],
+   "country": [
+    "Q38"
+   ],
+   "homeVenue": [
+    "Q245799"
+   ],
+   "inception": [
+    "+1903-00-00T00:00:00Z"
+   ]
+  },
+  "Q845043": {
+   "enwiki": "Frosinone Calcio",
+   "labels": {
+    "de": "Frosinone Calcio",
+    "en": "Frosinone Calcio",
+    "it": "Frosinone Calcio"
+   },
+   "aliases": {
+    "en": [
+     "Frosinone 1928",
+     "Frosinone FC",
+     "Frosinone Football Club"
+    ],
+    "it": [
+     "A.S. Frosinone",
+     "Associazione Sportiva Frosinone",
+     "Frosinone 1928",
+     "Frosinone Calcio 1928",
+     "U.S. Frosinone",
+     "U.S. Frusinate",
+     "Unione Sportiva Frosinone",
+     "Unione Sportiva Frusinate"
+    ]
+   },
+   "officialNames": [],
+   "instanceOf": [
+    "Q15944511",
+    "Q476028"
+   ],
+   "country": [
+    "Q38"
+   ],
+   "homeVenue": [
+    "Q29655396"
+   ],
+   "inception": [
+    "+1928-09-19T00:00:00Z"
+   ]
+  },
+  "Q847587": {
+   "enwiki": "US Salernitana 1919",
+   "labels": {
+    "de": "U.S. Salernitana 1919",
+    "en": "U.S. Salernitana 1919",
+    "it": "US Salernitana 1919"
+   },
+   "aliases": {
+    "de": [
+     "Salernitana",
+     "Salernitana Sport"
+    ],
+    "en": [
+     "Salernitana FC",
+     "Salernitana Football Club",
+     "Salernitana Sports Union 1919",
+     "USS1919",
+     "Unione Sportiva Salernitana 1919 S.r.l."
+    ],
+    "it": [
+     "Salernitana",
+     "Salernitana 1919",
+     "Salernitana Calcio",
+     "Salernitana Calcio 1919",
+     "Salernitana Sport",
+     "Salerno Calcio",
+     "U.S. Salernitana",
+     "U.S. Salernitana 1919",
+     "US Salernitana",
+     "USS1919",
+     "Unione Sportiva Salernitana"
+    ]
+   },
+   "officialNames": [],
+   "instanceOf": [
+    "Q15944511",
+    "Q476028"
+   ],
+   "country": [
+    "Q38"
+   ],
+   "homeVenue": [
+    "Q2300150"
+   ],
+   "inception": [
+    "+1919-00-00T00:00:00Z",
+    "+1927-00-00T00:00:00Z",
+    "+2005-00-00T00:00:00Z",
+    "+2011-00-00T00:00:00Z"
+   ]
+  },
+  "Q8603": {
+   "enwiki": "US Sassuolo Calcio",
+   "labels": {
+    "de": "US Sassuolo Calcio",
+    "en": "US Sassuolo Calcio",
+    "it": "Unione Sportiva Sassuolo Calcio"
+   },
+   "aliases": {
+    "de": [
+     "Sassuolo Calcio",
+     "U.S. Sassuolo Calcio"
+    ],
+    "en": [
+     "Sassuolo",
+     "Sassuolo Calcio",
+     "U.S. Sassuolo Calcio",
+     "Unione Sportiva Sassuolo Calcio"
+    ],
+    "it": [
+     "Sassuolo",
+     "Sassuolo Calcio",
+     "U.S. Sassuolo Calcio",
+     "US Sassuolo Calcio",
+     "USSassuoloCalcio"
+    ]
+   },
+   "officialNames": [],
+   "instanceOf": [
+    "Q103229495",
+    "Q476028"
+   ],
+   "country": [
+    "Q38"
+   ],
+   "homeVenue": [
+    "Q1887221"
+   ],
+   "inception": [
+    "+1920-00-00T00:00:00Z",
+    "+1974-00-00T00:00:00Z"
+   ]
+  },
+  "Q8615": {
+   "enwiki": "Spezia Calcio",
+   "labels": {
+    "de": "Spezia Calcio",
+    "en": "Spezia Calcio",
+    "it": "Spezia Calcio"
+   },
+   "aliases": {
+    "de": [
+     "AC Spezia"
+    ],
+    "en": [
+     "A.C. Spezia",
+     "AC Spezia",
+     "Foot-Ball Club Spezia",
+     "Spezia Calcio 1906"
+    ],
+    "it": [
+     "A.C. Spezia",
+     "AC Spezia",
+     "Foot Ball Club Spezia",
+     "Spezia Calcio 1906"
+    ]
+   },
+   "officialNames": [],
+   "instanceOf": [
+    "Q476028"
+   ],
+   "country": [
+    "Q38"
+   ],
+   "homeVenue": [
+    "Q115586"
+   ],
+   "inception": [
+    "+1906-00-00T00:00:00Z",
+    "+1954-00-00T00:00:00Z",
+    "+1995-00-00T00:00:00Z",
+    "+2008-00-00T00:00:00Z"
+   ]
+  },
+  "Q8639": {
+   "enwiki": "Hellas Verona FC",
+   "labels": {
+    "de": "Hellas Verona",
+    "en": "Hellas Verona FC",
+    "it": "H. Verona"
+   },
+   "aliases": {
+    "en": [
+     "H.V.F.C.",
+     "HVFC",
+     "Hellas",
+     "Hellas Verona",
+     "Hellas Verona F.C.",
+     "Hellas Verona Football Club",
+     "HellasVerona",
+     "Verona"
+    ],
+    "it": [
+     "HVFC",
+     "Hellas",
+     "Hellas Verona",
+     "Hellas Verona F.C.",
+     "Hellas Verona FC",
+     "Verona FC"
+    ]
+   },
+   "officialNames": [],
+   "instanceOf": [
+    "Q476028"
+   ],
+   "country": [
+    "Q38"
+   ],
+   "homeVenue": [
+    "Q737093"
+   ],
+   "inception": [
+    "+1903-00-00T00:00:00Z",
+    "+1991-00-00T00:00:00Z"
+   ]
+  },
+  "Q9616": {
+   "enwiki": "Chelsea F.C.",
+   "labels": {
+    "de": "FC Chelsea",
+    "en": "Chelsea F.C.",
+    "it": "Chelsea Football Club"
+   },
+   "aliases": {
+    "de": [
+     "Chelsea F.C.",
+     "Chelsea FC",
+     "Chelsea Football Club",
+     "Chelsea London",
+     "The Blues"
+    ],
+    "en": [
+     "CFC",
+     "Chelsea",
+     "Chelsea FC",
+     "Chelsea Football Club",
+     "The Blues",
+     "The Pensioners"
+    ]
+   },
+   "officialNames": [
+    {
+     "text": "Chelsea Football Club",
+     "lang": "en"
+    }
+   ],
+   "instanceOf": [
+    "Q103229495"
+   ],
+   "country": [
+    "Q145"
+   ],
+   "homeVenue": [
+    "Q171458"
+   ],
+   "inception": [
+    "+1905-03-10T00:00:00Z"
+   ]
+  },
+  "Q9617": {
+   "enwiki": "Arsenal F.C.",
+   "labels": {
+    "de": "FC Arsenal",
+    "en": "Arsenal F.C.",
+    "it": "Arsenal Football Club"
+   },
+   "aliases": {
+    "de": [
+     "Arsenal Football Club",
+     "Arsenal London"
+    ],
+    "en": [
+     "A.F.C.",
+     "AFC",
+     "Arsenal Football Club",
+     "Arsenal London",
+     "The Ars",
+     "The Arsenal",
+     "The Arsenal F.C.",
+     "The Arsenal FC"
+    ],
+    "it": [
+     "Gunners"
+    ]
+   },
+   "officialNames": [
+    {
+     "text": "Arsenal Football Club",
+     "lang": "en"
+    },
+    {
+     "text": "Dial Square",
+     "lang": "en"
+    },
+    {
+     "text": "Royal Arsenal F.C.",
+     "lang": "en"
+    },
+    {
+     "text": "The Arsenal",
+     "lang": "en"
+    },
+    {
+     "text": "Woolwich Arsenal",
+     "lang": "en"
+    }
+   ],
+   "instanceOf": [
+    "Q476028"
+   ],
+   "country": [
+    "Q145"
+   ],
+   "homeVenue": [
+    "Q163995",
+    "Q205309"
+   ],
+   "inception": [
+    "+1886-00-00T00:00:00Z"
+   ]
+  },
+  "Q9653": {
+   "enwiki": "Ipswich Town F.C.",
+   "labels": {
+    "de": "Ipswich Town",
+    "en": "Ipswich Town F.C.",
+    "it": "Ipswich Town Football Club"
+   },
+   "aliases": {
+    "en": [
+     "ITFC",
+     "Ipswich",
+     "Ipswich Town",
+     "Ipswich Town FC",
+     "Ipswich Town Football Club",
+     "The Blues",
+     "The Tractor Boys",
+     "Town"
+    ]
+   },
+   "officialNames": [
+    {
+     "text": "Ipswich Town Football Club",
+     "lang": "en"
+    }
+   ],
+   "instanceOf": [
+    "Q476028"
+   ],
+   "country": [
+    "Q145"
+   ],
+   "homeVenue": [
+    "Q619558"
+   ],
+   "inception": [
+    "+1878-00-00T00:00:00Z"
+   ]
+  }
+ },
+ "missing": []
+}

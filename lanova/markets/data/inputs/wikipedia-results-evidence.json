@@ -4,6 +4,20 @@
  "licence": "facts and hashes only; the documents are CC BY-SA 4.0 (attribution below)",
  "documents": [
   {
+   "id": "wikipedia:en:Template:2026–27 Bundesliga table@1387131906",
+   "lang": "en",
+   "page": "Template:2026–27 Bundesliga table",
+   "revid": 1387131906,
+   "timestamp": "2026-11-22T18:30:53Z",
+   "mediawikiSha1": "12e34c05329ecbe542bd8a81e278f741707d066d",
+   "wikitextSha256": "49b6e8d2a0bfa7eff5f06fdf1d80b5a1744fb0cc4540b445e1f364a6bd2a3f7a",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387131906",
+   "licence": "CC BY-SA 4.0",
+   "attribution": "Wikipedia contributors, \"Template:2026–27 Bundesliga table\", revision 1387131906 (2026-11-22T18:30:53Z)",
+   "textCheck": "SHA-1 of the wikitext equals the SHA-1 published by MediaWiki for this revision",
+   "selection": "revision current at 2026-11-23T13:49:13Z (OpenFootballBase data-1.24.6 generated)"
+  },
+  {
    "id": "wikipedia:en:2026–27 Premier League@1387135459",
    "lang": "en",
    "page": "2026–27 Premier League",
@@ -30,9 +44,6405 @@
    "attribution": "Wikipedia contributors, \"2024–25 La Liga\", revision 1378085900 (2026-10-02T22:06:25Z)",
    "textCheck": "SHA-1 of the wikitext equals the SHA-1 published by MediaWiki for this revision",
    "selection": "revision current at 2026-11-23T13:49:13Z (OpenFootballBase data-1.24.6 generated)"
+  },
+  {
+   "id": "wikipedia:en:2012–13 Serie A@1385103416",
+   "lang": "en",
+   "page": "2012–13 Serie A",
+   "revid": 1385103416,
+   "timestamp": "2026-11-11T22:06:09Z",
+   "mediawikiSha1": "767b59296364f4aaa990fee77e89ce87b1041c52",
+   "wikitextSha256": "9a248b8c3ccfa4ac57d8843a50f5e88761e3f5d9a0d7b28ace471fdec7f4051a",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1385103416",
+   "licence": "CC BY-SA 4.0",
+   "attribution": "Wikipedia contributors, \"2012–13 Serie A\", revision 1385103416 (2026-11-11T22:06:09Z)",
+   "textCheck": "SHA-1 of the wikitext equals the SHA-1 published by MediaWiki for this revision",
+   "selection": "revision current at 2026-11-23T13:49:13Z (OpenFootballBase data-1.24.6 generated)"
+  },
+  {
+   "id": "wikipedia:en:2024–25 Serie A@1386880712",
+   "lang": "en",
+   "page": "2024–25 Serie A",
+   "revid": 1386880712,
+   "timestamp": "2026-11-21T04:46:42Z",
+   "mediawikiSha1": "9eca16f1f9df1451fa498f07b0c1de79fa0f8e2d",
+   "wikitextSha256": "09a3c8afcd4f92edca6011ed029023b49f0482bf9d40b694d552eae6ff674141",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1386880712",
+   "licence": "CC BY-SA 4.0",
+   "attribution": "Wikipedia contributors, \"2024–25 Serie A\", revision 1386880712 (2026-11-21T04:46:42Z)",
+   "textCheck": "SHA-1 of the wikitext equals the SHA-1 published by MediaWiki for this revision",
+   "selection": "revision current at 2026-11-23T13:49:13Z (OpenFootballBase data-1.24.6 generated)"
+  },
+  {
+   "id": "wikipedia:en:2026–27 Serie A@1387224122",
+   "lang": "en",
+   "page": "2026–27 Serie A",
+   "revid": 1387224122,
+   "timestamp": "2026-11-23T02:14:04Z",
+   "mediawikiSha1": "3cf6aa2d1aa122e9fb6306cc8e9432f48017d0fe",
+   "wikitextSha256": "15ab3fdcd54a3965d01ca676729d531f146bcf804f93e52a2fd7fdde110413de",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387224122",
+   "licence": "CC BY-SA 4.0",
+   "attribution": "Wikipedia contributors, \"2026–27 Serie A\", revision 1387224122 (2026-11-23T02:14:04Z)",
+   "textCheck": "SHA-1 of the wikitext equals the SHA-1 published by MediaWiki for this revision",
+   "selection": "revision current at 2026-11-23T13:49:13Z (OpenFootballBase data-1.24.6 generated)"
   }
  ],
  "rows": [
+  {
+   "matchId": 2945999,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_ATA_BOL",
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Atalanta B.C.\" = \"Atalanta BC\" (same title up to punctuation, unique in the season)",
+    "\"Bologna F.C. 1909\" = \"Bologna FC 1909\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946000,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_ATA_CAG",
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Atalanta B.C.\" = \"Atalanta BC\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946001,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_ATA_CTN",
+   "scoreInRevision": [
+    0,
+    0
+   ],
+   "scoreInRecord": [
+    0,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Atalanta B.C.\" = \"Atalanta BC\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946002,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_ATA_CHV",
+   "scoreInRevision": [
+    2,
+    2
+   ],
+   "scoreInRecord": [
+    2,
+    2
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Atalanta B.C.\" = \"Atalanta BC\" (same title up to punctuation, unique in the season)",
+    "\"A.C. ChievoVerona\" = \"AC ChievoVerona\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946003,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_ATA_FIO",
+   "scoreInRevision": [
+    0,
+    2
+   ],
+   "scoreInRecord": [
+    0,
+    2
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Atalanta B.C.\" = \"Atalanta BC\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946004,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_ATA_GEN",
+   "scoreInRevision": [
+    0,
+    1
+   ],
+   "scoreInRecord": [
+    0,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Atalanta B.C.\" = \"Atalanta BC\" (same title up to punctuation, unique in the season)",
+    "\"Genoa C.F.C.\" = \"Genoa CFC\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946005,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_ATA_INT",
+   "scoreInRevision": [
+    3,
+    2
+   ],
+   "scoreInRecord": [
+    3,
+    2
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Atalanta B.C.\" = \"Atalanta BC\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946006,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_ATA_JUV",
+   "scoreInRevision": [
+    0,
+    1
+   ],
+   "scoreInRecord": [
+    0,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Atalanta B.C.\" = \"Atalanta BC\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946007,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_ATA_LAZ",
+   "scoreInRevision": [
+    0,
+    1
+   ],
+   "scoreInRecord": [
+    0,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Atalanta B.C.\" = \"Atalanta BC\" (same title up to punctuation, unique in the season)",
+    "\"S.S. Lazio\" = \"SS Lazio\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946008,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_ATA_MIL",
+   "scoreInRevision": [
+    0,
+    1
+   ],
+   "scoreInRecord": [
+    0,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Atalanta B.C.\" = \"Atalanta BC\" (same title up to punctuation, unique in the season)",
+    "\"A.C. Milan\" = \"AC Milan\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946009,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_ATA_NAP",
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Atalanta B.C.\" = \"Atalanta BC\" (same title up to punctuation, unique in the season)",
+    "\"S.S.C. Napoli\" = \"SSC Napoli\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946010,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_ATA_PAL",
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Atalanta B.C.\" = \"Atalanta BC\" (same title up to punctuation, unique in the season)",
+    "\"U.S. Città di Palermo\" = \"US Città di Palermo\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946011,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_ATA_PAR",
+   "scoreInRevision": [
+    2,
+    1
+   ],
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Atalanta B.C.\" = \"Atalanta BC\" (same title up to punctuation, unique in the season)",
+    "\"Parma F.C.\" = \"Parma FC\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946012,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_ATA_PES",
+   "scoreInRevision": [
+    2,
+    1
+   ],
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Atalanta B.C.\" = \"Atalanta BC\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946013,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_ATA_ROM",
+   "scoreInRevision": [
+    2,
+    3
+   ],
+   "scoreInRecord": [
+    2,
+    3
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Atalanta B.C.\" = \"Atalanta BC\" (same title up to punctuation, unique in the season)",
+    "\"A.S. Roma\" = \"AS Roma\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946014,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_ATA_SAM",
+   "scoreInRevision": [
+    0,
+    0
+   ],
+   "scoreInRecord": [
+    0,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Atalanta B.C.\" = \"Atalanta BC\" (same title up to punctuation, unique in the season)",
+    "\"U.C. Sampdoria\" = \"UC Sampdoria\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946015,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_ATA_SIE",
+   "scoreInRevision": [
+    2,
+    1
+   ],
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Atalanta B.C.\" = \"Atalanta BC\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946016,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_ATA_TOR",
+   "scoreInRevision": [
+    1,
+    5
+   ],
+   "scoreInRecord": [
+    1,
+    5
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Atalanta B.C.\" = \"Atalanta BC\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946017,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_ATA_UDI",
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Atalanta B.C.\" = \"Atalanta BC\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946018,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_BOL_ATA",
+   "scoreInRevision": [
+    2,
+    1
+   ],
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Bologna F.C. 1909\" = \"Bologna FC 1909\" (same title up to punctuation, unique in the season)",
+    "\"Atalanta B.C.\" = \"Atalanta BC\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946019,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_BOL_CAG",
+   "scoreInRevision": [
+    3,
+    0
+   ],
+   "scoreInRecord": [
+    3,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Bologna F.C. 1909\" = \"Bologna FC 1909\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946020,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_BOL_CTN",
+   "scoreInRevision": [
+    4,
+    0
+   ],
+   "scoreInRecord": [
+    4,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Bologna F.C. 1909\" = \"Bologna FC 1909\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946021,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_BOL_CHV",
+   "scoreInRevision": [
+    4,
+    0
+   ],
+   "scoreInRecord": [
+    4,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Bologna F.C. 1909\" = \"Bologna FC 1909\" (same title up to punctuation, unique in the season)",
+    "\"A.C. ChievoVerona\" = \"AC ChievoVerona\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946022,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_BOL_FIO",
+   "scoreInRevision": [
+    2,
+    1
+   ],
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Bologna F.C. 1909\" = \"Bologna FC 1909\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946023,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_BOL_GEN",
+   "scoreInRevision": [
+    0,
+    0
+   ],
+   "scoreInRecord": [
+    0,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Bologna F.C. 1909\" = \"Bologna FC 1909\" (same title up to punctuation, unique in the season)",
+    "\"Genoa C.F.C.\" = \"Genoa CFC\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946024,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_BOL_INT",
+   "scoreInRevision": [
+    1,
+    3
+   ],
+   "scoreInRecord": [
+    1,
+    3
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Bologna F.C. 1909\" = \"Bologna FC 1909\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946025,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_BOL_JUV",
+   "scoreInRevision": [
+    0,
+    2
+   ],
+   "scoreInRecord": [
+    0,
+    2
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Bologna F.C. 1909\" = \"Bologna FC 1909\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946026,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_BOL_LAZ",
+   "scoreInRevision": [
+    0,
+    0
+   ],
+   "scoreInRecord": [
+    0,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Bologna F.C. 1909\" = \"Bologna FC 1909\" (same title up to punctuation, unique in the season)",
+    "\"S.S. Lazio\" = \"SS Lazio\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946027,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_BOL_MIL",
+   "scoreInRevision": [
+    1,
+    3
+   ],
+   "scoreInRecord": [
+    1,
+    3
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Bologna F.C. 1909\" = \"Bologna FC 1909\" (same title up to punctuation, unique in the season)",
+    "\"A.C. Milan\" = \"AC Milan\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946028,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_BOL_NAP",
+   "scoreInRevision": [
+    0,
+    3
+   ],
+   "scoreInRecord": [
+    0,
+    3
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Bologna F.C. 1909\" = \"Bologna FC 1909\" (same title up to punctuation, unique in the season)",
+    "\"S.S.C. Napoli\" = \"SSC Napoli\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946029,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_BOL_PAL",
+   "scoreInRevision": [
+    3,
+    0
+   ],
+   "scoreInRecord": [
+    3,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Bologna F.C. 1909\" = \"Bologna FC 1909\" (same title up to punctuation, unique in the season)",
+    "\"U.S. Città di Palermo\" = \"US Città di Palermo\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946030,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_BOL_PAR",
+   "scoreInRevision": [
+    1,
+    2
+   ],
+   "scoreInRecord": [
+    1,
+    2
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Bologna F.C. 1909\" = \"Bologna FC 1909\" (same title up to punctuation, unique in the season)",
+    "\"Parma F.C.\" = \"Parma FC\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946031,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_BOL_PES",
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Bologna F.C. 1909\" = \"Bologna FC 1909\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946032,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_BOL_ROM",
+   "scoreInRevision": [
+    3,
+    3
+   ],
+   "scoreInRecord": [
+    3,
+    3
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Bologna F.C. 1909\" = \"Bologna FC 1909\" (same title up to punctuation, unique in the season)",
+    "\"A.S. Roma\" = \"AS Roma\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946033,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_BOL_SAM",
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Bologna F.C. 1909\" = \"Bologna FC 1909\" (same title up to punctuation, unique in the season)",
+    "\"U.C. Sampdoria\" = \"UC Sampdoria\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946034,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_BOL_SIE",
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Bologna F.C. 1909\" = \"Bologna FC 1909\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946035,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_BOL_TOR",
+   "scoreInRevision": [
+    2,
+    2
+   ],
+   "scoreInRecord": [
+    2,
+    2
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Bologna F.C. 1909\" = \"Bologna FC 1909\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946036,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_BOL_UDI",
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Bologna F.C. 1909\" = \"Bologna FC 1909\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946037,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_CAG_ATA",
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Atalanta B.C.\" = \"Atalanta BC\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946038,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_CAG_BOL",
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Bologna F.C. 1909\" = \"Bologna FC 1909\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946039,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_CAG_CTN",
+   "scoreInRevision": [
+    0,
+    0
+   ],
+   "scoreInRecord": [
+    0,
+    0
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 2946040,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_CAG_CHV",
+   "scoreInRevision": [
+    0,
+    2
+   ],
+   "scoreInRecord": [
+    0,
+    2
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"A.C. ChievoVerona\" = \"AC ChievoVerona\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946041,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_CAG_FIO",
+   "scoreInRevision": [
+    2,
+    1
+   ],
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 2946042,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_CAG_GEN",
+   "scoreInRevision": [
+    2,
+    1
+   ],
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Genoa C.F.C.\" = \"Genoa CFC\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946043,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_CAG_INT",
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 2946044,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_CAG_JUV",
+   "scoreInRevision": [
+    1,
+    3
+   ],
+   "scoreInRecord": [
+    1,
+    3
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 2946045,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_CAG_LAZ",
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"S.S. Lazio\" = \"SS Lazio\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946046,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_CAG_MIL",
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"A.C. Milan\" = \"AC Milan\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946047,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_CAG_NAP",
+   "scoreInRevision": [
+    0,
+    1
+   ],
+   "scoreInRecord": [
+    0,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"S.S.C. Napoli\" = \"SSC Napoli\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946048,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_CAG_PAL",
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"U.S. Città di Palermo\" = \"US Città di Palermo\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946049,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_CAG_PAR",
+   "scoreInRevision": [
+    0,
+    1
+   ],
+   "scoreInRecord": [
+    0,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Parma F.C.\" = \"Parma FC\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946050,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_CAG_PES",
+   "scoreInRevision": [
+    1,
+    2
+   ],
+   "scoreInRecord": [
+    1,
+    2
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 2946051,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_CAG_ROM",
+   "scoreInRevision": [
+    0,
+    3
+   ],
+   "scoreInRecord": [
+    0,
+    3
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"A.S. Roma\" = \"AS Roma\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946052,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_CAG_SAM",
+   "scoreInRevision": [
+    3,
+    1
+   ],
+   "scoreInRecord": [
+    3,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"U.C. Sampdoria\" = \"UC Sampdoria\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946053,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_CAG_SIE",
+   "scoreInRevision": [
+    4,
+    2
+   ],
+   "scoreInRecord": [
+    4,
+    2
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 2946054,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_CAG_TOR",
+   "scoreInRevision": [
+    4,
+    3
+   ],
+   "scoreInRecord": [
+    4,
+    3
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 2946055,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_CAG_UDI",
+   "scoreInRevision": [
+    0,
+    1
+   ],
+   "scoreInRecord": [
+    0,
+    1
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 2946056,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_CTN_ATA",
+   "scoreInRevision": [
+    2,
+    1
+   ],
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Atalanta B.C.\" = \"Atalanta BC\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946057,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_CTN_BOL",
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Bologna F.C. 1909\" = \"Bologna FC 1909\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946058,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_CTN_CAG",
+   "scoreInRevision": [
+    0,
+    0
+   ],
+   "scoreInRecord": [
+    0,
+    0
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 2946059,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_CTN_CHV",
+   "scoreInRevision": [
+    2,
+    1
+   ],
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"A.C. ChievoVerona\" = \"AC ChievoVerona\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946060,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_CTN_FIO",
+   "scoreInRevision": [
+    2,
+    1
+   ],
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 2946061,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_CTN_GEN",
+   "scoreInRevision": [
+    3,
+    2
+   ],
+   "scoreInRecord": [
+    3,
+    2
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Genoa C.F.C.\" = \"Genoa CFC\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946062,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_CTN_INT",
+   "scoreInRevision": [
+    2,
+    3
+   ],
+   "scoreInRecord": [
+    2,
+    3
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 2946063,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_CTN_JUV",
+   "scoreInRevision": [
+    0,
+    1
+   ],
+   "scoreInRecord": [
+    0,
+    1
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 2946064,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_CTN_LAZ",
+   "scoreInRevision": [
+    4,
+    0
+   ],
+   "scoreInRecord": [
+    4,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"S.S. Lazio\" = \"SS Lazio\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946065,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_CTN_MIL",
+   "scoreInRevision": [
+    1,
+    3
+   ],
+   "scoreInRecord": [
+    1,
+    3
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"A.C. Milan\" = \"AC Milan\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946066,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_CTN_NAP",
+   "scoreInRevision": [
+    0,
+    0
+   ],
+   "scoreInRecord": [
+    0,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"S.S.C. Napoli\" = \"SSC Napoli\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946067,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_CTN_PAL",
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"U.S. Città di Palermo\" = \"US Città di Palermo\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946068,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_CTN_PAR",
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Parma F.C.\" = \"Parma FC\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946069,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_CTN_PES",
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 2946070,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_CTN_ROM",
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"A.S. Roma\" = \"AS Roma\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946071,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_CTN_SAM",
+   "scoreInRevision": [
+    3,
+    1
+   ],
+   "scoreInRecord": [
+    3,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"U.C. Sampdoria\" = \"UC Sampdoria\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946072,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_CTN_SIE",
+   "scoreInRevision": [
+    3,
+    0
+   ],
+   "scoreInRecord": [
+    3,
+    0
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 2946073,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_CTN_TOR",
+   "scoreInRevision": [
+    0,
+    0
+   ],
+   "scoreInRecord": [
+    0,
+    0
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 2946074,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_CTN_UDI",
+   "scoreInRevision": [
+    3,
+    1
+   ],
+   "scoreInRecord": [
+    3,
+    1
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 2946075,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_CHV_ATA",
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"A.C. ChievoVerona\" = \"AC ChievoVerona\" (same title up to punctuation, unique in the season)",
+    "\"Atalanta B.C.\" = \"Atalanta BC\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946076,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_CHV_BOL",
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"A.C. ChievoVerona\" = \"AC ChievoVerona\" (same title up to punctuation, unique in the season)",
+    "\"Bologna F.C. 1909\" = \"Bologna FC 1909\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946077,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_CHV_CAG",
+   "scoreInRevision": [
+    0,
+    0
+   ],
+   "scoreInRecord": [
+    0,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"A.C. ChievoVerona\" = \"AC ChievoVerona\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946078,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_CHV_CTN",
+   "scoreInRevision": [
+    0,
+    0
+   ],
+   "scoreInRecord": [
+    0,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"A.C. ChievoVerona\" = \"AC ChievoVerona\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946079,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_CHV_FIO",
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"A.C. ChievoVerona\" = \"AC ChievoVerona\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946080,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_CHV_GEN",
+   "scoreInRevision": [
+    0,
+    1
+   ],
+   "scoreInRecord": [
+    0,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"A.C. ChievoVerona\" = \"AC ChievoVerona\" (same title up to punctuation, unique in the season)",
+    "\"Genoa C.F.C.\" = \"Genoa CFC\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946081,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_CHV_INT",
+   "scoreInRevision": [
+    0,
+    2
+   ],
+   "scoreInRecord": [
+    0,
+    2
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"A.C. ChievoVerona\" = \"AC ChievoVerona\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946082,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_CHV_JUV",
+   "scoreInRevision": [
+    1,
+    2
+   ],
+   "scoreInRecord": [
+    1,
+    2
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"A.C. ChievoVerona\" = \"AC ChievoVerona\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946083,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_CHV_LAZ",
+   "scoreInRevision": [
+    1,
+    3
+   ],
+   "scoreInRecord": [
+    1,
+    3
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"A.C. ChievoVerona\" = \"AC ChievoVerona\" (same title up to punctuation, unique in the season)",
+    "\"S.S. Lazio\" = \"SS Lazio\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946084,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_CHV_MIL",
+   "scoreInRevision": [
+    0,
+    1
+   ],
+   "scoreInRecord": [
+    0,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"A.C. ChievoVerona\" = \"AC ChievoVerona\" (same title up to punctuation, unique in the season)",
+    "\"A.C. Milan\" = \"AC Milan\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946085,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_CHV_NAP",
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"A.C. ChievoVerona\" = \"AC ChievoVerona\" (same title up to punctuation, unique in the season)",
+    "\"S.S.C. Napoli\" = \"SSC Napoli\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946086,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_CHV_PAL",
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"A.C. ChievoVerona\" = \"AC ChievoVerona\" (same title up to punctuation, unique in the season)",
+    "\"U.S. Città di Palermo\" = \"US Città di Palermo\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946087,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_CHV_PAR",
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"A.C. ChievoVerona\" = \"AC ChievoVerona\" (same title up to punctuation, unique in the season)",
+    "\"Parma F.C.\" = \"Parma FC\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946088,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_CHV_PES",
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"A.C. ChievoVerona\" = \"AC ChievoVerona\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946089,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_CHV_ROM",
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"A.C. ChievoVerona\" = \"AC ChievoVerona\" (same title up to punctuation, unique in the season)",
+    "\"A.S. Roma\" = \"AS Roma\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946090,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_CHV_SAM",
+   "scoreInRevision": [
+    2,
+    1
+   ],
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"A.C. ChievoVerona\" = \"AC ChievoVerona\" (same title up to punctuation, unique in the season)",
+    "\"U.C. Sampdoria\" = \"UC Sampdoria\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946091,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_CHV_SIE",
+   "scoreInRevision": [
+    0,
+    0
+   ],
+   "scoreInRecord": [
+    0,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"A.C. ChievoVerona\" = \"AC ChievoVerona\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946092,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_CHV_TOR",
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"A.C. ChievoVerona\" = \"AC ChievoVerona\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946093,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_CHV_UDI",
+   "scoreInRevision": [
+    2,
+    2
+   ],
+   "scoreInRecord": [
+    2,
+    2
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"A.C. ChievoVerona\" = \"AC ChievoVerona\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946094,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_FIO_ATA",
+   "scoreInRevision": [
+    4,
+    1
+   ],
+   "scoreInRecord": [
+    4,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Atalanta B.C.\" = \"Atalanta BC\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946095,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_FIO_BOL",
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Bologna F.C. 1909\" = \"Bologna FC 1909\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946096,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_FIO_CAG",
+   "scoreInRevision": [
+    4,
+    1
+   ],
+   "scoreInRecord": [
+    4,
+    1
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 2946097,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_FIO_CTN",
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 2946098,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_FIO_CHV",
+   "scoreInRevision": [
+    2,
+    1
+   ],
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"A.C. ChievoVerona\" = \"AC ChievoVerona\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946099,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_FIO_GEN",
+   "scoreInRevision": [
+    3,
+    2
+   ],
+   "scoreInRecord": [
+    3,
+    2
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Genoa C.F.C.\" = \"Genoa CFC\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946100,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_FIO_INT",
+   "scoreInRevision": [
+    4,
+    1
+   ],
+   "scoreInRecord": [
+    4,
+    1
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 2946101,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_FIO_JUV",
+   "scoreInRevision": [
+    0,
+    0
+   ],
+   "scoreInRecord": [
+    0,
+    0
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 2946102,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_FIO_LAZ",
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"S.S. Lazio\" = \"SS Lazio\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946103,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_FIO_MIL",
+   "scoreInRevision": [
+    2,
+    2
+   ],
+   "scoreInRecord": [
+    2,
+    2
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"A.C. Milan\" = \"AC Milan\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946104,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_FIO_NAP",
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"S.S.C. Napoli\" = \"SSC Napoli\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946105,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_FIO_PAL",
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"U.S. Città di Palermo\" = \"US Città di Palermo\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946106,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_FIO_PAR",
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Parma F.C.\" = \"Parma FC\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946107,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_FIO_PES",
+   "scoreInRevision": [
+    0,
+    2
+   ],
+   "scoreInRecord": [
+    0,
+    2
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 2946108,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_FIO_ROM",
+   "scoreInRevision": [
+    0,
+    1
+   ],
+   "scoreInRecord": [
+    0,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"A.S. Roma\" = \"AS Roma\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946109,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_FIO_SAM",
+   "scoreInRevision": [
+    2,
+    2
+   ],
+   "scoreInRecord": [
+    2,
+    2
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"U.C. Sampdoria\" = \"UC Sampdoria\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946110,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_FIO_SIE",
+   "scoreInRevision": [
+    4,
+    1
+   ],
+   "scoreInRecord": [
+    4,
+    1
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 2946111,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_FIO_TOR",
+   "scoreInRevision": [
+    4,
+    3
+   ],
+   "scoreInRecord": [
+    4,
+    3
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 2946112,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_FIO_UDI",
+   "scoreInRevision": [
+    2,
+    1
+   ],
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 2946113,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_GEN_ATA",
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Genoa C.F.C.\" = \"Genoa CFC\" (same title up to punctuation, unique in the season)",
+    "\"Atalanta B.C.\" = \"Atalanta BC\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946114,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_GEN_BOL",
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Genoa C.F.C.\" = \"Genoa CFC\" (same title up to punctuation, unique in the season)",
+    "\"Bologna F.C. 1909\" = \"Bologna FC 1909\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946115,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_GEN_CAG",
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Genoa C.F.C.\" = \"Genoa CFC\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946116,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_GEN_CTN",
+   "scoreInRevision": [
+    0,
+    2
+   ],
+   "scoreInRecord": [
+    0,
+    2
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Genoa C.F.C.\" = \"Genoa CFC\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946117,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_GEN_CHV",
+   "scoreInRevision": [
+    2,
+    4
+   ],
+   "scoreInRecord": [
+    2,
+    4
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Genoa C.F.C.\" = \"Genoa CFC\" (same title up to punctuation, unique in the season)",
+    "\"A.C. ChievoVerona\" = \"AC ChievoVerona\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946118,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_GEN_FIO",
+   "scoreInRevision": [
+    0,
+    1
+   ],
+   "scoreInRecord": [
+    0,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Genoa C.F.C.\" = \"Genoa CFC\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946119,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_GEN_INT",
+   "scoreInRevision": [
+    0,
+    0
+   ],
+   "scoreInRecord": [
+    0,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Genoa C.F.C.\" = \"Genoa CFC\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946120,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_GEN_JUV",
+   "scoreInRevision": [
+    1,
+    3
+   ],
+   "scoreInRecord": [
+    1,
+    3
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Genoa C.F.C.\" = \"Genoa CFC\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946121,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_GEN_LAZ",
+   "scoreInRevision": [
+    3,
+    2
+   ],
+   "scoreInRecord": [
+    3,
+    2
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Genoa C.F.C.\" = \"Genoa CFC\" (same title up to punctuation, unique in the season)",
+    "\"S.S. Lazio\" = \"SS Lazio\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946122,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_GEN_MIL",
+   "scoreInRevision": [
+    0,
+    2
+   ],
+   "scoreInRecord": [
+    0,
+    2
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Genoa C.F.C.\" = \"Genoa CFC\" (same title up to punctuation, unique in the season)",
+    "\"A.C. Milan\" = \"AC Milan\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946123,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_GEN_NAP",
+   "scoreInRevision": [
+    2,
+    4
+   ],
+   "scoreInRecord": [
+    2,
+    4
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Genoa C.F.C.\" = \"Genoa CFC\" (same title up to punctuation, unique in the season)",
+    "\"S.S.C. Napoli\" = \"SSC Napoli\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946124,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_GEN_PAL",
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Genoa C.F.C.\" = \"Genoa CFC\" (same title up to punctuation, unique in the season)",
+    "\"U.S. Città di Palermo\" = \"US Città di Palermo\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946125,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_GEN_PAR",
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Genoa C.F.C.\" = \"Genoa CFC\" (same title up to punctuation, unique in the season)",
+    "\"Parma F.C.\" = \"Parma FC\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946126,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_GEN_PES",
+   "scoreInRevision": [
+    4,
+    1
+   ],
+   "scoreInRecord": [
+    4,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Genoa C.F.C.\" = \"Genoa CFC\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946127,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_GEN_ROM",
+   "scoreInRevision": [
+    2,
+    4
+   ],
+   "scoreInRecord": [
+    2,
+    4
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Genoa C.F.C.\" = \"Genoa CFC\" (same title up to punctuation, unique in the season)",
+    "\"A.S. Roma\" = \"AS Roma\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946128,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_GEN_SAM",
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Genoa C.F.C.\" = \"Genoa CFC\" (same title up to punctuation, unique in the season)",
+    "\"U.C. Sampdoria\" = \"UC Sampdoria\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946129,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_GEN_SIE",
+   "scoreInRevision": [
+    2,
+    2
+   ],
+   "scoreInRecord": [
+    2,
+    2
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Genoa C.F.C.\" = \"Genoa CFC\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946130,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_GEN_TOR",
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Genoa C.F.C.\" = \"Genoa CFC\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946131,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_GEN_UDI",
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Genoa C.F.C.\" = \"Genoa CFC\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946132,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_INT_ATA",
+   "scoreInRevision": [
+    3,
+    4
+   ],
+   "scoreInRecord": [
+    3,
+    4
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Atalanta B.C.\" = \"Atalanta BC\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946133,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_INT_BOL",
+   "scoreInRevision": [
+    0,
+    1
+   ],
+   "scoreInRecord": [
+    0,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Bologna F.C. 1909\" = \"Bologna FC 1909\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946134,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_INT_CAG",
+   "scoreInRevision": [
+    2,
+    2
+   ],
+   "scoreInRecord": [
+    2,
+    2
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 2946135,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_INT_CTN",
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 2946136,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_INT_CHV",
+   "scoreInRevision": [
+    3,
+    1
+   ],
+   "scoreInRecord": [
+    3,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"A.C. ChievoVerona\" = \"AC ChievoVerona\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946137,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_INT_FIO",
+   "scoreInRevision": [
+    2,
+    1
+   ],
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 2946138,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_INT_GEN",
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Genoa C.F.C.\" = \"Genoa CFC\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946139,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_INT_JUV",
+   "scoreInRevision": [
+    1,
+    2
+   ],
+   "scoreInRecord": [
+    1,
+    2
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 2946140,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_INT_LAZ",
+   "scoreInRevision": [
+    1,
+    3
+   ],
+   "scoreInRecord": [
+    1,
+    3
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"S.S. Lazio\" = \"SS Lazio\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946141,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_INT_MIL",
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"A.C. Milan\" = \"AC Milan\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946142,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_INT_NAP",
+   "scoreInRevision": [
+    2,
+    1
+   ],
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"S.S.C. Napoli\" = \"SSC Napoli\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946143,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_INT_PAL",
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"U.S. Città di Palermo\" = \"US Città di Palermo\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946144,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_INT_PAR",
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Parma F.C.\" = \"Parma FC\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946145,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_INT_PES",
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 2946146,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_INT_ROM",
+   "scoreInRevision": [
+    1,
+    3
+   ],
+   "scoreInRecord": [
+    1,
+    3
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"A.S. Roma\" = \"AS Roma\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946147,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_INT_SAM",
+   "scoreInRevision": [
+    3,
+    2
+   ],
+   "scoreInRecord": [
+    3,
+    2
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"U.C. Sampdoria\" = \"UC Sampdoria\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946148,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_INT_SIE",
+   "scoreInRevision": [
+    0,
+    2
+   ],
+   "scoreInRecord": [
+    0,
+    2
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 2946149,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_INT_TOR",
+   "scoreInRevision": [
+    2,
+    2
+   ],
+   "scoreInRecord": [
+    2,
+    2
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 2946150,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_INT_UDI",
+   "scoreInRevision": [
+    2,
+    5
+   ],
+   "scoreInRecord": [
+    2,
+    5
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 2946151,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_JUV_ATA",
+   "scoreInRevision": [
+    3,
+    0
+   ],
+   "scoreInRecord": [
+    3,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Atalanta B.C.\" = \"Atalanta BC\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946152,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_JUV_BOL",
+   "scoreInRevision": [
+    2,
+    1
+   ],
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Bologna F.C. 1909\" = \"Bologna FC 1909\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946153,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_JUV_CAG",
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 2946154,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_JUV_CTN",
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 2946155,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_JUV_CHV",
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"A.C. ChievoVerona\" = \"AC ChievoVerona\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946156,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_JUV_FIO",
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 2946157,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_JUV_GEN",
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Genoa C.F.C.\" = \"Genoa CFC\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946158,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_JUV_INT",
+   "scoreInRevision": [
+    1,
+    3
+   ],
+   "scoreInRecord": [
+    1,
+    3
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 2946159,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_JUV_LAZ",
+   "scoreInRevision": [
+    0,
+    0
+   ],
+   "scoreInRecord": [
+    0,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"S.S. Lazio\" = \"SS Lazio\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946160,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_JUV_MIL",
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"A.C. Milan\" = \"AC Milan\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946161,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_JUV_NAP",
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"S.S.C. Napoli\" = \"SSC Napoli\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946162,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_JUV_PAL",
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"U.S. Città di Palermo\" = \"US Città di Palermo\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946163,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_JUV_PAR",
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Parma F.C.\" = \"Parma FC\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946164,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_JUV_PES",
+   "scoreInRevision": [
+    2,
+    1
+   ],
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 2946165,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_JUV_ROM",
+   "scoreInRevision": [
+    4,
+    1
+   ],
+   "scoreInRecord": [
+    4,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"A.S. Roma\" = \"AS Roma\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946166,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_JUV_SAM",
+   "scoreInRevision": [
+    1,
+    2
+   ],
+   "scoreInRecord": [
+    1,
+    2
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"U.C. Sampdoria\" = \"UC Sampdoria\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946167,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_JUV_SIE",
+   "scoreInRevision": [
+    3,
+    0
+   ],
+   "scoreInRecord": [
+    3,
+    0
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 2946168,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_JUV_TOR",
+   "scoreInRevision": [
+    3,
+    0
+   ],
+   "scoreInRecord": [
+    3,
+    0
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 2946169,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_JUV_UDI",
+   "scoreInRevision": [
+    4,
+    0
+   ],
+   "scoreInRecord": [
+    4,
+    0
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 2946170,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_LAZ_ATA",
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"S.S. Lazio\" = \"SS Lazio\" (same title up to punctuation, unique in the season)",
+    "\"Atalanta B.C.\" = \"Atalanta BC\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946171,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_LAZ_BOL",
+   "scoreInRevision": [
+    6,
+    0
+   ],
+   "scoreInRecord": [
+    6,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"S.S. Lazio\" = \"SS Lazio\" (same title up to punctuation, unique in the season)",
+    "\"Bologna F.C. 1909\" = \"Bologna FC 1909\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946172,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_LAZ_CAG",
+   "scoreInRevision": [
+    2,
+    1
+   ],
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"S.S. Lazio\" = \"SS Lazio\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946173,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_LAZ_CTN",
+   "scoreInRevision": [
+    2,
+    1
+   ],
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"S.S. Lazio\" = \"SS Lazio\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946174,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_LAZ_CHV",
+   "scoreInRevision": [
+    0,
+    1
+   ],
+   "scoreInRecord": [
+    0,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"S.S. Lazio\" = \"SS Lazio\" (same title up to punctuation, unique in the season)",
+    "\"A.C. ChievoVerona\" = \"AC ChievoVerona\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946175,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_LAZ_FIO",
+   "scoreInRevision": [
+    0,
+    2
+   ],
+   "scoreInRecord": [
+    0,
+    2
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"S.S. Lazio\" = \"SS Lazio\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946176,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_LAZ_GEN",
+   "scoreInRevision": [
+    0,
+    1
+   ],
+   "scoreInRecord": [
+    0,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"S.S. Lazio\" = \"SS Lazio\" (same title up to punctuation, unique in the season)",
+    "\"Genoa C.F.C.\" = \"Genoa CFC\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946177,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_LAZ_INT",
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"S.S. Lazio\" = \"SS Lazio\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946178,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_LAZ_JUV",
+   "scoreInRevision": [
+    0,
+    2
+   ],
+   "scoreInRecord": [
+    0,
+    2
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"S.S. Lazio\" = \"SS Lazio\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946179,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_LAZ_MIL",
+   "scoreInRevision": [
+    3,
+    2
+   ],
+   "scoreInRecord": [
+    3,
+    2
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"S.S. Lazio\" = \"SS Lazio\" (same title up to punctuation, unique in the season)",
+    "\"A.C. Milan\" = \"AC Milan\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946180,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_LAZ_NAP",
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"S.S. Lazio\" = \"SS Lazio\" (same title up to punctuation, unique in the season)",
+    "\"S.S.C. Napoli\" = \"SSC Napoli\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946181,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_LAZ_PAL",
+   "scoreInRevision": [
+    3,
+    0
+   ],
+   "scoreInRecord": [
+    3,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"S.S. Lazio\" = \"SS Lazio\" (same title up to punctuation, unique in the season)",
+    "\"U.S. Città di Palermo\" = \"US Città di Palermo\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946182,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_LAZ_PAR",
+   "scoreInRevision": [
+    2,
+    1
+   ],
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"S.S. Lazio\" = \"SS Lazio\" (same title up to punctuation, unique in the season)",
+    "\"Parma F.C.\" = \"Parma FC\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946183,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_LAZ_PES",
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"S.S. Lazio\" = \"SS Lazio\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946184,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_LAZ_ROM",
+   "scoreInRevision": [
+    3,
+    2
+   ],
+   "scoreInRecord": [
+    3,
+    2
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"S.S. Lazio\" = \"SS Lazio\" (same title up to punctuation, unique in the season)",
+    "\"A.S. Roma\" = \"AS Roma\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946185,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_LAZ_SAM",
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"S.S. Lazio\" = \"SS Lazio\" (same title up to punctuation, unique in the season)",
+    "\"U.C. Sampdoria\" = \"UC Sampdoria\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946186,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_LAZ_SIE",
+   "scoreInRevision": [
+    2,
+    1
+   ],
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"S.S. Lazio\" = \"SS Lazio\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946187,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_LAZ_TOR",
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"S.S. Lazio\" = \"SS Lazio\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946188,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_LAZ_UDI",
+   "scoreInRevision": [
+    3,
+    0
+   ],
+   "scoreInRecord": [
+    3,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"S.S. Lazio\" = \"SS Lazio\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946189,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_MIL_ATA",
+   "scoreInRevision": [
+    0,
+    1
+   ],
+   "scoreInRecord": [
+    0,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"A.C. Milan\" = \"AC Milan\" (same title up to punctuation, unique in the season)",
+    "\"Atalanta B.C.\" = \"Atalanta BC\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946190,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_MIL_BOL",
+   "scoreInRevision": [
+    2,
+    1
+   ],
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"A.C. Milan\" = \"AC Milan\" (same title up to punctuation, unique in the season)",
+    "\"Bologna F.C. 1909\" = \"Bologna FC 1909\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946191,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_MIL_CAG",
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"A.C. Milan\" = \"AC Milan\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946192,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_MIL_CTN",
+   "scoreInRevision": [
+    4,
+    2
+   ],
+   "scoreInRecord": [
+    4,
+    2
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"A.C. Milan\" = \"AC Milan\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946193,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_MIL_CHV",
+   "scoreInRevision": [
+    5,
+    1
+   ],
+   "scoreInRecord": [
+    5,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"A.C. Milan\" = \"AC Milan\" (same title up to punctuation, unique in the season)",
+    "\"A.C. ChievoVerona\" = \"AC ChievoVerona\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946194,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_MIL_FIO",
+   "scoreInRevision": [
+    1,
+    3
+   ],
+   "scoreInRecord": [
+    1,
+    3
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"A.C. Milan\" = \"AC Milan\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946195,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_MIL_GEN",
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"A.C. Milan\" = \"AC Milan\" (same title up to punctuation, unique in the season)",
+    "\"Genoa C.F.C.\" = \"Genoa CFC\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946196,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_MIL_INT",
+   "scoreInRevision": [
+    0,
+    1
+   ],
+   "scoreInRecord": [
+    0,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"A.C. Milan\" = \"AC Milan\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946197,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_MIL_JUV",
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"A.C. Milan\" = \"AC Milan\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946198,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_MIL_LAZ",
+   "scoreInRevision": [
+    3,
+    0
+   ],
+   "scoreInRecord": [
+    3,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"A.C. Milan\" = \"AC Milan\" (same title up to punctuation, unique in the season)",
+    "\"S.S. Lazio\" = \"SS Lazio\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946199,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_MIL_NAP",
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"A.C. Milan\" = \"AC Milan\" (same title up to punctuation, unique in the season)",
+    "\"S.S.C. Napoli\" = \"SSC Napoli\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946200,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_MIL_PAL",
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"A.C. Milan\" = \"AC Milan\" (same title up to punctuation, unique in the season)",
+    "\"U.S. Città di Palermo\" = \"US Città di Palermo\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946201,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_MIL_PAR",
+   "scoreInRevision": [
+    2,
+    1
+   ],
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"A.C. Milan\" = \"AC Milan\" (same title up to punctuation, unique in the season)",
+    "\"Parma F.C.\" = \"Parma FC\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946202,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_MIL_PES",
+   "scoreInRevision": [
+    4,
+    1
+   ],
+   "scoreInRecord": [
+    4,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"A.C. Milan\" = \"AC Milan\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946203,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_MIL_ROM",
+   "scoreInRevision": [
+    0,
+    0
+   ],
+   "scoreInRecord": [
+    0,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"A.C. Milan\" = \"AC Milan\" (same title up to punctuation, unique in the season)",
+    "\"A.S. Roma\" = \"AS Roma\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946204,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_MIL_SAM",
+   "scoreInRevision": [
+    0,
+    1
+   ],
+   "scoreInRecord": [
+    0,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"A.C. Milan\" = \"AC Milan\" (same title up to punctuation, unique in the season)",
+    "\"U.C. Sampdoria\" = \"UC Sampdoria\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946205,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_MIL_SIE",
+   "scoreInRevision": [
+    2,
+    1
+   ],
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"A.C. Milan\" = \"AC Milan\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946206,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_MIL_TOR",
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"A.C. Milan\" = \"AC Milan\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946207,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_MIL_UDI",
+   "scoreInRevision": [
+    2,
+    1
+   ],
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"A.C. Milan\" = \"AC Milan\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946208,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_NAP_ATA",
+   "scoreInRevision": [
+    3,
+    2
+   ],
+   "scoreInRecord": [
+    3,
+    2
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"S.S.C. Napoli\" = \"SSC Napoli\" (same title up to punctuation, unique in the season)",
+    "\"Atalanta B.C.\" = \"Atalanta BC\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946209,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_NAP_BOL",
+   "scoreInRevision": [
+    2,
+    3
+   ],
+   "scoreInRecord": [
+    2,
+    3
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"S.S.C. Napoli\" = \"SSC Napoli\" (same title up to punctuation, unique in the season)",
+    "\"Bologna F.C. 1909\" = \"Bologna FC 1909\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946210,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_NAP_CAG",
+   "scoreInRevision": [
+    3,
+    2
+   ],
+   "scoreInRecord": [
+    3,
+    2
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"S.S.C. Napoli\" = \"SSC Napoli\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946211,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_NAP_CTN",
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"S.S.C. Napoli\" = \"SSC Napoli\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946212,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_NAP_CHV",
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"S.S.C. Napoli\" = \"SSC Napoli\" (same title up to punctuation, unique in the season)",
+    "\"A.C. ChievoVerona\" = \"AC ChievoVerona\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946213,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_NAP_FIO",
+   "scoreInRevision": [
+    2,
+    1
+   ],
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"S.S.C. Napoli\" = \"SSC Napoli\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946214,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_NAP_GEN",
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"S.S.C. Napoli\" = \"SSC Napoli\" (same title up to punctuation, unique in the season)",
+    "\"Genoa C.F.C.\" = \"Genoa CFC\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946215,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_NAP_INT",
+   "scoreInRevision": [
+    3,
+    1
+   ],
+   "scoreInRecord": [
+    3,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"S.S.C. Napoli\" = \"SSC Napoli\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946216,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_NAP_JUV",
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"S.S.C. Napoli\" = \"SSC Napoli\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946217,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_NAP_LAZ",
+   "scoreInRevision": [
+    3,
+    0
+   ],
+   "scoreInRecord": [
+    3,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"S.S.C. Napoli\" = \"SSC Napoli\" (same title up to punctuation, unique in the season)",
+    "\"S.S. Lazio\" = \"SS Lazio\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946218,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_NAP_MIL",
+   "scoreInRevision": [
+    2,
+    2
+   ],
+   "scoreInRecord": [
+    2,
+    2
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"S.S.C. Napoli\" = \"SSC Napoli\" (same title up to punctuation, unique in the season)",
+    "\"A.C. Milan\" = \"AC Milan\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946219,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_NAP_PAL",
+   "scoreInRevision": [
+    3,
+    0
+   ],
+   "scoreInRecord": [
+    3,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"S.S.C. Napoli\" = \"SSC Napoli\" (same title up to punctuation, unique in the season)",
+    "\"U.S. Città di Palermo\" = \"US Città di Palermo\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946220,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_NAP_PAR",
+   "scoreInRevision": [
+    3,
+    1
+   ],
+   "scoreInRecord": [
+    3,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"S.S.C. Napoli\" = \"SSC Napoli\" (same title up to punctuation, unique in the season)",
+    "\"Parma F.C.\" = \"Parma FC\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946221,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_NAP_PES",
+   "scoreInRevision": [
+    5,
+    1
+   ],
+   "scoreInRecord": [
+    5,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"S.S.C. Napoli\" = \"SSC Napoli\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946222,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_NAP_ROM",
+   "scoreInRevision": [
+    4,
+    1
+   ],
+   "scoreInRecord": [
+    4,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"S.S.C. Napoli\" = \"SSC Napoli\" (same title up to punctuation, unique in the season)",
+    "\"A.S. Roma\" = \"AS Roma\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946223,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_NAP_SAM",
+   "scoreInRevision": [
+    0,
+    0
+   ],
+   "scoreInRecord": [
+    0,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"S.S.C. Napoli\" = \"SSC Napoli\" (same title up to punctuation, unique in the season)",
+    "\"U.C. Sampdoria\" = \"UC Sampdoria\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946224,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_NAP_SIE",
+   "scoreInRevision": [
+    2,
+    1
+   ],
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"S.S.C. Napoli\" = \"SSC Napoli\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946225,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_NAP_TOR",
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"S.S.C. Napoli\" = \"SSC Napoli\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946226,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_NAP_UDI",
+   "scoreInRevision": [
+    2,
+    1
+   ],
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"S.S.C. Napoli\" = \"SSC Napoli\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946227,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_PAL_ATA",
+   "scoreInRevision": [
+    1,
+    2
+   ],
+   "scoreInRecord": [
+    1,
+    2
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"U.S. Città di Palermo\" = \"US Città di Palermo\" (same title up to punctuation, unique in the season)",
+    "\"Atalanta B.C.\" = \"Atalanta BC\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946228,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_PAL_BOL",
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"U.S. Città di Palermo\" = \"US Città di Palermo\" (same title up to punctuation, unique in the season)",
+    "\"Bologna F.C. 1909\" = \"Bologna FC 1909\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946229,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_PAL_CAG",
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"U.S. Città di Palermo\" = \"US Città di Palermo\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946230,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_PAL_CTN",
+   "scoreInRevision": [
+    3,
+    1
+   ],
+   "scoreInRecord": [
+    3,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"U.S. Città di Palermo\" = \"US Città di Palermo\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946231,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_PAL_CHV",
+   "scoreInRevision": [
+    4,
+    1
+   ],
+   "scoreInRecord": [
+    4,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"U.S. Città di Palermo\" = \"US Città di Palermo\" (same title up to punctuation, unique in the season)",
+    "\"A.C. ChievoVerona\" = \"AC ChievoVerona\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946232,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_PAL_FIO",
+   "scoreInRevision": [
+    0,
+    3
+   ],
+   "scoreInRecord": [
+    0,
+    3
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"U.S. Città di Palermo\" = \"US Città di Palermo\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946233,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_PAL_GEN",
+   "scoreInRevision": [
+    0,
+    0
+   ],
+   "scoreInRecord": [
+    0,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"U.S. Città di Palermo\" = \"US Città di Palermo\" (same title up to punctuation, unique in the season)",
+    "\"Genoa C.F.C.\" = \"Genoa CFC\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946234,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_PAL_INT",
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"U.S. Città di Palermo\" = \"US Città di Palermo\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946235,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_PAL_JUV",
+   "scoreInRevision": [
+    0,
+    1
+   ],
+   "scoreInRecord": [
+    0,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"U.S. Città di Palermo\" = \"US Città di Palermo\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946236,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_PAL_LAZ",
+   "scoreInRevision": [
+    2,
+    2
+   ],
+   "scoreInRecord": [
+    2,
+    2
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"U.S. Città di Palermo\" = \"US Città di Palermo\" (same title up to punctuation, unique in the season)",
+    "\"S.S. Lazio\" = \"SS Lazio\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946237,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_PAL_MIL",
+   "scoreInRevision": [
+    2,
+    2
+   ],
+   "scoreInRecord": [
+    2,
+    2
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"U.S. Città di Palermo\" = \"US Città di Palermo\" (same title up to punctuation, unique in the season)",
+    "\"A.C. Milan\" = \"AC Milan\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946238,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_PAL_NAP",
+   "scoreInRevision": [
+    0,
+    3
+   ],
+   "scoreInRecord": [
+    0,
+    3
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"U.S. Città di Palermo\" = \"US Città di Palermo\" (same title up to punctuation, unique in the season)",
+    "\"S.S.C. Napoli\" = \"SSC Napoli\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946239,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_PAL_PAR",
+   "scoreInRevision": [
+    1,
+    3
+   ],
+   "scoreInRecord": [
+    1,
+    3
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"U.S. Città di Palermo\" = \"US Città di Palermo\" (same title up to punctuation, unique in the season)",
+    "\"Parma F.C.\" = \"Parma FC\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946240,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_PAL_PES",
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"U.S. Città di Palermo\" = \"US Città di Palermo\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946241,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_PAL_ROM",
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"U.S. Città di Palermo\" = \"US Città di Palermo\" (same title up to punctuation, unique in the season)",
+    "\"A.S. Roma\" = \"AS Roma\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946242,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_PAL_SAM",
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"U.S. Città di Palermo\" = \"US Città di Palermo\" (same title up to punctuation, unique in the season)",
+    "\"U.C. Sampdoria\" = \"UC Sampdoria\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946243,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_PAL_SIE",
+   "scoreInRevision": [
+    1,
+    2
+   ],
+   "scoreInRecord": [
+    1,
+    2
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"U.S. Città di Palermo\" = \"US Città di Palermo\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946244,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_PAL_TOR",
+   "scoreInRevision": [
+    0,
+    0
+   ],
+   "scoreInRecord": [
+    0,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"U.S. Città di Palermo\" = \"US Città di Palermo\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946245,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_PAL_UDI",
+   "scoreInRevision": [
+    2,
+    3
+   ],
+   "scoreInRecord": [
+    2,
+    3
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"U.S. Città di Palermo\" = \"US Città di Palermo\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946246,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_PAR_ATA",
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Parma F.C.\" = \"Parma FC\" (same title up to punctuation, unique in the season)",
+    "\"Atalanta B.C.\" = \"Atalanta BC\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946247,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_PAR_BOL",
+   "scoreInRevision": [
+    0,
+    2
+   ],
+   "scoreInRecord": [
+    0,
+    2
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Parma F.C.\" = \"Parma FC\" (same title up to punctuation, unique in the season)",
+    "\"Bologna F.C. 1909\" = \"Bologna FC 1909\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946248,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_PAR_CAG",
+   "scoreInRevision": [
+    4,
+    1
+   ],
+   "scoreInRecord": [
+    4,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Parma F.C.\" = \"Parma FC\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946249,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_PAR_CTN",
+   "scoreInRevision": [
+    1,
+    2
+   ],
+   "scoreInRecord": [
+    1,
+    2
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Parma F.C.\" = \"Parma FC\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946250,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_PAR_CHV",
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Parma F.C.\" = \"Parma FC\" (same title up to punctuation, unique in the season)",
+    "\"A.C. ChievoVerona\" = \"AC ChievoVerona\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946251,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_PAR_FIO",
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Parma F.C.\" = \"Parma FC\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946252,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_PAR_GEN",
+   "scoreInRevision": [
+    0,
+    0
+   ],
+   "scoreInRecord": [
+    0,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Parma F.C.\" = \"Parma FC\" (same title up to punctuation, unique in the season)",
+    "\"Genoa C.F.C.\" = \"Genoa CFC\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946253,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_PAR_INT",
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Parma F.C.\" = \"Parma FC\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946254,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_PAR_JUV",
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Parma F.C.\" = \"Parma FC\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946255,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_PAR_LAZ",
+   "scoreInRevision": [
+    0,
+    0
+   ],
+   "scoreInRecord": [
+    0,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Parma F.C.\" = \"Parma FC\" (same title up to punctuation, unique in the season)",
+    "\"S.S. Lazio\" = \"SS Lazio\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946256,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_PAR_MIL",
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Parma F.C.\" = \"Parma FC\" (same title up to punctuation, unique in the season)",
+    "\"A.C. Milan\" = \"AC Milan\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946257,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_PAR_NAP",
+   "scoreInRevision": [
+    1,
+    2
+   ],
+   "scoreInRecord": [
+    1,
+    2
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Parma F.C.\" = \"Parma FC\" (same title up to punctuation, unique in the season)",
+    "\"S.S.C. Napoli\" = \"SSC Napoli\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946258,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_PAR_PAL",
+   "scoreInRevision": [
+    2,
+    1
+   ],
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Parma F.C.\" = \"Parma FC\" (same title up to punctuation, unique in the season)",
+    "\"U.S. Città di Palermo\" = \"US Città di Palermo\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946259,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_PAR_PES",
+   "scoreInRevision": [
+    3,
+    0
+   ],
+   "scoreInRecord": [
+    3,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Parma F.C.\" = \"Parma FC\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946260,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_PAR_ROM",
+   "scoreInRevision": [
+    3,
+    2
+   ],
+   "scoreInRecord": [
+    3,
+    2
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Parma F.C.\" = \"Parma FC\" (same title up to punctuation, unique in the season)",
+    "\"A.S. Roma\" = \"AS Roma\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946261,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_PAR_SAM",
+   "scoreInRevision": [
+    2,
+    1
+   ],
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Parma F.C.\" = \"Parma FC\" (same title up to punctuation, unique in the season)",
+    "\"U.C. Sampdoria\" = \"UC Sampdoria\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946262,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_PAR_SIE",
+   "scoreInRevision": [
+    0,
+    0
+   ],
+   "scoreInRecord": [
+    0,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Parma F.C.\" = \"Parma FC\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946263,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_PAR_TOR",
+   "scoreInRevision": [
+    4,
+    1
+   ],
+   "scoreInRecord": [
+    4,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Parma F.C.\" = \"Parma FC\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946264,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_PAR_UDI",
+   "scoreInRevision": [
+    0,
+    3
+   ],
+   "scoreInRecord": [
+    0,
+    3
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Parma F.C.\" = \"Parma FC\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946265,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_PES_ATA",
+   "scoreInRevision": [
+    0,
+    0
+   ],
+   "scoreInRecord": [
+    0,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Atalanta B.C.\" = \"Atalanta BC\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946266,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_PES_BOL",
+   "scoreInRevision": [
+    2,
+    3
+   ],
+   "scoreInRecord": [
+    2,
+    3
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Bologna F.C. 1909\" = \"Bologna FC 1909\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946267,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_PES_CAG",
+   "scoreInRevision": [
+    0,
+    2
+   ],
+   "scoreInRecord": [
+    0,
+    2
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 2946268,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_PES_CTN",
+   "scoreInRevision": [
+    2,
+    1
+   ],
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 2946269,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_PES_CHV",
+   "scoreInRevision": [
+    0,
+    2
+   ],
+   "scoreInRecord": [
+    0,
+    2
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"A.C. ChievoVerona\" = \"AC ChievoVerona\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946270,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_PES_FIO",
+   "scoreInRevision": [
+    1,
+    5
+   ],
+   "scoreInRecord": [
+    1,
+    5
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 2946271,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_PES_GEN",
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Genoa C.F.C.\" = \"Genoa CFC\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946272,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_PES_INT",
+   "scoreInRevision": [
+    0,
+    3
+   ],
+   "scoreInRecord": [
+    0,
+    3
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 2946273,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_PES_JUV",
+   "scoreInRevision": [
+    1,
+    6
+   ],
+   "scoreInRecord": [
+    1,
+    6
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 2946274,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_PES_LAZ",
+   "scoreInRevision": [
+    0,
+    3
+   ],
+   "scoreInRecord": [
+    0,
+    3
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"S.S. Lazio\" = \"SS Lazio\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946275,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_PES_MIL",
+   "scoreInRevision": [
+    0,
+    4
+   ],
+   "scoreInRecord": [
+    0,
+    4
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"A.C. Milan\" = \"AC Milan\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946276,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_PES_NAP",
+   "scoreInRevision": [
+    0,
+    3
+   ],
+   "scoreInRecord": [
+    0,
+    3
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"S.S.C. Napoli\" = \"SSC Napoli\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946277,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_PES_PAL",
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"U.S. Città di Palermo\" = \"US Città di Palermo\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946278,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_PES_PAR",
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Parma F.C.\" = \"Parma FC\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946279,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_PES_ROM",
+   "scoreInRevision": [
+    0,
+    1
+   ],
+   "scoreInRecord": [
+    0,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"A.S. Roma\" = \"AS Roma\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946280,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_PES_SAM",
+   "scoreInRevision": [
+    2,
+    3
+   ],
+   "scoreInRecord": [
+    2,
+    3
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"U.C. Sampdoria\" = \"UC Sampdoria\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946281,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_PES_SIE",
+   "scoreInRevision": [
+    2,
+    3
+   ],
+   "scoreInRecord": [
+    2,
+    3
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 2946282,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_PES_TOR",
+   "scoreInRevision": [
+    0,
+    2
+   ],
+   "scoreInRecord": [
+    0,
+    2
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 2946283,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_PES_UDI",
+   "scoreInRevision": [
+    0,
+    1
+   ],
+   "scoreInRecord": [
+    0,
+    1
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 2946284,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_ROM_ATA",
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"A.S. Roma\" = \"AS Roma\" (same title up to punctuation, unique in the season)",
+    "\"Atalanta B.C.\" = \"Atalanta BC\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946285,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_ROM_BOL",
+   "scoreInRevision": [
+    2,
+    3
+   ],
+   "scoreInRecord": [
+    2,
+    3
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"A.S. Roma\" = \"AS Roma\" (same title up to punctuation, unique in the season)",
+    "\"Bologna F.C. 1909\" = \"Bologna FC 1909\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946286,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_ROM_CAG",
+   "scoreInRevision": [
+    2,
+    4
+   ],
+   "scoreInRecord": [
+    2,
+    4
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"A.S. Roma\" = \"AS Roma\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946287,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_ROM_CTN",
+   "scoreInRevision": [
+    2,
+    2
+   ],
+   "scoreInRecord": [
+    2,
+    2
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"A.S. Roma\" = \"AS Roma\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946288,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_ROM_CHV",
+   "scoreInRevision": [
+    0,
+    1
+   ],
+   "scoreInRecord": [
+    0,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"A.S. Roma\" = \"AS Roma\" (same title up to punctuation, unique in the season)",
+    "\"A.C. ChievoVerona\" = \"AC ChievoVerona\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946289,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_ROM_FIO",
+   "scoreInRevision": [
+    4,
+    2
+   ],
+   "scoreInRecord": [
+    4,
+    2
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"A.S. Roma\" = \"AS Roma\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946290,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_ROM_GEN",
+   "scoreInRevision": [
+    3,
+    1
+   ],
+   "scoreInRecord": [
+    3,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"A.S. Roma\" = \"AS Roma\" (same title up to punctuation, unique in the season)",
+    "\"Genoa C.F.C.\" = \"Genoa CFC\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946291,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_ROM_INT",
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"A.S. Roma\" = \"AS Roma\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946292,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_ROM_JUV",
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"A.S. Roma\" = \"AS Roma\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946293,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_ROM_LAZ",
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"A.S. Roma\" = \"AS Roma\" (same title up to punctuation, unique in the season)",
+    "\"S.S. Lazio\" = \"SS Lazio\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946294,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_ROM_MIL",
+   "scoreInRevision": [
+    4,
+    2
+   ],
+   "scoreInRecord": [
+    4,
+    2
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"A.S. Roma\" = \"AS Roma\" (same title up to punctuation, unique in the season)",
+    "\"A.C. Milan\" = \"AC Milan\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946295,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_ROM_NAP",
+   "scoreInRevision": [
+    2,
+    1
+   ],
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"A.S. Roma\" = \"AS Roma\" (same title up to punctuation, unique in the season)",
+    "\"S.S.C. Napoli\" = \"SSC Napoli\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946296,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_ROM_PAL",
+   "scoreInRevision": [
+    4,
+    1
+   ],
+   "scoreInRecord": [
+    4,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"A.S. Roma\" = \"AS Roma\" (same title up to punctuation, unique in the season)",
+    "\"U.S. Città di Palermo\" = \"US Città di Palermo\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946297,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_ROM_PAR",
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"A.S. Roma\" = \"AS Roma\" (same title up to punctuation, unique in the season)",
+    "\"Parma F.C.\" = \"Parma FC\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946298,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_ROM_PES",
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"A.S. Roma\" = \"AS Roma\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946299,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_ROM_SAM",
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"A.S. Roma\" = \"AS Roma\" (same title up to punctuation, unique in the season)",
+    "\"U.C. Sampdoria\" = \"UC Sampdoria\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946300,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_ROM_SIE",
+   "scoreInRevision": [
+    4,
+    0
+   ],
+   "scoreInRecord": [
+    4,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"A.S. Roma\" = \"AS Roma\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946301,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_ROM_TOR",
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"A.S. Roma\" = \"AS Roma\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946302,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_ROM_UDI",
+   "scoreInRevision": [
+    2,
+    3
+   ],
+   "scoreInRecord": [
+    2,
+    3
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"A.S. Roma\" = \"AS Roma\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946303,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_SAM_ATA",
+   "scoreInRevision": [
+    1,
+    2
+   ],
+   "scoreInRecord": [
+    1,
+    2
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"U.C. Sampdoria\" = \"UC Sampdoria\" (same title up to punctuation, unique in the season)",
+    "\"Atalanta B.C.\" = \"Atalanta BC\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946304,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_SAM_BOL",
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"U.C. Sampdoria\" = \"UC Sampdoria\" (same title up to punctuation, unique in the season)",
+    "\"Bologna F.C. 1909\" = \"Bologna FC 1909\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946305,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_SAM_CAG",
+   "scoreInRevision": [
+    0,
+    1
+   ],
+   "scoreInRecord": [
+    0,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"U.C. Sampdoria\" = \"UC Sampdoria\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946306,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_SAM_CTN",
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"U.C. Sampdoria\" = \"UC Sampdoria\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946307,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_SAM_CHV",
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"U.C. Sampdoria\" = \"UC Sampdoria\" (same title up to punctuation, unique in the season)",
+    "\"A.C. ChievoVerona\" = \"AC ChievoVerona\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946308,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_SAM_FIO",
+   "scoreInRevision": [
+    0,
+    3
+   ],
+   "scoreInRecord": [
+    0,
+    3
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"U.C. Sampdoria\" = \"UC Sampdoria\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946309,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_SAM_GEN",
+   "scoreInRevision": [
+    3,
+    1
+   ],
+   "scoreInRecord": [
+    3,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"U.C. Sampdoria\" = \"UC Sampdoria\" (same title up to punctuation, unique in the season)",
+    "\"Genoa C.F.C.\" = \"Genoa CFC\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946310,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_SAM_INT",
+   "scoreInRevision": [
+    0,
+    2
+   ],
+   "scoreInRecord": [
+    0,
+    2
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"U.C. Sampdoria\" = \"UC Sampdoria\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946311,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_SAM_JUV",
+   "scoreInRevision": [
+    3,
+    2
+   ],
+   "scoreInRecord": [
+    3,
+    2
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"U.C. Sampdoria\" = \"UC Sampdoria\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946312,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_SAM_LAZ",
+   "scoreInRevision": [
+    0,
+    1
+   ],
+   "scoreInRecord": [
+    0,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"U.C. Sampdoria\" = \"UC Sampdoria\" (same title up to punctuation, unique in the season)",
+    "\"S.S. Lazio\" = \"SS Lazio\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946313,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_SAM_MIL",
+   "scoreInRevision": [
+    0,
+    0
+   ],
+   "scoreInRecord": [
+    0,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"U.C. Sampdoria\" = \"UC Sampdoria\" (same title up to punctuation, unique in the season)",
+    "\"A.C. Milan\" = \"AC Milan\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946314,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_SAM_NAP",
+   "scoreInRevision": [
+    0,
+    1
+   ],
+   "scoreInRecord": [
+    0,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"U.C. Sampdoria\" = \"UC Sampdoria\" (same title up to punctuation, unique in the season)",
+    "\"S.S.C. Napoli\" = \"SSC Napoli\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946315,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_SAM_PAL",
+   "scoreInRevision": [
+    1,
+    3
+   ],
+   "scoreInRecord": [
+    1,
+    3
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"U.C. Sampdoria\" = \"UC Sampdoria\" (same title up to punctuation, unique in the season)",
+    "\"U.S. Città di Palermo\" = \"US Città di Palermo\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946316,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_SAM_PAR",
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"U.C. Sampdoria\" = \"UC Sampdoria\" (same title up to punctuation, unique in the season)",
+    "\"Parma F.C.\" = \"Parma FC\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946317,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_SAM_PES",
+   "scoreInRevision": [
+    6,
+    0
+   ],
+   "scoreInRecord": [
+    6,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"U.C. Sampdoria\" = \"UC Sampdoria\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946318,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_SAM_ROM",
+   "scoreInRevision": [
+    3,
+    1
+   ],
+   "scoreInRecord": [
+    3,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"U.C. Sampdoria\" = \"UC Sampdoria\" (same title up to punctuation, unique in the season)",
+    "\"A.S. Roma\" = \"AS Roma\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946319,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_SAM_SIE",
+   "scoreInRevision": [
+    2,
+    1
+   ],
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"U.C. Sampdoria\" = \"UC Sampdoria\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946320,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_SAM_TOR",
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"U.C. Sampdoria\" = \"UC Sampdoria\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946321,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_SAM_UDI",
+   "scoreInRevision": [
+    0,
+    2
+   ],
+   "scoreInRecord": [
+    0,
+    2
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"U.C. Sampdoria\" = \"UC Sampdoria\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946322,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_SIE_ATA",
+   "scoreInRevision": [
+    0,
+    2
+   ],
+   "scoreInRecord": [
+    0,
+    2
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Atalanta B.C.\" = \"Atalanta BC\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946323,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_SIE_BOL",
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Bologna F.C. 1909\" = \"Bologna FC 1909\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946324,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_SIE_CAG",
+   "scoreInRevision": [
+    0,
+    0
+   ],
+   "scoreInRecord": [
+    0,
+    0
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 2946325,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_SIE_CTN",
+   "scoreInRevision": [
+    1,
+    3
+   ],
+   "scoreInRecord": [
+    1,
+    3
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 2946326,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_SIE_CHV",
+   "scoreInRevision": [
+    0,
+    1
+   ],
+   "scoreInRecord": [
+    0,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"A.C. ChievoVerona\" = \"AC ChievoVerona\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946327,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_SIE_FIO",
+   "scoreInRevision": [
+    0,
+    1
+   ],
+   "scoreInRecord": [
+    0,
+    1
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 2946328,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_SIE_GEN",
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Genoa C.F.C.\" = \"Genoa CFC\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946329,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_SIE_INT",
+   "scoreInRevision": [
+    3,
+    1
+   ],
+   "scoreInRecord": [
+    3,
+    1
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 2946330,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_SIE_JUV",
+   "scoreInRevision": [
+    1,
+    2
+   ],
+   "scoreInRecord": [
+    1,
+    2
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 2946331,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_SIE_LAZ",
+   "scoreInRevision": [
+    3,
+    0
+   ],
+   "scoreInRecord": [
+    3,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"S.S. Lazio\" = \"SS Lazio\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946332,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_SIE_MIL",
+   "scoreInRevision": [
+    1,
+    2
+   ],
+   "scoreInRecord": [
+    1,
+    2
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"A.C. Milan\" = \"AC Milan\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946333,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_SIE_NAP",
+   "scoreInRevision": [
+    0,
+    2
+   ],
+   "scoreInRecord": [
+    0,
+    2
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"S.S.C. Napoli\" = \"SSC Napoli\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946334,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_SIE_PAL",
+   "scoreInRevision": [
+    0,
+    0
+   ],
+   "scoreInRecord": [
+    0,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"U.S. Città di Palermo\" = \"US Città di Palermo\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946335,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_SIE_PAR",
+   "scoreInRevision": [
+    0,
+    0
+   ],
+   "scoreInRecord": [
+    0,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Parma F.C.\" = \"Parma FC\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946336,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_SIE_PES",
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 2946337,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_SIE_ROM",
+   "scoreInRevision": [
+    1,
+    3
+   ],
+   "scoreInRecord": [
+    1,
+    3
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"A.S. Roma\" = \"AS Roma\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946338,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_SIE_SAM",
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"U.C. Sampdoria\" = \"UC Sampdoria\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946339,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_SIE_TOR",
+   "scoreInRevision": [
+    0,
+    0
+   ],
+   "scoreInRecord": [
+    0,
+    0
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 2946340,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_SIE_UDI",
+   "scoreInRevision": [
+    2,
+    2
+   ],
+   "scoreInRecord": [
+    2,
+    2
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 2946341,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_TOR_ATA",
+   "scoreInRevision": [
+    2,
+    1
+   ],
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Atalanta B.C.\" = \"Atalanta BC\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946342,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_TOR_BOL",
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Bologna F.C. 1909\" = \"Bologna FC 1909\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946343,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_TOR_CAG",
+   "scoreInRevision": [
+    0,
+    1
+   ],
+   "scoreInRecord": [
+    0,
+    1
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 2946344,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_TOR_CTN",
+   "scoreInRevision": [
+    2,
+    2
+   ],
+   "scoreInRecord": [
+    2,
+    2
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 2946345,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_TOR_CHV",
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"A.C. ChievoVerona\" = \"AC ChievoVerona\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946346,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_TOR_FIO",
+   "scoreInRevision": [
+    2,
+    2
+   ],
+   "scoreInRecord": [
+    2,
+    2
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 2946347,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_TOR_GEN",
+   "scoreInRevision": [
+    0,
+    0
+   ],
+   "scoreInRecord": [
+    0,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Genoa C.F.C.\" = \"Genoa CFC\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946348,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_TOR_INT",
+   "scoreInRevision": [
+    0,
+    2
+   ],
+   "scoreInRecord": [
+    0,
+    2
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 2946349,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_TOR_JUV",
+   "scoreInRevision": [
+    0,
+    2
+   ],
+   "scoreInRecord": [
+    0,
+    2
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 2946350,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_TOR_LAZ",
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"S.S. Lazio\" = \"SS Lazio\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946351,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_TOR_MIL",
+   "scoreInRevision": [
+    2,
+    4
+   ],
+   "scoreInRecord": [
+    2,
+    4
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"A.C. Milan\" = \"AC Milan\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946352,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_TOR_NAP",
+   "scoreInRevision": [
+    3,
+    5
+   ],
+   "scoreInRecord": [
+    3,
+    5
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"S.S.C. Napoli\" = \"SSC Napoli\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946353,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_TOR_PAL",
+   "scoreInRevision": [
+    0,
+    0
+   ],
+   "scoreInRecord": [
+    0,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"U.S. Città di Palermo\" = \"US Città di Palermo\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946354,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_TOR_PAR",
+   "scoreInRevision": [
+    1,
+    3
+   ],
+   "scoreInRecord": [
+    1,
+    3
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Parma F.C.\" = \"Parma FC\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946355,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_TOR_PES",
+   "scoreInRevision": [
+    3,
+    0
+   ],
+   "scoreInRecord": [
+    3,
+    0
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 2946356,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_TOR_ROM",
+   "scoreInRevision": [
+    1,
+    2
+   ],
+   "scoreInRecord": [
+    1,
+    2
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"A.S. Roma\" = \"AS Roma\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946357,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_TOR_SAM",
+   "scoreInRevision": [
+    0,
+    0
+   ],
+   "scoreInRecord": [
+    0,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"U.C. Sampdoria\" = \"UC Sampdoria\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946358,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_TOR_SIE",
+   "scoreInRevision": [
+    3,
+    2
+   ],
+   "scoreInRecord": [
+    3,
+    2
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 2946359,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_TOR_UDI",
+   "scoreInRevision": [
+    0,
+    0
+   ],
+   "scoreInRecord": [
+    0,
+    0
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 2946360,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_UDI_ATA",
+   "scoreInRevision": [
+    2,
+    1
+   ],
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Atalanta B.C.\" = \"Atalanta BC\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946361,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_UDI_BOL",
+   "scoreInRevision": [
+    0,
+    0
+   ],
+   "scoreInRecord": [
+    0,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Bologna F.C. 1909\" = \"Bologna FC 1909\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946362,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_UDI_CAG",
+   "scoreInRevision": [
+    4,
+    1
+   ],
+   "scoreInRecord": [
+    4,
+    1
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 2946363,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_UDI_CTN",
+   "scoreInRevision": [
+    2,
+    2
+   ],
+   "scoreInRecord": [
+    2,
+    2
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 2946364,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_UDI_CHV",
+   "scoreInRevision": [
+    3,
+    1
+   ],
+   "scoreInRecord": [
+    3,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"A.C. ChievoVerona\" = \"AC ChievoVerona\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946365,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_UDI_FIO",
+   "scoreInRevision": [
+    3,
+    1
+   ],
+   "scoreInRecord": [
+    3,
+    1
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 2946366,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_UDI_GEN",
+   "scoreInRevision": [
+    0,
+    0
+   ],
+   "scoreInRecord": [
+    0,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Genoa C.F.C.\" = \"Genoa CFC\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946367,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_UDI_INT",
+   "scoreInRevision": [
+    3,
+    0
+   ],
+   "scoreInRecord": [
+    3,
+    0
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 2946368,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_UDI_JUV",
+   "scoreInRevision": [
+    1,
+    4
+   ],
+   "scoreInRecord": [
+    1,
+    4
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 2946369,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_UDI_LAZ",
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"S.S. Lazio\" = \"SS Lazio\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946370,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_UDI_MIL",
+   "scoreInRevision": [
+    2,
+    1
+   ],
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"A.C. Milan\" = \"AC Milan\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946371,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_UDI_NAP",
+   "scoreInRevision": [
+    0,
+    0
+   ],
+   "scoreInRecord": [
+    0,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"S.S.C. Napoli\" = \"SSC Napoli\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946372,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_UDI_PAL",
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"U.S. Città di Palermo\" = \"US Città di Palermo\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946373,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_UDI_PAR",
+   "scoreInRevision": [
+    2,
+    2
+   ],
+   "scoreInRecord": [
+    2,
+    2
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Parma F.C.\" = \"Parma FC\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946374,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_UDI_PES",
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 2946375,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_UDI_ROM",
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"A.S. Roma\" = \"AS Roma\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946376,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_UDI_SAM",
+   "scoreInRevision": [
+    3,
+    1
+   ],
+   "scoreInRecord": [
+    3,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"U.C. Sampdoria\" = \"UC Sampdoria\" (same title up to punctuation, unique in the season)"
+   ]
+  },
+  {
+   "matchId": 2946377,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_UDI_SIE",
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 2946378,
+   "document": "wikipedia:en:2012–13 Serie A@1385103416",
+   "locator": "match_UDI_TOR",
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "agrees": true
+  },
   {
    "matchId": 3178570,
    "document": "wikipedia:en:2024–25 La Liga@1378085900",
@@ -175,6 +6585,162 @@
     3
    ],
    "agrees": true
+  },
+  {
+   "matchId": 3180024,
+   "document": "wikipedia:en:2024–25 Serie A@1386880712",
+   "locator": "match_COM_INT",
+   "scoreInRevision": [
+    0,
+    2
+   ],
+   "scoreInRecord": [
+    0,
+    2
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3180025,
+   "document": "wikipedia:en:2024–25 Serie A@1386880712",
+   "locator": "match_NAP_CAG",
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3180026,
+   "document": "wikipedia:en:2024–25 Serie A@1386880712",
+   "locator": "match_BOL_GEN",
+   "scoreInRevision": [
+    1,
+    3
+   ],
+   "scoreInRecord": [
+    1,
+    3
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3180027,
+   "document": "wikipedia:en:2024–25 Serie A@1386880712",
+   "locator": "match_MIL_MON",
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"AC Monza\" = \"A.C. Monza\" (Q289482, Wikidata enwiki sitelink, inputs/wikidata-clubs.cc0.json)"
+   ]
+  },
+  {
+   "matchId": 3180028,
+   "document": "wikipedia:en:2024–25 Serie A@1386880712",
+   "locator": "match_ATA_PAR",
+   "scoreInRevision": [
+    2,
+    3
+   ],
+   "scoreInRecord": [
+    2,
+    3
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Parma Calcio 1913\" = \"Parma FC\" (Q2693, Wikidata enwiki sitelink, inputs/wikidata-clubs.cc0.json)"
+   ]
+  },
+  {
+   "matchId": 3180029,
+   "document": "wikipedia:en:2024–25 Serie A@1386880712",
+   "locator": "match_EMP_VER",
+   "scoreInRevision": [
+    1,
+    2
+   ],
+   "scoreInRecord": [
+    1,
+    2
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Empoli FC\" = \"Empoli F.C.\" (Q6703, Wikidata enwiki sitelink, inputs/wikidata-clubs.cc0.json)",
+    "\"Hellas Verona FC\" = \"Hellas Verona F.C.\" (Q8639, Wikidata enwiki sitelink, inputs/wikidata-clubs.cc0.json)"
+   ]
+  },
+  {
+   "matchId": 3180030,
+   "document": "wikipedia:en:2024–25 Serie A@1386880712",
+   "locator": "match_LAZ_LEC",
+   "scoreInRevision": [
+    0,
+    1
+   ],
+   "scoreInRecord": [
+    0,
+    1
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3180031,
+   "document": "wikipedia:en:2024–25 Serie A@1386880712",
+   "locator": "match_TOR_ROM",
+   "scoreInRevision": [
+    0,
+    2
+   ],
+   "scoreInRecord": [
+    0,
+    2
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Torino FC\" = \"Torino F.C.\" (Q2768, Wikidata enwiki sitelink, inputs/wikidata-clubs.cc0.json)"
+   ]
+  },
+  {
+   "matchId": 3180032,
+   "document": "wikipedia:en:2024–25 Serie A@1386880712",
+   "locator": "match_UDI_FIO",
+   "scoreInRevision": [
+    2,
+    3
+   ],
+   "scoreInRecord": [
+    2,
+    3
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3180033,
+   "document": "wikipedia:en:2024–25 Serie A@1386880712",
+   "locator": "match_VEN_JUV",
+   "scoreInRevision": [
+    2,
+    3
+   ],
+   "scoreInRecord": [
+    2,
+    3
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Venezia FC\" = \"Venezia F.C.\" (Q501245, Wikidata enwiki sitelink, inputs/wikidata-clubs.cc0.json)"
+   ]
   },
   {
    "matchId": 3191903,
@@ -1001,11 +7567,1695 @@
     2
    ],
    "agrees": true
+  },
+  {
+   "matchId": 3192821,
+   "document": "wikipedia:en:Template:2026–27 Bundesliga table@1387131906",
+   "locator": "match_DOR_BRE",
+   "scoreInRevision": [
+    2,
+    2
+   ],
+   "scoreInRecord": [
+    2,
+    2
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3192822,
+   "document": "wikipedia:en:Template:2026–27 Bundesliga table@1387131906",
+   "locator": "match_MAI_LEV",
+   "scoreInRevision": [
+    3,
+    4
+   ],
+   "scoreInRecord": [
+    3,
+    4
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"1. FSV Mainz 05\" = \"FSV Mainz 05\" (Q105254, Wikidata enwiki sitelink, inputs/wikidata-clubs.cc0.json)"
+   ]
+  },
+  {
+   "matchId": 3192823,
+   "document": "wikipedia:en:Template:2026–27 Bundesliga table@1387131906",
+   "locator": "match_PAD_STU",
+   "scoreInRevision": [
+    0,
+    2
+   ],
+   "scoreInRecord": [
+    0,
+    2
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3192824,
+   "document": "wikipedia:en:Template:2026–27 Bundesliga table@1387131906",
+   "locator": "match_UNB_ELV",
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3192825,
+   "document": "wikipedia:en:Template:2026–27 Bundesliga table@1387131906",
+   "locator": "match_HOF_HAM",
+   "scoreInRevision": [
+    2,
+    3
+   ],
+   "scoreInRecord": [
+    2,
+    3
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3192826,
+   "document": "wikipedia:en:Template:2026–27 Bundesliga table@1387131906",
+   "locator": "match_AUG_MUN",
+   "scoreInRevision": [
+    2,
+    2
+   ],
+   "scoreInRecord": [
+    2,
+    2
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3192827,
+   "document": "wikipedia:en:Template:2026–27 Bundesliga table@1387131906",
+   "locator": "match_LEI_FRA",
+   "scoreInRevision": [
+    6,
+    0
+   ],
+   "scoreInRecord": [
+    6,
+    0
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3192829,
+   "document": "wikipedia:en:Template:2026–27 Bundesliga table@1387131906",
+   "locator": "match_FRE_SCH",
+   "scoreInRevision": [
+    2,
+    1
+   ],
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3192831,
+   "document": "wikipedia:en:Template:2026–27 Bundesliga table@1387131906",
+   "locator": "match_UNB_DOR",
+   "scoreInRevision": [
+    0,
+    0
+   ],
+   "scoreInRecord": [
+    0,
+    0
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3192832,
+   "document": "wikipedia:en:Template:2026–27 Bundesliga table@1387131906",
+   "locator": "match_HAM_STU",
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3192833,
+   "document": "wikipedia:en:Template:2026–27 Bundesliga table@1387131906",
+   "locator": "match_BRE_PAD",
+   "scoreInRevision": [
+    2,
+    2
+   ],
+   "scoreInRecord": [
+    2,
+    2
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3192834,
+   "document": "wikipedia:en:Template:2026–27 Bundesliga table@1387131906",
+   "locator": "match_ELV_AUG",
+   "scoreInRevision": [
+    4,
+    3
+   ],
+   "scoreInRecord": [
+    4,
+    3
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3192835,
+   "document": "wikipedia:en:Template:2026–27 Bundesliga table@1387131906",
+   "locator": "match_SCH_MAI",
+   "scoreInRevision": [
+    0,
+    1
+   ],
+   "scoreInRecord": [
+    0,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"1. FSV Mainz 05\" = \"FSV Mainz 05\" (Q105254, Wikidata enwiki sitelink, inputs/wikidata-clubs.cc0.json)"
+   ]
+  },
+  {
+   "matchId": 3192836,
+   "document": "wikipedia:en:Template:2026–27 Bundesliga table@1387131906",
+   "locator": "match_MUN_LEI",
+   "scoreInRevision": [
+    6,
+    1
+   ],
+   "scoreInRecord": [
+    6,
+    1
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3192837,
+   "document": "wikipedia:en:Template:2026–27 Bundesliga table@1387131906",
+   "locator": "match_LEV_FRE",
+   "scoreInRevision": [
+    2,
+    1
+   ],
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3192840,
+   "document": "wikipedia:en:Template:2026–27 Bundesliga table@1387131906",
+   "locator": "match_MAI_BRE",
+   "scoreInRevision": [
+    2,
+    3
+   ],
+   "scoreInRecord": [
+    2,
+    3
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"1. FSV Mainz 05\" = \"FSV Mainz 05\" (Q105254, Wikidata enwiki sitelink, inputs/wikidata-clubs.cc0.json)"
+   ]
+  },
+  {
+   "matchId": 3192842,
+   "document": "wikipedia:en:Template:2026–27 Bundesliga table@1387131906",
+   "locator": "match_LEI_ELV",
+   "scoreInRevision": [
+    4,
+    0
+   ],
+   "scoreInRecord": [
+    4,
+    0
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3192843,
+   "document": "wikipedia:en:Template:2026–27 Bundesliga table@1387131906",
+   "locator": "match_PAD_HAM",
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3192844,
+   "document": "wikipedia:en:Template:2026–27 Bundesliga table@1387131906",
+   "locator": "match_AUG_UNB",
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3192845,
+   "document": "wikipedia:en:Template:2026–27 Bundesliga table@1387131906",
+   "locator": "match_DOR_FRA",
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3192846,
+   "document": "wikipedia:en:Template:2026–27 Bundesliga table@1387131906",
+   "locator": "match_HOF_LEV",
+   "scoreInRevision": [
+    3,
+    0
+   ],
+   "scoreInRecord": [
+    3,
+    0
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3192847,
+   "document": "wikipedia:en:Template:2026–27 Bundesliga table@1387131906",
+   "locator": "match_FRE_MUN",
+   "scoreInRevision": [
+    1,
+    3
+   ],
+   "scoreInRecord": [
+    1,
+    3
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3192848,
+   "document": "wikipedia:en:Template:2026–27 Bundesliga table@1387131906",
+   "locator": "match_ELV_MAI",
+   "scoreInRevision": [
+    4,
+    1
+   ],
+   "scoreInRecord": [
+    4,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"1. FSV Mainz 05\" = \"FSV Mainz 05\" (Q105254, Wikidata enwiki sitelink, inputs/wikidata-clubs.cc0.json)"
+   ]
+  },
+  {
+   "matchId": 3192850,
+   "document": "wikipedia:en:Template:2026–27 Bundesliga table@1387131906",
+   "locator": "match_SCH_LEI",
+   "scoreInRevision": [
+    0,
+    2
+   ],
+   "scoreInRecord": [
+    0,
+    2
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3192851,
+   "document": "wikipedia:en:Template:2026–27 Bundesliga table@1387131906",
+   "locator": "match_AUG_FRE",
+   "scoreInRevision": [
+    1,
+    2
+   ],
+   "scoreInRecord": [
+    1,
+    2
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3192852,
+   "document": "wikipedia:en:Template:2026–27 Bundesliga table@1387131906",
+   "locator": "match_BRE_HOF",
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3192853,
+   "document": "wikipedia:en:Template:2026–27 Bundesliga table@1387131906",
+   "locator": "match_LEV_STU",
+   "scoreInRevision": [
+    2,
+    4
+   ],
+   "scoreInRecord": [
+    2,
+    4
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3192854,
+   "document": "wikipedia:en:Template:2026–27 Bundesliga table@1387131906",
+   "locator": "match_MUN_DOR",
+   "scoreInRevision": [
+    2,
+    2
+   ],
+   "scoreInRecord": [
+    2,
+    2
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3192856,
+   "document": "wikipedia:en:Template:2026–27 Bundesliga table@1387131906",
+   "locator": "match_FRA_HAM",
+   "scoreInRevision": [
+    3,
+    1
+   ],
+   "scoreInRecord": [
+    3,
+    1
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3192858,
+   "document": "wikipedia:en:Template:2026–27 Bundesliga table@1387131906",
+   "locator": "match_LEI_AUG",
+   "scoreInRevision": [
+    5,
+    2
+   ],
+   "scoreInRecord": [
+    5,
+    2
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3192859,
+   "document": "wikipedia:en:Template:2026–27 Bundesliga table@1387131906",
+   "locator": "match_DOR_ELV",
+   "scoreInRevision": [
+    2,
+    1
+   ],
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3192860,
+   "document": "wikipedia:en:Template:2026–27 Bundesliga table@1387131906",
+   "locator": "match_MAI_MUN",
+   "scoreInRevision": [
+    1,
+    2
+   ],
+   "scoreInRecord": [
+    1,
+    2
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"1. FSV Mainz 05\" = \"FSV Mainz 05\" (Q105254, Wikidata enwiki sitelink, inputs/wikidata-clubs.cc0.json)"
+   ]
+  },
+  {
+   "matchId": 3192861,
+   "document": "wikipedia:en:Template:2026–27 Bundesliga table@1387131906",
+   "locator": "match_PAD_FRA",
+   "scoreInRevision": [
+    2,
+    2
+   ],
+   "scoreInRecord": [
+    2,
+    2
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3192862,
+   "document": "wikipedia:en:Template:2026–27 Bundesliga table@1387131906",
+   "locator": "match_STU_BRE",
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3192864,
+   "document": "wikipedia:en:Template:2026–27 Bundesliga table@1387131906",
+   "locator": "match_FRE_UNB",
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3192865,
+   "document": "wikipedia:en:Template:2026–27 Bundesliga table@1387131906",
+   "locator": "match_HOF_SCH",
+   "scoreInRevision": [
+    2,
+    1
+   ],
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3192867,
+   "document": "wikipedia:en:Template:2026–27 Bundesliga table@1387131906",
+   "locator": "match_LEV_PAD",
+   "scoreInRevision": [
+    4,
+    0
+   ],
+   "scoreInRecord": [
+    4,
+    0
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3192868,
+   "document": "wikipedia:en:Template:2026–27 Bundesliga table@1387131906",
+   "locator": "match_UNB_LEI",
+   "scoreInRevision": [
+    1,
+    5
+   ],
+   "scoreInRecord": [
+    1,
+    5
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3192869,
+   "document": "wikipedia:en:Template:2026–27 Bundesliga table@1387131906",
+   "locator": "match_ELV_FRE",
+   "scoreInRevision": [
+    0,
+    1
+   ],
+   "scoreInRecord": [
+    0,
+    1
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3192871,
+   "document": "wikipedia:en:Template:2026–27 Bundesliga table@1387131906",
+   "locator": "match_FRA_HOF",
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3192872,
+   "document": "wikipedia:en:Template:2026–27 Bundesliga table@1387131906",
+   "locator": "match_SCH_STU",
+   "scoreInRevision": [
+    0,
+    0
+   ],
+   "scoreInRecord": [
+    0,
+    0
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3192873,
+   "document": "wikipedia:en:Template:2026–27 Bundesliga table@1387131906",
+   "locator": "match_AUG_MAI",
+   "scoreInRevision": [
+    3,
+    1
+   ],
+   "scoreInRecord": [
+    3,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"1. FSV Mainz 05\" = \"FSV Mainz 05\" (Q105254, Wikidata enwiki sitelink, inputs/wikidata-clubs.cc0.json)"
+   ]
+  },
+  {
+   "matchId": 3192874,
+   "document": "wikipedia:en:Template:2026–27 Bundesliga table@1387131906",
+   "locator": "match_BRE_HAM",
+   "scoreInRevision": [
+    4,
+    0
+   ],
+   "scoreInRecord": [
+    4,
+    0
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3193827,
+   "document": "wikipedia:en:2026–27 Serie A@1387224122",
+   "locator": "match_GEN_FIO",
+   "scoreInRevision": [
+    2,
+    1
+   ],
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3193828,
+   "document": "wikipedia:en:2026–27 Serie A@1387224122",
+   "locator": "match_INT_PAR",
+   "scoreInRevision": [
+    3,
+    0
+   ],
+   "scoreInRecord": [
+    3,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Parma Calcio 1913\" = \"Parma FC\" (Q2693, Wikidata enwiki sitelink, inputs/wikidata-clubs.cc0.json)"
+   ]
+  },
+  {
+   "matchId": 3193829,
+   "document": "wikipedia:en:2026–27 Serie A@1387224122",
+   "locator": "match_NAP_FRO",
+   "scoreInRevision": [
+    3,
+    0
+   ],
+   "scoreInRecord": [
+    3,
+    0
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3193830,
+   "document": "wikipedia:en:2026–27 Serie A@1387224122",
+   "locator": "match_COM_ROM",
+   "scoreInRevision": [
+    0,
+    0
+   ],
+   "scoreInRecord": [
+    0,
+    0
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3193831,
+   "document": "wikipedia:en:2026–27 Serie A@1387224122",
+   "locator": "match_LEC_BOL",
+   "scoreInRevision": [
+    1,
+    2
+   ],
+   "scoreInRecord": [
+    1,
+    2
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3193832,
+   "document": "wikipedia:en:2026–27 Serie A@1387224122",
+   "locator": "match_LAZ_MON",
+   "scoreInRevision": [
+    3,
+    1
+   ],
+   "scoreInRecord": [
+    3,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"AC Monza\" = \"A.C. Monza\" (Q289482, Wikidata enwiki sitelink, inputs/wikidata-clubs.cc0.json)"
+   ]
+  },
+  {
+   "matchId": 3193833,
+   "document": "wikipedia:en:2026–27 Serie A@1387224122",
+   "locator": "match_SAS_MIL",
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"US Sassuolo Calcio\" = \"U.S. Sassuolo Calcio\" (Q8603, Wikidata enwiki sitelink, inputs/wikidata-clubs.cc0.json)"
+   ]
+  },
+  {
+   "matchId": 3193834,
+   "document": "wikipedia:en:2026–27 Serie A@1387224122",
+   "locator": "match_CAG_JUV",
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3193835,
+   "document": "wikipedia:en:2026–27 Serie A@1387224122",
+   "locator": "match_ATA_VEN",
+   "scoreInRevision": [
+    3,
+    1
+   ],
+   "scoreInRecord": [
+    3,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Venezia FC\" = \"Venezia F.C.\" (Q501245, Wikidata enwiki sitelink, inputs/wikidata-clubs.cc0.json)"
+   ]
+  },
+  {
+   "matchId": 3193836,
+   "document": "wikipedia:en:2026–27 Serie A@1387224122",
+   "locator": "match_TOR_UDI",
+   "scoreInRevision": [
+    2,
+    1
+   ],
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Torino FC\" = \"Torino F.C.\" (Q2768, Wikidata enwiki sitelink, inputs/wikidata-clubs.cc0.json)"
+   ]
+  },
+  {
+   "matchId": 3193837,
+   "document": "wikipedia:en:2026–27 Serie A@1387224122",
+   "locator": "match_FRO_SAS",
+   "scoreInRevision": [
+    4,
+    2
+   ],
+   "scoreInRecord": [
+    4,
+    2
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"US Sassuolo Calcio\" = \"U.S. Sassuolo Calcio\" (Q8603, Wikidata enwiki sitelink, inputs/wikidata-clubs.cc0.json)"
+   ]
+  },
+  {
+   "matchId": 3193838,
+   "document": "wikipedia:en:2026–27 Serie A@1387224122",
+   "locator": "match_VEN_NAP",
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Venezia FC\" = \"Venezia F.C.\" (Q501245, Wikidata enwiki sitelink, inputs/wikidata-clubs.cc0.json)"
+   ]
+  },
+  {
+   "matchId": 3193839,
+   "document": "wikipedia:en:2026–27 Serie A@1387224122",
+   "locator": "match_BOL_INT",
+   "scoreInRevision": [
+    1,
+    3
+   ],
+   "scoreInRecord": [
+    1,
+    3
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3193840,
+   "document": "wikipedia:en:2026–27 Serie A@1387224122",
+   "locator": "match_ROM_GEN",
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3193841,
+   "document": "wikipedia:en:2026–27 Serie A@1387224122",
+   "locator": "match_UDI_LEC",
+   "scoreInRevision": [
+    0,
+    3
+   ],
+   "scoreInRecord": [
+    0,
+    3
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3193842,
+   "document": "wikipedia:en:2026–27 Serie A@1387224122",
+   "locator": "match_FIO_COM",
+   "scoreInRevision": [
+    1,
+    3
+   ],
+   "scoreInRecord": [
+    1,
+    3
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3193843,
+   "document": "wikipedia:en:2026–27 Serie A@1387224122",
+   "locator": "match_MIL_ATA",
+   "scoreInRevision": [
+    3,
+    2
+   ],
+   "scoreInRecord": [
+    3,
+    2
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3193844,
+   "document": "wikipedia:en:2026–27 Serie A@1387224122",
+   "locator": "match_JUV_LAZ",
+   "scoreInRevision": [
+    0,
+    3
+   ],
+   "scoreInRecord": [
+    0,
+    3
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3193845,
+   "document": "wikipedia:en:2026–27 Serie A@1387224122",
+   "locator": "match_MON_CAG",
+   "scoreInRevision": [
+    4,
+    0
+   ],
+   "scoreInRecord": [
+    4,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"AC Monza\" = \"A.C. Monza\" (Q289482, Wikidata enwiki sitelink, inputs/wikidata-clubs.cc0.json)"
+   ]
+  },
+  {
+   "matchId": 3193846,
+   "document": "wikipedia:en:2026–27 Serie A@1387224122",
+   "locator": "match_PAR_TOR",
+   "scoreInRevision": [
+    0,
+    3
+   ],
+   "scoreInRecord": [
+    0,
+    3
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Parma Calcio 1913\" = \"Parma FC\" (Q2693, Wikidata enwiki sitelink, inputs/wikidata-clubs.cc0.json)",
+    "\"Torino FC\" = \"Torino F.C.\" (Q2768, Wikidata enwiki sitelink, inputs/wikidata-clubs.cc0.json)"
+   ]
+  },
+  {
+   "matchId": 3193847,
+   "document": "wikipedia:en:2026–27 Serie A@1387224122",
+   "locator": "match_TOR_MON",
+   "scoreInRevision": [
+    3,
+    2
+   ],
+   "scoreInRecord": [
+    3,
+    2
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Torino FC\" = \"Torino F.C.\" (Q2768, Wikidata enwiki sitelink, inputs/wikidata-clubs.cc0.json)",
+    "\"AC Monza\" = \"A.C. Monza\" (Q289482, Wikidata enwiki sitelink, inputs/wikidata-clubs.cc0.json)"
+   ]
+  },
+  {
+   "matchId": 3193848,
+   "document": "wikipedia:en:2026–27 Serie A@1387224122",
+   "locator": "match_CAG_BOL",
+   "scoreInRevision": [
+    0,
+    2
+   ],
+   "scoreInRecord": [
+    0,
+    2
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3193849,
+   "document": "wikipedia:en:2026–27 Serie A@1387224122",
+   "locator": "match_COM_SAS",
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"US Sassuolo Calcio\" = \"U.S. Sassuolo Calcio\" (Q8603, Wikidata enwiki sitelink, inputs/wikidata-clubs.cc0.json)"
+   ]
+  },
+  {
+   "matchId": 3193850,
+   "document": "wikipedia:en:2026–27 Serie A@1387224122",
+   "locator": "match_NAP_ROM",
+   "scoreInRevision": [
+    3,
+    3
+   ],
+   "scoreInRecord": [
+    3,
+    3
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3193851,
+   "document": "wikipedia:en:2026–27 Serie A@1387224122",
+   "locator": "match_LAZ_PAR",
+   "scoreInRevision": [
+    2,
+    1
+   ],
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Parma Calcio 1913\" = \"Parma FC\" (Q2693, Wikidata enwiki sitelink, inputs/wikidata-clubs.cc0.json)"
+   ]
+  },
+  {
+   "matchId": 3193852,
+   "document": "wikipedia:en:2026–27 Serie A@1387224122",
+   "locator": "match_INT_FIO",
+   "scoreInRevision": [
+    2,
+    1
+   ],
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3193853,
+   "document": "wikipedia:en:2026–27 Serie A@1387224122",
+   "locator": "match_ATA_FRO",
+   "scoreInRevision": [
+    4,
+    4
+   ],
+   "scoreInRecord": [
+    4,
+    4
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3193854,
+   "document": "wikipedia:en:2026–27 Serie A@1387224122",
+   "locator": "match_GEN_VEN",
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Venezia FC\" = \"Venezia F.C.\" (Q501245, Wikidata enwiki sitelink, inputs/wikidata-clubs.cc0.json)"
+   ]
+  },
+  {
+   "matchId": 3193855,
+   "document": "wikipedia:en:2026–27 Serie A@1387224122",
+   "locator": "match_LEC_JUV",
+   "scoreInRevision": [
+    0,
+    2
+   ],
+   "scoreInRecord": [
+    0,
+    2
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3193856,
+   "document": "wikipedia:en:2026–27 Serie A@1387224122",
+   "locator": "match_UDI_MIL",
+   "scoreInRevision": [
+    0,
+    2
+   ],
+   "scoreInRecord": [
+    0,
+    2
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3193857,
+   "document": "wikipedia:en:2026–27 Serie A@1387224122",
+   "locator": "match_SAS_LAZ",
+   "scoreInRevision": [
+    2,
+    6
+   ],
+   "scoreInRecord": [
+    2,
+    6
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"US Sassuolo Calcio\" = \"U.S. Sassuolo Calcio\" (Q8603, Wikidata enwiki sitelink, inputs/wikidata-clubs.cc0.json)"
+   ]
+  },
+  {
+   "matchId": 3193858,
+   "document": "wikipedia:en:2026–27 Serie A@1387224122",
+   "locator": "match_ROM_CAG",
+   "scoreInRevision": [
+    4,
+    2
+   ],
+   "scoreInRecord": [
+    4,
+    2
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3193859,
+   "document": "wikipedia:en:2026–27 Serie A@1387224122",
+   "locator": "match_TOR_COM",
+   "scoreInRevision": [
+    1,
+    3
+   ],
+   "scoreInRecord": [
+    1,
+    3
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Torino FC\" = \"Torino F.C.\" (Q2768, Wikidata enwiki sitelink, inputs/wikidata-clubs.cc0.json)"
+   ]
+  },
+  {
+   "matchId": 3193860,
+   "document": "wikipedia:en:2026–27 Serie A@1387224122",
+   "locator": "match_MIL_BOL",
+   "scoreInRevision": [
+    2,
+    4
+   ],
+   "scoreInRecord": [
+    2,
+    4
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3193861,
+   "document": "wikipedia:en:2026–27 Serie A@1387224122",
+   "locator": "match_VEN_INT",
+   "scoreInRevision": [
+    0,
+    2
+   ],
+   "scoreInRecord": [
+    0,
+    2
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Venezia FC\" = \"Venezia F.C.\" (Q501245, Wikidata enwiki sitelink, inputs/wikidata-clubs.cc0.json)"
+   ]
+  },
+  {
+   "matchId": 3193862,
+   "document": "wikipedia:en:2026–27 Serie A@1387224122",
+   "locator": "match_PAR_UDI",
+   "scoreInRevision": [
+    0,
+    0
+   ],
+   "scoreInRecord": [
+    0,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Parma Calcio 1913\" = \"Parma FC\" (Q2693, Wikidata enwiki sitelink, inputs/wikidata-clubs.cc0.json)"
+   ]
+  },
+  {
+   "matchId": 3193863,
+   "document": "wikipedia:en:2026–27 Serie A@1387224122",
+   "locator": "match_GEN_JUV",
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3193864,
+   "document": "wikipedia:en:2026–27 Serie A@1387224122",
+   "locator": "match_MON_NAP",
+   "scoreInRevision": [
+    1,
+    4
+   ],
+   "scoreInRecord": [
+    1,
+    4
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"AC Monza\" = \"A.C. Monza\" (Q289482, Wikidata enwiki sitelink, inputs/wikidata-clubs.cc0.json)"
+   ]
+  },
+  {
+   "matchId": 3193865,
+   "document": "wikipedia:en:2026–27 Serie A@1387224122",
+   "locator": "match_FRO_LEC",
+   "scoreInRevision": [
+    5,
+    1
+   ],
+   "scoreInRecord": [
+    5,
+    1
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3193866,
+   "document": "wikipedia:en:2026–27 Serie A@1387224122",
+   "locator": "match_FIO_ATA",
+   "scoreInRevision": [
+    2,
+    2
+   ],
+   "scoreInRecord": [
+    2,
+    2
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3193867,
+   "document": "wikipedia:en:2026–27 Serie A@1387224122",
+   "locator": "match_BOL_MON",
+   "scoreInRevision": [
+    2,
+    1
+   ],
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"AC Monza\" = \"A.C. Monza\" (Q289482, Wikidata enwiki sitelink, inputs/wikidata-clubs.cc0.json)"
+   ]
+  },
+  {
+   "matchId": 3193868,
+   "document": "wikipedia:en:2026–27 Serie A@1387224122",
+   "locator": "match_UDI_ROM",
+   "scoreInRevision": [
+    2,
+    5
+   ],
+   "scoreInRecord": [
+    2,
+    5
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3193869,
+   "document": "wikipedia:en:2026–27 Serie A@1387224122",
+   "locator": "match_MIL_INT",
+   "scoreInRevision": [
+    3,
+    1
+   ],
+   "scoreInRecord": [
+    3,
+    1
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3193870,
+   "document": "wikipedia:en:2026–27 Serie A@1387224122",
+   "locator": "match_COM_VEN",
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Venezia FC\" = \"Venezia F.C.\" (Q501245, Wikidata enwiki sitelink, inputs/wikidata-clubs.cc0.json)"
+   ]
+  },
+  {
+   "matchId": 3193871,
+   "document": "wikipedia:en:2026–27 Serie A@1387224122",
+   "locator": "match_FRO_TOR",
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Torino FC\" = \"Torino F.C.\" (Q2768, Wikidata enwiki sitelink, inputs/wikidata-clubs.cc0.json)"
+   ]
+  },
+  {
+   "matchId": 3193872,
+   "document": "wikipedia:en:2026–27 Serie A@1387224122",
+   "locator": "match_LAZ_CAG",
+   "scoreInRevision": [
+    2,
+    1
+   ],
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3193873,
+   "document": "wikipedia:en:2026–27 Serie A@1387224122",
+   "locator": "match_LEC_GEN",
+   "scoreInRevision": [
+    1,
+    2
+   ],
+   "scoreInRecord": [
+    1,
+    2
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3193874,
+   "document": "wikipedia:en:2026–27 Serie A@1387224122",
+   "locator": "match_JUV_NAP",
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3193875,
+   "document": "wikipedia:en:2026–27 Serie A@1387224122",
+   "locator": "match_SAS_FIO",
+   "scoreInRevision": [
+    2,
+    4
+   ],
+   "scoreInRecord": [
+    2,
+    4
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"US Sassuolo Calcio\" = \"U.S. Sassuolo Calcio\" (Q8603, Wikidata enwiki sitelink, inputs/wikidata-clubs.cc0.json)"
+   ]
+  },
+  {
+   "matchId": 3193876,
+   "document": "wikipedia:en:2026–27 Serie A@1387224122",
+   "locator": "match_ATA_PAR",
+   "scoreInRevision": [
+    0,
+    3
+   ],
+   "scoreInRecord": [
+    0,
+    3
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Parma Calcio 1913\" = \"Parma FC\" (Q2693, Wikidata enwiki sitelink, inputs/wikidata-clubs.cc0.json)"
+   ]
+  },
+  {
+   "matchId": 3193877,
+   "document": "wikipedia:en:2026–27 Serie A@1387224122",
+   "locator": "match_VEN_UDI",
+   "scoreInRevision": [
+    2,
+    1
+   ],
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Venezia FC\" = \"Venezia F.C.\" (Q501245, Wikidata enwiki sitelink, inputs/wikidata-clubs.cc0.json)"
+   ]
+  },
+  {
+   "matchId": 3193878,
+   "document": "wikipedia:en:2026–27 Serie A@1387224122",
+   "locator": "match_TOR_LEC",
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Torino FC\" = \"Torino F.C.\" (Q2768, Wikidata enwiki sitelink, inputs/wikidata-clubs.cc0.json)"
+   ]
+  },
+  {
+   "matchId": 3193879,
+   "document": "wikipedia:en:2026–27 Serie A@1387224122",
+   "locator": "match_CAG_FRO",
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3193880,
+   "document": "wikipedia:en:2026–27 Serie A@1387224122",
+   "locator": "match_PAR_BOL",
+   "scoreInRevision": [
+    1,
+    2
+   ],
+   "scoreInRecord": [
+    1,
+    2
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Parma Calcio 1913\" = \"Parma FC\" (Q2693, Wikidata enwiki sitelink, inputs/wikidata-clubs.cc0.json)"
+   ]
+  },
+  {
+   "matchId": 3193881,
+   "document": "wikipedia:en:2026–27 Serie A@1387224122",
+   "locator": "match_ROM_SAS",
+   "scoreInRevision": [
+    3,
+    0
+   ],
+   "scoreInRecord": [
+    3,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"US Sassuolo Calcio\" = \"U.S. Sassuolo Calcio\" (Q8603, Wikidata enwiki sitelink, inputs/wikidata-clubs.cc0.json)"
+   ]
+  },
+  {
+   "matchId": 3193882,
+   "document": "wikipedia:en:2026–27 Serie A@1387224122",
+   "locator": "match_NAP_LAZ",
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3193883,
+   "document": "wikipedia:en:2026–27 Serie A@1387224122",
+   "locator": "match_GEN_MIL",
+   "scoreInRevision": [
+    1,
+    2
+   ],
+   "scoreInRecord": [
+    1,
+    2
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3193884,
+   "document": "wikipedia:en:2026–27 Serie A@1387224122",
+   "locator": "match_MON_ATA",
+   "scoreInRevision": [
+    0,
+    1
+   ],
+   "scoreInRecord": [
+    0,
+    1
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"AC Monza\" = \"A.C. Monza\" (Q289482, Wikidata enwiki sitelink, inputs/wikidata-clubs.cc0.json)"
+   ]
+  },
+  {
+   "matchId": 3193885,
+   "document": "wikipedia:en:2026–27 Serie A@1387224122",
+   "locator": "match_INT_COM",
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3193886,
+   "document": "wikipedia:en:2026–27 Serie A@1387224122",
+   "locator": "match_FIO_JUV",
+   "scoreInRevision": [
+    2,
+    2
+   ],
+   "scoreInRecord": [
+    2,
+    2
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3193887,
+   "document": "wikipedia:en:2026–27 Serie A@1387224122",
+   "locator": "match_COM_CAG",
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3193888,
+   "document": "wikipedia:en:2026–27 Serie A@1387224122",
+   "locator": "match_LAZ_LEC",
+   "scoreInRevision": [
+    3,
+    0
+   ],
+   "scoreInRecord": [
+    3,
+    0
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3193889,
+   "document": "wikipedia:en:2026–27 Serie A@1387224122",
+   "locator": "match_PAR_ROM",
+   "scoreInRevision": [
+    1,
+    5
+   ],
+   "scoreInRecord": [
+    1,
+    5
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Parma Calcio 1913\" = \"Parma FC\" (Q2693, Wikidata enwiki sitelink, inputs/wikidata-clubs.cc0.json)"
+   ]
+  },
+  {
+   "matchId": 3193890,
+   "document": "wikipedia:en:2026–27 Serie A@1387224122",
+   "locator": "match_NAP_TOR",
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Torino FC\" = \"Torino F.C.\" (Q2768, Wikidata enwiki sitelink, inputs/wikidata-clubs.cc0.json)"
+   ]
+  },
+  {
+   "matchId": 3193891,
+   "document": "wikipedia:en:2026–27 Serie A@1387224122",
+   "locator": "match_SAS_GEN",
+   "scoreInRevision": [
+    0,
+    2
+   ],
+   "scoreInRecord": [
+    0,
+    2
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"US Sassuolo Calcio\" = \"U.S. Sassuolo Calcio\" (Q8603, Wikidata enwiki sitelink, inputs/wikidata-clubs.cc0.json)"
+   ]
+  },
+  {
+   "matchId": 3193892,
+   "document": "wikipedia:en:2026–27 Serie A@1387224122",
+   "locator": "match_MIL_FRO",
+   "scoreInRevision": [
+    5,
+    1
+   ],
+   "scoreInRecord": [
+    5,
+    1
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3193893,
+   "document": "wikipedia:en:2026–27 Serie A@1387224122",
+   "locator": "match_BOL_UDI",
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3193894,
+   "document": "wikipedia:en:2026–27 Serie A@1387224122",
+   "locator": "match_ATA_INT",
+   "scoreInRevision": [
+    4,
+    4
+   ],
+   "scoreInRecord": [
+    4,
+    4
+   ],
+   "agrees": true
+  },
+  {
+   "matchId": 3193896,
+   "document": "wikipedia:en:2026–27 Serie A@1387224122",
+   "locator": "match_JUV_VEN",
+   "scoreInRevision": [
+    4,
+    0
+   ],
+   "scoreInRecord": [
+    4,
+    0
+   ],
+   "agrees": true,
+   "nameMatch": [
+    "\"Venezia FC\" = \"Venezia F.C.\" (Q501245, Wikidata enwiki sitelink, inputs/wikidata-clubs.cc0.json)"
+   ]
   }
  ],
  "summary": {
-  "rows": 69,
-  "agree": 69,
+  "rows": 571,
+  "agree": 571,
   "problems": []
  }
 }

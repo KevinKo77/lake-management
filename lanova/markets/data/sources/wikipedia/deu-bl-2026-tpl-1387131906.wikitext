@@ -1,0 +1,383 @@
+<noinclude>{{main|2026–27 Bundesliga}}
+'''READ THIS BEFORE UPDATING:''' Please do not forget to update the date ({{para|update}}).<br />'''AFTER UPDATING:''' Pages with the template might not be updated immediately so the page can be updated with a [[WP:NULL]] on the article in question.
+</noinclude>{{#invoke:Sports table|main|style=WDL
+|source=[https://www.bundesliga.com/en/bundesliga/table/2026-2027 Bundesliga]
+
+<!--Automatically generate standings-->
+|auto_generate_standings=y
+|ranking_criteria=pts, gd, gf, h2h_pts, h2h_gd, h2h_gf, h2h_agf, agf
+|h2h_after_complete=freeze
+
+<!--Team definitions (wikilinks in table)-->
+|name_AUG=[[FC Augsburg]]
+|name_UNB=[[1. FC Union Berlin|Union Berlin]]
+|name_BRE=[[SV Werder Bremen|Werder Bremen]]
+|name_DOR=[[Borussia Dortmund]]
+|name_ELV=[[SV Elversberg]]
+|name_FRA=[[Eintracht Frankfurt]]
+|name_FRE=[[SC Freiburg]]
+|name_HAM=[[Hamburger SV]]
+|name_HOF=[[TSG 1899 Hoffenheim|TSG Hoffenheim]]
+|name_KÖL=[[1. FC Köln]]
+|name_LEI=[[RB Leipzig]]
+|name_LEV=[[Bayer 04 Leverkusen|Bayer Leverkusen]]
+|name_MAI=[[1. FSV Mainz 05|Mainz 05]]
+|name_MÖN=[[Borussia Mönchengladbach]]
+|name_MUN=[[FC Bayern Munich|Bayern Munich]]
+|name_PAD=[[SC Paderborn 07|SC Paderborn]]
+|name_SCH=[[FC Schalke 04|Schalke 04]]
+|name_STU=[[VfB Stuttgart]]
+
+<!--Table settings and rules-->
+|show_limit=5
+|class_rules=1) Points; 2) Goal difference; 3) Goals scored; 4) Head-to-head aggregate results; 5) Head-to-head away goals scored; 6) Away goals scored; 7) Play-off at neutral site.<br>(Rules 4–6 only apply after all home-and-away matches have been played between the tied teams. Rule 7 only applies after the completion of the season.)<ref>{{cite book |url=https://media.bundesliga-gruppe.de/sites/2/2026/08/Spielordnung-SpOL-2026-08-04-Stand.pdf |title=Spielordnung (SpOL) |trans-title=Match rules |chapter=II. § 2: Sieger- und Meisterermittlung, Spielwertung |trans-chapter=II. § 2: Determination of winners and champions, match scoring |page=3 |publisher=[[Bundesliga e.V.]] |language=de |date=4 August 2026 |access-date=12 September 2026}}</ref>
+
+<!--Results settings-->
+|matches_style=FBR
+|a_note=yes
+
+<!--Default order of teams when tied-->
+|default_order=<!--DO NOT CHANGE, THIS DOESN'T DETERMINE THE ACTUAL RANKING-->AUG, UNB, BRE, DOR, ELV, FRA, FRE, HAM, HOF, KÖL, LEI, LEV, MAI, MÖN, MUN, PAD, SCH, STU
+
+<!--Qualification and relegation column definitions-->
+|result1=CLLS |result2=CLLS |result3=CLLS |result4=CLLS |result5=ELLS |result6=ECLPO |result16=RPO |result17=REL |result18=REL
+|res_col_header=QR
+|col_CLLS=green1   |text_CLLS=Qualification for the [[2027–28 UEFA Champions League#League phase|Champions League league phase]]
+|col_ELLS=blue1    |text_ELLS=Qualification for the [[2027–28 UEFA Europa League#League phase|Europa League league phase]]
+|col_ECLPO=yellow1 |text_ECLPO=Qualification for the [[2027–28 UEFA Conference League#Play-off round|Conference League play-off round]]
+|col_RPO=red2      |text_RPO=Qualification for the [[2026–27 Bundesliga#Relegation play-offs|relegation play-offs]]
+|col_REL=red1      |text_REL=Relegation to [[2027–28 2. Bundesliga|2. Bundesliga]]
+
+<!--Qualification notes-->
+|note_res_ELLS=The [[2026–27 DFB-Pokal]] winners also qualify for the Europa League league stage (or the sixth-placed team if the DFB-Pokal winners finish in the top five of the Bundesliga). If the DFB-Pokal winners finish in the top six of the Bundesliga, the Conference League spot will be passed to the seventh-placed team.
+
+<!--Update team match results here. Don't forget to update the date (update parameter).-->
+|update=22 November 2026
+
+|match_AUG_UNB=1–1
+|match_AUG_BRE=
+|match_AUG_DOR=
+|match_AUG_ELV=
+|match_AUG_FRA=
+|match_AUG_FRE=1–2
+|match_AUG_HAM=
+|match_AUG_HOF=
+|match_AUG_KÖL=
+|match_AUG_LEI=
+|match_AUG_LEV=2–2
+|match_AUG_MAI=3–1
+|match_AUG_MÖN=
+|match_AUG_MUN=2–2
+|match_AUG_PAD=
+|match_AUG_SCH=3–0
+|match_AUG_STU=
+
+|match_UNB_AUG=
+|match_UNB_BRE=
+|match_UNB_DOR=0–0
+|match_UNB_ELV=1–0
+|match_UNB_FRA=3–3
+|match_UNB_FRE=
+|match_UNB_HAM=
+|match_UNB_HOF=
+|match_UNB_KÖL=1–1
+|match_UNB_LEI=1–5
+|match_UNB_LEV=
+|match_UNB_MAI=
+|match_UNB_MÖN=
+|match_UNB_MUN=
+|match_UNB_PAD=
+|match_UNB_SCH=1–3
+|match_UNB_STU=
+
+|match_BRE_AUG=3–2
+|match_BRE_UNB=
+|match_BRE_DOR=
+|match_BRE_ELV=
+|match_BRE_FRA=
+|match_BRE_FRE=
+|match_BRE_HAM=[[Nordderby|4–0]]
+|match_BRE_HOF=2–0
+|match_BRE_KÖL=
+|match_BRE_LEI=3–1
+|match_BRE_LEV=
+|match_BRE_MAI=
+|match_BRE_MÖN=
+|match_BRE_MUN=
+|match_BRE_PAD=2–2
+|match_BRE_SCH=
+|match_BRE_STU=
+
+|match_DOR_AUG=
+|match_DOR_UNB=
+|match_DOR_BRE=2–2
+|match_DOR_ELV=2–1
+|match_DOR_FRA=1–0
+|match_DOR_FRE=
+|match_DOR_HAM=2–0
+|match_DOR_HOF=
+|match_DOR_KÖL=
+|match_DOR_LEI=
+|match_DOR_LEV=
+|match_DOR_MAI=
+|match_DOR_MÖN=
+|match_DOR_MUN=[[Der Klassiker|a]]
+|match_DOR_PAD=3–0
+|match_DOR_SCH=[[Revierderby|a]]
+|match_DOR_STU=
+
+|match_ELV_AUG=4–3
+|match_ELV_UNB=
+|match_ELV_BRE=
+|match_ELV_DOR=
+|match_ELV_FRA=
+|match_ELV_FRE=0–1
+|match_ELV_HAM=
+|match_ELV_HOF=
+|match_ELV_KÖL=
+|match_ELV_LEI=
+|match_ELV_LEV=3–2
+|match_ELV_MAI=4–1
+|match_ELV_MÖN=
+|match_ELV_MUN=1–2
+|match_ELV_PAD=
+|match_ELV_SCH=
+|match_ELV_STU=
+
+|match_FRA_AUG=1–4
+|match_FRA_UNB=
+|match_FRA_BRE=
+|match_FRA_DOR=
+|match_FRA_ELV=
+|match_FRA_FRE=2–2
+|match_FRA_HAM=3–1
+|match_FRA_HOF=1–0
+|match_FRA_KÖL=1–0
+|match_FRA_LEI=
+|match_FRA_LEV=
+|match_FRA_MAI=
+|match_FRA_MÖN=
+|match_FRA_MUN=
+|match_FRA_PAD=
+|match_FRA_SCH=
+|match_FRA_STU=
+
+|match_FRE_AUG=
+|match_FRE_UNB=2–0
+|match_FRE_BRE=4–1
+|match_FRE_DOR=
+|match_FRE_ELV=
+|match_FRE_FRA=
+|match_FRE_HAM=
+|match_FRE_HOF=
+|match_FRE_KÖL=
+|match_FRE_LEI=
+|match_FRE_LEV=
+|match_FRE_MAI=
+|match_FRE_MÖN=5–0
+|match_FRE_MUN=1–3
+|match_FRE_PAD=
+|match_FRE_SCH=2–1
+|match_FRE_STU=
+
+|match_HAM_AUG=
+|match_HAM_UNB=
+|match_HAM_BRE=[[Nordderby|a]]
+|match_HAM_DOR=
+|match_HAM_ELV=
+|match_HAM_FRA=
+|match_HAM_FRE=
+|match_HAM_HOF=
+|match_HAM_KÖL=2–1
+|match_HAM_LEI=
+|match_HAM_LEV=
+|match_HAM_MAI=0–5
+|match_HAM_MÖN=3–1
+|match_HAM_MUN=
+|match_HAM_PAD=
+|match_HAM_SCH=
+|match_HAM_STU=1–0
+
+|match_HOF_AUG=
+|match_HOF_UNB=
+|match_HOF_BRE=
+|match_HOF_DOR=2–3
+|match_HOF_ELV=
+|match_HOF_FRA=
+|match_HOF_FRE=
+|match_HOF_HAM=2–3
+|match_HOF_KÖL=
+|match_HOF_LEI=
+|match_HOF_LEV=3–0
+|match_HOF_MAI=
+|match_HOF_MÖN=
+|match_HOF_MUN=
+|match_HOF_PAD=
+|match_HOF_SCH=2–1
+|match_HOF_STU=2–1
+
+|match_KÖL_AUG=
+|match_KÖL_UNB=
+|match_KÖL_BRE=1–1
+|match_KÖL_DOR=
+|match_KÖL_ELV=
+|match_KÖL_FRA=
+|match_KÖL_FRE=
+|match_KÖL_HAM=
+|match_KÖL_HOF=3–2
+|match_KÖL_LEI=
+|match_KÖL_LEV=1–2
+|match_KÖL_MAI=
+|match_KÖL_MÖN=[[Rhine derby|2–1]]
+|match_KÖL_MUN=
+|match_KÖL_PAD=
+|match_KÖL_SCH=0–0
+|match_KÖL_STU=
+
+|match_LEI_AUG=5–2
+|match_LEI_UNB=
+|match_LEI_BRE=
+|match_LEI_DOR=
+|match_LEI_ELV=4–0
+|match_LEI_FRA=6–0
+|match_LEI_FRE=
+|match_LEI_HAM=5–0
+|match_LEI_HOF=
+|match_LEI_KÖL=
+|match_LEI_LEV=
+|match_LEI_MAI=
+|match_LEI_MÖN=3–0
+|match_LEI_MUN=
+|match_LEI_PAD=
+|match_LEI_SCH=
+|match_LEI_STU=
+
+|match_LEV_AUG=
+|match_LEV_UNB=4–0
+|match_LEV_BRE=
+|match_LEV_DOR=
+|match_LEV_ELV=
+|match_LEV_FRA=
+|match_LEV_FRE=2–1
+|match_LEV_HAM=
+|match_LEV_HOF=
+|match_LEV_KÖL=
+|match_LEV_LEI=2–0
+|match_LEV_MAI=
+|match_LEV_MÖN=
+|match_LEV_MUN=
+|match_LEV_PAD=4–0
+|match_LEV_SCH=
+|match_LEV_STU=2–4
+
+|match_MAI_AUG=
+|match_MAI_UNB=
+|match_MAI_BRE=2–3
+|match_MAI_DOR=
+|match_MAI_ELV=
+|match_MAI_FRA=1–3
+|match_MAI_FRE=
+|match_MAI_HAM=
+|match_MAI_HOF=
+|match_MAI_KÖL=
+|match_MAI_LEI=
+|match_MAI_LEV=3–4
+|match_MAI_MÖN=
+|match_MAI_MUN=1–2
+|match_MAI_PAD=0–0
+|match_MAI_SCH=
+|match_MAI_STU=
+
+|match_MÖN_AUG=
+|match_MÖN_UNB=
+|match_MÖN_BRE=
+|match_MÖN_DOR=0–1
+|match_MÖN_ELV=3–4
+|match_MÖN_FRA=
+|match_MÖN_FRE=
+|match_MÖN_HAM=
+|match_MÖN_HOF=1–2
+|match_MÖN_KÖL=[[Rhine derby|a]]
+|match_MÖN_LEI=
+|match_MÖN_LEV=
+|match_MÖN_MAI=3–4
+|match_MÖN_MUN=
+|match_MÖN_PAD=0–0
+|match_MÖN_SCH=
+|match_MÖN_STU=
+
+|match_MUN_AUG=
+|match_MUN_UNB=7–0
+|match_MUN_BRE=
+|match_MUN_DOR=[[Der Klassiker|2–2]]
+|match_MUN_ELV=
+|match_MUN_FRA=
+|match_MUN_FRE=
+|match_MUN_HAM=
+|match_MUN_HOF=
+|match_MUN_KÖL=1–1
+|match_MUN_LEI=6–1
+|match_MUN_LEV=
+|match_MUN_MAI=
+|match_MUN_MÖN=
+|match_MUN_PAD=
+|match_MUN_SCH=
+|match_MUN_STU=5–1
+
+|match_PAD_AUG=
+|match_PAD_UNB=
+|match_PAD_BRE=
+|match_PAD_DOR=
+|match_PAD_ELV=
+|match_PAD_FRA=2–2
+|match_PAD_FRE=0–1
+|match_PAD_HAM=1–0
+|match_PAD_HOF=3–1
+|match_PAD_KÖL=
+|match_PAD_LEI=
+|match_PAD_LEV=
+|match_PAD_MAI=
+|match_PAD_MÖN=
+|match_PAD_MUN=
+|match_PAD_SCH=
+|match_PAD_STU=0–2
+
+|match_SCH_AUG=
+|match_SCH_UNB=
+|match_SCH_BRE=
+|match_SCH_DOR=[[Revierderby|a]]
+|match_SCH_ELV=0–0
+|match_SCH_FRA=
+|match_SCH_FRE=
+|match_SCH_HAM=
+|match_SCH_HOF=
+|match_SCH_KÖL=
+|match_SCH_LEI=0–2
+|match_SCH_LEV=
+|match_SCH_MAI=0–1
+|match_SCH_MÖN=
+|match_SCH_MUN=0–0
+|match_SCH_PAD=
+|match_SCH_STU=0–0
+
+|match_STU_AUG=
+|match_STU_UNB=
+|match_STU_BRE=1–0
+|match_STU_DOR=0–1
+|match_STU_ELV=
+|match_STU_FRA=
+|match_STU_FRE=
+|match_STU_HAM=
+|match_STU_HOF=
+|match_STU_KÖL=4–1
+|match_STU_LEI=
+|match_STU_LEV=
+|match_STU_MAI=
+|match_STU_MÖN=2–3
+|match_STU_MUN=
+|match_STU_PAD=
+|match_STU_SCH=
+}}<noinclude>
+{{Template reference list}}
+[[Category:Bundesliga table templates]]
+</noinclude>

@@ -1,0 +1,1506 @@
+{{Use British English|date=May 2026}}
+{{Infobox football league season
+| competition        = [[Football League Championship]]
+| season             = 2014–15
+| winners            = [[A.F.C. Bournemouth|Bournemouth]]<br />1st Championship title<br />1st [[List of winners of the EFL Championship and predecessors|2nd tier]] title
+| promoted           = [[A.F.C. Bournemouth|Bournemouth]]<br />[[Watford F.C.|Watford]]<br />[[Norwich City F.C.|Norwich City]]
+| relegated          = [[Millwall F.C.|Millwall]]<br />[[Wigan Athletic F.C.|Wigan Athletic]]<br />[[Blackpool F.C.|Blackpool]]
+| matches            = 552
+| total goals        = 1474
+| league topscorer   = [[Daryl Murphy]] <br /> {{small|([[Ipswich Town F.C.|Ipswich Town]])}} <br /> (27 goals)<ref>{{cite web|url=https://www.bbc.co.uk/sport/football/championship/top-scorers |title= Championship Top Scorers |date=19 September 2014|access-date=19 September 2014}}</ref>
+| biggest home win   = [[Derby County F.C.|Derby County]] 5–0 [[Wolverhampton Wanderers F.C.|Wolverhampton Wanderers]]<br />(8 November 2014)<br />[[Birmingham City F.C.|Birmingham City]] 6–1 [[Reading F.C.|Reading]]<br />(13 December 2014)<br />[[Norwich City F.C.|Norwich City]] 5–0 [[Huddersfield Town A.F.C.|Huddersfield Town]]<br />(13 December 2014)<br />[[Norwich City F.C.|Norwich City]] 6–1 [[Millwall F.C.|Millwall]]<br />(26 December 2014)<br />[[Watford F.C.|Watford]] 5–0 [[Charlton Athletic F.C.|Charlton Athletic]]<br />(17 January 2015)<br />[[Watford F.C.|Watford]] 7–2 [[Blackpool F.C.|Blackpool]]<br />(24 January 2015)<br />[[Wolverhampton Wanderers F.C.|Wolverhampton Wanderers]] 5–0 [[Rotherham United F.C.|Rotherham United]]<br />(21 February 2015)
+| biggest away win   = {{nowrap|[[Birmingham City F.C.|Birmingham City]] 0–8 [[A.F.C. Bournemouth|Bournemouth]]}}<br />(25 October 2014)
+| highest scoring    = [[Watford F.C.|Watford]] 7–2 [[Blackpool F.C.|Blackpool]]<br />(24 January 2015)
+| longest wins       = 6 games<ref name="stats">{{cite web |url=http://www.statto.com/football/stats/england/league-championship/2014-2015/longest-sequences/full |title=English League Championship 2014–15 |publisher=statto.com |access-date=12 March 2015 |archive-date=27 March 2015 |archive-url=https://web.archive.org/web/20150327024033/http://www.statto.com/football/stats/england/league-championship/2014-2015/longest-sequences/full |url-status=live }}</ref><br />[[A.F.C. Bournemouth|Bournemouth]]<br />[[Norwich City F.C.|Norwich City]]
+| longest unbeaten   = 14 games<ref name="stats"/> <br />[[A.F.C. Bournemouth|Bournemouth]]
+| longest winless    = 18 games<ref name="stats"/> <br />[[Blackpool F.C.|Blackpool]]
+| longest losses     = 6 games<ref name="stats"/> <br />[[Blackpool F.C.|Blackpool]]
+| highest attendance = 33,381<ref name="ESPN">{{cite web |url=http://www.espnfc.com/english-league-championship/24/statistics/performance |title=English League Championship Statistics – 2014–15 |work=ESPN FC |publisher=Entertainment and Sports Programming Network (ESPN) |access-date=21 February 2015}}</ref><br />{{nowrap|[[Middlesbrough F.C.|Middlesbrough]] 0–0 [[Brighton & Hove Albion F.C.|Brighton & Hove Albion]]}}<br />(2 May 2015)
+| lowest attendance  = 8,250<ref name="ESPN"/><br /> [[Millwall F.C.|Millwall]] 2–2 [[Blackburn Rovers F.C.|Blackburn Rovers]]<br />(4 November 2014)
+| average attendance = 17,863<ref name="ESPN"/>
+| attendance         = 9,771,471<ref name="ESPN"/>
+| prevseason = [[2013–14 Football League Championship|2013–14]]
+| nextseason = [[2015–16 Football League Championship|2015–16]]
+| updated    = 2 May 2015
+}}
+The '''2014–15 Football League Championship''' (referred to as the '''[[Sky Betting and Gaming|Sky Bet]] Championship''' for sponsorship reasons) was the eleventh season of the [[Football League Championship]] under its current title and the twenty-third season under its current league structure. The 2014–15 season began on 8 August 2014 and ended on 2 May 2015.
+
+Bournemouth won the league on the last day of the season, confirming their place in the top flight for the first time in their history. Watford were runners-up and took their place in the Premier League for the first time since the 2006–07 season. Norwich were the final promoted team, bouncing straight back from their relegation the previous season by beating Middlesbrough 2–0 in the Play Off Final.
+
+At the other end of the table, Blackpool were relegated in April having been cut adrift at the bottom of the table for much of the season. Wigan and Millwall were the other two teams to be relegated on the penultimate weekend of the season.
+
+==Changes from last season==
+
+===Team changes===
+The following teams have changed division since the 2013–14 season.<ref>{{cite web|title=Ups and Downs |url=http://www.football-league.co.uk/latestnews/20140421/ups-and-downs_2293301_3748723 |archive-url=https://archive.today/20140421200715/http://www.football-league.co.uk/latestnews/20140421/ups-and-downs_2293301_3748723 |url-status=dead |archive-date=21 April 2014 |publisher=Football League |access-date=21 April 2014 }}</ref>
+
+====To Championship====
+'''Promoted from [[2013–14 Football League One|League One]]'''
+* [[Wolverhampton Wanderers F.C.|Wolverhampton Wanderers]]
+* [[Brentford F.C.|Brentford]]
+* [[Rotherham United F.C.|Rotherham United]]
+'''Relegated from [[2013–14 Premier League|Premier League]]'''
+* [[Norwich City F.C.|Norwich City]]
+* [[Fulham F.C.|Fulham]]
+* [[Cardiff City F.C.|Cardiff City]]
+
+====From Championship====
+'''Relegated to [[2014–15 Football League One|League One]]'''
+* [[Doncaster Rovers F.C.|Doncaster Rovers]]
+* [[Barnsley F.C.|Barnsley]]
+* [[Yeovil Town F.C.|Yeovil Town]]
+'''Promoted to [[2014–15 Premier League|Premier League]]'''
+* [[Leicester City F.C.|Leicester City]]
+* [[Burnley F.C.|Burnley]]
+* [[Queens Park Rangers F.C.|Queens Park Rangers]]
+
+===Rule changes===
+
+Changes to the Championship's financial fair play system allow clubs:<ref>{{cite web|title=Financial Fair Play in The Football League |url=http://www.football-league.co.uk/page/FLExplainedDetail/0,,10794~2748246,00.html |publisher=Football League |access-date=16 April 2013 |url-status=dead |archive-url=https://web.archive.org/web/20140604195858/http://www.football-league.co.uk/page/FLExplainedDetail/0%2C%2C10794~2748246%2C00.html |archive-date=4 June 2014 }}</ref> 
+* Acceptable losses of £3&nbsp;million during the 2014–15 season
+* Acceptable shareholder equity investment of £3&nbsp;million during the 2014–15 season (down from £5&nbsp;million during the 2013–14 season).
+* Sanctions for exceeding the allowances take effect from the set of accounts due to be submitted on 1 December 2014 for the 2013–14 season.
+
+==Team overview==
+
+===Stadia and locations===
+{{col-begin}}
+{{col-2}}
+{| class="wikitable sortable"
+|-
+! Team
+! Stadium
+! Capacity
+|-
+| [[Birmingham City F.C.|Birmingham City]] || [[St Andrew's (stadium)|St Andrew's]] || style="text-align:center;" | 30,016
+|-
+| [[Blackburn Rovers F.C.|Blackburn Rovers]] || [[Ewood Park]] ||style="text-align:center;"| 31,154
+|-
+| [[Blackpool F.C.|Blackpool]] || [[Bloomfield Road]] ||style="text-align:center;"| 17,338
+|-
+| [[Bolton Wanderers F.C.|Bolton Wanderers]] || [[Macron Stadium]]  ||style="text-align:center;"| 28,100
+|-
+| [[A.F.C. Bournemouth|Bournemouth]] || [[Dean Court]] || style="text-align:center;"| 12,000
+|-
+| [[Brentford F.C.|Brentford]]  || [[Griffin Park]] || style="text-align:center;"| 12,763
+|-
+| [[Brighton & Hove Albion F.C.|Brighton & Hove Albion]] || [[Falmer Stadium]] || style="text-align:center;"| 30,750
+|-
+| [[Cardiff City F.C.|Cardiff City]]|| [[Cardiff City Stadium]] || style="text-align:center;"| 33,316
+|-
+| [[Charlton Athletic F.C.|Charlton Athletic]] || [[The Valley (London)|The Valley]] || style="text-align:center;"| 27,111
+|-
+| [[Derby County F.C.|Derby County]] || [[Pride Park Stadium|iPro Stadium]] || style="text-align:center;"| 33,597
+|-
+| [[Fulham F.C.|Fulham]] || [[Craven Cottage]] ||  style="text-align:center;"| 25,700
+|-
+| [[Huddersfield Town A.F.C.|Huddersfield Town]] || [[John Smith's Stadium]] || style="text-align:center;"| 24,500
+|-
+| [[Ipswich Town F.C.|Ipswich Town]] || [[Portman Road]] || style="text-align:center;"| 30,311
+|-
+| [[Leeds United F.C.|Leeds United]] || [[Elland Road]] || style="text-align:center;"| 39,460
+|-
+| [[Middlesbrough F.C.|Middlesbrough]] || [[Riverside Stadium]] || style="text-align:center;"| 34,742
+|-
+| [[Millwall F.C.|Millwall]] || [[The Den]] || style="text-align:center;"| 20,146
+|-
+| [[Norwich City F.C.|Norwich City]]  || [[Carrow Road]] || style="text-align:center;"| 27,244
+|-
+| [[Nottingham Forest F.C.|Nottingham Forest]] || [[City Ground]] || style="text-align:center;"| 30,576
+|-
+| [[Reading F.C.|Reading]]  || [[Madejski Stadium]] || style="text-align:center;"| 24,224
+|-
+| [[Rotherham United F.C.|Rotherham United]]  || [[New York Stadium]] || style="text-align:center;"| 12,021
+|-
+| [[Sheffield Wednesday F.C.|Sheffield Wednesday]] || [[Hillsborough Stadium|Hillsborough]] || style="text-align:center;"| 39,812
+|-
+| [[Watford F.C.|Watford]] || [[Vicarage Road]] || style="text-align:center;"| 20,877 
+|-
+| [[Wigan Athletic F.C.|Wigan Athletic]] || [[DW Stadium]] || style="text-align:center;"| 25,133
+|-
+| [[Wolverhampton Wanderers F.C.|Wolverhampton Wanderers]] || [[Molineux Stadium|Molineux]] || style="text-align:center;"| 31,700
+|}
+
+{{reflist|group=lower-alpha}}
+{{col-2}}
+
+{{location map+ |England |float=right |width=450 |caption=Locations of teams in the 2014–2015 Football League Championship |places=
+{{location map~ |England |lat=52.475703 |long=-1.868189 |label=[[Birmingham City F.C.|Birmingham&nbsp;City]]|position=bottom}}
+{{location map~ |England |lat=53.728611 |long=-2.489167 |label=[[Blackburn Rovers F.C.|Blackburn]]|position=top}}
+{{location map~ |England |lat=53.804722 |long=-3.048056 |label=[[Blackpool F.C.|Blackpool]]|position=left}}
+{{location map~ |England |lat=53.580556 |long=-2.535556 |label=[[Bolton Wanderers F.C.|Bolton]]|position=left}}
+{{location map~ |England |lat=50.7353 |long=-1.83833 |label=[[A.F.C. Bournemouth|Bournemouth]]|position=top}}
+{{location map~ |England |lat=50.861822 |long=-0.083278 |label=[[Brighton & Hove Albion F.C.|Brighton]]|position=top}}
+{{location map~ |England |lat=51.472778 |long=-3.203056 |label=[[Cardiff City F.C.|Cardiff City]]|position=right}}
+{{location map~ |England |lat=52.915 |long=-1.447222 |label=[[Derby County F.C.|Derby County]]|position=left}}
+{{location map~ |England |lat=53.654167 |long=-1.768333 |label=[[Huddersfield Town A.F.C.|Huddersfield]]|position=right}}
+{{location map~ |England |lat=52.055061 |long=1.144831 |label=[[Ipswich Town F.C.|Ipswich Town]]|position=left}}
+{{location map~ |England |lat=53.777778 |long=-1.572222 |label=[[Leeds United A.F.C.|Leeds&nbsp;United]]|position=right}}
+{{location map~ |England |lat=54.578333 |long=-1.216944 |label= [[Middlesbrough F.C.|Middlesbrough]]|position=right}}
+{{location map~ |England |lat=52.622128 |long=1.308653 |label=[[Norwich City F.C.|Norwich City]]|position=left}}
+{{location map~ |England |lat=52.94 |long=-1.132778 |label=[[Nottingham Forest F.C.|Nottingham&nbsp;Forest]]|position=right}}
+{{location map~ |England |lat=51.422311 |long=-0.982778 |label=[[Reading F.C.|Reading]]|position=bottom}}
+{{location map~ |England |lat=53.4279 |long=-1.362 |label=[[Rotherham United F.C.|Rotherham]]|position=right}}
+{{location map~ |England |lat=53.411389 |long=-1.500556 |label=[[Sheffield Wednesday F.C.|Sheffield Wednesday]]|position=bottom}}
+{{location map~ |England |lat=51.649836 |long=-0.401486 |label=[[Watford F.C.|Watford]]|position=left}}
+{{location map~ |England |lat=53.547625 |long=-2.654036 |label=[[Wigan Athletic F.C.|Wigan Athletic]]|position=bottom}}
+{{location map~ |England |lat=52.590278 |long=-2.130278 |label=[[Wolverhampton Wanderers F.C.|Wolves]]|position=left}}
+{{location map~ |England |lat=51.531908 |long=0.039406 |label= <div style="font-size:80%;">London</div>|position=bottom}}
+
+<!--DISPLAY OF LONDON TEAMS IN BOTTOM RIGHT CORNER-->
+{{Location map~ |England |mark=TransparentPlaceholder.png |marksize=1 |lat=50.5 |long=-0.5 |label=<div style="font-size:80%;">'''[[Football in London|London]]&nbsp;teams'''<br />
+[[Brentford F.C.|Brentford]]<br />
+[[Charlton Athletic F.C.|Charlton&nbsp;Athletic]]<br />
+[[Fulham F.C.|Fulham]]<br />
+[[Millwall F.C.|Millwall]]<br />
+</div>|position=right}}
+}}
+{{Location map+|Greater London
+ |caption=Greater London Championship football clubs
+ |alt=Greater London Premier League football clubs
+ |float=right
+ |width=350
+ |places =
+   {{location map~|Greater London|lat=51.4861 |long=-0.3101 |label='''[[Brentford F.C.|Brentford]]'''|label_size=75|position=top}}
+   {{location map~|Greater London|lat=51.486389 |long=0.036389 |label='''[[Charlton Athletic F.C.|Charlton&nbsp;Athletic]]'''|label_size=75|position=right}}
+   {{Location map~|Greater London|lat=51.475|long=-0.221667|label='''[[Fulham F.C.|Fulham]]'''|label_size=75|marksize=|position=bottom}}
+   {{location map~|Greater London|lat=51.485953 |long=-0.05095 |label='''[[Millwall F.C.|Millwall]]'''|label_size=75|position=bottom}}
+}}
+{{col-end}}
+
+===Personnel and sponsoring===
+{| class="wikitable sortable" style="text-align: left;"
+|-
+! Team
+! Manager{{#tag:ref|According to current revision of [[List of English Football League managers]]|group=lower-greek}}
+! Kit manufacturer
+! Shirt sponsor
+!Back sponsor
+!Shorts sponsor
+|-   
+| [[Birmingham City F.C.|Birmingham City]]
+| {{flagicon|ENG}} {{sortname|Gary|Rowett}}
+| [[Carbrini]]<ref>{{cite web|title=Birmingham City 2014/15 kit to be made by Carbrini|url=http://www.birminghammail.co.uk/news/midlands-news/birmingham-city-201415-kit-made-7254847|publisher=Birmingham Mail|access-date=11 Jun 2014}}</ref> 
+| Zapaygo<ref>{{cite web|title=Lee Clark: Chris Burke and Nikola Zigic will be leaving
+|url= http://www.birminghammail.co.uk/sport/football/transfer-news/birmingham-city-exclusive-lee-clark-7242327|publisher= Birmingham Mail|access-date=10 June 2014}}</ref>
+|''None''
+|''None''
+|-
+| [[Blackburn Rovers F.C.|Blackburn Rovers]]
+| {{flagicon|ENG}} {{sortname|Gary|Bowyer}}
+| [[Nike, Inc.|Nike]]<ref>{{cite web|title=Rovers team up with Nike|url=http://www.rovers.co.uk/news/article/rovers-team-up-with-nike-644708.aspx|publisher=Blackburn Rovers Fc|access-date=9 May 2013}}</ref> 
+| Zebra Claims Ltd.<ref>{{cite web|title=Rovers strike new sponsorship deal|url=http://www.rovers.co.uk/news/article/rovers-strike-new-sponsorship-deal-1758249.aspx|publisher=Blackburn Rovers FC|access-date=17 July 2014}}</ref>
+|''None''
+|''None''
+|-
+| [[Blackpool F.C.|Blackpool]]
+| {{flagicon|ENG}} {{sortname|Lee|Clark|Lee Clark (footballer)}}
+| [[Erreà]]<ref>{{cite web|title=Seasiders Announce New Kit Deal|url=http://www.blackpoolfc.co.uk/news/article/seasiders-announce-new-kit-deal-800530.aspx|publisher=Blackpool FC|access-date=17 May 2013}}</ref> 
+| [[Wonga.com|Wonga]]<ref>{{cite web|title=Seasiders New Kits|url=http://www.footballkitnews.com/8539/new-errea-blackpool-kit-2013-2014-blackpool-fc-home-away-shirts-13-14/|access-date=25 July 2013}}</ref>  
+|''None''
+|''None''
+|-
+| [[Bolton Wanderers F.C.|Bolton Wanderers]]
+| {{flagicon|NIR}} {{sortname|Neil|Lennon}}
+| [[Macron (sportswear)|Macron]]
+| [[Bolton University|FibrLec]]<ref>{{cite web|title=Bolton graduates' company to sponsor Bolton Wanderers|url=http://www.bolton.ac.uk/MediaCentre/Articles/2013/June2013-04.aspx|publisher=University of Bolton|access-date=2 August 2013|archive-url=https://web.archive.org/web/20130809013848/http://www.bolton.ac.uk/MediaCentre/Articles/2013/June2013-04.aspx|archive-date=9 August 2013|url-status=dead}}</ref>/[[Wix.com]] (in FA Cup matches)
+|''None''
+|''None''
+|-
+| [[A.F.C. Bournemouth|Bournemouth]]
+| {{flagicon|ENG}} {{sortname|Eddie|Howe}}
+| Carbrini
+| Energy Consulting<ref name=":0">{{cite web|title=Cherries: Mitchell delighted with huge Fila kit deal|url=http://www.bournemouthecho.co.uk/sport/9083616.Cherries__Mitchell_delighted_with_huge_Fila_kit_deal/|publisher=Bournemouth Echo|access-date =17 May 2013}}</ref>
+|Energy Consulting<ref name=":0" />
+|''None''
+|-
+| [[Brentford F.C.|Brentford]]
+| {{flagicon|ENG}} {{sortname|Mark|Warburton}}
+| [[Adidas]]
+| Skyex
+|Matchbook
+|Matchbook
+|-
+| [[Brighton & Hove Albion F.C.|Brighton & Hove Albion]]
+| {{flagicon|IRL}} {{sortname|Chris|Hughton}}
+| Nike<ref name=BrightonKitDeal>{{cite web|title=New Kit Partnership with Nike|url=http://www.seagulls.co.uk/news/article/brighton-and-hove-albion-announce-new-kit-partnership-with-nike-1432659.aspx/|publisher=seagulls|access-date=3 June 2014|archive-url=https://web.archive.org/web/20140606234056/http://www.seagulls.co.uk/news/article/brighton-and-hove-albion-announce-new-kit-partnership-with-nike-1432659.aspx/|archive-date=6 June 2014|url-status=dead}}</ref>
+| [[American Express]]<ref name=BrightonKitDeal/>
+|[[American Express]]<ref name="BrightonKitDeal" />
+|[[American Express]]<ref name="BrightonKitDeal" />
+|-
+| [[Cardiff City F.C.|Cardiff City]]
+| {{flagicon|ENG}} {{sortname|Russell|Slade}}
+| Cosway Sports<ref>{{cite web|title=New Cardiff City kit: Bluebirds unveil latest shirts ahead of their return to the Championship|url=http://www.walesonline.co.uk/sport/football/football-news/new-cardiff-city-kit-bluebirds-7385451|publisher=Wales Online|date=7 July 2014|access-date=11 July 2014}}</ref>
+| [[Visit Malaysia]]
+|[[Visit Malaysia]]
+|[[Visit Malaysia]]
+|-
+| [[Charlton Athletic F.C.|Charlton Athletic]]
+| {{flagicon|ISR}} {{sortname|Guy|Luzon}}
+| Nike<ref>{{cite web|title=Charlton Athletic announce Nike Kit Deal|url=http://www.footballshirtculture.com/sponsorship/charlton-athletic-announce-nike-kit-deal.html|publisher=footballshirtculture.com|access-date=17 May 2013}}</ref> 
+| [[University of Greenwich]]
+|Andrews Air Conditioning
+|[[Mitsubishi Electric]]
+|-
+| [[Derby County F.C.|Derby County]]
+| {{flagicon|ENG}} {{sortname|Steve|McClaren}}
+| [[Umbro]]<ref>{{cite web|title=Derby County Announce Umbro Kit Deal|url=http://www.footyheadlines.com/2014/06/umbro-to-make-derby-county-14-15-kits.html|access-date=10 June 2014}}</ref> 
+| [[Just Eat]]<ref>{{cite web|url = http://www.just-eat.com/derby-county-and-just-eat-announce-three-year-shirt-sponsorship-deal/|title = Derby County and JUST EAT Announce Three Year Shirt Sponsorship Deal|access-date = 27 July 2013|publisher = www.just-eat.com|archive-url = https://web.archive.org/web/20150722150704/http://www.just-eat.com/derby-county-and-just-eat-announce-three-year-shirt-sponsorship-deal/|archive-date = 22 July 2015|url-status = dead|df = dmy-all}}</ref>
+|M&DH Insurance
+|M&DH Insurance
+|-
+| [[Fulham F.C.|Fulham]]
+| {{flagicon|WAL}} {{sortname|Kit|Symons}}
+| Adidas<ref>{{cite web|title=adidas announcement|url=http://www.fulhamfc.com/news/2013/may/17/adidas-announcement|publisher=Fulham FC|access-date=17 May 2013}}</ref>
+| {{nowrap|[[Marathonbet]]<ref>{{cite web|title=Marathonbet Join The Team|url=http://www.fulhamfc.com/news/2013/july/04/marathonbet-join-the-team|publisher=fulhamfc.com|access-date=4 July 2013}}</ref>}}
+|''None''
+|''None''
+|-
+| [[Huddersfield Town A.F.C.|Huddersfield Town]]
+| {{flagicon|ENG}} {{sortname|Chris|Powell}}
+| [[Puma SE|Puma]]
+| Rekorderlig Cider (H)<ref>{{cite web|title=Cider firm Rekorderlig to sponsor new Huddersfield Town shirt|url=http://www.examiner.co.uk/huddersfield-town-fc/huddersfield-town-news/2012/06/08/cider-firm-rekorderlig-to-sponsor-new-huddersfield-town-shirt-86081-31137458/|publisher=examiner.co.uk|access-date=17 May 2013}}</ref>/RadianB (A)/Cavonia (T)
+|Northern Commercials (H)/Rekorderlig Cider (A & T)
+|Stafflex
+|-
+| [[Ipswich Town F.C.|Ipswich Town]]
+| {{flagicon|IRL}} {{sortname|Mick|McCarthy}}
+| Adidas
+| [[Marcus Evans]]
+|''None''
+|''None''
+|-
+| [[Leeds United A.F.C.|Leeds United]]
+| {{flagicon|ENG}} {{sortname|Neil|Redfearn}}
+| Macron<ref name=Leeds2013-14Kit>{{cite web|title=LEEDS UNITED 13/14 MACRON HOME KIT|url=http://www.footyheadlines.com/2013/04/leeds-united-1314-macron-home-kit-teaser.html|publisher=footyheadlines.com|access-date=17 May 2013}}</ref>
+| Enterprise Insurance 
+|Help Link Direct
+|Help Link Direct
+|-
+| [[Middlesbrough F.C.|Middlesbrough]]
+| {{flagicon|ESP}} {{sortname|Aitor|Karanka}}
+| Adidas<ref>{{cite web|title=Boro FC unveil new kit deal with Adidas for the next three seasons|url=http://www.gazettelive.co.uk/boro-fc/2013/05/17/boro-fc-unveil-new-kit-deal-with-adidas-for-the-next-three-seasons-84229-33344091/|publisher=gazettelive.co.uk|access-date=17 May 2013}}</ref> 
+| Ramsdens<ref>{{cite web|title=Ramsdens sign new five-year sponsorship deal with Middlesbrough|url=http://www.gazettelive.co.uk/boro-fc/boro-fc-news/2013/02/26/ramsdens-sign-new-five-year-sponsorship-deal-with-middlesbrough-84229-32882731/|publisher=gazettelive.co.uk|access-date=17 May 2013}}</ref> 
+|''None''
+|''None''
+|-
+| [[Millwall F.C.|Millwall]]
+| {{flagicon|ENG}} [[Neil Harris (footballer, born 1977)|Neil Harris]]
+| Macron<ref>{{cite web|title=Millwall renew Macron kit deal|url=https://www.sportspro.com/news/millwall_renew_macron_kit_deal/|publisher=SportsPro|access-date=17 May 2013}}</ref> 
+| Euro Ferries
+|Wallis Teagan
+|Southwark Metals
+|-
+| [[Norwich City F.C.|Norwich City]]
+| {{flagicon|SCO}} {{sortname|Alex|Neil|dab=footballer}}
+| Erreà<ref>{{cite web|title=Video and poll: Norwich City release images of new kit for 2013/14 Premier League season|url=http://www.edp24.co.uk/sport/norwich-city-fc/video_and_poll_norwich_city_release_images_of_new_kit_for_2013_14_premier_league_season_1_2192615|publisher=edp24.co.uk|access-date=15 May 2013|archive-date=21 September 2013|archive-url=https://web.archive.org/web/20130921062547/http://www.edp24.co.uk/sport/norwich-city-fc/video_and_poll_norwich_city_release_images_of_new_kit_for_2013_14_premier_league_season_1_2192615|url-status=dead}}</ref>
+| {{nowrap|[[Aviva]]<ref>{{cite web|title=UK: Aviva and Norwich City go global with longest main sponsorship deal in club history|url=http://www.aviva.com/media/news/item/uk-aviva-and-norwich-city-go-global-with-longest-main-sponsorship-deal-in-club-history-16902/|publisher=aviva|access-date=15 May 2013}}</ref>}}
+|''None''
+|''None''
+|-
+| [[Nottingham Forest F.C.|Nottingham Forest]]
+| {{flagicon|SCO}} {{sortname|Dougie|Freedman}}
+| Adidas<ref>{{cite web|title=Forest Team Up With Adidas |url=http://www.nottinghamforest.co.uk/news/article/forest-team-up-with-adidas-878245.aspx |publisher=nottinghamforest.co.uk |access-date=25 June 2013 |url-status=dead |archive-url=https://web.archive.org/web/20130917205803/http://www.nottinghamforest.co.uk/news/article/forest-team-up-with-adidas-878245.aspx |archive-date=17 September 2013 }}</ref> 
+| Fawaz International Refrigeration & Air Conditioning Company<ref>{{cite web|title=2014-15 shirt sponsors announced
+|url=http://www.nottinghamforest.co.uk/news/article/2014-15-shirt-sponsors-announced-1814931.aspx|publisher=Nottingham Forest FC|access-date=9 August 2014}}</ref>
+|ICM Capital
+|''None''
+|-
+| [[Reading F.C.|Reading]]
+| {{flagicon|SCO}} {{sortname|Steve|Clarke}}
+| Puma {{citation needed|date=May 2013}}
+| [[Waitrose]]<ref>{{cite web|title=Waitrose signs three-year sponsorship deal with the England & Wales Cricket Board|url=http://www.thedrum.com/news/2013/05/09/waitrose-signs-three-year-sponsorship-deal-england-wales-cricket-board|publisher=The Drum|access-date=17 May 2013}}</ref> 
+|[[Thai Airways International|Thai]]
+|Legend Alliance Ltd
+|-
+| [[Rotherham United F.C.|Rotherham United]]
+| {{flagicon|SCO}} {{sortname|Steve|Evans|dab=footballer born 1962}}
+| Puma
+| Parkgate Shopping (H)/Shedlands (A & T)
+|Perrys (H)/Hughie Construction (A & T)
+|Balreed
+|-
+| [[Sheffield Wednesday F.C.|Sheffield Wednesday]]
+| {{flagicon|ENG}} {{sortname|Stuart|Gray|dab=footballer born 1960}}
+|[[Sondico]]
+| [[The Land of Fire|Azerbaijan: Land of Fire]]
+|''None''
+|''None''
+|-
+| [[Watford F.C.|Watford]]
+|  {{flagicon|SER}} {{sortname|Slaviša|Jokanović}}
+| Puma<ref name=WatfordHome>{{cite web|title=2013–14: Hornets Treble To Kick Off!|url=http://www.watfordfc.com/news/article/130607-hornets-2013-14-treble-857914.aspx|publisher=www.watfordfc.com|access-date=7 June 2013|archive-url=https://web.archive.org/web/20130610205649/http://www.watfordfc.com/news/article/130607-hornets-2013-14-treble-857914.aspx|archive-date=2013-06-10|url-status=dead}}</ref>
+| 138.com<ref name=WatfordHome/>
+|[[Football Manager]] (H)/[[Football Manager Handheld]] (A)<ref name="WatfordHome" />
+|''None''
+|-
+| [[Wigan Athletic F.C.|Wigan Athletic]] 
+| {{flagicon|SCO}} {{sortname|Gary|Caldwell}} 
+| [[JJB Sports|MiFit]]
+| [[Intersport]]
+|Premier Range/Roofing Consultants Group
+|''None''
+|-
+| [[Wolverhampton Wanderers F.C.|Wolverhampton Wanderers]]
+| {{flagicon|WAL}} {{sortname|Kenny|Jackett}}
+| Puma
+| [[WhatHouse?]]
+|Reconomy
+|''None''
+|}
+
+{{reflist|group=lower-greek}}
+
+====Managerial changes====
+{| class="wikitable sortable"
+|-
+!width-270|Team
+!Outgoing manager
+!Manner of departure
+!Date of vacancy
+!Position in table
+!Incoming manager
+!Date of appointment
+|-
+| Blackpool
+| {{flagicon|SCO}} {{sortname|Barry|Ferguson}}
+| End of contract
+| 9 May 2014<ref>{{cite web |url=https://www.bbc.co.uk/sport/football/27351293 | title=Blackpool: Barry Ferguson leaves as caretaker boss|date=7 May 2014|publisher=[[BBC Sport]]}}</ref>
+|rowspan=4|''Pre-season''
+| {{flagicon|BEL}} {{sortname|José|Riga}}
+| 11 June 2014<ref>{{cite web |url=https://www.bbc.co.uk/sport/football/27664334 |title=Jose Riga: Blackpool confirm ex-Charlton Athletic boss as manager|date=11 June 2014 |publisher=[[BBC Sport]]}}</ref> 
+|-
+| Brighton & Hove Albion
+|{{flagicon|ESP}} {{sortname|Óscar|García|Óscar García Junyent}}
+| Resigned
+| 12 May 2014<ref>{{cite web |url=https://www.bbc.co.uk/sport/football/27385142 |title=Brighton & Hove Albion head coach Oscar Garcia resigns|date=12 May 2014 |publisher=[[BBC Sport]]}}</ref>
+|{{flagicon|FIN}}  {{sortname|Sami|Hyypiä}}
+| 6 June 2014<ref>{{cite web |url=https://www.bbc.com/sport/0/football/27635342 |title=Sami Hyypia: Brighton appoint ex-Liverpool defender as new boss |date=6 June 2014 |publisher= [[BBC Sport]]}}</ref>
+|-
+| Charlton Athletic
+| {{flagicon|BEL}} {{sortname|José|Riga}}
+| End of contract
+| 27 May 2014
+| {{flagicon|BEL}} {{sortname|Bob|Peeters}}
+| 27 May 2014<ref>{{cite web |url=https://www.bbc.co.uk/sport/football/27503590 |title=Charlton Athletic appoint Belgian Bob Peeters as manager|date=27 May 2014 |publisher=[[BBC Sport]]}}</ref>
+|-
+| Leeds United
+| {{flagicon|ENG}} {{sortname|Brian|McDermott|dab=footballer}}
+|rowspan=2| Mutual consent
+| 31 May 2014<ref>{{cite web |url=https://www.bbc.co.uk/sport/football/27646829 |title=Brian McDermott leaves Leeds United by mutual consent|date=27 May 2014 |publisher=[[BBC Sport]]}}</ref>
+| {{flagicon|ENG}} {{sortname|David|Hockaday}}
+| 19 June 2014<ref>{{cite web |url=https://www.skysports.com/football/news/9354380/championship-leeds-united-appoint-david-hockaday-as-their-new-head-coach|date=19 June 2014|title=Championship: Leeds United appoint David Hockaday as their new head coach |publisher=[[SkySports]]}}</ref>
+|-
+| Huddersfield Town
+| {{flagicon|ENG}} {{sortname|Mark|Robins}}
+| 10 August 2014<ref>{{cite web |url=http://www.htafc.com/news/article/first-team-news-robins-statement-1817538.aspx |title=Mark Robins leaves Huddersfield Town|date=10 August 2014 |publisher=[[Huddersfield Town F.C.]]}}</ref>
+| 24th
+| {{flagicon|ENG}} {{sortname|Chris|Powell}}
+| 3 September 2014
+|-
+| Leeds United
+| {{flagicon|ENG}} {{sortname|David|Hockaday}}
+| Sacked
+| 28 August 2014<ref>{{Cite web|url=https://www.bbc.co.uk/sport/football/28976281|title=Leeds United: Dave Hockaday sacked after six games|date=28 August 2014|access-date=1 July 2026|website=Bbc.co.uk}}</ref>
+| 21st
+| {{flagicon|SLO}} {{sortname|Darko|Milanič}}
+| 23 September 2014<ref>{{Cite web |date=23 September 2014 |title=Leeds United appoint Darko Milanic as head coach |url=https://www.bbc.com/sport/football/29309597 |url-status=live |archive-url=https://web.archive.org/web/20241123153552/https://www.bbc.com/sport/football/29309597 |archive-date=November 23, 2024 |website=[[BBC Sport]]}}</ref>
+|-
+| Watford
+| {{flagicon|ITA}} {{sortname|Giuseppe|Sannino}}
+|rowspan=2| Resigned
+| 1 September 2014<ref>{{Cite web|url=https://www.bbc.co.uk/sport/football/29007741|title=Beppe Sannino: Watford boss resigns with club second in league|date=
+31 August 2014|access-date=1 July 2026|website=Bbc.co.uk}}</ref>
+| 2nd
+| {{flagicon|ESP}} {{sortname|Óscar|García|Óscar García Junyent}}
+| 2 September 2014<ref>{{Cite web|url=https://www.bbc.co.uk/sport/football/29029373|title=Oscar Garcia: Watford name ex-Brighton boss as head coach|date=2 September 2014|access-date=1 July 2026|website=Bbc.co.uk}}</ref>
+|-
+| Cardiff City 
+|{{flagicon|NOR}} {{sortname|Ole Gunnar|Solskjær}}
+| 18 September 2014<ref>{{cite web |url=https://www.bbc.co.uk/sport/football/26328068 |title=Ole Gunnar Solskjaer parts company with Cardiff City |date=18 September 2014 |publisher=[[BBC Sport]]}}</ref>
+| 17th
+|{{flagicon|ENG}} {{sortname|Russell|Slade}}
+| 6 October 2014<ref>{{cite web |url=https://www.bbc.co.uk/sport/football/29506295 |title=Russell Slade confirms Cardiff City as new manager |date=6 October 2014 |publisher=[[BBC Sport]]}}</ref>
+|-
+| Fulham
+|{{flagicon|GER}} {{sortname|Felix|Magath}}
+| Sacked
+| 18 September 2014<ref>{{cite web |url=https://www.bbc.co.uk/sport/football/29261059 |title=Felix Magath parts company with Fulham|date=18 September 2014 |publisher=[[BBC Sport]]}}</ref>
+| 24th
+|{{flagicon|WAL}} {{sortname|Kit|Symons}}
+| 29 October 2014<ref>{{cite web |url=https://www.bbc.co.uk/sport/football/29818129 |title=Kit Symons is appointed as Fulham manager.|date=29 October 2014 |publisher=[[BBC Sport]]}}</ref>
+|-
+| Watford
+| {{flagicon|ESP}} {{sortname|Óscar|García|Óscar García Junyent}}
+| Resigned due to ill health
+| 29 September 2014<ref name="auto">{{Cite web|url=https://www.bbc.com/sport/football/29412134|title=Watford: Oscar Garcia replaced by Billy McKinlay as head coach|date=Sep 29, 2014|access-date=1 July 2026|website=Bbc.com}}</ref>
+| 4th
+| {{flagicon|SCO}} {{sortname|Billy|McKinlay}}
+| 29 September 2014<ref name="auto"/>
+|-
+| Bolton Wanderers
+|{{flagicon|SCO}} {{sortname|Dougie|Freedman}}
+| rowspan=2| Mutual consent
+| 3 October 2014<ref>{{cite web |url=https://www.bbc.co.uk/sport/football/29475924 |title=Dougie Freedman: Bolton Wanderers manager leaves club |date=3 October 2014 |publisher=[[BBC Sport]]}}</ref>
+| 23rd
+| {{flagicon|NIR}} {{sortname|Neil|Lennon}}
+| 12 October 2014<ref>{{cite web |url=http://www.bwfc.co.uk/news/article/neil-lennon-appointed-bolton-wanderers-manager-12.10.14-2011942.aspx |title=Neil Lennon: Bolton Wanderers appoints Neil Lennon as new manager |date=12 October 2014 |publisher=[[BBC Sport]] |access-date=12 October 2014 |archive-date=18 October 2014 |archive-url=https://web.archive.org/web/20141018184023/http://www.bwfc.co.uk/news/article/neil-lennon-appointed-bolton-wanderers-manager-12.10.14-2011942.aspx |url-status=dead }}</ref>
+|- 
+| Watford
+| {{flagicon|SCO}} {{sortname|Billy|McKinlay}}
+| 7 October 2014
+| 3rd
+|{{flagicon|SER}} {{sortname|Slaviša|Jokanović}}
+| 7 October 2014<ref>{{cite web |url=http://www.watfordfc.com/news/article/141007-slavisa-jokanovic-watford-fc-2002228.aspx |title=OFFICIAL: Slaviša Jokanović Appointed Head Coach |date=7 October 2014 |publisher=[[Watford Official Website]] |access-date=7 October 2014 |archive-url=https://web.archive.org/web/20141007201828/http://www.watfordfc.com/news/article/141007-slavisa-jokanovic-watford-fc-2002228.aspx |archive-date=7 October 2014 |url-status=dead |df=dmy-all }}</ref>
+|- 
+| Birmingham City
+| {{flagicon|ENG}} {{sortname|Lee|Clark|Lee Clark (footballer)}}
+|rowspan=5| Sacked
+| 20 October 2014<ref>{{cite web |url=https://www.bbc.co.uk/sport/football/29691125 |title=Lee Clark: Birmingham City sack manager and his assistant |date=20 October 2014 |publisher=[[BBC Sport]]}}</ref>
+| 21st
+|{{flagicon|ENG}} {{sortname|Gary|Rowett}}
+| 27 October 2014<ref>{{cite web |url=https://www.bbc.co.uk/sport/football/29781713 |title=Gary Rowett: Birmingham City appoint Burton Albion manager |date=27 October 2014 |publisher=[[BBC Sport]]}}</ref>
+|- 
+| Leeds United
+| {{flagicon|SLO}} {{sortname|Darko|Milanič}}
+| 26 October 2014<ref>{{cite web |url=https://www.bbc.co.uk/sport/football/29774801|title=Darko Milanič: Leeds United sack manager |date=26 October 2014 |publisher=[[BBC Sport]]}}</ref>
+| 18th
+|{{flagicon|ENG}} {{sortname|Neil|Redfearn}}
+| 1 November 2014<ref>{{cite web |url=https://www.bbc.com/sport/0/football/29864012 |title=Neil Redfearn appointed as Leeds United head coach |date=1 November 2014 |publisher=[[BBC Sport]]}}</ref>
+|- 
+| Blackpool
+| {{flagicon|BEL}} {{sortname|José|Riga}}
+| 27 October 2014<ref>{{cite web |url=https://www.bbc.co.uk/sport/football/29795449|title=José Riga: Blackpool sack manager |date=27 October 2014 |publisher=[[BBC Sport]]}}</ref>
+| 24th
+| {{flagicon|ENG}} {{sortname|Lee|Clark|Lee Clark (footballer)}}
+| 30 October 2014<ref>{{cite web |url=http://www1.skysports.com/news/11095/9538148/|archive-url=https://web.archive.org/web/20141030123402/http://www1.skysports.com/news/11095/9538148/|url-status=dead|archive-date=October 30, 2014|title=Lee Clark: Blackpool announce new manager |date=30 October 2014 |publisher=[[Skysports.com]]}}</ref>
+|-
+| Wigan Athletic
+| {{flagicon|GER}} {{sortname|Uwe|Rösler}}
+| 13 November 2014<ref>{{cite web |url=https://www.bbc.co.uk/sport/football/29969583 |title=Uwe Rosler: Wigan sack manager after poor start to season  |date=13 November 2014 |publisher=[[BBC Sport]]}}</ref>
+| 22nd
+| {{flagicon|SCO}} {{sortname|Malky|Mackay}}
+| 19 November 2014<ref>{{cite web |url=https://www.bbc.co.uk/sport/football/30113956 |title=Malky Mackay: Wigan Athletic confirm new manager  |date=19 November 2014 |publisher=[[BBC Sport]]}}</ref>
+|-
+| Reading
+| {{flagicon|ENG}} {{sortname|Nigel|Adkins}}
+| 15 December 2014<ref>{{cite web |url=https://www.bbc.co.uk/sport/football/30478558 |title=Nigel Adkins: Reading sack manager after 6-1 defeat |date=15 December 2014 |publisher=[[BBC Sport]]}}</ref>
+| 16th
+| {{flagicon|SCO}} {{sortname|Steve|Clarke}}
+| 16 December 2014<ref>{{cite web |url=https://www.bbc.co.uk/sport/football/30499446 |title=Steve Clarke: Reading appoint ex-West Brom head coach  |date=16 December 2014 |publisher=[[BBC Sport]]}}</ref>
+|-
+| Brighton & Hove Albion
+| |{{flagicon|FIN}} {{sortname|Sami|Hyypiä}}
+|rowspan=2|Resigned
+| 22 December 2014<ref>{{cite web |url=https://www.bbc.co.uk/sport/football/30497171 |title=Sami Hyypiä: Brighton Resign manager |date=22 December 2014 |publisher=[[BBC Sport]]}}</ref>
+| 22nd
+| {{flagicon|IRL}} {{sortname|Chris|Hughton}}
+| 31 December 2014<ref>{{cite news |title=Brighton move for Chris Hughton as new manager |url=https://www.telegraph.co.uk/sport/football/teams/brighton-hove-albion/11318665/Brighton-move-for-Chris-Hughton-as-new-manager.html |work=The Daily Telegraph |date=31 December 2014 |access-date=31 December 2014}}</ref>
+|-
+| Norwich City 
+| {{flagicon|ENG}} {{sortname|Neil|Adams|dab=footballer}}
+| 5 January 2015<ref>{{cite news |title=Neil Adams Resigns as Norwich City manager |url=https://www.bbc.com/sport/0/football/30685075 |work=BBC Sport |date=5 January 2015 |access-date=5 January 2015}}</ref>
+| 7th
+| {{flagicon|SCO}} {{sortname|Alex|Neil|dab=footballer}} 
+| 9 January 2015<ref>{{cite web |url=https://www.bbc.co.uk/sport/football/30744801 |title=Alex Neil: Norwich City appoint Hamilton player-manager as boss |date=9 January 2015 |publisher=[[BBC Sport]]}}</ref>
+|-
+| Charlton Athletic
+| {{flagicon|BEL}} {{sortname|Bob|Peeters}}
+|rowspan=4|Sacked
+| 11 January 2015<ref>{{cite news |title=Bob Peeters sacked as Charlton coach after 25 games |url=https://www.bbc.co.uk/sport/football/30772664 |work=BBC Sport |date=11 January 2015 |access-date=11 January 2015}}</ref>
+| 14th
+|{{flagicon|ISR}} {{sortname|Guy|Luzon}}
+| 13 January 2015<ref>{{cite web |url=https://www.bbc.co.uk/sport/football/30777728 |title=Guy Luzon: Charlton Athletic appoint Israeli as head coach |date=13 January 2015 |publisher=[[BBC Sport]]}}</ref>
+|-
+| Nottingham Forest
+| {{flagicon|ENG}} {{sortname|Stuart|Pearce}}
+| 1 February 2015<ref>{{cite web |url=https://www.bbc.co.uk/sport/football/31085816 |title=Stuart Pearce: Nottingham Forest manager leaves club  |date=1 February 2015 |access-date=1 February 2015 |publisher=[[BBC Sport]]}}</ref>
+|12th
+| {{flagicon|SCO}} {{sortname|Dougie|Freedman}} 
+| 1 February 2015<ref>{{cite web|url=https://www.theguardian.com/football/2015/feb/01/stuart-pearce-nottingham-forest-sacked|title= Nottingham Forest appoint Dougie Freedman after sacking Stuart Pearce|date=1 February 2015|access-date=11 February 2015}}</ref>
+|-
+| Millwall
+| {{flagicon|ENG}} {{sortname|Ian|Holloway}}
+| 10 March 2015<ref>{{cite web |url=https://www.bbc.co.uk/sport/football/31814234 |title=Ian Holloway sacked as Millwall manager after 14 months |date=10 March 2015 |publisher=[[BBC Sport]]}}</ref>
+| 23rd
+| {{flagicon|ENG}} {{sortname|Neil|Harris|dab=footballer, born 1977}} 
+| 29 April 2015<ref>{{cite web |url=https://www.bbc.co.uk/sport/football/32517166 |title=Neil Harris has been appointed as manager after less than 24 hours of relegation to League One.|date=29 April 2015 |publisher=[[BBC Sport]]}}</ref>
+|-
+| Wigan Athletic
+| {{flagicon|SCO}} {{sortname|Malky|Mackay}}
+| 6 April 2015<ref>{{cite web |url=https://www.bbc.co.uk/sport/football/32198276 |title=Malky Mackay sacked as Wigan manager after 138 days in charge |date=6 April 2015 |publisher=[[BBC Sport]]}}</ref>
+| 23rd
+|  {{flagicon|SCO}} {{sortname|Gary|Caldwell}}
+| 7 April 2015<ref>{{cite web |url=https://www.bbc.co.uk/sport/football/32211094 |title=Wigan Athletic: Gary Caldwell named manager |date=7 April 2015 |publisher=[[BBC Sport]]}}</ref>
+|-
+|}
+
+==League table==
+<onlyinclude>{{#invoke:Sports table|main|style=WDL
+|update=2 May 2015
+|source=[https://web.archive.org/web/20141024124040/http://www1.skysports.com/football/competitions/championship/table/2014 Sky Sports]
+
+<!--Update team positions here-->
+|team1=BOU |team2=WAT |team3=NOR |team4=MID |team5=BRE |team6=IPS |team7=WOL |team8=DER |team9=BLB |team10=BIR |team11=CAR |team12=CHA |team13=SHW |team14=NOT |team15=LEE |team16=HUD |team17=FUL |team18=BOL |team19=REA |team20=BHA |team21=ROT |team22=MIL |team23=WIG |team24=BLP
+
+<!--Update team qualifications here (defined below)-->
+|result1=PL |result2=PL |result3=PLPO |result4=PLPO |result5=PLPO |result6=PLPO |result22=REL |result23=REL |result24=REL
+
+<!--Update team results here and then (if needed positions above). Don't forget to update the date above (update parameter)-->
+|win_BIR=16|draw_BIR=15|loss_BIR=15|gf_BIR=54 |ga_BIR=64 <!-- Birmingham City -->
+|win_BLB=17|draw_BLB=16|loss_BLB=13|gf_BLB=66 |ga_BLB=59 <!-- Blackburn Rovers -->
+|win_BLP=4 |draw_BLP=14|loss_BLP=28|gf_BLP=36 |ga_BLP=91 <!-- Blackpool -->
+|win_BOL=13|draw_BOL=12|loss_BOL=21|gf_BOL=54 |ga_BOL=67 <!-- Bolton Wanderers -->
+|win_BOU=26|draw_BOU=12|loss_BOU=8 |gf_BOU=98 |ga_BOU=45 <!-- Bournemouth -->
+|win_BRE=23|draw_BRE=9 |loss_BRE=14|gf_BRE=78 |ga_BRE=59 <!-- Brentford -->
+|win_BHA=10|draw_BHA=17|loss_BHA=19|gf_BHA=44 |ga_BHA=54 <!-- Brighton & Hove Albion -->
+|win_CAR=16|draw_CAR=14|loss_CAR=16|gf_CAR=57 |ga_CAR=61 <!-- Cardiff City -->
+|win_CHA=14|draw_CHA=18|loss_CHA=14|gf_CHA=54 |ga_CHA=60 <!-- Charlton Athletic -->
+|win_DER=21|draw_DER=14|loss_DER=11|gf_DER=85 |ga_DER=56 <!-- Derby County -->
+|win_FUL=14|draw_FUL=10|loss_FUL=22|gf_FUL=62 |ga_FUL=83 <!-- Fulham -->
+|win_HUD=13|draw_HUD=16|loss_HUD=17|gf_HUD=58 |ga_HUD=75 <!-- Huddersfield Town -->
+|win_IPS=22|draw_IPS=12|loss_IPS=12|gf_IPS=72 |ga_IPS=54 <!-- Ipswich Town -->
+|win_LEE=15|draw_LEE=11|loss_LEE=20|gf_LEE=50 |ga_LEE=61 <!-- Leeds United -->
+|win_MID=25|draw_MID=10|loss_MID=11|gf_MID=68 |ga_MID=37 <!-- Middlesbrough -->
+|win_MIL=9 |draw_MIL=14|loss_MIL=23|gf_MIL=42 |ga_MIL=76 <!-- Millwall -->
+|win_NOR=25|draw_NOR=11|loss_NOR=10|gf_NOR=88 |ga_NOR=48 <!-- Norwich City -->
+|win_NOT=15|draw_NOT=14|loss_NOT=17|gf_NOT=71 |ga_NOT=69 <!-- Nottingham Forest -->
+|win_REA=13|draw_REA=11|loss_REA=22|gf_REA=48 |ga_REA=69 <!-- Reading -->
+|win_ROT=11|draw_ROT=16|loss_ROT=19|gf_ROT=46 |ga_ROT=67 <!-- Rotherham United -->
+|win_SHW=14|draw_SHW=18|loss_SHW=14|gf_SHW=43 |ga_SHW=49 <!-- Sheffield Wednesday -->
+|win_WAT=27|draw_WAT=8 |loss_WAT=11|gf_WAT=91 |ga_WAT=50 <!-- Watford -->
+|win_WIG=9 |draw_WIG=12|loss_WIG=25|gf_WIG=39 |ga_WIG=64 <!-- Wigan Athletic -->
+|win_WOL=22|draw_WOL=12|loss_WOL=12|gf_WOL=70 |ga_WOL=56 <!-- Wolverhampton Wanderers -->
+
+<!--Team definitions (wikilinks in table)-->
+|name_BIR = [[Birmingham City F.C.|Birmingham City]]
+|name_BLB = [[Blackburn Rovers F.C.|Blackburn Rovers]]
+|name_BLP = [[Blackpool F.C.|Blackpool]]
+|name_BOL = [[Bolton Wanderers F.C.|Bolton Wanderers]]
+|name_BOU = [[A.F.C. Bournemouth|Bournemouth]]
+|name_BRE = [[Brentford F.C.|Brentford]]
+|name_BHA = [[Brighton & Hove Albion F.C.|Brighton & Hove Albion]]
+|name_CAR = [[Cardiff City F.C.|Cardiff City]]
+|name_CHA = [[Charlton Athletic F.C.|Charlton Athletic]]
+|name_DER = [[Derby County F.C.|Derby County]]
+|name_FUL = [[Fulham F.C.|Fulham]]
+|name_HUD = [[Huddersfield Town A.F.C.|Huddersfield Town]]
+|name_IPS = [[Ipswich Town F.C.|Ipswich Town]]
+|name_LEE = [[Leeds United F.C.|Leeds United]]
+|name_MID = [[Middlesbrough F.C.|Middlesbrough]]
+|name_MIL = [[Millwall F.C.|Millwall]]
+|name_NOR = [[Norwich City F.C.|Norwich City]]
+|name_NOT = [[Nottingham Forest F.C.|Nottingham Forest]]
+|name_REA = [[Reading F.C.|Reading]]
+|name_ROT = [[Rotherham United F.C.|Rotherham United]]
+|name_SHW = [[Sheffield Wednesday F.C.|Sheffield Wednesday]]
+|name_WAT = [[Watford F.C.|Watford]]
+|name_WIG = [[Wigan Athletic F.C.|Wigan Athletic]]
+|name_WOL = [[Wolverhampton Wanderers F.C.|Wolverhampton Wanderers]]
+
+<!-- Status -->
+|status_BLP=R
+|status_WIG=R
+|status_MIL=R
+|status_BOU=CP
+|status_NOR=OP
+|status_WAT=P
+
+|status_text_X=Team is assured of at least a play-off place, but can still qualify for automatic promotion
+|startpoints_ROT=-3
+|hth_ROT=Rotherham United were deducted three points for fielding an ineligible player.<ref>{{Cite news |url=https://www.bbc.com/sport/0/football/32433528 |title=Rotherham United deducted three points for ineligible player |publisher=BBC Sport |date=24 April 2015 |access-date=24 April 2015}}</ref>
+<!--Table settings and rules-->
+|show_limit=5
+|class_rules = 1) Points; 2) Goal difference; 3) Number of goals scored
+
+<!--Qualification and relegation column definitions-->
+|res_col_header=PQR
+|col_PL=green1   |text_PL=Promotion to the [[2015–16 Premier League|Premier League]]
+|col_PLPO=yellow1|text_PLPO=Qualification for [[2015 Football League play-offs#Championship|Championship play-offs]]
+|col_REL=red1    |text_REL=Relegation to [[2015–16 Football League One|Football League One]]
+}}</onlyinclude>
+
+==Play-offs==
+{{See also|2015 Football League play-offs}}
+{{4TeamBracket
+| sets=2/1 | aggregate=y | nowrap=y
+ | RD1=Semi–Finals
+| RD2=[[2015 Football League Championship play-off Final|Final]]
+| RD1-seed1=3
+| RD1-team1='''[[Norwich City F.C.|Norwich City]]'''
+| RD1-score1-1=1
+| RD1-score1-2=3
+| RD1-score1-agg='''4'''
+| RD1-seed2=6
+| RD1-team2=[[Ipswich Town F.C.|Ipswich]]
+| RD1-score2-1=1
+| RD1-score2-2=1
+| RD1-score2-agg=2
+| RD1-seed3=4
+| RD1-team3='''[[Middlesbrough F.C.|Middlesbrough]]'''
+| RD1-score3-1=2
+| RD1-score3-2=3
+| RD1-score3-agg='''5'''
+| RD1-seed4=5
+| RD1-team4=[[Brentford F.C.|Brentford]]
+| RD1-score4-1=1
+| RD1-score4-2=0
+| RD1-score4-agg=1
+| RD2-seed1=3
+| RD2-team1='''[[Norwich City F.C.|Norwich City]]'''
+| RD2-score1='''2'''
+| RD2-seed2=4
+| RD2-team2=[[Middlesbrough F.C.|Middlesbrough]]
+| RD2-score2=0
+}}
+
+==Results==
+{{#invoke:Sports results|main
+|matches_style=FBR|solid_cell=grey
+|team1=BIR|team2=BLB|team3=BLP|team4=BOL|team5=BOU
+|team6=BRE|team7=BHA|team8=CAR|team9=CHA|team10=DER
+|team11=FUL|team12=HUD|team13=IPS|team14=LEE|team15=MID
+|team16=MIL|team17=NWC|team18=NOT|team19=REA|team20=ROT
+|team21=SHW|team22=WAT|team23=WIG|team24=WOL
+
+|name_BIR=[[Birmingham City F.C.|Birmingham City]]
+|match_BIR_BLB=2–2
+|match_BIR_BLP=1–0
+|match_BIR_BOL=0–1
+|match_BIR_BOU=0–8
+|match_BIR_BRE=1–0
+|match_BIR_BHA=1–0
+|match_BIR_CAR=0–0
+|match_BIR_CHA=1–0
+|match_BIR_DER=0–4
+|match_BIR_FUL=1–2
+|match_BIR_HUD=1–1
+|match_BIR_IPS=2–2
+|match_BIR_LEE=1–1
+|match_BIR_MID=1–1
+|match_BIR_MIL=0–1
+|match_BIR_NWC=0–0
+|match_BIR_NOT=2–1
+|match_BIR_REA=6–1
+|match_BIR_ROT=2–1
+|match_BIR_SHW=0–2
+|match_BIR_WAT=2–1
+|match_BIR_WIG=3–1
+|match_BIR_WOL=2–1
+
+|name_BLB=[[Blackburn Rovers F.C.|Blackburn Rovers]]
+|match_BLB_BIR=1–0
+|match_BLB_BLP=1–1
+|match_BLB_BOL=1–0
+|match_BLB_BOU=3–2
+|match_BLB_BRE=2–3
+|match_BLB_BHA=0–1
+|match_BLB_CAR=1–1
+|match_BLB_CHA=2–0
+|match_BLB_DER=2–3
+|match_BLB_FUL=2–1
+|match_BLB_HUD=0–0
+|match_BLB_IPS=3–2
+|match_BLB_LEE=2–1
+|match_BLB_MID=0–0
+|match_BLB_MIL=2–0
+|match_BLB_NWC=1–2
+|match_BLB_NOT=3–3
+|match_BLB_REA=3–1
+|match_BLB_ROT=2–1
+|match_BLB_SHW=1–2
+|match_BLB_WAT=2–2
+|match_BLB_WIG=3–1
+|match_BLB_WOL=0–1
+
+|name_BLP=[[Blackpool F.C.|Blackpool]]
+|match_BLP_BIR=1–0
+|match_BLP_BLB=1–2
+|match_BLP_BOL=1–1
+|match_BLP_BOU=1–6
+|match_BLP_BRE=1–2
+|match_BLP_BHA=1–0
+|match_BLP_CAR=1–0
+|match_BLP_CHA=0–3
+|match_BLP_DER=0–1
+|match_BLP_FUL=0–1
+|match_BLP_HUD=0–0
+|match_BLP_HUD_note=Blackpool/Huddersfield match was abandoned, and was subsequently awarded as a 0-0 draw.<ref>{{cite web|url=https://www.bbc.co.uk/sport/football/32737770|title=Blackpool-Huddersfield Town declared as 0-0 after abandonment|publisher=BBC Sport|date=14 May 2015|access-date=15 May 2015}}</ref>
+|match_BLP_IPS=0–2
+|match_BLP_LEE=1–1
+|match_BLP_MID=1–2
+|match_BLP_MIL=1–0
+|match_BLP_NWC=1–3
+|match_BLP_NOT=4–4
+|match_BLP_REA=1–1
+|match_BLP_ROT=1–1
+|match_BLP_SHW=0–1
+|match_BLP_WAT=0–1
+|match_BLP_WIG=1–3
+|match_BLP_WOL=0–0
+
+|name_BOL=[[Bolton Wanderers F.C.|Bolton Wanderers]]
+|match_BOL_BIR=0–1
+|match_BOL_BLB=2–1
+|match_BOL_BLP=1–1
+|match_BOL_BOU=1–2
+|match_BOL_BRE=3–1
+|match_BOL_BHA=1–0
+|match_BOL_CAR=3–0
+|match_BOL_CHA=1–1
+|match_BOL_DER=0–2
+|match_BOL_FUL=3–1
+|match_BOL_HUD=1–0
+|match_BOL_IPS=0–0
+|match_BOL_LEE=1–1
+|match_BOL_MID=1–2
+|match_BOL_MIL=2–0
+|match_BOL_NWC=1–2
+|match_BOL_NOT=2–2
+|match_BOL_REA=1–1
+|match_BOL_ROT=3–2
+|match_BOL_SHW=0–0
+|match_BOL_WAT=3–4
+|match_BOL_WIG=[[Bolton Wanderers F.C.–Wigan Athletic F.C. rivalry|3–1]]
+|match_BOL_WOL=2–2
+
+|name_BOU=[[A.F.C. Bournemouth|Bournemouth]]
+|match_BOU_BIR=4–2
+|match_BOU_BLB=0–0
+|match_BOU_BLP=4–0
+|match_BOU_BOL=3–0
+|match_BOU_BRE=1–0
+|match_BOU_BHA=3–2
+|match_BOU_CAR=5–3
+|match_BOU_CHA=1–0
+|match_BOU_DER=2–2
+|match_BOU_FUL=2–0
+|match_BOU_HUD=1–1
+|match_BOU_IPS=2–2
+|match_BOU_LEE=1–3
+|match_BOU_MID=3–0
+|match_BOU_MIL=2–2
+|match_BOU_NWC=1–2
+|match_BOU_NOT=1–2
+|match_BOU_REA=3–0
+|match_BOU_ROT=1–1
+|match_BOU_SHW=2–2
+|match_BOU_WAT=2–0
+|match_BOU_WIG=2–0
+|match_BOU_WOL=2–1
+
+|name_BRE=[[Brentford F.C.|Brentford]]
+|match_BRE_BIR=1–1
+|match_BRE_BLB=3–1
+|match_BRE_BLP=4–0
+|match_BRE_BOL=2–2
+|match_BRE_BOU=3–1
+|match_BRE_BHA=3–2
+|match_BRE_CAR=1–2
+|match_BRE_CHA=1–1
+|match_BRE_DER=2–1
+|match_BRE_FUL=[[West London derby|2–1]]
+|match_BRE_HUD=4–1
+|match_BRE_IPS=2–4
+|match_BRE_LEE=2–0
+|match_BRE_MID=0–1
+|match_BRE_MIL=2–2
+|match_BRE_NWC=0–3
+|match_BRE_NOT=2–2
+|match_BRE_REA=3–1
+|match_BRE_ROT=1–0
+|match_BRE_SHW=0–0
+|match_BRE_WAT=1–2
+|match_BRE_WIG=3–0
+|match_BRE_WOL=4–0
+
+|name_BHA=[[Brighton & Hove Albion F.C.|Brighton & Hove Albion]]
+|match_BHA_BIR=4–3
+|match_BHA_BLB=1–1
+|match_BHA_BLP=0–0
+|match_BHA_BOL=2–1
+|match_BHA_BOU=0–2
+|match_BHA_BRE=0–1
+|match_BHA_CAR=1–1
+|match_BHA_CHA=2–2
+|match_BHA_DER=2–0
+|match_BHA_FUL=1–2
+|match_BHA_HUD=0–0
+|match_BHA_IPS=3–2
+|match_BHA_LEE=2–0
+|match_BHA_MID=1–2
+|match_BHA_MIL=0–1
+|match_BHA_NWC=0–1
+|match_BHA_NOT=2–3
+|match_BHA_REA=2–2
+|match_BHA_ROT=1–1
+|match_BHA_SHW=0–1
+|match_BHA_WAT=0–2
+|match_BHA_WIG=1–0
+|match_BHA_WOL=1–1
+
+|name_CAR=[[Cardiff City F.C.|Cardiff City]]
+|match_CAR_BIR=2–0
+|match_CAR_BLB=1–1
+|match_CAR_BLP=3–2
+|match_CAR_BOL=0–3
+|match_CAR_BOU=1–1
+|match_CAR_BRE=2–3
+|match_CAR_BHA=0–0
+|match_CAR_CHA=1–2
+|match_CAR_DER=0–2
+|match_CAR_FUL=1–0
+|match_CAR_HUD=3–1
+|match_CAR_IPS=3–1
+|match_CAR_LEE=3–1
+|match_CAR_MID=0–1
+|match_CAR_MIL=0–0
+|match_CAR_NWC=2–4
+|match_CAR_NOT=2–1
+|match_CAR_REA=2–1
+|match_CAR_ROT=0–0
+|match_CAR_SHW=2–1
+|match_CAR_WAT=2–4
+|match_CAR_WIG=1–0
+|match_CAR_WOL=0–1
+
+|name_CHA=[[Charlton Athletic F.C.|Charlton Athletic]]
+|match_CHA_BIR=1–1
+|match_CHA_BLB=1–3
+|match_CHA_BLP=2–2
+|match_CHA_BOL=2–1
+|match_CHA_BOU=0–3
+|match_CHA_BRE=3–0
+|match_CHA_BHA=0–1
+|match_CHA_CAR=1–1
+|match_CHA_DER=3–2
+|match_CHA_FUL=1–1
+|match_CHA_HUD=3–0
+|match_CHA_IPS=0–1
+|match_CHA_LEE=2–1
+|match_CHA_MID=0–0
+|match_CHA_MIL=[[South London derby|0–0]]
+|match_CHA_NWC=2–3
+|match_CHA_NOT=2–1
+|match_CHA_REA=3–2
+|match_CHA_ROT=1–1
+|match_CHA_SHW=1–1
+|match_CHA_WAT=1–0
+|match_CHA_WIG=2–1
+|match_CHA_WOL=1–1
+
+|name_DER=[[Derby County F.C.|Derby County]]
+|match_DER_BIR=2–2
+|match_DER_BLB=2–0
+|match_DER_BLP=4–0
+|match_DER_BOL=4–1
+|match_DER_BOU=2–0
+|match_DER_BRE=1–1
+|match_DER_BHA=3–0
+|match_DER_CAR=2–2
+|match_DER_CHA=2–0
+|match_DER_FUL=5–1
+|match_DER_HUD=3–2
+|match_DER_IPS=1–1
+|match_DER_LEE=2–0
+|match_DER_MID=0–1
+|match_DER_MIL=0–0
+|match_DER_NWC=2–2
+|match_DER_NOT=[[Derby County F.C.–Nottingham Forest F.C. rivalry|1–2]]
+|match_DER_REA=0–3
+|match_DER_ROT=1–0
+|match_DER_SHW=3–2
+|match_DER_WAT=2–2
+|match_DER_WIG=1–2
+|match_DER_WOL=5–0
+
+|name_FUL=[[Fulham F.C.|Fulham]]
+|match_FUL_BIR=1–1
+|match_FUL_BLB=0–1
+|match_FUL_BLP=2–2
+|match_FUL_BOL=4–0
+|match_FUL_BOU=1–5
+|match_FUL_BRE=[[West London derby|1–4]]
+|match_FUL_BHA=0–2
+|match_FUL_CAR=1–1
+|match_FUL_CHA=3–0
+|match_FUL_DER=2–0
+|match_FUL_HUD=3–1
+|match_FUL_IPS=1–2
+|match_FUL_LEE=0–3
+|match_FUL_MID=4–3
+|match_FUL_MIL=0–1
+|match_FUL_NWC=1–0
+|match_FUL_NOT=3–2
+|match_FUL_REA=2–1
+|match_FUL_ROT=1–1
+|match_FUL_SHW=4–0
+|match_FUL_WAT=0–5
+|match_FUL_WIG=2–2
+|match_FUL_WOL=0–1
+
+|name_HUD=[[Huddersfield Town A.F.C.|Huddersfield Town]]
+|match_HUD_BIR=0–1
+|match_HUD_BLB=2–2
+|match_HUD_BLP=4–2
+|match_HUD_BOL=2–1
+|match_HUD_BOU=0–4
+|match_HUD_BRE=2–1
+|match_HUD_BHA=1–1
+|match_HUD_CAR=0–0
+|match_HUD_CHA=1–1
+|match_HUD_DER=4–4
+|match_HUD_FUL=0–2
+|match_HUD_IPS=2–1
+|match_HUD_LEE=[[West Yorkshire derby|1–2]]
+|match_HUD_MID=1–2
+|match_HUD_MIL=2–1
+|match_HUD_NWC=2–2
+|match_HUD_NOT=3–0
+|match_HUD_REA=3–0
+|match_HUD_ROT=0–2
+|match_HUD_SHW=0–0
+|match_HUD_WAT=3–1
+|match_HUD_WIG=0–0
+|match_HUD_WOL=1–4
+
+|name_IPS=[[Ipswich Town F.C.|Ipswich Town]]
+|match_IPS_BIR=4–2
+|match_IPS_BLB=1–1
+|match_IPS_BLP=3–2
+|match_IPS_BOL=1–0
+|match_IPS_BOU=1–1
+|match_IPS_BRE=1–1
+|match_IPS_BHA=2–0
+|match_IPS_CAR=3–1
+|match_IPS_CHA=3–0
+|match_IPS_DER=0–1
+|match_IPS_FUL=2–1
+|match_IPS_HUD=2–2
+|match_IPS_LEE=4–1
+|match_IPS_MID=2–0
+|match_IPS_MIL=2–0
+|match_IPS_NWC=[[East Anglian derby|0–1]]
+|match_IPS_NOT=2–1
+|match_IPS_REA=0–1
+|match_IPS_ROT=2–0
+|match_IPS_SHW=2–1
+|match_IPS_WAT=1–0
+|match_IPS_WIG=0–0
+|match_IPS_WOL=2–1
+
+|name_LEE=[[Leeds United F.C.|Leeds United]]
+|match_LEE_BIR=1–1
+|match_LEE_BLB=0–3
+|match_LEE_BLP=3–1
+|match_LEE_BOL=1–0
+|match_LEE_BOU=1–0
+|match_LEE_BRE=0–1
+|match_LEE_BHA=0–2
+|match_LEE_CAR=1–2
+|match_LEE_CHA=2–2
+|match_LEE_DER=2–0
+|match_LEE_FUL=0–1
+|match_LEE_HUD=[[West Yorkshire derby|3–0]]
+|match_LEE_IPS=2–1
+|match_LEE_MID=1–0
+|match_LEE_MIL=[[Leeds United F.C.–Millwall F.C. rivalry|1–0]]
+|match_LEE_NWC=0–2
+|match_LEE_NOT=0–0
+|match_LEE_REA=0–0
+|match_LEE_ROT=0–0
+|match_LEE_SHW=1–1
+|match_LEE_WAT=2–3
+|match_LEE_WIG=0–2
+|match_LEE_WOL=1–2
+
+|name_MID=[[Middlesbrough F.C.|Middlesbrough]]
+|match_MID_BIR=2–0
+|match_MID_BLB=1–1
+|match_MID_BLP=1–1
+|match_MID_BOL=1–0
+|match_MID_BOU=0–0
+|match_MID_BRE=4–0
+|match_MID_BHA=0–0
+|match_MID_CAR=2–1
+|match_MID_CHA=3–1
+|match_MID_DER=2–0
+|match_MID_FUL=2–0
+|match_MID_HUD=2–0
+|match_MID_IPS=4–1
+|match_MID_LEE=0–1
+|match_MID_MIL=3–0
+|match_MID_NWC=4–0
+|match_MID_NOT=3–0
+|match_MID_REA=0–1
+|match_MID_ROT=2–0
+|match_MID_SHW=2–3
+|match_MID_WAT=1–1
+|match_MID_WIG=1–0
+|match_MID_WOL=2–1
+
+|name_MIL=[[Millwall F.C.|Millwall]]
+|match_MIL_BIR=1–3
+|match_MIL_BLB=2–2
+|match_MIL_BLP=2–1
+|match_MIL_BOL=0–1
+|match_MIL_BOU=0–2
+|match_MIL_BRE=2–3
+|match_MIL_BHA=0–0
+|match_MIL_CAR=1–0
+|match_MIL_CHA=[[South London derby|2–1]]
+|match_MIL_DER=3–3
+|match_MIL_FUL=0–0
+|match_MIL_HUD=1–3
+|match_MIL_IPS=1–3
+|match_MIL_LEE=[[Leeds United F.C.–Millwall F.C. rivalry|2–0]]
+|match_MIL_MID=1–5
+|match_MIL_NWC=1–4
+|match_MIL_NOT=0–0
+|match_MIL_REA=0–0
+|match_MIL_ROT=0–1
+|match_MIL_SHW=1–3
+|match_MIL_WAT=0–2
+|match_MIL_WIG=2–0
+|match_MIL_WOL=3–3
+
+|name_NWC=[[Norwich City F.C.|Norwich City]]
+|match_NWC_BIR=2–2
+|match_NWC_BLB=3–1
+|match_NWC_BLP=4–0
+|match_NWC_BOL=2–1
+|match_NWC_BOU=1–1
+|match_NWC_BRE=1–2
+|match_NWC_BHA=3–3
+|match_NWC_CAR=3–2
+|match_NWC_CHA=0–1
+|match_NWC_DER=1–1
+|match_NWC_FUL=4–2
+|match_NWC_HUD=5–0
+|match_NWC_IPS=[[East Anglian derby|2–0]]
+|match_NWC_LEE=1–1
+|match_NWC_MID=0–1
+|match_NWC_MIL=6–1
+|match_NWC_NOT=3–1
+|match_NWC_REA=1–2
+|match_NWC_ROT=1–1
+|match_NWC_SHW=2–0
+|match_NWC_WAT=3–0
+|match_NWC_WIG=0–1
+|match_NWC_WOL=2–0
+
+|name_NOT=[[Nottingham Forest F.C.|Nottingham Forest]]
+|match_NOT_BIR=1–3
+|match_NOT_BLB=1–3
+|match_NOT_BLP=2–0
+|match_NOT_BOL=4–1
+|match_NOT_BOU=2–1
+|match_NOT_BRE=1–3
+|match_NOT_BHA=0–0
+|match_NOT_CAR=1–2
+|match_NOT_CHA=1–1
+|match_NOT_DER=[[Derby County F.C.–Nottingham Forest F.C. rivalry|1–1]]
+|match_NOT_FUL=5–3
+|match_NOT_HUD=0–1
+|match_NOT_IPS=2–2
+|match_NOT_LEE=1–1
+|match_NOT_MID=2–1
+|match_NOT_MIL=0–1
+|match_NOT_NWC=2–1
+|match_NOT_REA=4–0
+|match_NOT_ROT=2–0
+|match_NOT_SHW=0–2
+|match_NOT_WAT=1–3
+|match_NOT_WIG=3–0
+|match_NOT_WOL=1–2
+
+|name_REA=[[Reading F.C.|Reading]]
+|match_REA_BIR=0–1
+|match_REA_BLB=0–0
+|match_REA_BLP=3–0
+|match_REA_BOL=0–0
+|match_REA_BOU=0–1
+|match_REA_BRE=0–2
+|match_REA_BHA=2–1
+|match_REA_CAR=1–1
+|match_REA_CHA=0–1
+|match_REA_DER=0–3
+|match_REA_FUL=3–0
+|match_REA_HUD=1–2
+|match_REA_IPS=1–0
+|match_REA_LEE=0–2
+|match_REA_MID=0–0
+|match_REA_MIL=3–2
+|match_REA_NWC=2–1
+|match_REA_NOT=0–3
+|match_REA_ROT=3–0
+|match_REA_SHW=2–0
+|match_REA_WAT=0–1
+|match_REA_WIG=0–1
+|match_REA_WOL=3–3
+
+|name_ROT=[[Rotherham United F.C.|Rotherham United]]
+|match_ROT_BIR=0–1
+|match_ROT_BLB=2–0
+|match_ROT_BLP=1–1
+|match_ROT_BOL=4–2
+|match_ROT_BOU=0–2
+|match_ROT_BRE=0–2
+|match_ROT_BHA=1–0
+|match_ROT_CAR=1–3
+|match_ROT_CHA=1–1
+|match_ROT_DER=3–3
+|match_ROT_FUL=3–3
+|match_ROT_HUD=2–2
+|match_ROT_IPS=2–0
+|match_ROT_LEE=2–1
+|match_ROT_MID=0–3
+|match_ROT_MIL=2–1
+|match_ROT_NWC=1–1
+|match_ROT_NOT=0–0
+|match_ROT_REA=2–1
+|match_ROT_SHW=2–3
+|match_ROT_WAT=0–2
+|match_ROT_WIG=1–2
+|match_ROT_WOL=1–0
+
+|name_SHW=[[Sheffield Wednesday F.C.|Sheffield Wednesday]]
+|match_SHW_BIR=0–0
+|match_SHW_BLB=1–2
+|match_SHW_BLP=1–0
+|match_SHW_BOL=1–2
+|match_SHW_BOU=0–2
+|match_SHW_BRE=1–0
+|match_SHW_BHA=0–0
+|match_SHW_CAR=1–1
+|match_SHW_CHA=1–1
+|match_SHW_DER=0–0
+|match_SHW_FUL=1–1
+|match_SHW_HUD=1–1
+|match_SHW_IPS=1–1
+|match_SHW_LEE=1–2
+|match_SHW_MID=2–0
+|match_SHW_MIL=1–1
+|match_SHW_NWC=0–0
+|match_SHW_NOT=0–1
+|match_SHW_REA=1–0
+|match_SHW_ROT=0–0
+|match_SHW_WAT=0–3
+|match_SHW_WIG=2–1
+|match_SHW_WOL=0–1
+
+|name_WAT=[[Watford F.C.|Watford]]
+|match_WAT_BIR=1–0
+|match_WAT_BLB=1–0
+|match_WAT_BLP=7–2
+|match_WAT_BOL=3–0
+|match_WAT_BOU=1–1
+|match_WAT_BRE=2–1
+|match_WAT_BHA=1–1
+|match_WAT_CAR=0–1
+|match_WAT_CHA=5–0
+|match_WAT_DER=1–2
+|match_WAT_FUL=1–0
+|match_WAT_HUD=4–2
+|match_WAT_IPS=0–1
+|match_WAT_LEE=4–1
+|match_WAT_MID=2–0
+|match_WAT_MIL=3–1
+|match_WAT_NWC=0–3
+|match_WAT_NOT=2–2
+|match_WAT_REA=4–1
+|match_WAT_ROT=3–0
+|match_WAT_SHW=1–1
+|match_WAT_WIG=2–1
+|match_WAT_WOL=0–1
+
+|name_WIG=[[Wigan Athletic F.C.|Wigan Athletic]]
+|match_WIG_BIR=4–0
+|match_WIG_BLB=1–1
+|match_WIG_BLP=1–0
+|match_WIG_BOL=[[Bolton Wanderers F.C.–Wigan Athletic F.C. rivalry|1–1]]
+|match_WIG_BOU=1–3
+|match_WIG_BRE=0–0
+|match_WIG_BHA=2–1
+|match_WIG_CAR=0–1
+|match_WIG_CHA=0–3
+|match_WIG_DER=0–2
+|match_WIG_FUL=3–3
+|match_WIG_HUD=0–1
+|match_WIG_IPS=1–2
+|match_WIG_LEE=0–1
+|match_WIG_MID=1–1
+|match_WIG_MIL=0–0
+|match_WIG_NWC=0–1
+|match_WIG_NOT=0–0
+|match_WIG_REA=2–2
+|match_WIG_ROT=1–2
+|match_WIG_SHW=0–1
+|match_WIG_WAT=0–2
+|match_WIG_WOL=0–1
+
+|name_WOL=[[Wolverhampton Wanderers F.C.|Wolverhampton Wanderers]]
+|match_WOL_BIR=0–0
+|match_WOL_BLB=3–1
+|match_WOL_BLP=2–0
+|match_WOL_BOL=1–0
+|match_WOL_BOU=1–2
+|match_WOL_BRE=2–1
+|match_WOL_BHA=1–1
+|match_WOL_CAR=1–0
+|match_WOL_CHA=0–0
+|match_WOL_DER=2–0
+|match_WOL_FUL=3–0
+|match_WOL_HUD=1–3
+|match_WOL_IPS=1–1
+|match_WOL_LEE=4–3
+|match_WOL_MID=2–0
+|match_WOL_MIL=4–2
+|match_WOL_NWC=1–0
+|match_WOL_NOT=0–3
+|match_WOL_REA=1–2
+|match_WOL_ROT=5–0
+|match_WOL_SHW=3–0
+|match_WOL_WAT=2–2
+|match_WOL_WIG=2–2
+
+|update=2 May 2015
+|source=[https://www.bbc.com/sport/football/championship/results BBC Sport]
+}}
+
+==Top scorers==
+{{updated|2 May 2015}}
+{| class="wikitable" style="text-align:center"
+|-
+!Rank
+!Player
+!Club
+!Goals<ref name=topscorer>{{cite web|url=https://www.bbc.com/sport/football/championship/top-scorers |title= Championship Top Scorers |date=2 May 2015|access-date=2 May 2015}}</ref>
+|-
+|1
+|align="left"|{{flagicon|IRL}} [[Daryl Murphy]]
+|align="left"|Ipswich Town
+|27
+|-
+|rowspan="2"|2
+|align="left"|{{flagicon|ENG}} [[Troy Deeney]]
+|align="left"|Watford
+|rowspan="2"|21
+|-
+|align="left"|{{flagicon|SCO}} [[Jordan Rhodes]]
+|align="left"|Blackburn Rovers
+|-
+|rowspan="3"|4
+|align="left"|{{flagicon|BEN}} [[Rudy Gestede]]
+|align="left"|Blackburn Rovers
+|rowspan="3"|20
+|-
+|align="left"|{{flagicon|NGA}} [[Odion Ighalo]]
+|align="left"|Watford
+|-
+|align="left"|{{flagicon|ENG}} [[Callum Wilson (English footballer)|Callum Wilson]]
+|align="left"|Bournemouth
+|-
+|rowspan="2"|7
+|align="left"|{{flagicon|ENG}} [[Cameron Jerome]]
+|align="left"|Norwich City
+|rowspan="2"|18
+|-
+|align="left"|{{flagicon|SCO}} [[Chris Martin (footballer, born 1988)|Chris Martin]]
+|align="left"|Derby County
+|-
+|rowspan="2"|9
+|align="left"|{{flagicon|ENG}} [[Patrick Bamford]]
+|align="left"|Middlesbrough
+|rowspan="2"|17
+|-
+|align="left"|{{flagicon|SCO}} [[Ross McCormack]]
+|align="left"|Fulham
+|-
+|}
+
+==Hat-tricks==
+{{main|List of Football League Championship hat-tricks}}
+{| class="wikitable sortable"
+! Player !! For !! Against !!  style="text-align:center;"|Result !! Date 
+|-
+| {{flagicon|IRL}} {{sortname|Joe|Mason|Joe Mason (footballer, born 1991)}} || [[Bolton Wanderers F.C.|Bolton Wanderers]] || [[Rotherham United F.C.|Rotherham United]] || style="text-align:center;"|3–2<ref>{{cite news |url=https://www.bbc.co.uk/sport/football/29120665 |title=Bolton Wanderers 3-2 Rotherham United|publisher=British Broadcasting Corporation |date=16 September 2014 }}</ref> || 16 September 2014
+|-
+| {{flagicon|DRC}} {{sortname|Britt|Assombalonga}} || [[Nottingham Forest F.C.|Nottingham Forest]] || [[Fulham F.C.|Fulham]] || style="text-align:center;"| 5–3<ref>{{cite news |url=https://www.bbc.co.uk/sport/football/29137522 |title=Nottingham Forest 5-3 Fulham|publisher=British Broadcasting Corporation |date=17 September 2014 }}</ref> || 17 September 2014 
+|-
+| {{flagicon|ENG}} {{sortname|Marc|Pugh}} || [[A.F.C. Bournemouth|Bournemouth]] || [[Birmingham City F.C.|Birmingham City]] || style="text-align:center;"| 8–0<ref>{{cite news |url=https://www.bbc.co.uk/sport/football/29669693 |title=Birmingham City 0-8 AFC Bournemouth|publisher=British Broadcasting Corporation |date=25 October 2014 }}</ref> || 25 October 2014
+|-
+| {{flagicon|ENG}} {{sortname|Troy|Deeney}} || [[Watford F.C.|Watford]] || [[Fulham F.C.|Fulham]] || style="text-align:center;"| 5–0<ref>{{cite news |url=https://www.bbc.co.uk/sport/football/30241297 |title=Fulham 0-5 Watford|publisher=British Broadcasting Corporation |date=5 December 2014 }}</ref> || 5 December 2014
+|-
+| {{flagicon|BEL}} {{sortname|Jelle|Vossen}} || [[Middlesbrough F.C.|Middlesbrough]] || [[Millwall F.C.|Millwall]] || style="text-align:center;"| 5–1<ref>{{cite news |url=https://www.bbc.co.uk/sport/football/30256918 |title=Millwall 1-5 Middlesbrough|publisher=British Broadcasting Corporation |date=6 December 2014 }}</ref> || 6 December 2014
+|-
+| {{flagicon|ENG}} {{sortname|Demarai|Gray}} || [[Birmingham City F.C.|Birmingham City]] || [[Reading F.C.|Reading]] || style="text-align:center;"| 6–1<ref>{{cite news |url=https://www.bbc.co.uk/sport/football/30356696|title=Birmingham City 6-1 Reading|publisher=British Broadcasting Corporation |date=13 December 2014 }}</ref> || 13 December 2014
+|-
+| {{flagicon|ENG}} {{sortname|Clayton|Donaldson}} || [[Birmingham City F.C.|Birmingham City]] || [[Wigan Athletic F.C.|Wigan Athletic]] || style="text-align:center;"| 3–1<ref>{{cite news |url=https://www.bbc.co.uk/sport/football/30663313|title=Birmingham City 3-1 Wigan Athletic|publisher=British Broadcasting Corporation |date=10 January 2015 }}</ref> || 10 January 2015
+|-
+| {{flagicon|SCO}} {{sortname|Ross|McCormack}} || [[Fulham F.C.|Fulham]] || [[Nottingham Forest F.C.|Nottingham Forest]] || style="text-align:center;"| 3–2<ref>{{cite news |url=https://www.bbc.com/sport/0/football/30815295|title=Fulham 3-2 Nottingham Forest|publisher=British Broadcasting Corporation |date=21 January 2015 }}</ref> || 21 January 2015
+|-
+| {{flagicon|NGA}} {{sortname|Odion|Ighalo}}<sup>4</sup> || [[Watford F.C.|Watford]] || [[Blackpool F.C.|Blackpool]] || style="text-align:center;"| 7–2<ref>{{cite news |url=https://www.bbc.co.uk/sport/football/30860531|title=Watford 7-2 Blackpool|publisher=British Broadcasting Corporation |date=24 January 2015 }}</ref> || 24 January 2015
+|-
+| {{flagicon|ENG}} {{sortname|Gary|Hooper}} || [[Norwich City F.C.|Norwich City]] || [[Blackpool F.C.|Blackpool]] || style="text-align:center;"| 4–0<ref>{{cite news |url=https://www.bbc.co.uk/sport/football/31070734|title=Norwich City 4-0 Blackpool|publisher=British Broadcasting Corporation |date=7 February 2015 }}</ref> || 7 February 2015
+|-
+| {{flagicon|ESP}} {{sortname|Jon|Toral}} || [[Brentford F.C.|Brentford]] || [[Blackpool F.C.|Blackpool]] || style="text-align:center;"| 4–0<ref>{{cite news |url=https://www.bbc.co.uk/sport/football/31498696|title=Brentford 4-0 Blackpool|publisher=British Broadcasting Corporation |date=24 February 2015 }}</ref> || 24 February 2015
+|-
+| {{flagicon|ENG}} {{sortname|Brett|Pitman}} || [[A.F.C. Bournemouth|Bournemouth]] || [[Blackpool F.C.|Blackpool]] || style="text-align:center;"| 4–0<ref>{{cite news |url=https://www.bbc.co.uk/sport/football/31776033 |title=AFC Bournemouth 4-0 Blackpool|publisher=British Broadcasting Corporation |date=14 March 2015 }}</ref> || 14 March 2015
+|-
+| {{flagicon|BEN}} {{sortname|Rudy|Gestede}} || [[Blackburn Rovers F.C.|Blackburn Rovers]] || [[Nottingham Forest F.C.|Nottingham Forest]] || style="text-align:center;"| 3–3<ref>{{cite news |url=https://www.bbc.co.uk/sport/football/32261861 |title=Blackburn Rovers 3-3 Nottingham Forest|publisher=British Broadcasting Corporation |date=18 April 2015 }}</ref> || 18 April 2015
+|-
+| {{flagicon|ENG}} {{sortname|Lee|Gregory|dab=footballer}} || [[Millwall F.C.|Millwall]] ||  [[Derby County F.C.|Derby County]] || style="text-align:center;"| 3–3<ref>{{cite news |url=https://www.bbc.co.uk/sport/football/32362335 |title=Millwall 3-3 Derby County|publisher=British Broadcasting Corporation |date=25 April 2015 }}</ref> || 25 April 2015
+|-
+| {{flagicon|SCO}} {{sortname|Ross|McCormack}} || [[Fulham F.C.|Fulham]] || [[Middlesbrough F.C.|Middlesbrough]] || style="text-align:center;"| 4–3<ref>{{cite news |url=https://www.bbc.co.uk/sport/football/32362246 |title=Fulham 4-3 Middlesbrough|publisher=British Broadcasting Corporation |date=25 April 2015 }}</ref> || 25 April 2015
+|}
+<sup>4</sup> <small>Player scored 4 goals</small>
+
+==Monthly awards==
+{| class="wikitable"
+|-
+!rowspan="2"|Month
+!colspan="2"|[[Football League Championship Manager of the Month|Manager of the Month]]
+!colspan="2"|[[Football League Championship Player of the Month|Player of the Month]]
+!rowspan="2"|Ref.
+|-
+!width=150|Manager
+!width=180|Club
+!width=150|Player
+!width=180|Club
+|-
+|August
+|{{flagicon|WAL}} [[Kenny Jackett]]
+|[[Wolverhampton Wanderers F.C.|Wolverhampton Wanderers]]
+|{{flagicon|ANG}} [[Igor Vetokele]]
+|[[Charlton Athletic F.C.|Charlton Athletic]]
+|<ref>{{cite news|url=https://www.skysports.com/football/news/9456420/sky-bet-football-league-wolves-boss-kenny-jackett-leads-august-award-winners |title=Igor Vetokele wins Football league Championship Player of the Month for August while Kenny Jackett takes manager's award |publisher=skysports.com |date=1 September 2014 }}</ref>
+|-
+|September
+|{{flagicon|IRL}} [[Mick McCarthy]]
+|[[Ipswich Town F.C.|Ipswich Town]]
+|{{flagicon|ENG}} [[Tyrone Mings]]
+|[[Ipswich Town F.C.|Ipswich Town]]
+|<ref>{{cite news|url=https://www.skysports.com/football/news/9510498/sky-bet-football-league-ipswichs-mick-mccarthy-and-tyrone-mings-win-september-awards |title=Tyrone Mings wins Football league Championship Player of the Month for August while Mick McCarthy takes manager's award |publisher=skysports.com |date=1 October 2014 }}</ref>
+|-
+|October
+|{{flagicon|ENG}} [[Eddie Howe]]
+|[[A.F.C. Bournemouth|Bournemouth]]
+|{{flagicon|ENG}} [[Callum Wilson (English footballer)|Callum Wilson]]
+|[[A.F.C. Bournemouth|Bournemouth]]
+|<ref>{{cite news|url=https://www.skysports.com/football/news/9553211/sky-bet-fl72-bournemouths-howe-and-wilson-secure-october-awards |title=Bournemouth's Howe and Wilson secure October awards |publisher=skysports.com |date=7 November 2014 }}</ref>
+|-
+|November
+|{{flagicon|ENG}} [[Mark Warburton]]
+|[[Brentford F.C.|Brentford]]
+|{{flagicon|JAM}} [[Andre Gray]]
+|[[Brentford F.C.|Brentford]]
+|<ref>{{cite news|url=https://www.skysports.com/football/news/9592562/sky-bet-fl72-brentfords-mark-warburton-and-andre-gray-secure-november-awards-in-championship |title=Brentford's Mark Warburton and Andre Gray secure November awards in Championship |publisher=skysports.com |date=5 December 2014 }}</ref>
+|-
+|December
+|{{flagicon|ENG}} [[Eddie Howe]]
+|[[A.F.C. Bournemouth|Bournemouth]]
+|{{flagicon|IRL}} [[Daryl Murphy]]
+|[[Ipswich Town F.C.|Ipswich Town]]
+|<ref>{{cite news|url=https://www.skysports.com/football/news/9637229/sky-bet-football-league-bournemouths-eddie-howe-is-named-championship-manager-of-the-month-for-december |title=Bournemouth's Eddie Howe and Daryl Murphy secure December awards in Championship |publisher=skysports.com |date=9 January 2015 }}</ref>
+|-
+|January
+|{{flagicon|ESP}} [[Aitor Karanka]]
+|[[Middlesbrough F.C.|Middlesbrough]]
+|{{flagicon|ENG}} [[Lee Tomlin]]
+|[[Middlesbrough F.C.|Middlesbrough]]
+|<ref>{{cite news|url=https://www.skysports.com/football/news/9700585/fl72-aitor-karanka-and-lee-tomlin-win-januarys-sky-bet-championship-awards |title=Aitor Karanka and Lee Tomlin win January's Sky Bet Championship awards |publisher=skysports.com |date=6 February 2015 }}</ref>
+|-
+|February
+|{{flagicon|SCO}} [[Alex Neil (footballer)|Alex Neil]]
+|[[Norwich City F.C.|Norwich City]]
+|{{flagicon|ENG}} [[Henri Lansbury]]
+|[[Nottingham Forest F.C.|Nottingham Forest]]
+|<ref>{{cite news|url=https://www.skysports.com/football/news/9745790/norwich-boss-alex-neil-wins-championship-manager-of-the-month-for-february |title=Alex Neil and Henri Lansbury win February awards in Championship |publisher=skysports.com |date=6 March 2015 }}</ref> 
+|-
+|March
+|{{flagicon|ENG}} [[Eddie Howe]]
+|[[A.F.C. Bournemouth|Bournemouth]] 
+|{{flagicon|ENG}} [[Troy Deeney]]
+|[[Watford F.C.|Watford]]
+|<ref>
+*{{cite news|url=http://www.football-league.co.uk/news/article/2015/eddie-howe-named-sky-bet-championship-manager-of-the-month-2386341.aspx|title=AFC Bournemouth boss Eddie Howe named Sky Bet Championship Manager of the Month}}
+*{{cite news|url=http://www.football-league.co.uk/news/article/2015/troy-deeney-named-sky-bet-championship-player-of-the-month-2386342.aspx|title=Watford striker Troy Deeney named Sky Bet Championship Player of the Month|work=football-league.co.uk|date=10 April 2015|access-date=10 April 2015}}</ref>
+|-
+|April
+|{{flagicon|SER}} [[Slaviša Jokanović]]
+|[[Watford F.C.|Watford]] 
+|{{flagicon|ENG}} [[Tom Ince]]
+|[[Derby County F.C.|Derby County]]
+|<ref>
+*{{cite news|url=http://www.football-league.co.uk/news/article/2015/slavisa-jokanovic-named-sky-bet-championship-manager-of-the-month-2432978.aspx|title=Watford boss Slavisa Jokanovic named manager of the month for April}}
+*{{cite news|url=http://www.football-league.co.uk/news/article/2015/tom-ince-named-sky-bet-championship-player-of-the-month-2432979.aspx|title=Derby County's Tom Ince named Sky Bet Championship Player of the Month|work=football-league.co.uk|date=10 April 2015|access-date=1 May 2015}}</ref>
+|-
+|}
+
+==Attendances==
+Source:<ref>{{Cite web|url=https://www.european-football-statistics.co.uk/attn/archive/eng/aveeng2015.htm|title=Attendances England average|website=European-football-statistics.co.uk|access-date=1 July 2026}}</ref>
+
+{| class="wikitable sortable"
+! No. !! Club !! Average !! Change !! Highest !! Lowest
+|-
+| 1 || [[Derby County FC|Derby County]] || 29,232 || 17.2% || 32,705 || 26,373
+|-
+| 2 || [[Norwich City FC|Norwich City]] || 26,343 || -1.7% || 27,005 || 25,595
+|-
+| 3 || [[Brighton & Hove Albion FC|Brighton & Hove Albion]] || 25,645 || -6.0% || 28,890 || 23,044
+|-
+| 4 || [[Leeds United FC|Leeds United]] || 24,052 || -4.1% || 31,850 || 17,634
+|-
+| 5 || [[Nottingham Forest FC|Nottingham Forest]] || 23,492 || 3.8% || 30,227 || 19,619
+|-
+| 6 || [[Wolverhampton Wanderers FC|Wolverhampton Wanderers]] || 22,419 || 7.4% || 28,132 || 17,744
+|-
+| 7 || [[Sheffield Wednesday FC|Sheffield Wednesday]] || 21,993 || 3.6% || 29,848 || 16,881
+|-
+| 8 || [[Cardiff City FC|Cardiff City]] || 21,124 || -23.0% || 26,357 || 19,057
+|-
+| 9 || [[Ipswich Town FC|Ipswich Town]] || 19,603 || 14.6% || 26,157 || 15,726
+|-
+| 10 || [[Middlesbrough FC|Middlesbrough]] || 19,562 || 24.2% || 33,381 || 14,970
+|-
+| 11 || [[Fulham FC|Fulham]] || 18,276 || -26.8% || 23,271 || 14,325
+|-
+| 12 || [[Reading FC|Reading]] || 17,022 || -11.2% || 20,048 || 13,775
+|-
+| 13 || [[Charlton Athletic FC|Charlton Athletic]] || 16,708 || 3.6% || 25,545 || 13,433
+|-
+| 14 || [[Watford FC|Watford]] || 16,664 || 7.4% || 20,250 || 13,468
+|-
+| 15 || [[Birmingham City FC|Birmingham City]] || 16,111 || 4.2% || 23,851 || 13,837
+|-
+| 16 || [[Bolton Wanderers FC|Bolton Wanderers]] || 15,413 || -4.5% || 23,203 || 12,790
+|-
+| 17 || [[Blackburn Rovers FC|Blackburn Rovers]] || 14,913 || -0.3% || 22,340 || 12,852
+|-
+| 18 || [[Huddersfield Town AFC|Huddersfield Town]] || 13,613 || -4.2% || 20,029 || 10,282
+|-
+| 19 || [[Wigan Athletic FC|Wigan Athletic]] || 12,882 || -15.1% || 16,810 || 10,016
+|-
+| 20 || [[Blackpool FC|Blackpool]] || 10,984 || -22.7% || 12,233 || 9,168
+|-
+| 21 || [[Millwall FC|Millwall]] || 10,902 || -1.5% || 16,205 || 8,250
+|-
+| 22 || [[Brentford FC|Brentford]] || 10,822 || 40.3% || 12,255 || 8,765
+|-
+| 23 || [[AFC Bournemouth]] || 10,265 || 3.1% || 11,318 || 8,480
+|-
+| 24 || [[Rotherham United FC|Rotherham United]] || 10,240 || 21.2% || 11,707 || 8,534
+|}
+
+==References==
+{{reflist}}
+
+{{Football League Championship seasons}}
+{{2014–15 in English football}}
+
+{{DEFAULTSORT:Football League Championship}}
+[[Category:2014–15 Football League Championship| ]]
+[[Category:EFL Championship seasons|2014–15]]
+[[Category:2014–15 Football League|1]]
+[[Category:2014–15 in European men's second-tier association football leagues|England]]
