@@ -1,0 +1,9 @@
+{
+ "schema": "lanova-openfootball-retrievals-v1",
+ "licence": "CC0 1.0 (openfootball/england LICENSE.md)",
+ "use": "cross-check only: every result LANOVA reads from a Wikipedia results matrix for a season absent from the OpenFootballBase release must equal the result in this file; no value is published from it",
+ "files": [
+  {"competition": "en-championship", "season": "2016/17", "file": "lanova/markets/data/sources/openfootball/england/2016-17/2-championship.txt", "url": "https://raw.githubusercontent.com/openfootball/england/master/2016-17/2-championship.txt", "retrievedAt": "2026-11-30", "sha256": "df1a66a86c08e0cb84edd05bf7d7bbcdde62a2fefaefa8c0db80e08245b83d48"},
+  {"competition": "en-championship", "season": "2017/18", "file": "lanova/markets/data/sources/openfootball/england/2017-18/2-championship.txt", "url": "https://raw.githubusercontent.com/openfootball/england/master/2017-18/2-championship.txt", "retrievedAt": "2026-11-30", "sha256": "fb7fcdfa4cbb49d765f78dd533614f316a73d0832318576919faa5bbc219f91b"}
+ ]
+}

@@ -108,7 +108,7 @@ for (const comp of comps) if (clubs.filter(c => c.competition === comp.id).lengt
 const tables = [];
 for (const comp of comps) for (const season of SEASONS) {
   const rule = comp.rule;
-  let fixtures, teams, origin, ref, sourceId, extraNote = null, evidence = null;
+  let fixtures, teams, origin, ref, sourceId, extraNote = null, evidence = null, gapVerified = false;
   if (comp.id === 'es-laliga' && season === CURRENT) {   // the approved, corrected LANOVA dataset (official corrections, suspended match)
     fixtures = esRes.matches.map(m => ({h: m.home, a: m.away, hg: m.status === 'completed' ? m.score[0] : null, ag: m.status === 'completed' ? m.score[1] : null}));
     teams = [...new Set(esRes.matches.flatMap(m => [m.home, m.away]))].sort(); sourceId = 'lanova-spain-data-v1'; ref = 'lanova/cases/spain-data/results-laliga-2026-27.cc-by-sa.json';
@@ -121,8 +121,11 @@ for (const comp of comps) for (const season of SEASONS) {
     if (ms.every(r => r.resultOrigin === 'wikipedia-matrix')) {   // a season absent from the release, from its verified Wikipedia results matrix
       const gp = gapPages.find(p => p.competition === comp.id && p.season === season);
       origin = {wikipedia: ms.length}; sourceId = 'wikipedia-en-season-pages'; ref = `${gp.document}, results matrix (${gp.url})`;
-      extraNote = `season absent from the OpenFootballBase release: results read cell by cell from ${gp.document}`;
-      evidence = {document: DOCS.seasonResults, locator: {competition: comp.id, season, page: gp.document, matchIds: ms.map(r => r.matchId)}, supporting: {path: gp.file, sha256: gp.sha256}};
+      const both = gp.crossCheck && gp.crossCheck.agree === gp.matches.length;
+      extraNote = `season absent from the OpenFootballBase release: results read cell by cell from ${gp.document}${both ? `; all ${gp.matches.length} equal in a second source (openfootball, CC0, cross-check only)` : ''}`;
+      evidence = {document: DOCS.seasonResults, locator: {competition: comp.id, season, page: gp.document, matchIds: ms.map(r => r.matchId)}, supporting: {path: gp.file, sha256: gp.sha256},
+        ...(both ? {secondSource: {path: gp.crossCheck.file, sha256: gp.crossCheck.sha256, url: gp.crossCheck.document, agree: gp.crossCheck.agree}} : {})};
+      gapVerified = both;
     } else {
     origin = {openfootball: ms.filter(r => r.resultOrigin === 'openfootball').length, wikipedia: ms.filter(r => r.resultOrigin === 'wikipedia').length}; sourceId = 'ofb-data-1.24.6'; ref = OFB_REF;
     const excludedWp = ms.filter(r => r.excluded).length; if (excludedWp) extraNote = `${excludedWp} Wikipedia-sourced result(s) excluded: provenance not confirmed`;
@@ -140,8 +143,7 @@ for (const comp of comps) for (const season of SEASONS) {
     : !page.usable ? `points deductions not verified (${page.problems[0]}): computed from results only`
     : page.adjustments.length ? `points adjustments applied: ${page.adjustments.map(a => `${ofb.clubs[a.club]?.name ?? a.club} ${a.points > 0 ? '+' : ''}${a.points}`).join(', ')} (${page.document})` : `no points adjustment in ${page.document}`;
   const t = computeTable(rule, teams, fixtures, adjust);
-  const singleSource = (origin.wikipedia ?? 0) > 0 || season === CURRENT;
-  const provenance = check({metric: 'league table', value: `${played} results`, nature: 'DERIVED', quality: status === 'complete' && !singleSource ? 'SINGLE_SOURCE' : status === 'complete' ? 'SINGLE_SOURCE' : 'UNVERIFIED',
+  const provenance = check({metric: 'league table', value: `${played} results`, nature: 'DERIVED', quality: status === 'complete' && gapVerified ? 'VERIFIED' : status === 'complete' ? 'SINGLE_SOURCE' : 'UNVERIFIED',
     method: `${RULES[rule]}; computed by LANOVA from match results; ${comp.adjustments ? (page?.usable ? 'points adjustments as published in the season revision' : 'points deductions not verified for this season') : 'sanctions and points deductions are not in the source'}`, ...prov(sourceId, ref, {label: season, end: lastDate}, {sourceDate: lastDate}),
     evidence: {...evidence, ...(page?.usable ? {adjustments: {document: DOCS.seasonTables, page: page.document, items: page.adjustments.map(a => ({club: a.club, points: a.points, locator: a.locator}))}} : {}),
       transformation: `league table: ${RULES[rule]} (lanova/markets/standings.js, rule "${rule}") over the listed results${page?.usable && page.adjustments.length ? ', with the listed points adjustments' : ''}`}}, `${comp.id} ${season}`);

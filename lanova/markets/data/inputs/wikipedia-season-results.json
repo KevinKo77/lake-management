@@ -4575,6 +4575,16 @@
      "locator": "match_WOL_WIG"
     }
    ],
+   "crossCheck": {
+    "document": "https://raw.githubusercontent.com/openfootball/england/master/2016-17/2-championship.txt",
+    "file": "lanova/markets/data/sources/openfootball/england/2016-17/2-championship.txt",
+    "sha256": "df1a66a86c08e0cb84edd05bf7d7bbcdde62a2fefaefa8c0db80e08245b83d48",
+    "recordedSha256": "df1a66a86c08e0cb84edd05bf7d7bbcdde62a2fefaefa8c0db80e08245b83d48",
+    "results": 552,
+    "agree": 552,
+    "differ": [],
+    "unmatched": 0
+   },
    "usable": false,
    "problems": [
     "BRT: \"Burton Albion F.C.\" is not identified (no release title or Wikidata entity)"
@@ -9152,6 +9162,16 @@
      "locator": "match_WOL_SUN"
     }
    ],
+   "crossCheck": {
+    "document": "https://raw.githubusercontent.com/openfootball/england/master/2017-18/2-championship.txt",
+    "file": "lanova/markets/data/sources/openfootball/england/2017-18/2-championship.txt",
+    "sha256": "fb7fcdfa4cbb49d765f78dd533614f316a73d0832318576919faa5bbc219f91b",
+    "recordedSha256": "fb7fcdfa4cbb49d765f78dd533614f316a73d0832318576919faa5bbc219f91b",
+    "results": 552,
+    "agree": 552,
+    "differ": [],
+    "unmatched": 0
+   },
    "usable": false,
    "problems": [
     "BRT: \"Burton Albion F.C.\" is not identified (no release title or Wikidata entity)"

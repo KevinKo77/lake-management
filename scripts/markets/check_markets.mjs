@@ -121,6 +121,9 @@ export function checkMarkets({read = readPlain, list = null} = {}) {
       if (input.matches.some(m => m[ix.competition] === t.competition && m[ix.season] === t.season)) { problems.push(`${where}: a release season may not be replaced by a Wikipedia matrix`); continue; }
       if (ids.size !== gp.matches.length || gp.matches.some(m => !ids.has(m.matchId))) { problems.push(`${where}: evidence does not list exactly the results of the matrix`); continue; }
       teams = [...new Set(gp.clubs.map(c => c.club))].sort(); fixtures = gp.matches.map(m => ({h: m.home, a: m.away, hg: m.homeGoals, ag: m.awayGoals}));
+      const two = gp.crossCheck && gp.crossCheck.agree === gp.matches.length && !gp.crossCheck.differ.length && !gp.crossCheck.unmatched, ss = t.provenance.evidence.secondSource;
+      if (t.provenance.quality === 'VERIFIED' && !two) problems.push(`${where}: marked VERIFIED without full agreement of the second source`);
+      if (ss && (!two || ss.path !== gp.crossCheck.file || ss.sha256 !== gp.crossCheck.sha256 || fileSha(ss.path) !== ss.sha256 || !(ss.path in policy.artifacts))) problems.push(`${where}: second-source evidence is not the pinned, agreeing openfootball file`);
     } else {
       if (t.provenance.evidence?.document?.path !== INPUT) { problems.push(`${where}: table evidence is not the pinned results input`); continue; }
       const ids = loc.matchIds ?? [], ms = ids.map(id => rowsById.get(id));

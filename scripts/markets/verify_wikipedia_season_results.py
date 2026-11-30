@@ -6,7 +6,8 @@ season absent from the OpenFootballBase release.
 For every usable page: the committed revision file must have the SHA-256 recorded and the SHA-1 MediaWiki published
 (retrieval log); every club code must link the recorded page; every result must equal its |match_H_A= cell; the page
 must hold exactly n*(n-1) results for its n clubs; the season must be absent from the release; a club the release does
-not list must be identified through the pinned Wikidata extract (enwiki sitelink).
+not list must be identified through the pinned Wikidata extract (enwiki sitelink); when the page records an openfootball
+second source, every result must equal that file (read here with its own parser).
 Usage (repo root): python3 scripts/markets/verify_wikipedia_season_results.py   (exit 1 on any problem)
 """
 import hashlib, json, os, re, sys, unicodedata
@@ -28,6 +29,17 @@ def cells_of(text):
         v = val.strip(); m = re.match(r'^\[\[[^|\]]*\|([^\]]*)\]\]', v); v = m.group(1) if m else v
         s = re.match(r'^\s*(\d+)\s*[–-]\s*(\d+)\s*$', v); cells[parts[0]] = (int(s.group(1)), int(s.group(2))) if s else None
     return names, cells
+
+
+def openfootball(text):
+    rows = {}
+    for l in text.split('\n'):
+        m = re.match(r'^\s*(?:\d{1,2}[:.]\d{2}\s+)?(\S.*?)\s{2,}(\d+)-(\d+)(?:\s*\(\d+-\d+\))?\s{2,}(\S.*?)\s*$', l)
+        if m: rows.setdefault((OFN(m.group(1)), OFN(m.group(4))), []).append((int(m.group(2)), int(m.group(3))))
+    return rows
+
+
+OFN = lambda s: NORM(re.sub(r'\b(A\.?F\.?C|F\.?C)\b\.?', '', s))
 
 
 def main():
@@ -60,6 +72,16 @@ def main():
         for m in p['matches']:
             n += 1; h, a = by.get(m['home']), by.get(m['away'])
             if m['locator'] != f'match_{h}_{a}' or cells.get((h, a)) != (m['homeGoals'], m['awayGoals']): problems.append(f"{w}: {m['matchId']} differs from cell match_{h}_{a} ({cells.get((h, a))})")
+        cc = p.get('crossCheck')
+        if cc:
+            ob = open(os.path.join(ROOT, cc['file']), 'rb').read()
+            if hashlib.sha256(ob).hexdigest() != cc['sha256']: problems.append(f'{w}: openfootball file hash differs')
+            rows, link = openfootball(ob.decode('utf-8')), {c['code']: c['link'] for c in p['clubs']}
+            for m in p['matches']:
+                h, a = by.get(m['home']), by.get(m['away'])
+                got = rows.get((OFN(link.get(h) or ''), OFN(link.get(a) or '')), [])
+                if got != [(m['homeGoals'], m['awayGoals'])]: problems.append(f"{w}: {m['matchId']} differs from openfootball {got}")
+            if cc['agree'] != len(p['matches']) or cc['differ'] or cc['unmatched']: problems.append(f'{w}: second source not in full agreement')
     print(f"{n} results of seasons absent from the release re-verified against the committed revisions; problems: {problems or 'none'}")
     sys.exit(1 if problems else 0)
 

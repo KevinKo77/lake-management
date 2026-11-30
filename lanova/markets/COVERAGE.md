@@ -81,6 +81,7 @@ A season without a usable revision keeps its computed table, marked "points dedu
 | Spanish clubs' published annual accounts (cuentas anuales, transparency sections of club websites) (`es-club-annual-accounts`) | pending-review | to be confirmed club by club | Audited annual accounts of LaLiga and LaLiga 2 clubs |
 | LaLiga — Informe económico-financiero del fútbol profesional (`laliga-economic-reports`) | pending-review | not established (the site's legal notice could not be located on 2026-11-24) | Aggregated economic indicators of LaLiga and LaLiga 2 |
 | openfootball/espana 2025-26/1-liga-full.txt (line-ups) (`openfootball-espana-2025-26-full`) | blocked | CC0 declared; upstream rights not established | Line-ups, substitutions, goals, cards |
+| openfootball/england Championship 2016-17 and 2017-18 (2-championship.txt) (`openfootball-england-championship`) | pending-review | CC0 1.0 declared | Championship results 2016/17 and 2017/18 (552 each, dated): second source for the seasons absent from the OpenFootballBase release |
 | Deloitte Football Money League (`deloitte-money-league`) | excluded | proprietary publication | Club revenue rankings |
 | Transfermarkt (`transfermarkt`) | excluded | proprietary; automated extraction not permitted | Market values, transfers |
 | API-Football (api-sports.io) (`api-football`) | excluded | commercial terms; no general publication licence | Fixtures, statistics, transfers |

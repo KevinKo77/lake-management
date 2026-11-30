@@ -137,6 +137,24 @@
    "limits": "Not used by Markets."
   },
   {
+   "id": "openfootball-england-championship",
+   "name": "openfootball/england Championship 2016-17 and 2017-18 (2-championship.txt)",
+   "url": "https://github.com/openfootball/england",
+   "provider": "openfootball (community dataset)",
+   "licence": "CC0 1.0 declared",
+   "accessedOn": "2026-11-30",
+   "content": "Championship results 2016/17 and 2017/18 (552 each, dated): second source for the seasons absent from the OpenFootballBase release",
+   "integrity": "SHA-256 of each file in lanova/markets/data/sources/openfootball/england/retrievals.json",
+   "rights": {
+    "status": "pending-review",
+    "permittedUses": [],
+    "conditions": "No permitted publication use: read only as a cross-check of results taken from the verified Wikipedia revisions (both must agree on every result); no value is published from this source.",
+    "evidence": "Same project as the openfootball results inside the approved OpenFootballBase release; not separately reviewed",
+    "reviewedOn": "2026-11-30"
+   },
+   "limits": "Cross-check only. Dates are not used."
+  },
+  {
    "id": "deloitte-money-league",
    "name": "Deloitte Football Money League",
    "url": "https://www.deloitte.com/",

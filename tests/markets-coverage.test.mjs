@@ -7,7 +7,7 @@ import {createHash} from 'node:crypto';
 import {computeTable, RULES} from '../lanova/markets/standings.js';
 import {checkMarkets, POLICY} from '../scripts/markets/check_markets.mjs';
 import {readSportsTable, seasonTables} from '../scripts/markets/wikipedia_season_tables.mjs';
-import {readResultsMatrix, seasonResults} from '../scripts/markets/wikipedia_season_results.mjs';
+import {readResultsMatrix, readOpenfootball, seasonResults} from '../scripts/markets/wikipedia_season_results.mjs';
 
 const D = 'lanova/markets/data', J = f => JSON.parse(readFileSync(`${D}/${f}`, 'utf8'));
 const CL = J('clubs.cc-by-sa.json'), ST = J('standings.cc-by-sa.json'), COV = J('coverage.json'), FIN = J('financials.json'), COMPS = J('competitions.json').competitions, IN = J('inputs/ofb-results-2012-2027.cc-by-sa.json'), WD = J('inputs/wikidata-clubs.cc0.json').entities;
@@ -129,6 +129,20 @@ test('seasons absent from the release: read from the verified results matrix onl
   const wd = J('inputs/wikidata-clubs.cc0.json'); wd.entities.Q0 = {enwiki: 'Burton Albion F.C.', labels: {en: 'test'}, instanceOf: ['Q476028'], country: ['Q145']};
   const t = seasonResults(p => (p.endsWith('wikidata-clubs.cc0.json') ? Buffer.from(JSON.stringify(wd)) : readFileSync(p))).out.pages;
   for (const p of t) { assert.ok(p.usable, p.problems.join('; ')); assert.equal(p.matches.length, 552); assert.equal(p.clubs.length, 24); }
+});
+
+test('second source for the gap seasons: openfootball (CC0, cross-check only) equals the Wikipedia matrix on all 1104 results; one difference makes the page unusable', () => {
+  assert.deepEqual(readOpenfootball('Sat Aug 6\n  15:00  Birmingham City          0-0  Cardiff City\n         Blackburn Rovers         1-4 (0-3)  Norwich City\n'), [{home: 'Birmingham City', away: 'Cardiff City', hg: 0, ag: 0, line: 2}, {home: 'Blackburn Rovers', away: 'Norwich City', hg: 1, ag: 4, line: 3}]);
+  for (const p of seasonResults().out.pages) assert.deepEqual([p.crossCheck.results, p.crossCheck.agree, p.crossCheck.differ.length, p.crossCheck.unmatched], [552, 552, 0, 0], p.season);
+  const reg = J('source-registry.json').sources.find(s => s.id === 'openfootball-england-championship'); assert.equal(reg.rights.status, 'pending-review'); assert.deepEqual(reg.rights.permittedUses, []);
+  // with every club identified, a single altered score in the second source (its recorded hash rewritten) is refused
+  const wd = J('inputs/wikidata-clubs.cc0.json'); wd.entities.Q0 = {enwiki: 'Burton Albion F.C.', labels: {en: 'test'}, instanceOf: ['Q476028'], country: ['Q145']};
+  const F = 'lanova/markets/data/sources/openfootball/england/2016-17/2-championship.txt', R = 'lanova/markets/data/sources/openfootball/england/retrievals.json';
+  const bad = readFileSync(F, 'utf8').replace('Fulham FC                1-0', 'Fulham FC                2-0'), log = JSON.parse(readFileSync(R, 'utf8'));
+  log.files[0].sha256 = createHash('sha256').update(bad).digest('hex');
+  const mods = {[F]: bad, [R]: JSON.stringify(log), 'lanova/markets/data/inputs/wikidata-clubs.cc0.json': JSON.stringify(wd)};
+  const pg = seasonResults(p => (p in mods ? Buffer.from(mods[p]) : readFileSync(p))).out.pages.find(p => p.season === '2016/17');
+  assert.equal(pg.usable, false); assert.equal(pg.crossCheck.differ.length, 1); assert.match(pg.problems.join(' '), /second source disagrees: 1 different/);
 });
 
 // ------------------------------------------------------------------ adversarial (publication gate)

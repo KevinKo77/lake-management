@@ -18,7 +18,7 @@ const read = '2026-11-30', good = {metric: 'x', value: 1, unit: 'count', nature:
   evidence: {document: {id: 'doc', path: 'lanova/markets/data/inputs/x.json', sha256: '0'.repeat(64)}, locator: {matchId: 1}, transformation: 'copied'}};
 
 test('source registry: verified sources carry licence, evidence, review date and public-display; others publish nothing', () => {
-  assert.equal(REG.sources.length, 13);
+  assert.equal(REG.sources.length, 14);
   for (const s of REG.sources) {
     if (s.rights.status === 'verified') { assert.ok(s.licence && s.rights.evidence && s.rights.reviewedOn && s.rights.permittedUses.includes('public-display'), s.id); }
     else assert.deepEqual(s.rights.permittedUses, [], `${s.id} has no permitted use`);
