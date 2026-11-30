@@ -41,15 +41,7289 @@
     "retrievalsIdentical": true,
     "evidenceHashesEqual": true
    }
+  },
+  {
+   "revid": 1381749588,
+   "page": "2012–13 Bundesliga",
+   "file": "lanova/markets/data/sources/wikipedia/deu-bl-2012-1381749588.wikitext",
+   "bytes": 47157,
+   "sha1": "1fec542d25875eea0b0824e876407ce9cf268fe4",
+   "sha256": "ed4be2decb02f26796d352735f5055277d312d6d4a33cf2a4cf9cf9c9efab7a1",
+   "retrievals": 2,
+   "routes": [
+    "index.php raw (action=raw&oldid)",
+    "index.php raw (action=raw&oldid&ctype)"
+   ],
+   "checks": {
+    "sha1EqualsMediaWiki": true,
+    "sizeEqualsMediaWiki": true,
+    "selectionNamesThisRevision": true,
+    "retrievalsIdentical": true,
+    "evidenceHashesEqual": true
+   }
+  },
+  {
+   "revid": 1381749602,
+   "page": "2013–14 Bundesliga",
+   "file": "lanova/markets/data/sources/wikipedia/deu-bl-2013-1381749602.wikitext",
+   "bytes": 52665,
+   "sha1": "aac9978f634f791e6a0afd578db2dcc59f2d6293",
+   "sha256": "d31ab5374de01c6a928e81b1035b5e102a23920754670247c6912ca46f0dfcee",
+   "retrievals": 2,
+   "routes": [
+    "index.php raw (action=raw&oldid)",
+    "index.php raw (action=raw&oldid&ctype)"
+   ],
+   "checks": {
+    "sha1EqualsMediaWiki": true,
+    "sizeEqualsMediaWiki": true,
+    "selectionNamesThisRevision": true,
+    "retrievalsIdentical": true,
+    "evidenceHashesEqual": true
+   }
+  },
+  {
+   "revid": 1387133088,
+   "page": "2026–27 Bundesliga",
+   "file": "lanova/markets/data/sources/wikipedia/deu-bl-2026-1387133088.wikitext",
+   "bytes": 28386,
+   "sha1": "52b85cb08f9d1e6fbc3d80caefa9e5423d80992e",
+   "sha256": "d136de93a4ceb3242235b882cc6629bcf98c93d7831e777b6c17fdac52edb2d3",
+   "retrievals": 2,
+   "routes": [
+    "index.php raw (action=raw&oldid)",
+    "index.php raw (action=raw&oldid&ctype)"
+   ],
+   "checks": {
+    "sha1EqualsMediaWiki": true,
+    "sizeEqualsMediaWiki": true,
+    "selectionNamesThisRevision": true,
+    "retrievalsIdentical": true,
+    "evidenceHashesEqual": true
+   }
+  },
+  {
+   "revid": 1374527595,
+   "page": "2012–13 Football League Championship",
+   "file": "lanova/markets/data/sources/wikipedia/eng-ch-2012-1374527595.wikitext",
+   "bytes": 80698,
+   "sha1": "956098e0daba0eecec8b55496d94609c0c400e13",
+   "sha256": "5124c6f094605a643b5b16184f74182f8ee2ca1e78fa2c02fb401653042e5bd2",
+   "retrievals": 2,
+   "routes": [
+    "index.php raw (action=raw&oldid)",
+    "index.php raw (action=raw&oldid&ctype)"
+   ],
+   "checks": {
+    "sha1EqualsMediaWiki": true,
+    "sizeEqualsMediaWiki": true,
+    "selectionNamesThisRevision": true,
+    "retrievalsIdentical": true,
+    "evidenceHashesEqual": true
+   }
+  },
+  {
+   "revid": 1385103416,
+   "page": "2012–13 Serie A",
+   "file": "lanova/markets/data/sources/wikipedia/ita-sa-2012-1385103416.wikitext",
+   "bytes": 54121,
+   "sha1": "767b59296364f4aaa990fee77e89ce87b1041c52",
+   "sha256": "9a248b8c3ccfa4ac57d8843a50f5e88761e3f5d9a0d7b28ace471fdec7f4051a",
+   "retrievals": 2,
+   "routes": [
+    "index.php raw (action=raw&oldid)",
+    "index.php raw (action=raw&oldid&ctype)"
+   ],
+   "checks": {
+    "sha1EqualsMediaWiki": true,
+    "sizeEqualsMediaWiki": true,
+    "selectionNamesThisRevision": true,
+    "retrievalsIdentical": true,
+    "evidenceHashesEqual": true
+   }
+  },
+  {
+   "revid": 1385154650,
+   "page": "2013–14 Serie A",
+   "file": "lanova/markets/data/sources/wikipedia/ita-sa-2013-1385154650.wikitext",
+   "bytes": 45587,
+   "sha1": "3abaf5ad18db0bc0e7d8d77f5eb16e0e3fa15d9a",
+   "sha256": "e4a13a04b1db637fce4a8269537240c012dc4d2a75161e389343c6223fcf497d",
+   "retrievals": 2,
+   "routes": [
+    "index.php raw (action=raw&oldid)",
+    "index.php raw (action=raw&oldid&ctype)"
+   ],
+   "checks": {
+    "sha1EqualsMediaWiki": true,
+    "sizeEqualsMediaWiki": true,
+    "selectionNamesThisRevision": true,
+    "retrievalsIdentical": true,
+    "evidenceHashesEqual": true
+   }
+  },
+  {
+   "revid": 1386880712,
+   "page": "2024–25 Serie A",
+   "file": "lanova/markets/data/sources/wikipedia/ita-sa-2024-1386880712.wikitext",
+   "bytes": 64093,
+   "sha1": "9eca16f1f9df1451fa498f07b0c1de79fa0f8e2d",
+   "sha256": "09a3c8afcd4f92edca6011ed029023b49f0482bf9d40b694d552eae6ff674141",
+   "retrievals": 2,
+   "routes": [
+    "index.php raw (action=raw&oldid)",
+    "index.php raw (action=raw&oldid&ctype)"
+   ],
+   "checks": {
+    "sha1EqualsMediaWiki": true,
+    "sizeEqualsMediaWiki": true,
+    "selectionNamesThisRevision": true,
+    "retrievalsIdentical": true,
+    "evidenceHashesEqual": true
+   }
+  },
+  {
+   "revid": 1387224122,
+   "page": "2026–27 Serie A",
+   "file": "lanova/markets/data/sources/wikipedia/ita-sa-2026-1387224122.wikitext",
+   "bytes": 51836,
+   "sha1": "3cf6aa2d1aa122e9fb6306cc8e9432f48017d0fe",
+   "sha256": "15ab3fdcd54a3965d01ca676729d531f146bcf804f93e52a2fd7fdde110413de",
+   "retrievals": 2,
+   "routes": [
+    "index.php raw (action=raw&oldid)",
+    "index.php raw (action=raw&oldid&ctype)"
+   ],
+   "checks": {
+    "sha1EqualsMediaWiki": true,
+    "sizeEqualsMediaWiki": true,
+    "selectionNamesThisRevision": true,
+    "retrievalsIdentical": true,
+    "evidenceHashesEqual": true
+   }
   }
  ],
  "summary": {
-  "records": 69,
-  "confirmed": 69,
-  "evidenceAgrees": 69,
+  "records": 571,
+  "confirmed": 528,
+  "evidenceAgrees": 571,
   "problems": []
  },
  "rows": [
+  {
+   "matchId": 2945999,
+   "revid": 1385103416,
+   "cell": "match_ATA_BOL",
+   "line": 459,
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Atalanta B.C. = Atalanta BC (same title up to punctuation)",
+    "Bologna F.C. 1909 = Bologna FC 1909 (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946000,
+   "revid": 1385103416,
+   "cell": "match_ATA_CAG",
+   "line": 460,
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Atalanta B.C. = Atalanta BC (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946001,
+   "revid": 1385103416,
+   "cell": "match_ATA_CTN",
+   "line": 461,
+   "scoreInRevision": [
+    0,
+    0
+   ],
+   "scoreInRecord": [
+    0,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Atalanta B.C. = Atalanta BC (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946002,
+   "revid": 1385103416,
+   "cell": "match_ATA_CHV",
+   "line": 462,
+   "scoreInRevision": [
+    2,
+    2
+   ],
+   "scoreInRecord": [
+    2,
+    2
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Atalanta B.C. = Atalanta BC (same title up to punctuation)",
+    "A.C. ChievoVerona = AC ChievoVerona (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946003,
+   "revid": 1385103416,
+   "cell": "match_ATA_FIO",
+   "line": 463,
+   "scoreInRevision": [
+    0,
+    2
+   ],
+   "scoreInRecord": [
+    0,
+    2
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Atalanta B.C. = Atalanta BC (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946004,
+   "revid": 1385103416,
+   "cell": "match_ATA_GEN",
+   "line": 464,
+   "scoreInRevision": [
+    0,
+    1
+   ],
+   "scoreInRecord": [
+    0,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Atalanta B.C. = Atalanta BC (same title up to punctuation)",
+    "Genoa C.F.C. = Genoa CFC (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946005,
+   "revid": 1385103416,
+   "cell": "match_ATA_INT",
+   "line": 465,
+   "scoreInRevision": [
+    3,
+    2
+   ],
+   "scoreInRecord": [
+    3,
+    2
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Atalanta B.C. = Atalanta BC (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946006,
+   "revid": 1385103416,
+   "cell": "match_ATA_JUV",
+   "line": 466,
+   "scoreInRevision": [
+    0,
+    1
+   ],
+   "scoreInRecord": [
+    0,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Atalanta B.C. = Atalanta BC (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946007,
+   "revid": 1385103416,
+   "cell": "match_ATA_LAZ",
+   "line": 467,
+   "scoreInRevision": [
+    0,
+    1
+   ],
+   "scoreInRecord": [
+    0,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Atalanta B.C. = Atalanta BC (same title up to punctuation)",
+    "S.S. Lazio = SS Lazio (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946008,
+   "revid": 1385103416,
+   "cell": "match_ATA_MIL",
+   "line": 468,
+   "scoreInRevision": [
+    0,
+    1
+   ],
+   "scoreInRecord": [
+    0,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Atalanta B.C. = Atalanta BC (same title up to punctuation)",
+    "A.C. Milan = AC Milan (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946009,
+   "revid": 1385103416,
+   "cell": "match_ATA_NAP",
+   "line": 469,
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Atalanta B.C. = Atalanta BC (same title up to punctuation)",
+    "S.S.C. Napoli = SSC Napoli (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946010,
+   "revid": 1385103416,
+   "cell": "match_ATA_PAL",
+   "line": 470,
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Atalanta B.C. = Atalanta BC (same title up to punctuation)",
+    "U.S. Città di Palermo = US Città di Palermo (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946011,
+   "revid": 1385103416,
+   "cell": "match_ATA_PAR",
+   "line": 471,
+   "scoreInRevision": [
+    2,
+    1
+   ],
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Atalanta B.C. = Atalanta BC (same title up to punctuation)",
+    "Parma F.C. = Parma FC (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946012,
+   "revid": 1385103416,
+   "cell": "match_ATA_PES",
+   "line": 472,
+   "scoreInRevision": [
+    2,
+    1
+   ],
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Atalanta B.C. = Atalanta BC (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946013,
+   "revid": 1385103416,
+   "cell": "match_ATA_ROM",
+   "line": 473,
+   "scoreInRevision": [
+    2,
+    3
+   ],
+   "scoreInRecord": [
+    2,
+    3
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Atalanta B.C. = Atalanta BC (same title up to punctuation)",
+    "A.S. Roma = AS Roma (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946014,
+   "revid": 1385103416,
+   "cell": "match_ATA_SAM",
+   "line": 474,
+   "scoreInRevision": [
+    0,
+    0
+   ],
+   "scoreInRecord": [
+    0,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Atalanta B.C. = Atalanta BC (same title up to punctuation)",
+    "U.C. Sampdoria = UC Sampdoria (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946015,
+   "revid": 1385103416,
+   "cell": "match_ATA_SIE",
+   "line": 475,
+   "scoreInRevision": [
+    2,
+    1
+   ],
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Atalanta B.C. = Atalanta BC (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946016,
+   "revid": 1385103416,
+   "cell": "match_ATA_TOR",
+   "line": 476,
+   "scoreInRevision": [
+    1,
+    5
+   ],
+   "scoreInRecord": [
+    1,
+    5
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Atalanta B.C. = Atalanta BC (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946017,
+   "revid": 1385103416,
+   "cell": "match_ATA_UDI",
+   "line": 477,
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Atalanta B.C. = Atalanta BC (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946018,
+   "revid": 1385103416,
+   "cell": "match_BOL_ATA",
+   "line": 480,
+   "scoreInRevision": [
+    2,
+    1
+   ],
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Bologna F.C. 1909 = Bologna FC 1909 (same title up to punctuation)",
+    "Atalanta B.C. = Atalanta BC (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946019,
+   "revid": 1385103416,
+   "cell": "match_BOL_CAG",
+   "line": 481,
+   "scoreInRevision": [
+    3,
+    0
+   ],
+   "scoreInRecord": [
+    3,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Bologna F.C. 1909 = Bologna FC 1909 (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946020,
+   "revid": 1385103416,
+   "cell": "match_BOL_CTN",
+   "line": 482,
+   "scoreInRevision": [
+    4,
+    0
+   ],
+   "scoreInRecord": [
+    4,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Bologna F.C. 1909 = Bologna FC 1909 (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946021,
+   "revid": 1385103416,
+   "cell": "match_BOL_CHV",
+   "line": 483,
+   "scoreInRevision": [
+    4,
+    0
+   ],
+   "scoreInRecord": [
+    4,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Bologna F.C. 1909 = Bologna FC 1909 (same title up to punctuation)",
+    "A.C. ChievoVerona = AC ChievoVerona (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946022,
+   "revid": 1385103416,
+   "cell": "match_BOL_FIO",
+   "line": 484,
+   "scoreInRevision": [
+    2,
+    1
+   ],
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Bologna F.C. 1909 = Bologna FC 1909 (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946023,
+   "revid": 1385103416,
+   "cell": "match_BOL_GEN",
+   "line": 485,
+   "scoreInRevision": [
+    0,
+    0
+   ],
+   "scoreInRecord": [
+    0,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Bologna F.C. 1909 = Bologna FC 1909 (same title up to punctuation)",
+    "Genoa C.F.C. = Genoa CFC (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946024,
+   "revid": 1385103416,
+   "cell": "match_BOL_INT",
+   "line": 486,
+   "scoreInRevision": [
+    1,
+    3
+   ],
+   "scoreInRecord": [
+    1,
+    3
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Bologna F.C. 1909 = Bologna FC 1909 (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946025,
+   "revid": 1385103416,
+   "cell": "match_BOL_JUV",
+   "line": 487,
+   "scoreInRevision": [
+    0,
+    2
+   ],
+   "scoreInRecord": [
+    0,
+    2
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Bologna F.C. 1909 = Bologna FC 1909 (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946026,
+   "revid": 1385103416,
+   "cell": "match_BOL_LAZ",
+   "line": 488,
+   "scoreInRevision": [
+    0,
+    0
+   ],
+   "scoreInRecord": [
+    0,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Bologna F.C. 1909 = Bologna FC 1909 (same title up to punctuation)",
+    "S.S. Lazio = SS Lazio (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946027,
+   "revid": 1385103416,
+   "cell": "match_BOL_MIL",
+   "line": 489,
+   "scoreInRevision": [
+    1,
+    3
+   ],
+   "scoreInRecord": [
+    1,
+    3
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Bologna F.C. 1909 = Bologna FC 1909 (same title up to punctuation)",
+    "A.C. Milan = AC Milan (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946028,
+   "revid": 1385103416,
+   "cell": "match_BOL_NAP",
+   "line": 490,
+   "scoreInRevision": [
+    0,
+    3
+   ],
+   "scoreInRecord": [
+    0,
+    3
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Bologna F.C. 1909 = Bologna FC 1909 (same title up to punctuation)",
+    "S.S.C. Napoli = SSC Napoli (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946029,
+   "revid": 1385103416,
+   "cell": "match_BOL_PAL",
+   "line": 491,
+   "scoreInRevision": [
+    3,
+    0
+   ],
+   "scoreInRecord": [
+    3,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Bologna F.C. 1909 = Bologna FC 1909 (same title up to punctuation)",
+    "U.S. Città di Palermo = US Città di Palermo (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946030,
+   "revid": 1385103416,
+   "cell": "match_BOL_PAR",
+   "line": 492,
+   "scoreInRevision": [
+    1,
+    2
+   ],
+   "scoreInRecord": [
+    1,
+    2
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Bologna F.C. 1909 = Bologna FC 1909 (same title up to punctuation)",
+    "Parma F.C. = Parma FC (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946031,
+   "revid": 1385103416,
+   "cell": "match_BOL_PES",
+   "line": 493,
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Bologna F.C. 1909 = Bologna FC 1909 (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946032,
+   "revid": 1385103416,
+   "cell": "match_BOL_ROM",
+   "line": 494,
+   "scoreInRevision": [
+    3,
+    3
+   ],
+   "scoreInRecord": [
+    3,
+    3
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Bologna F.C. 1909 = Bologna FC 1909 (same title up to punctuation)",
+    "A.S. Roma = AS Roma (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946033,
+   "revid": 1385103416,
+   "cell": "match_BOL_SAM",
+   "line": 495,
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Bologna F.C. 1909 = Bologna FC 1909 (same title up to punctuation)",
+    "U.C. Sampdoria = UC Sampdoria (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946034,
+   "revid": 1385103416,
+   "cell": "match_BOL_SIE",
+   "line": 496,
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Bologna F.C. 1909 = Bologna FC 1909 (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946035,
+   "revid": 1385103416,
+   "cell": "match_BOL_TOR",
+   "line": 497,
+   "scoreInRevision": [
+    2,
+    2
+   ],
+   "scoreInRecord": [
+    2,
+    2
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Bologna F.C. 1909 = Bologna FC 1909 (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946036,
+   "revid": 1385103416,
+   "cell": "match_BOL_UDI",
+   "line": 498,
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Bologna F.C. 1909 = Bologna FC 1909 (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946037,
+   "revid": 1385103416,
+   "cell": "match_CAG_ATA",
+   "line": 501,
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Atalanta B.C. = Atalanta BC (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946038,
+   "revid": 1385103416,
+   "cell": "match_CAG_BOL",
+   "line": 502,
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Bologna F.C. 1909 = Bologna FC 1909 (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946039,
+   "revid": 1385103416,
+   "cell": "match_CAG_CTN",
+   "line": 503,
+   "scoreInRevision": [
+    0,
+    0
+   ],
+   "scoreInRecord": [
+    0,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 2946040,
+   "revid": 1385103416,
+   "cell": "match_CAG_CHV",
+   "line": 504,
+   "scoreInRevision": [
+    0,
+    2
+   ],
+   "scoreInRecord": [
+    0,
+    2
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "A.C. ChievoVerona = AC ChievoVerona (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946041,
+   "revid": 1385103416,
+   "cell": "match_CAG_FIO",
+   "line": 505,
+   "scoreInRevision": [
+    2,
+    1
+   ],
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 2946042,
+   "revid": 1385103416,
+   "cell": "match_CAG_GEN",
+   "line": 506,
+   "scoreInRevision": [
+    2,
+    1
+   ],
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Genoa C.F.C. = Genoa CFC (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946043,
+   "revid": 1385103416,
+   "cell": "match_CAG_INT",
+   "line": 507,
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 2946044,
+   "revid": 1385103416,
+   "cell": "match_CAG_JUV",
+   "line": 508,
+   "scoreInRevision": [
+    1,
+    3
+   ],
+   "scoreInRecord": [
+    1,
+    3
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 2946045,
+   "revid": 1385103416,
+   "cell": "match_CAG_LAZ",
+   "line": 509,
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "S.S. Lazio = SS Lazio (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946046,
+   "revid": 1385103416,
+   "cell": "match_CAG_MIL",
+   "line": 510,
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "A.C. Milan = AC Milan (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946047,
+   "revid": 1385103416,
+   "cell": "match_CAG_NAP",
+   "line": 511,
+   "scoreInRevision": [
+    0,
+    1
+   ],
+   "scoreInRecord": [
+    0,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "S.S.C. Napoli = SSC Napoli (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946048,
+   "revid": 1385103416,
+   "cell": "match_CAG_PAL",
+   "line": 512,
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "U.S. Città di Palermo = US Città di Palermo (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946049,
+   "revid": 1385103416,
+   "cell": "match_CAG_PAR",
+   "line": 513,
+   "scoreInRevision": [
+    0,
+    1
+   ],
+   "scoreInRecord": [
+    0,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Parma F.C. = Parma FC (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946050,
+   "revid": 1385103416,
+   "cell": "match_CAG_PES",
+   "line": 514,
+   "scoreInRevision": [
+    1,
+    2
+   ],
+   "scoreInRecord": [
+    1,
+    2
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 2946051,
+   "revid": 1385103416,
+   "cell": "match_CAG_ROM",
+   "line": 515,
+   "scoreInRevision": [
+    0,
+    3
+   ],
+   "scoreInRecord": [
+    0,
+    3
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "A.S. Roma = AS Roma (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946052,
+   "revid": 1385103416,
+   "cell": "match_CAG_SAM",
+   "line": 516,
+   "scoreInRevision": [
+    3,
+    1
+   ],
+   "scoreInRecord": [
+    3,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "U.C. Sampdoria = UC Sampdoria (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946053,
+   "revid": 1385103416,
+   "cell": "match_CAG_SIE",
+   "line": 517,
+   "scoreInRevision": [
+    4,
+    2
+   ],
+   "scoreInRecord": [
+    4,
+    2
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 2946054,
+   "revid": 1385103416,
+   "cell": "match_CAG_TOR",
+   "line": 518,
+   "scoreInRevision": [
+    4,
+    3
+   ],
+   "scoreInRecord": [
+    4,
+    3
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 2946055,
+   "revid": 1385103416,
+   "cell": "match_CAG_UDI",
+   "line": 519,
+   "scoreInRevision": [
+    0,
+    1
+   ],
+   "scoreInRecord": [
+    0,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 2946056,
+   "revid": 1385103416,
+   "cell": "match_CTN_ATA",
+   "line": 522,
+   "scoreInRevision": [
+    2,
+    1
+   ],
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Atalanta B.C. = Atalanta BC (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946057,
+   "revid": 1385103416,
+   "cell": "match_CTN_BOL",
+   "line": 523,
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Bologna F.C. 1909 = Bologna FC 1909 (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946058,
+   "revid": 1385103416,
+   "cell": "match_CTN_CAG",
+   "line": 524,
+   "scoreInRevision": [
+    0,
+    0
+   ],
+   "scoreInRecord": [
+    0,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 2946059,
+   "revid": 1385103416,
+   "cell": "match_CTN_CHV",
+   "line": 525,
+   "scoreInRevision": [
+    2,
+    1
+   ],
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "A.C. ChievoVerona = AC ChievoVerona (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946060,
+   "revid": 1385103416,
+   "cell": "match_CTN_FIO",
+   "line": 526,
+   "scoreInRevision": [
+    2,
+    1
+   ],
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 2946061,
+   "revid": 1385103416,
+   "cell": "match_CTN_GEN",
+   "line": 527,
+   "scoreInRevision": [
+    3,
+    2
+   ],
+   "scoreInRecord": [
+    3,
+    2
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Genoa C.F.C. = Genoa CFC (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946062,
+   "revid": 1385103416,
+   "cell": "match_CTN_INT",
+   "line": 528,
+   "scoreInRevision": [
+    2,
+    3
+   ],
+   "scoreInRecord": [
+    2,
+    3
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 2946063,
+   "revid": 1385103416,
+   "cell": "match_CTN_JUV",
+   "line": 529,
+   "scoreInRevision": [
+    0,
+    1
+   ],
+   "scoreInRecord": [
+    0,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 2946064,
+   "revid": 1385103416,
+   "cell": "match_CTN_LAZ",
+   "line": 530,
+   "scoreInRevision": [
+    4,
+    0
+   ],
+   "scoreInRecord": [
+    4,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "S.S. Lazio = SS Lazio (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946065,
+   "revid": 1385103416,
+   "cell": "match_CTN_MIL",
+   "line": 531,
+   "scoreInRevision": [
+    1,
+    3
+   ],
+   "scoreInRecord": [
+    1,
+    3
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "A.C. Milan = AC Milan (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946066,
+   "revid": 1385103416,
+   "cell": "match_CTN_NAP",
+   "line": 532,
+   "scoreInRevision": [
+    0,
+    0
+   ],
+   "scoreInRecord": [
+    0,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "S.S.C. Napoli = SSC Napoli (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946067,
+   "revid": 1385103416,
+   "cell": "match_CTN_PAL",
+   "line": 533,
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "U.S. Città di Palermo = US Città di Palermo (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946068,
+   "revid": 1385103416,
+   "cell": "match_CTN_PAR",
+   "line": 534,
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Parma F.C. = Parma FC (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946069,
+   "revid": 1385103416,
+   "cell": "match_CTN_PES",
+   "line": 535,
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 2946070,
+   "revid": 1385103416,
+   "cell": "match_CTN_ROM",
+   "line": 536,
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "A.S. Roma = AS Roma (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946071,
+   "revid": 1385103416,
+   "cell": "match_CTN_SAM",
+   "line": 537,
+   "scoreInRevision": [
+    3,
+    1
+   ],
+   "scoreInRecord": [
+    3,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "U.C. Sampdoria = UC Sampdoria (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946072,
+   "revid": 1385103416,
+   "cell": "match_CTN_SIE",
+   "line": 538,
+   "scoreInRevision": [
+    3,
+    0
+   ],
+   "scoreInRecord": [
+    3,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 2946073,
+   "revid": 1385103416,
+   "cell": "match_CTN_TOR",
+   "line": 539,
+   "scoreInRevision": [
+    0,
+    0
+   ],
+   "scoreInRecord": [
+    0,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 2946074,
+   "revid": 1385103416,
+   "cell": "match_CTN_UDI",
+   "line": 540,
+   "scoreInRevision": [
+    3,
+    1
+   ],
+   "scoreInRecord": [
+    3,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 2946075,
+   "revid": 1385103416,
+   "cell": "match_CHV_ATA",
+   "line": 543,
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "A.C. ChievoVerona = AC ChievoVerona (same title up to punctuation)",
+    "Atalanta B.C. = Atalanta BC (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946076,
+   "revid": 1385103416,
+   "cell": "match_CHV_BOL",
+   "line": 544,
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "A.C. ChievoVerona = AC ChievoVerona (same title up to punctuation)",
+    "Bologna F.C. 1909 = Bologna FC 1909 (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946077,
+   "revid": 1385103416,
+   "cell": "match_CHV_CAG",
+   "line": 545,
+   "scoreInRevision": [
+    0,
+    0
+   ],
+   "scoreInRecord": [
+    0,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "A.C. ChievoVerona = AC ChievoVerona (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946078,
+   "revid": 1385103416,
+   "cell": "match_CHV_CTN",
+   "line": 546,
+   "scoreInRevision": [
+    0,
+    0
+   ],
+   "scoreInRecord": [
+    0,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "A.C. ChievoVerona = AC ChievoVerona (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946079,
+   "revid": 1385103416,
+   "cell": "match_CHV_FIO",
+   "line": 547,
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "A.C. ChievoVerona = AC ChievoVerona (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946080,
+   "revid": 1385103416,
+   "cell": "match_CHV_GEN",
+   "line": 548,
+   "scoreInRevision": [
+    0,
+    1
+   ],
+   "scoreInRecord": [
+    0,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "A.C. ChievoVerona = AC ChievoVerona (same title up to punctuation)",
+    "Genoa C.F.C. = Genoa CFC (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946081,
+   "revid": 1385103416,
+   "cell": "match_CHV_INT",
+   "line": 549,
+   "scoreInRevision": [
+    0,
+    2
+   ],
+   "scoreInRecord": [
+    0,
+    2
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "A.C. ChievoVerona = AC ChievoVerona (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946082,
+   "revid": 1385103416,
+   "cell": "match_CHV_JUV",
+   "line": 550,
+   "scoreInRevision": [
+    1,
+    2
+   ],
+   "scoreInRecord": [
+    1,
+    2
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "A.C. ChievoVerona = AC ChievoVerona (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946083,
+   "revid": 1385103416,
+   "cell": "match_CHV_LAZ",
+   "line": 551,
+   "scoreInRevision": [
+    1,
+    3
+   ],
+   "scoreInRecord": [
+    1,
+    3
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "A.C. ChievoVerona = AC ChievoVerona (same title up to punctuation)",
+    "S.S. Lazio = SS Lazio (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946084,
+   "revid": 1385103416,
+   "cell": "match_CHV_MIL",
+   "line": 552,
+   "scoreInRevision": [
+    0,
+    1
+   ],
+   "scoreInRecord": [
+    0,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "A.C. ChievoVerona = AC ChievoVerona (same title up to punctuation)",
+    "A.C. Milan = AC Milan (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946085,
+   "revid": 1385103416,
+   "cell": "match_CHV_NAP",
+   "line": 553,
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "A.C. ChievoVerona = AC ChievoVerona (same title up to punctuation)",
+    "S.S.C. Napoli = SSC Napoli (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946086,
+   "revid": 1385103416,
+   "cell": "match_CHV_PAL",
+   "line": 554,
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "A.C. ChievoVerona = AC ChievoVerona (same title up to punctuation)",
+    "U.S. Città di Palermo = US Città di Palermo (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946087,
+   "revid": 1385103416,
+   "cell": "match_CHV_PAR",
+   "line": 555,
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "A.C. ChievoVerona = AC ChievoVerona (same title up to punctuation)",
+    "Parma F.C. = Parma FC (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946088,
+   "revid": 1385103416,
+   "cell": "match_CHV_PES",
+   "line": 556,
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "A.C. ChievoVerona = AC ChievoVerona (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946089,
+   "revid": 1385103416,
+   "cell": "match_CHV_ROM",
+   "line": 557,
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "A.C. ChievoVerona = AC ChievoVerona (same title up to punctuation)",
+    "A.S. Roma = AS Roma (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946090,
+   "revid": 1385103416,
+   "cell": "match_CHV_SAM",
+   "line": 558,
+   "scoreInRevision": [
+    2,
+    1
+   ],
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "A.C. ChievoVerona = AC ChievoVerona (same title up to punctuation)",
+    "U.C. Sampdoria = UC Sampdoria (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946091,
+   "revid": 1385103416,
+   "cell": "match_CHV_SIE",
+   "line": 559,
+   "scoreInRevision": [
+    0,
+    0
+   ],
+   "scoreInRecord": [
+    0,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "A.C. ChievoVerona = AC ChievoVerona (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946092,
+   "revid": 1385103416,
+   "cell": "match_CHV_TOR",
+   "line": 560,
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "A.C. ChievoVerona = AC ChievoVerona (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946093,
+   "revid": 1385103416,
+   "cell": "match_CHV_UDI",
+   "line": 561,
+   "scoreInRevision": [
+    2,
+    2
+   ],
+   "scoreInRecord": [
+    2,
+    2
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "A.C. ChievoVerona = AC ChievoVerona (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946094,
+   "revid": 1385103416,
+   "cell": "match_FIO_ATA",
+   "line": 564,
+   "scoreInRevision": [
+    4,
+    1
+   ],
+   "scoreInRecord": [
+    4,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Atalanta B.C. = Atalanta BC (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946095,
+   "revid": 1385103416,
+   "cell": "match_FIO_BOL",
+   "line": 565,
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Bologna F.C. 1909 = Bologna FC 1909 (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946096,
+   "revid": 1385103416,
+   "cell": "match_FIO_CAG",
+   "line": 566,
+   "scoreInRevision": [
+    4,
+    1
+   ],
+   "scoreInRecord": [
+    4,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 2946097,
+   "revid": 1385103416,
+   "cell": "match_FIO_CTN",
+   "line": 567,
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 2946098,
+   "revid": 1385103416,
+   "cell": "match_FIO_CHV",
+   "line": 568,
+   "scoreInRevision": [
+    2,
+    1
+   ],
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "A.C. ChievoVerona = AC ChievoVerona (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946099,
+   "revid": 1385103416,
+   "cell": "match_FIO_GEN",
+   "line": 569,
+   "scoreInRevision": [
+    3,
+    2
+   ],
+   "scoreInRecord": [
+    3,
+    2
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Genoa C.F.C. = Genoa CFC (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946100,
+   "revid": 1385103416,
+   "cell": "match_FIO_INT",
+   "line": 570,
+   "scoreInRevision": [
+    4,
+    1
+   ],
+   "scoreInRecord": [
+    4,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 2946101,
+   "revid": 1385103416,
+   "cell": "match_FIO_JUV",
+   "line": 571,
+   "scoreInRevision": [
+    0,
+    0
+   ],
+   "scoreInRecord": [
+    0,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 2946102,
+   "revid": 1385103416,
+   "cell": "match_FIO_LAZ",
+   "line": 572,
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "S.S. Lazio = SS Lazio (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946103,
+   "revid": 1385103416,
+   "cell": "match_FIO_MIL",
+   "line": 573,
+   "scoreInRevision": [
+    2,
+    2
+   ],
+   "scoreInRecord": [
+    2,
+    2
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "A.C. Milan = AC Milan (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946104,
+   "revid": 1385103416,
+   "cell": "match_FIO_NAP",
+   "line": 574,
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "S.S.C. Napoli = SSC Napoli (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946105,
+   "revid": 1385103416,
+   "cell": "match_FIO_PAL",
+   "line": 575,
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "U.S. Città di Palermo = US Città di Palermo (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946106,
+   "revid": 1385103416,
+   "cell": "match_FIO_PAR",
+   "line": 576,
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Parma F.C. = Parma FC (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946107,
+   "revid": 1385103416,
+   "cell": "match_FIO_PES",
+   "line": 577,
+   "scoreInRevision": [
+    0,
+    2
+   ],
+   "scoreInRecord": [
+    0,
+    2
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 2946108,
+   "revid": 1385103416,
+   "cell": "match_FIO_ROM",
+   "line": 578,
+   "scoreInRevision": [
+    0,
+    1
+   ],
+   "scoreInRecord": [
+    0,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "A.S. Roma = AS Roma (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946109,
+   "revid": 1385103416,
+   "cell": "match_FIO_SAM",
+   "line": 579,
+   "scoreInRevision": [
+    2,
+    2
+   ],
+   "scoreInRecord": [
+    2,
+    2
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "U.C. Sampdoria = UC Sampdoria (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946110,
+   "revid": 1385103416,
+   "cell": "match_FIO_SIE",
+   "line": 580,
+   "scoreInRevision": [
+    4,
+    1
+   ],
+   "scoreInRecord": [
+    4,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 2946111,
+   "revid": 1385103416,
+   "cell": "match_FIO_TOR",
+   "line": 581,
+   "scoreInRevision": [
+    4,
+    3
+   ],
+   "scoreInRecord": [
+    4,
+    3
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 2946112,
+   "revid": 1385103416,
+   "cell": "match_FIO_UDI",
+   "line": 582,
+   "scoreInRevision": [
+    2,
+    1
+   ],
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 2946113,
+   "revid": 1385103416,
+   "cell": "match_GEN_ATA",
+   "line": 585,
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Genoa C.F.C. = Genoa CFC (same title up to punctuation)",
+    "Atalanta B.C. = Atalanta BC (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946114,
+   "revid": 1385103416,
+   "cell": "match_GEN_BOL",
+   "line": 586,
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Genoa C.F.C. = Genoa CFC (same title up to punctuation)",
+    "Bologna F.C. 1909 = Bologna FC 1909 (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946115,
+   "revid": 1385103416,
+   "cell": "match_GEN_CAG",
+   "line": 587,
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Genoa C.F.C. = Genoa CFC (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946116,
+   "revid": 1385103416,
+   "cell": "match_GEN_CTN",
+   "line": 588,
+   "scoreInRevision": [
+    0,
+    2
+   ],
+   "scoreInRecord": [
+    0,
+    2
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Genoa C.F.C. = Genoa CFC (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946117,
+   "revid": 1385103416,
+   "cell": "match_GEN_CHV",
+   "line": 589,
+   "scoreInRevision": [
+    2,
+    4
+   ],
+   "scoreInRecord": [
+    2,
+    4
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Genoa C.F.C. = Genoa CFC (same title up to punctuation)",
+    "A.C. ChievoVerona = AC ChievoVerona (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946118,
+   "revid": 1385103416,
+   "cell": "match_GEN_FIO",
+   "line": 590,
+   "scoreInRevision": [
+    0,
+    1
+   ],
+   "scoreInRecord": [
+    0,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Genoa C.F.C. = Genoa CFC (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946119,
+   "revid": 1385103416,
+   "cell": "match_GEN_INT",
+   "line": 591,
+   "scoreInRevision": [
+    0,
+    0
+   ],
+   "scoreInRecord": [
+    0,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Genoa C.F.C. = Genoa CFC (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946120,
+   "revid": 1385103416,
+   "cell": "match_GEN_JUV",
+   "line": 592,
+   "scoreInRevision": [
+    1,
+    3
+   ],
+   "scoreInRecord": [
+    1,
+    3
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Genoa C.F.C. = Genoa CFC (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946121,
+   "revid": 1385103416,
+   "cell": "match_GEN_LAZ",
+   "line": 593,
+   "scoreInRevision": [
+    3,
+    2
+   ],
+   "scoreInRecord": [
+    3,
+    2
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Genoa C.F.C. = Genoa CFC (same title up to punctuation)",
+    "S.S. Lazio = SS Lazio (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946122,
+   "revid": 1385103416,
+   "cell": "match_GEN_MIL",
+   "line": 594,
+   "scoreInRevision": [
+    0,
+    2
+   ],
+   "scoreInRecord": [
+    0,
+    2
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Genoa C.F.C. = Genoa CFC (same title up to punctuation)",
+    "A.C. Milan = AC Milan (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946123,
+   "revid": 1385103416,
+   "cell": "match_GEN_NAP",
+   "line": 595,
+   "scoreInRevision": [
+    2,
+    4
+   ],
+   "scoreInRecord": [
+    2,
+    4
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Genoa C.F.C. = Genoa CFC (same title up to punctuation)",
+    "S.S.C. Napoli = SSC Napoli (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946124,
+   "revid": 1385103416,
+   "cell": "match_GEN_PAL",
+   "line": 596,
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Genoa C.F.C. = Genoa CFC (same title up to punctuation)",
+    "U.S. Città di Palermo = US Città di Palermo (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946125,
+   "revid": 1385103416,
+   "cell": "match_GEN_PAR",
+   "line": 597,
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Genoa C.F.C. = Genoa CFC (same title up to punctuation)",
+    "Parma F.C. = Parma FC (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946126,
+   "revid": 1385103416,
+   "cell": "match_GEN_PES",
+   "line": 598,
+   "scoreInRevision": [
+    4,
+    1
+   ],
+   "scoreInRecord": [
+    4,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Genoa C.F.C. = Genoa CFC (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946127,
+   "revid": 1385103416,
+   "cell": "match_GEN_ROM",
+   "line": 599,
+   "scoreInRevision": [
+    2,
+    4
+   ],
+   "scoreInRecord": [
+    2,
+    4
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Genoa C.F.C. = Genoa CFC (same title up to punctuation)",
+    "A.S. Roma = AS Roma (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946128,
+   "revid": 1385103416,
+   "cell": "match_GEN_SAM",
+   "line": 600,
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Genoa C.F.C. = Genoa CFC (same title up to punctuation)",
+    "U.C. Sampdoria = UC Sampdoria (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946129,
+   "revid": 1385103416,
+   "cell": "match_GEN_SIE",
+   "line": 601,
+   "scoreInRevision": [
+    2,
+    2
+   ],
+   "scoreInRecord": [
+    2,
+    2
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Genoa C.F.C. = Genoa CFC (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946130,
+   "revid": 1385103416,
+   "cell": "match_GEN_TOR",
+   "line": 602,
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Genoa C.F.C. = Genoa CFC (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946131,
+   "revid": 1385103416,
+   "cell": "match_GEN_UDI",
+   "line": 603,
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Genoa C.F.C. = Genoa CFC (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946132,
+   "revid": 1385103416,
+   "cell": "match_INT_ATA",
+   "line": 606,
+   "scoreInRevision": [
+    3,
+    4
+   ],
+   "scoreInRecord": [
+    3,
+    4
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Atalanta B.C. = Atalanta BC (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946133,
+   "revid": 1385103416,
+   "cell": "match_INT_BOL",
+   "line": 607,
+   "scoreInRevision": [
+    0,
+    1
+   ],
+   "scoreInRecord": [
+    0,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Bologna F.C. 1909 = Bologna FC 1909 (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946134,
+   "revid": 1385103416,
+   "cell": "match_INT_CAG",
+   "line": 608,
+   "scoreInRevision": [
+    2,
+    2
+   ],
+   "scoreInRecord": [
+    2,
+    2
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 2946135,
+   "revid": 1385103416,
+   "cell": "match_INT_CTN",
+   "line": 609,
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 2946136,
+   "revid": 1385103416,
+   "cell": "match_INT_CHV",
+   "line": 610,
+   "scoreInRevision": [
+    3,
+    1
+   ],
+   "scoreInRecord": [
+    3,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "A.C. ChievoVerona = AC ChievoVerona (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946137,
+   "revid": 1385103416,
+   "cell": "match_INT_FIO",
+   "line": 611,
+   "scoreInRevision": [
+    2,
+    1
+   ],
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 2946138,
+   "revid": 1385103416,
+   "cell": "match_INT_GEN",
+   "line": 612,
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Genoa C.F.C. = Genoa CFC (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946139,
+   "revid": 1385103416,
+   "cell": "match_INT_JUV",
+   "line": 613,
+   "scoreInRevision": [
+    1,
+    2
+   ],
+   "scoreInRecord": [
+    1,
+    2
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 2946140,
+   "revid": 1385103416,
+   "cell": "match_INT_LAZ",
+   "line": 614,
+   "scoreInRevision": [
+    1,
+    3
+   ],
+   "scoreInRecord": [
+    1,
+    3
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "S.S. Lazio = SS Lazio (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946141,
+   "revid": 1385103416,
+   "cell": "match_INT_MIL",
+   "line": 615,
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "A.C. Milan = AC Milan (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946142,
+   "revid": 1385103416,
+   "cell": "match_INT_NAP",
+   "line": 616,
+   "scoreInRevision": [
+    2,
+    1
+   ],
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "S.S.C. Napoli = SSC Napoli (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946143,
+   "revid": 1385103416,
+   "cell": "match_INT_PAL",
+   "line": 617,
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "U.S. Città di Palermo = US Città di Palermo (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946144,
+   "revid": 1385103416,
+   "cell": "match_INT_PAR",
+   "line": 618,
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Parma F.C. = Parma FC (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946145,
+   "revid": 1385103416,
+   "cell": "match_INT_PES",
+   "line": 619,
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 2946146,
+   "revid": 1385103416,
+   "cell": "match_INT_ROM",
+   "line": 620,
+   "scoreInRevision": [
+    1,
+    3
+   ],
+   "scoreInRecord": [
+    1,
+    3
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "A.S. Roma = AS Roma (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946147,
+   "revid": 1385103416,
+   "cell": "match_INT_SAM",
+   "line": 621,
+   "scoreInRevision": [
+    3,
+    2
+   ],
+   "scoreInRecord": [
+    3,
+    2
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "U.C. Sampdoria = UC Sampdoria (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946148,
+   "revid": 1385103416,
+   "cell": "match_INT_SIE",
+   "line": 622,
+   "scoreInRevision": [
+    0,
+    2
+   ],
+   "scoreInRecord": [
+    0,
+    2
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 2946149,
+   "revid": 1385103416,
+   "cell": "match_INT_TOR",
+   "line": 623,
+   "scoreInRevision": [
+    2,
+    2
+   ],
+   "scoreInRecord": [
+    2,
+    2
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 2946150,
+   "revid": 1385103416,
+   "cell": "match_INT_UDI",
+   "line": 624,
+   "scoreInRevision": [
+    2,
+    5
+   ],
+   "scoreInRecord": [
+    2,
+    5
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 2946151,
+   "revid": 1385103416,
+   "cell": "match_JUV_ATA",
+   "line": 627,
+   "scoreInRevision": [
+    3,
+    0
+   ],
+   "scoreInRecord": [
+    3,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Atalanta B.C. = Atalanta BC (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946152,
+   "revid": 1385103416,
+   "cell": "match_JUV_BOL",
+   "line": 628,
+   "scoreInRevision": [
+    2,
+    1
+   ],
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Bologna F.C. 1909 = Bologna FC 1909 (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946153,
+   "revid": 1385103416,
+   "cell": "match_JUV_CAG",
+   "line": 629,
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 2946154,
+   "revid": 1385103416,
+   "cell": "match_JUV_CTN",
+   "line": 630,
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 2946155,
+   "revid": 1385103416,
+   "cell": "match_JUV_CHV",
+   "line": 631,
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "A.C. ChievoVerona = AC ChievoVerona (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946156,
+   "revid": 1385103416,
+   "cell": "match_JUV_FIO",
+   "line": 632,
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 2946157,
+   "revid": 1385103416,
+   "cell": "match_JUV_GEN",
+   "line": 633,
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Genoa C.F.C. = Genoa CFC (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946158,
+   "revid": 1385103416,
+   "cell": "match_JUV_INT",
+   "line": 634,
+   "scoreInRevision": [
+    1,
+    3
+   ],
+   "scoreInRecord": [
+    1,
+    3
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 2946159,
+   "revid": 1385103416,
+   "cell": "match_JUV_LAZ",
+   "line": 635,
+   "scoreInRevision": [
+    0,
+    0
+   ],
+   "scoreInRecord": [
+    0,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "S.S. Lazio = SS Lazio (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946160,
+   "revid": 1385103416,
+   "cell": "match_JUV_MIL",
+   "line": 636,
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "A.C. Milan = AC Milan (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946161,
+   "revid": 1385103416,
+   "cell": "match_JUV_NAP",
+   "line": 637,
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "S.S.C. Napoli = SSC Napoli (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946162,
+   "revid": 1385103416,
+   "cell": "match_JUV_PAL",
+   "line": 638,
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "U.S. Città di Palermo = US Città di Palermo (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946163,
+   "revid": 1385103416,
+   "cell": "match_JUV_PAR",
+   "line": 639,
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Parma F.C. = Parma FC (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946164,
+   "revid": 1385103416,
+   "cell": "match_JUV_PES",
+   "line": 640,
+   "scoreInRevision": [
+    2,
+    1
+   ],
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 2946165,
+   "revid": 1385103416,
+   "cell": "match_JUV_ROM",
+   "line": 641,
+   "scoreInRevision": [
+    4,
+    1
+   ],
+   "scoreInRecord": [
+    4,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "A.S. Roma = AS Roma (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946166,
+   "revid": 1385103416,
+   "cell": "match_JUV_SAM",
+   "line": 642,
+   "scoreInRevision": [
+    1,
+    2
+   ],
+   "scoreInRecord": [
+    1,
+    2
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "U.C. Sampdoria = UC Sampdoria (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946167,
+   "revid": 1385103416,
+   "cell": "match_JUV_SIE",
+   "line": 643,
+   "scoreInRevision": [
+    3,
+    0
+   ],
+   "scoreInRecord": [
+    3,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 2946168,
+   "revid": 1385103416,
+   "cell": "match_JUV_TOR",
+   "line": 644,
+   "scoreInRevision": [
+    3,
+    0
+   ],
+   "scoreInRecord": [
+    3,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 2946169,
+   "revid": 1385103416,
+   "cell": "match_JUV_UDI",
+   "line": 645,
+   "scoreInRevision": [
+    4,
+    0
+   ],
+   "scoreInRecord": [
+    4,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 2946170,
+   "revid": 1385103416,
+   "cell": "match_LAZ_ATA",
+   "line": 648,
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "S.S. Lazio = SS Lazio (same title up to punctuation)",
+    "Atalanta B.C. = Atalanta BC (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946171,
+   "revid": 1385103416,
+   "cell": "match_LAZ_BOL",
+   "line": 649,
+   "scoreInRevision": [
+    6,
+    0
+   ],
+   "scoreInRecord": [
+    6,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "S.S. Lazio = SS Lazio (same title up to punctuation)",
+    "Bologna F.C. 1909 = Bologna FC 1909 (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946172,
+   "revid": 1385103416,
+   "cell": "match_LAZ_CAG",
+   "line": 650,
+   "scoreInRevision": [
+    2,
+    1
+   ],
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "S.S. Lazio = SS Lazio (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946173,
+   "revid": 1385103416,
+   "cell": "match_LAZ_CTN",
+   "line": 651,
+   "scoreInRevision": [
+    2,
+    1
+   ],
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "S.S. Lazio = SS Lazio (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946174,
+   "revid": 1385103416,
+   "cell": "match_LAZ_CHV",
+   "line": 652,
+   "scoreInRevision": [
+    0,
+    1
+   ],
+   "scoreInRecord": [
+    0,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "S.S. Lazio = SS Lazio (same title up to punctuation)",
+    "A.C. ChievoVerona = AC ChievoVerona (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946175,
+   "revid": 1385103416,
+   "cell": "match_LAZ_FIO",
+   "line": 653,
+   "scoreInRevision": [
+    0,
+    2
+   ],
+   "scoreInRecord": [
+    0,
+    2
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "S.S. Lazio = SS Lazio (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946176,
+   "revid": 1385103416,
+   "cell": "match_LAZ_GEN",
+   "line": 654,
+   "scoreInRevision": [
+    0,
+    1
+   ],
+   "scoreInRecord": [
+    0,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "S.S. Lazio = SS Lazio (same title up to punctuation)",
+    "Genoa C.F.C. = Genoa CFC (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946177,
+   "revid": 1385103416,
+   "cell": "match_LAZ_INT",
+   "line": 655,
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "S.S. Lazio = SS Lazio (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946178,
+   "revid": 1385103416,
+   "cell": "match_LAZ_JUV",
+   "line": 656,
+   "scoreInRevision": [
+    0,
+    2
+   ],
+   "scoreInRecord": [
+    0,
+    2
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "S.S. Lazio = SS Lazio (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946179,
+   "revid": 1385103416,
+   "cell": "match_LAZ_MIL",
+   "line": 657,
+   "scoreInRevision": [
+    3,
+    2
+   ],
+   "scoreInRecord": [
+    3,
+    2
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "S.S. Lazio = SS Lazio (same title up to punctuation)",
+    "A.C. Milan = AC Milan (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946180,
+   "revid": 1385103416,
+   "cell": "match_LAZ_NAP",
+   "line": 658,
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "S.S. Lazio = SS Lazio (same title up to punctuation)",
+    "S.S.C. Napoli = SSC Napoli (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946181,
+   "revid": 1385103416,
+   "cell": "match_LAZ_PAL",
+   "line": 659,
+   "scoreInRevision": [
+    3,
+    0
+   ],
+   "scoreInRecord": [
+    3,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "S.S. Lazio = SS Lazio (same title up to punctuation)",
+    "U.S. Città di Palermo = US Città di Palermo (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946182,
+   "revid": 1385103416,
+   "cell": "match_LAZ_PAR",
+   "line": 660,
+   "scoreInRevision": [
+    2,
+    1
+   ],
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "S.S. Lazio = SS Lazio (same title up to punctuation)",
+    "Parma F.C. = Parma FC (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946183,
+   "revid": 1385103416,
+   "cell": "match_LAZ_PES",
+   "line": 661,
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "S.S. Lazio = SS Lazio (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946184,
+   "revid": 1385103416,
+   "cell": "match_LAZ_ROM",
+   "line": 662,
+   "scoreInRevision": [
+    3,
+    2
+   ],
+   "scoreInRecord": [
+    3,
+    2
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "S.S. Lazio = SS Lazio (same title up to punctuation)",
+    "A.S. Roma = AS Roma (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946185,
+   "revid": 1385103416,
+   "cell": "match_LAZ_SAM",
+   "line": 663,
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "S.S. Lazio = SS Lazio (same title up to punctuation)",
+    "U.C. Sampdoria = UC Sampdoria (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946186,
+   "revid": 1385103416,
+   "cell": "match_LAZ_SIE",
+   "line": 664,
+   "scoreInRevision": [
+    2,
+    1
+   ],
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "S.S. Lazio = SS Lazio (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946187,
+   "revid": 1385103416,
+   "cell": "match_LAZ_TOR",
+   "line": 665,
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "S.S. Lazio = SS Lazio (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946188,
+   "revid": 1385103416,
+   "cell": "match_LAZ_UDI",
+   "line": 666,
+   "scoreInRevision": [
+    3,
+    0
+   ],
+   "scoreInRecord": [
+    3,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "S.S. Lazio = SS Lazio (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946189,
+   "revid": 1385103416,
+   "cell": "match_MIL_ATA",
+   "line": 669,
+   "scoreInRevision": [
+    0,
+    1
+   ],
+   "scoreInRecord": [
+    0,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "A.C. Milan = AC Milan (same title up to punctuation)",
+    "Atalanta B.C. = Atalanta BC (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946190,
+   "revid": 1385103416,
+   "cell": "match_MIL_BOL",
+   "line": 670,
+   "scoreInRevision": [
+    2,
+    1
+   ],
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "A.C. Milan = AC Milan (same title up to punctuation)",
+    "Bologna F.C. 1909 = Bologna FC 1909 (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946191,
+   "revid": 1385103416,
+   "cell": "match_MIL_CAG",
+   "line": 671,
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "A.C. Milan = AC Milan (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946192,
+   "revid": 1385103416,
+   "cell": "match_MIL_CTN",
+   "line": 672,
+   "scoreInRevision": [
+    4,
+    2
+   ],
+   "scoreInRecord": [
+    4,
+    2
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "A.C. Milan = AC Milan (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946193,
+   "revid": 1385103416,
+   "cell": "match_MIL_CHV",
+   "line": 673,
+   "scoreInRevision": [
+    5,
+    1
+   ],
+   "scoreInRecord": [
+    5,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "A.C. Milan = AC Milan (same title up to punctuation)",
+    "A.C. ChievoVerona = AC ChievoVerona (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946194,
+   "revid": 1385103416,
+   "cell": "match_MIL_FIO",
+   "line": 674,
+   "scoreInRevision": [
+    1,
+    3
+   ],
+   "scoreInRecord": [
+    1,
+    3
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "A.C. Milan = AC Milan (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946195,
+   "revid": 1385103416,
+   "cell": "match_MIL_GEN",
+   "line": 675,
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "A.C. Milan = AC Milan (same title up to punctuation)",
+    "Genoa C.F.C. = Genoa CFC (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946196,
+   "revid": 1385103416,
+   "cell": "match_MIL_INT",
+   "line": 676,
+   "scoreInRevision": [
+    0,
+    1
+   ],
+   "scoreInRecord": [
+    0,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "A.C. Milan = AC Milan (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946197,
+   "revid": 1385103416,
+   "cell": "match_MIL_JUV",
+   "line": 677,
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "A.C. Milan = AC Milan (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946198,
+   "revid": 1385103416,
+   "cell": "match_MIL_LAZ",
+   "line": 678,
+   "scoreInRevision": [
+    3,
+    0
+   ],
+   "scoreInRecord": [
+    3,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "A.C. Milan = AC Milan (same title up to punctuation)",
+    "S.S. Lazio = SS Lazio (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946199,
+   "revid": 1385103416,
+   "cell": "match_MIL_NAP",
+   "line": 679,
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "A.C. Milan = AC Milan (same title up to punctuation)",
+    "S.S.C. Napoli = SSC Napoli (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946200,
+   "revid": 1385103416,
+   "cell": "match_MIL_PAL",
+   "line": 680,
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "A.C. Milan = AC Milan (same title up to punctuation)",
+    "U.S. Città di Palermo = US Città di Palermo (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946201,
+   "revid": 1385103416,
+   "cell": "match_MIL_PAR",
+   "line": 681,
+   "scoreInRevision": [
+    2,
+    1
+   ],
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "A.C. Milan = AC Milan (same title up to punctuation)",
+    "Parma F.C. = Parma FC (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946202,
+   "revid": 1385103416,
+   "cell": "match_MIL_PES",
+   "line": 682,
+   "scoreInRevision": [
+    4,
+    1
+   ],
+   "scoreInRecord": [
+    4,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "A.C. Milan = AC Milan (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946203,
+   "revid": 1385103416,
+   "cell": "match_MIL_ROM",
+   "line": 683,
+   "scoreInRevision": [
+    0,
+    0
+   ],
+   "scoreInRecord": [
+    0,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "A.C. Milan = AC Milan (same title up to punctuation)",
+    "A.S. Roma = AS Roma (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946204,
+   "revid": 1385103416,
+   "cell": "match_MIL_SAM",
+   "line": 684,
+   "scoreInRevision": [
+    0,
+    1
+   ],
+   "scoreInRecord": [
+    0,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "A.C. Milan = AC Milan (same title up to punctuation)",
+    "U.C. Sampdoria = UC Sampdoria (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946205,
+   "revid": 1385103416,
+   "cell": "match_MIL_SIE",
+   "line": 685,
+   "scoreInRevision": [
+    2,
+    1
+   ],
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "A.C. Milan = AC Milan (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946206,
+   "revid": 1385103416,
+   "cell": "match_MIL_TOR",
+   "line": 686,
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "A.C. Milan = AC Milan (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946207,
+   "revid": 1385103416,
+   "cell": "match_MIL_UDI",
+   "line": 687,
+   "scoreInRevision": [
+    2,
+    1
+   ],
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "A.C. Milan = AC Milan (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946208,
+   "revid": 1385103416,
+   "cell": "match_NAP_ATA",
+   "line": 690,
+   "scoreInRevision": [
+    3,
+    2
+   ],
+   "scoreInRecord": [
+    3,
+    2
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "S.S.C. Napoli = SSC Napoli (same title up to punctuation)",
+    "Atalanta B.C. = Atalanta BC (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946209,
+   "revid": 1385103416,
+   "cell": "match_NAP_BOL",
+   "line": 691,
+   "scoreInRevision": [
+    2,
+    3
+   ],
+   "scoreInRecord": [
+    2,
+    3
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "S.S.C. Napoli = SSC Napoli (same title up to punctuation)",
+    "Bologna F.C. 1909 = Bologna FC 1909 (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946210,
+   "revid": 1385103416,
+   "cell": "match_NAP_CAG",
+   "line": 692,
+   "scoreInRevision": [
+    3,
+    2
+   ],
+   "scoreInRecord": [
+    3,
+    2
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "S.S.C. Napoli = SSC Napoli (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946211,
+   "revid": 1385103416,
+   "cell": "match_NAP_CTN",
+   "line": 693,
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "S.S.C. Napoli = SSC Napoli (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946212,
+   "revid": 1385103416,
+   "cell": "match_NAP_CHV",
+   "line": 694,
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "S.S.C. Napoli = SSC Napoli (same title up to punctuation)",
+    "A.C. ChievoVerona = AC ChievoVerona (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946213,
+   "revid": 1385103416,
+   "cell": "match_NAP_FIO",
+   "line": 695,
+   "scoreInRevision": [
+    2,
+    1
+   ],
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "S.S.C. Napoli = SSC Napoli (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946214,
+   "revid": 1385103416,
+   "cell": "match_NAP_GEN",
+   "line": 696,
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "S.S.C. Napoli = SSC Napoli (same title up to punctuation)",
+    "Genoa C.F.C. = Genoa CFC (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946215,
+   "revid": 1385103416,
+   "cell": "match_NAP_INT",
+   "line": 697,
+   "scoreInRevision": [
+    3,
+    1
+   ],
+   "scoreInRecord": [
+    3,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "S.S.C. Napoli = SSC Napoli (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946216,
+   "revid": 1385103416,
+   "cell": "match_NAP_JUV",
+   "line": 698,
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "S.S.C. Napoli = SSC Napoli (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946217,
+   "revid": 1385103416,
+   "cell": "match_NAP_LAZ",
+   "line": 699,
+   "scoreInRevision": [
+    3,
+    0
+   ],
+   "scoreInRecord": [
+    3,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "S.S.C. Napoli = SSC Napoli (same title up to punctuation)",
+    "S.S. Lazio = SS Lazio (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946218,
+   "revid": 1385103416,
+   "cell": "match_NAP_MIL",
+   "line": 700,
+   "scoreInRevision": [
+    2,
+    2
+   ],
+   "scoreInRecord": [
+    2,
+    2
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "S.S.C. Napoli = SSC Napoli (same title up to punctuation)",
+    "A.C. Milan = AC Milan (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946219,
+   "revid": 1385103416,
+   "cell": "match_NAP_PAL",
+   "line": 701,
+   "scoreInRevision": [
+    3,
+    0
+   ],
+   "scoreInRecord": [
+    3,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "S.S.C. Napoli = SSC Napoli (same title up to punctuation)",
+    "U.S. Città di Palermo = US Città di Palermo (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946220,
+   "revid": 1385103416,
+   "cell": "match_NAP_PAR",
+   "line": 702,
+   "scoreInRevision": [
+    3,
+    1
+   ],
+   "scoreInRecord": [
+    3,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "S.S.C. Napoli = SSC Napoli (same title up to punctuation)",
+    "Parma F.C. = Parma FC (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946221,
+   "revid": 1385103416,
+   "cell": "match_NAP_PES",
+   "line": 703,
+   "scoreInRevision": [
+    5,
+    1
+   ],
+   "scoreInRecord": [
+    5,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "S.S.C. Napoli = SSC Napoli (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946222,
+   "revid": 1385103416,
+   "cell": "match_NAP_ROM",
+   "line": 704,
+   "scoreInRevision": [
+    4,
+    1
+   ],
+   "scoreInRecord": [
+    4,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "S.S.C. Napoli = SSC Napoli (same title up to punctuation)",
+    "A.S. Roma = AS Roma (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946223,
+   "revid": 1385103416,
+   "cell": "match_NAP_SAM",
+   "line": 705,
+   "scoreInRevision": [
+    0,
+    0
+   ],
+   "scoreInRecord": [
+    0,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "S.S.C. Napoli = SSC Napoli (same title up to punctuation)",
+    "U.C. Sampdoria = UC Sampdoria (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946224,
+   "revid": 1385103416,
+   "cell": "match_NAP_SIE",
+   "line": 706,
+   "scoreInRevision": [
+    2,
+    1
+   ],
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "S.S.C. Napoli = SSC Napoli (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946225,
+   "revid": 1385103416,
+   "cell": "match_NAP_TOR",
+   "line": 707,
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "S.S.C. Napoli = SSC Napoli (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946226,
+   "revid": 1385103416,
+   "cell": "match_NAP_UDI",
+   "line": 708,
+   "scoreInRevision": [
+    2,
+    1
+   ],
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "S.S.C. Napoli = SSC Napoli (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946227,
+   "revid": 1385103416,
+   "cell": "match_PAL_ATA",
+   "line": 711,
+   "scoreInRevision": [
+    1,
+    2
+   ],
+   "scoreInRecord": [
+    1,
+    2
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "U.S. Città di Palermo = US Città di Palermo (same title up to punctuation)",
+    "Atalanta B.C. = Atalanta BC (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946228,
+   "revid": 1385103416,
+   "cell": "match_PAL_BOL",
+   "line": 712,
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "U.S. Città di Palermo = US Città di Palermo (same title up to punctuation)",
+    "Bologna F.C. 1909 = Bologna FC 1909 (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946229,
+   "revid": 1385103416,
+   "cell": "match_PAL_CAG",
+   "line": 713,
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "U.S. Città di Palermo = US Città di Palermo (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946230,
+   "revid": 1385103416,
+   "cell": "match_PAL_CTN",
+   "line": 714,
+   "scoreInRevision": [
+    3,
+    1
+   ],
+   "scoreInRecord": [
+    3,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "U.S. Città di Palermo = US Città di Palermo (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946231,
+   "revid": 1385103416,
+   "cell": "match_PAL_CHV",
+   "line": 715,
+   "scoreInRevision": [
+    4,
+    1
+   ],
+   "scoreInRecord": [
+    4,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "U.S. Città di Palermo = US Città di Palermo (same title up to punctuation)",
+    "A.C. ChievoVerona = AC ChievoVerona (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946232,
+   "revid": 1385103416,
+   "cell": "match_PAL_FIO",
+   "line": 716,
+   "scoreInRevision": [
+    0,
+    3
+   ],
+   "scoreInRecord": [
+    0,
+    3
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "U.S. Città di Palermo = US Città di Palermo (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946233,
+   "revid": 1385103416,
+   "cell": "match_PAL_GEN",
+   "line": 717,
+   "scoreInRevision": [
+    0,
+    0
+   ],
+   "scoreInRecord": [
+    0,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "U.S. Città di Palermo = US Città di Palermo (same title up to punctuation)",
+    "Genoa C.F.C. = Genoa CFC (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946234,
+   "revid": 1385103416,
+   "cell": "match_PAL_INT",
+   "line": 718,
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "U.S. Città di Palermo = US Città di Palermo (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946235,
+   "revid": 1385103416,
+   "cell": "match_PAL_JUV",
+   "line": 719,
+   "scoreInRevision": [
+    0,
+    1
+   ],
+   "scoreInRecord": [
+    0,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "U.S. Città di Palermo = US Città di Palermo (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946236,
+   "revid": 1385103416,
+   "cell": "match_PAL_LAZ",
+   "line": 720,
+   "scoreInRevision": [
+    2,
+    2
+   ],
+   "scoreInRecord": [
+    2,
+    2
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "U.S. Città di Palermo = US Città di Palermo (same title up to punctuation)",
+    "S.S. Lazio = SS Lazio (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946237,
+   "revid": 1385103416,
+   "cell": "match_PAL_MIL",
+   "line": 721,
+   "scoreInRevision": [
+    2,
+    2
+   ],
+   "scoreInRecord": [
+    2,
+    2
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "U.S. Città di Palermo = US Città di Palermo (same title up to punctuation)",
+    "A.C. Milan = AC Milan (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946238,
+   "revid": 1385103416,
+   "cell": "match_PAL_NAP",
+   "line": 722,
+   "scoreInRevision": [
+    0,
+    3
+   ],
+   "scoreInRecord": [
+    0,
+    3
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "U.S. Città di Palermo = US Città di Palermo (same title up to punctuation)",
+    "S.S.C. Napoli = SSC Napoli (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946239,
+   "revid": 1385103416,
+   "cell": "match_PAL_PAR",
+   "line": 723,
+   "scoreInRevision": [
+    1,
+    3
+   ],
+   "scoreInRecord": [
+    1,
+    3
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "U.S. Città di Palermo = US Città di Palermo (same title up to punctuation)",
+    "Parma F.C. = Parma FC (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946240,
+   "revid": 1385103416,
+   "cell": "match_PAL_PES",
+   "line": 724,
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "U.S. Città di Palermo = US Città di Palermo (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946241,
+   "revid": 1385103416,
+   "cell": "match_PAL_ROM",
+   "line": 725,
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "U.S. Città di Palermo = US Città di Palermo (same title up to punctuation)",
+    "A.S. Roma = AS Roma (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946242,
+   "revid": 1385103416,
+   "cell": "match_PAL_SAM",
+   "line": 726,
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "U.S. Città di Palermo = US Città di Palermo (same title up to punctuation)",
+    "U.C. Sampdoria = UC Sampdoria (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946243,
+   "revid": 1385103416,
+   "cell": "match_PAL_SIE",
+   "line": 727,
+   "scoreInRevision": [
+    1,
+    2
+   ],
+   "scoreInRecord": [
+    1,
+    2
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "U.S. Città di Palermo = US Città di Palermo (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946244,
+   "revid": 1385103416,
+   "cell": "match_PAL_TOR",
+   "line": 728,
+   "scoreInRevision": [
+    0,
+    0
+   ],
+   "scoreInRecord": [
+    0,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "U.S. Città di Palermo = US Città di Palermo (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946245,
+   "revid": 1385103416,
+   "cell": "match_PAL_UDI",
+   "line": 729,
+   "scoreInRevision": [
+    2,
+    3
+   ],
+   "scoreInRecord": [
+    2,
+    3
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "U.S. Città di Palermo = US Città di Palermo (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946246,
+   "revid": 1385103416,
+   "cell": "match_PAR_ATA",
+   "line": 732,
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Parma F.C. = Parma FC (same title up to punctuation)",
+    "Atalanta B.C. = Atalanta BC (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946247,
+   "revid": 1385103416,
+   "cell": "match_PAR_BOL",
+   "line": 733,
+   "scoreInRevision": [
+    0,
+    2
+   ],
+   "scoreInRecord": [
+    0,
+    2
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Parma F.C. = Parma FC (same title up to punctuation)",
+    "Bologna F.C. 1909 = Bologna FC 1909 (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946248,
+   "revid": 1385103416,
+   "cell": "match_PAR_CAG",
+   "line": 734,
+   "scoreInRevision": [
+    4,
+    1
+   ],
+   "scoreInRecord": [
+    4,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Parma F.C. = Parma FC (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946249,
+   "revid": 1385103416,
+   "cell": "match_PAR_CTN",
+   "line": 735,
+   "scoreInRevision": [
+    1,
+    2
+   ],
+   "scoreInRecord": [
+    1,
+    2
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Parma F.C. = Parma FC (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946250,
+   "revid": 1385103416,
+   "cell": "match_PAR_CHV",
+   "line": 736,
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Parma F.C. = Parma FC (same title up to punctuation)",
+    "A.C. ChievoVerona = AC ChievoVerona (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946251,
+   "revid": 1385103416,
+   "cell": "match_PAR_FIO",
+   "line": 737,
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Parma F.C. = Parma FC (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946252,
+   "revid": 1385103416,
+   "cell": "match_PAR_GEN",
+   "line": 738,
+   "scoreInRevision": [
+    0,
+    0
+   ],
+   "scoreInRecord": [
+    0,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Parma F.C. = Parma FC (same title up to punctuation)",
+    "Genoa C.F.C. = Genoa CFC (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946253,
+   "revid": 1385103416,
+   "cell": "match_PAR_INT",
+   "line": 739,
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Parma F.C. = Parma FC (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946254,
+   "revid": 1385103416,
+   "cell": "match_PAR_JUV",
+   "line": 740,
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Parma F.C. = Parma FC (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946255,
+   "revid": 1385103416,
+   "cell": "match_PAR_LAZ",
+   "line": 741,
+   "scoreInRevision": [
+    0,
+    0
+   ],
+   "scoreInRecord": [
+    0,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Parma F.C. = Parma FC (same title up to punctuation)",
+    "S.S. Lazio = SS Lazio (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946256,
+   "revid": 1385103416,
+   "cell": "match_PAR_MIL",
+   "line": 742,
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Parma F.C. = Parma FC (same title up to punctuation)",
+    "A.C. Milan = AC Milan (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946257,
+   "revid": 1385103416,
+   "cell": "match_PAR_NAP",
+   "line": 743,
+   "scoreInRevision": [
+    1,
+    2
+   ],
+   "scoreInRecord": [
+    1,
+    2
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Parma F.C. = Parma FC (same title up to punctuation)",
+    "S.S.C. Napoli = SSC Napoli (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946258,
+   "revid": 1385103416,
+   "cell": "match_PAR_PAL",
+   "line": 744,
+   "scoreInRevision": [
+    2,
+    1
+   ],
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Parma F.C. = Parma FC (same title up to punctuation)",
+    "U.S. Città di Palermo = US Città di Palermo (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946259,
+   "revid": 1385103416,
+   "cell": "match_PAR_PES",
+   "line": 745,
+   "scoreInRevision": [
+    3,
+    0
+   ],
+   "scoreInRecord": [
+    3,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Parma F.C. = Parma FC (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946260,
+   "revid": 1385103416,
+   "cell": "match_PAR_ROM",
+   "line": 746,
+   "scoreInRevision": [
+    3,
+    2
+   ],
+   "scoreInRecord": [
+    3,
+    2
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Parma F.C. = Parma FC (same title up to punctuation)",
+    "A.S. Roma = AS Roma (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946261,
+   "revid": 1385103416,
+   "cell": "match_PAR_SAM",
+   "line": 747,
+   "scoreInRevision": [
+    2,
+    1
+   ],
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Parma F.C. = Parma FC (same title up to punctuation)",
+    "U.C. Sampdoria = UC Sampdoria (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946262,
+   "revid": 1385103416,
+   "cell": "match_PAR_SIE",
+   "line": 748,
+   "scoreInRevision": [
+    0,
+    0
+   ],
+   "scoreInRecord": [
+    0,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Parma F.C. = Parma FC (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946263,
+   "revid": 1385103416,
+   "cell": "match_PAR_TOR",
+   "line": 749,
+   "scoreInRevision": [
+    4,
+    1
+   ],
+   "scoreInRecord": [
+    4,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Parma F.C. = Parma FC (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946264,
+   "revid": 1385103416,
+   "cell": "match_PAR_UDI",
+   "line": 750,
+   "scoreInRevision": [
+    0,
+    3
+   ],
+   "scoreInRecord": [
+    0,
+    3
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Parma F.C. = Parma FC (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946265,
+   "revid": 1385103416,
+   "cell": "match_PES_ATA",
+   "line": 753,
+   "scoreInRevision": [
+    0,
+    0
+   ],
+   "scoreInRecord": [
+    0,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Atalanta B.C. = Atalanta BC (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946266,
+   "revid": 1385103416,
+   "cell": "match_PES_BOL",
+   "line": 754,
+   "scoreInRevision": [
+    2,
+    3
+   ],
+   "scoreInRecord": [
+    2,
+    3
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Bologna F.C. 1909 = Bologna FC 1909 (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946267,
+   "revid": 1385103416,
+   "cell": "match_PES_CAG",
+   "line": 755,
+   "scoreInRevision": [
+    0,
+    2
+   ],
+   "scoreInRecord": [
+    0,
+    2
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 2946268,
+   "revid": 1385103416,
+   "cell": "match_PES_CTN",
+   "line": 756,
+   "scoreInRevision": [
+    2,
+    1
+   ],
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 2946269,
+   "revid": 1385103416,
+   "cell": "match_PES_CHV",
+   "line": 757,
+   "scoreInRevision": [
+    0,
+    2
+   ],
+   "scoreInRecord": [
+    0,
+    2
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "A.C. ChievoVerona = AC ChievoVerona (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946270,
+   "revid": 1385103416,
+   "cell": "match_PES_FIO",
+   "line": 758,
+   "scoreInRevision": [
+    1,
+    5
+   ],
+   "scoreInRecord": [
+    1,
+    5
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 2946271,
+   "revid": 1385103416,
+   "cell": "match_PES_GEN",
+   "line": 759,
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Genoa C.F.C. = Genoa CFC (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946272,
+   "revid": 1385103416,
+   "cell": "match_PES_INT",
+   "line": 760,
+   "scoreInRevision": [
+    0,
+    3
+   ],
+   "scoreInRecord": [
+    0,
+    3
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 2946273,
+   "revid": 1385103416,
+   "cell": "match_PES_JUV",
+   "line": 761,
+   "scoreInRevision": [
+    1,
+    6
+   ],
+   "scoreInRecord": [
+    1,
+    6
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 2946274,
+   "revid": 1385103416,
+   "cell": "match_PES_LAZ",
+   "line": 762,
+   "scoreInRevision": [
+    0,
+    3
+   ],
+   "scoreInRecord": [
+    0,
+    3
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "S.S. Lazio = SS Lazio (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946275,
+   "revid": 1385103416,
+   "cell": "match_PES_MIL",
+   "line": 763,
+   "scoreInRevision": [
+    0,
+    4
+   ],
+   "scoreInRecord": [
+    0,
+    4
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "A.C. Milan = AC Milan (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946276,
+   "revid": 1385103416,
+   "cell": "match_PES_NAP",
+   "line": 764,
+   "scoreInRevision": [
+    0,
+    3
+   ],
+   "scoreInRecord": [
+    0,
+    3
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "S.S.C. Napoli = SSC Napoli (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946277,
+   "revid": 1385103416,
+   "cell": "match_PES_PAL",
+   "line": 765,
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "U.S. Città di Palermo = US Città di Palermo (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946278,
+   "revid": 1385103416,
+   "cell": "match_PES_PAR",
+   "line": 766,
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Parma F.C. = Parma FC (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946279,
+   "revid": 1385103416,
+   "cell": "match_PES_ROM",
+   "line": 767,
+   "scoreInRevision": [
+    0,
+    1
+   ],
+   "scoreInRecord": [
+    0,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "A.S. Roma = AS Roma (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946280,
+   "revid": 1385103416,
+   "cell": "match_PES_SAM",
+   "line": 768,
+   "scoreInRevision": [
+    2,
+    3
+   ],
+   "scoreInRecord": [
+    2,
+    3
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "U.C. Sampdoria = UC Sampdoria (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946281,
+   "revid": 1385103416,
+   "cell": "match_PES_SIE",
+   "line": 769,
+   "scoreInRevision": [
+    2,
+    3
+   ],
+   "scoreInRecord": [
+    2,
+    3
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 2946282,
+   "revid": 1385103416,
+   "cell": "match_PES_TOR",
+   "line": 770,
+   "scoreInRevision": [
+    0,
+    2
+   ],
+   "scoreInRecord": [
+    0,
+    2
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 2946283,
+   "revid": 1385103416,
+   "cell": "match_PES_UDI",
+   "line": 771,
+   "scoreInRevision": [
+    0,
+    1
+   ],
+   "scoreInRecord": [
+    0,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 2946284,
+   "revid": 1385103416,
+   "cell": "match_ROM_ATA",
+   "line": 774,
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "A.S. Roma = AS Roma (same title up to punctuation)",
+    "Atalanta B.C. = Atalanta BC (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946285,
+   "revid": 1385103416,
+   "cell": "match_ROM_BOL",
+   "line": 775,
+   "scoreInRevision": [
+    2,
+    3
+   ],
+   "scoreInRecord": [
+    2,
+    3
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "A.S. Roma = AS Roma (same title up to punctuation)",
+    "Bologna F.C. 1909 = Bologna FC 1909 (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946286,
+   "revid": 1385103416,
+   "cell": "match_ROM_CAG",
+   "line": 776,
+   "scoreInRevision": [
+    2,
+    4
+   ],
+   "scoreInRecord": [
+    2,
+    4
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "A.S. Roma = AS Roma (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946287,
+   "revid": 1385103416,
+   "cell": "match_ROM_CTN",
+   "line": 777,
+   "scoreInRevision": [
+    2,
+    2
+   ],
+   "scoreInRecord": [
+    2,
+    2
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "A.S. Roma = AS Roma (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946288,
+   "revid": 1385103416,
+   "cell": "match_ROM_CHV",
+   "line": 778,
+   "scoreInRevision": [
+    0,
+    1
+   ],
+   "scoreInRecord": [
+    0,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "A.S. Roma = AS Roma (same title up to punctuation)",
+    "A.C. ChievoVerona = AC ChievoVerona (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946289,
+   "revid": 1385103416,
+   "cell": "match_ROM_FIO",
+   "line": 779,
+   "scoreInRevision": [
+    4,
+    2
+   ],
+   "scoreInRecord": [
+    4,
+    2
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "A.S. Roma = AS Roma (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946290,
+   "revid": 1385103416,
+   "cell": "match_ROM_GEN",
+   "line": 780,
+   "scoreInRevision": [
+    3,
+    1
+   ],
+   "scoreInRecord": [
+    3,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "A.S. Roma = AS Roma (same title up to punctuation)",
+    "Genoa C.F.C. = Genoa CFC (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946291,
+   "revid": 1385103416,
+   "cell": "match_ROM_INT",
+   "line": 781,
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "A.S. Roma = AS Roma (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946292,
+   "revid": 1385103416,
+   "cell": "match_ROM_JUV",
+   "line": 782,
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "A.S. Roma = AS Roma (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946293,
+   "revid": 1385103416,
+   "cell": "match_ROM_LAZ",
+   "line": 783,
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "A.S. Roma = AS Roma (same title up to punctuation)",
+    "S.S. Lazio = SS Lazio (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946294,
+   "revid": 1385103416,
+   "cell": "match_ROM_MIL",
+   "line": 784,
+   "scoreInRevision": [
+    4,
+    2
+   ],
+   "scoreInRecord": [
+    4,
+    2
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "A.S. Roma = AS Roma (same title up to punctuation)",
+    "A.C. Milan = AC Milan (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946295,
+   "revid": 1385103416,
+   "cell": "match_ROM_NAP",
+   "line": 785,
+   "scoreInRevision": [
+    2,
+    1
+   ],
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "A.S. Roma = AS Roma (same title up to punctuation)",
+    "S.S.C. Napoli = SSC Napoli (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946296,
+   "revid": 1385103416,
+   "cell": "match_ROM_PAL",
+   "line": 786,
+   "scoreInRevision": [
+    4,
+    1
+   ],
+   "scoreInRecord": [
+    4,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "A.S. Roma = AS Roma (same title up to punctuation)",
+    "U.S. Città di Palermo = US Città di Palermo (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946297,
+   "revid": 1385103416,
+   "cell": "match_ROM_PAR",
+   "line": 787,
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "A.S. Roma = AS Roma (same title up to punctuation)",
+    "Parma F.C. = Parma FC (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946298,
+   "revid": 1385103416,
+   "cell": "match_ROM_PES",
+   "line": 788,
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "A.S. Roma = AS Roma (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946299,
+   "revid": 1385103416,
+   "cell": "match_ROM_SAM",
+   "line": 789,
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "A.S. Roma = AS Roma (same title up to punctuation)",
+    "U.C. Sampdoria = UC Sampdoria (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946300,
+   "revid": 1385103416,
+   "cell": "match_ROM_SIE",
+   "line": 790,
+   "scoreInRevision": [
+    4,
+    0
+   ],
+   "scoreInRecord": [
+    4,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "A.S. Roma = AS Roma (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946301,
+   "revid": 1385103416,
+   "cell": "match_ROM_TOR",
+   "line": 791,
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "A.S. Roma = AS Roma (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946302,
+   "revid": 1385103416,
+   "cell": "match_ROM_UDI",
+   "line": 792,
+   "scoreInRevision": [
+    2,
+    3
+   ],
+   "scoreInRecord": [
+    2,
+    3
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "A.S. Roma = AS Roma (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946303,
+   "revid": 1385103416,
+   "cell": "match_SAM_ATA",
+   "line": 795,
+   "scoreInRevision": [
+    1,
+    2
+   ],
+   "scoreInRecord": [
+    1,
+    2
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "U.C. Sampdoria = UC Sampdoria (same title up to punctuation)",
+    "Atalanta B.C. = Atalanta BC (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946304,
+   "revid": 1385103416,
+   "cell": "match_SAM_BOL",
+   "line": 796,
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "U.C. Sampdoria = UC Sampdoria (same title up to punctuation)",
+    "Bologna F.C. 1909 = Bologna FC 1909 (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946305,
+   "revid": 1385103416,
+   "cell": "match_SAM_CAG",
+   "line": 797,
+   "scoreInRevision": [
+    0,
+    1
+   ],
+   "scoreInRecord": [
+    0,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "U.C. Sampdoria = UC Sampdoria (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946306,
+   "revid": 1385103416,
+   "cell": "match_SAM_CTN",
+   "line": 798,
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "U.C. Sampdoria = UC Sampdoria (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946307,
+   "revid": 1385103416,
+   "cell": "match_SAM_CHV",
+   "line": 799,
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "U.C. Sampdoria = UC Sampdoria (same title up to punctuation)",
+    "A.C. ChievoVerona = AC ChievoVerona (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946308,
+   "revid": 1385103416,
+   "cell": "match_SAM_FIO",
+   "line": 800,
+   "scoreInRevision": [
+    0,
+    3
+   ],
+   "scoreInRecord": [
+    0,
+    3
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "U.C. Sampdoria = UC Sampdoria (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946309,
+   "revid": 1385103416,
+   "cell": "match_SAM_GEN",
+   "line": 801,
+   "scoreInRevision": [
+    3,
+    1
+   ],
+   "scoreInRecord": [
+    3,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "U.C. Sampdoria = UC Sampdoria (same title up to punctuation)",
+    "Genoa C.F.C. = Genoa CFC (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946310,
+   "revid": 1385103416,
+   "cell": "match_SAM_INT",
+   "line": 802,
+   "scoreInRevision": [
+    0,
+    2
+   ],
+   "scoreInRecord": [
+    0,
+    2
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "U.C. Sampdoria = UC Sampdoria (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946311,
+   "revid": 1385103416,
+   "cell": "match_SAM_JUV",
+   "line": 803,
+   "scoreInRevision": [
+    3,
+    2
+   ],
+   "scoreInRecord": [
+    3,
+    2
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "U.C. Sampdoria = UC Sampdoria (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946312,
+   "revid": 1385103416,
+   "cell": "match_SAM_LAZ",
+   "line": 804,
+   "scoreInRevision": [
+    0,
+    1
+   ],
+   "scoreInRecord": [
+    0,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "U.C. Sampdoria = UC Sampdoria (same title up to punctuation)",
+    "S.S. Lazio = SS Lazio (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946313,
+   "revid": 1385103416,
+   "cell": "match_SAM_MIL",
+   "line": 805,
+   "scoreInRevision": [
+    0,
+    0
+   ],
+   "scoreInRecord": [
+    0,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "U.C. Sampdoria = UC Sampdoria (same title up to punctuation)",
+    "A.C. Milan = AC Milan (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946314,
+   "revid": 1385103416,
+   "cell": "match_SAM_NAP",
+   "line": 806,
+   "scoreInRevision": [
+    0,
+    1
+   ],
+   "scoreInRecord": [
+    0,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "U.C. Sampdoria = UC Sampdoria (same title up to punctuation)",
+    "S.S.C. Napoli = SSC Napoli (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946315,
+   "revid": 1385103416,
+   "cell": "match_SAM_PAL",
+   "line": 807,
+   "scoreInRevision": [
+    1,
+    3
+   ],
+   "scoreInRecord": [
+    1,
+    3
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "U.C. Sampdoria = UC Sampdoria (same title up to punctuation)",
+    "U.S. Città di Palermo = US Città di Palermo (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946316,
+   "revid": 1385103416,
+   "cell": "match_SAM_PAR",
+   "line": 808,
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "U.C. Sampdoria = UC Sampdoria (same title up to punctuation)",
+    "Parma F.C. = Parma FC (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946317,
+   "revid": 1385103416,
+   "cell": "match_SAM_PES",
+   "line": 809,
+   "scoreInRevision": [
+    6,
+    0
+   ],
+   "scoreInRecord": [
+    6,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "U.C. Sampdoria = UC Sampdoria (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946318,
+   "revid": 1385103416,
+   "cell": "match_SAM_ROM",
+   "line": 810,
+   "scoreInRevision": [
+    3,
+    1
+   ],
+   "scoreInRecord": [
+    3,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "U.C. Sampdoria = UC Sampdoria (same title up to punctuation)",
+    "A.S. Roma = AS Roma (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946319,
+   "revid": 1385103416,
+   "cell": "match_SAM_SIE",
+   "line": 811,
+   "scoreInRevision": [
+    2,
+    1
+   ],
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "U.C. Sampdoria = UC Sampdoria (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946320,
+   "revid": 1385103416,
+   "cell": "match_SAM_TOR",
+   "line": 812,
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "U.C. Sampdoria = UC Sampdoria (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946321,
+   "revid": 1385103416,
+   "cell": "match_SAM_UDI",
+   "line": 813,
+   "scoreInRevision": [
+    0,
+    2
+   ],
+   "scoreInRecord": [
+    0,
+    2
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "U.C. Sampdoria = UC Sampdoria (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946322,
+   "revid": 1385103416,
+   "cell": "match_SIE_ATA",
+   "line": 816,
+   "scoreInRevision": [
+    0,
+    2
+   ],
+   "scoreInRecord": [
+    0,
+    2
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Atalanta B.C. = Atalanta BC (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946323,
+   "revid": 1385103416,
+   "cell": "match_SIE_BOL",
+   "line": 817,
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Bologna F.C. 1909 = Bologna FC 1909 (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946324,
+   "revid": 1385103416,
+   "cell": "match_SIE_CAG",
+   "line": 818,
+   "scoreInRevision": [
+    0,
+    0
+   ],
+   "scoreInRecord": [
+    0,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 2946325,
+   "revid": 1385103416,
+   "cell": "match_SIE_CTN",
+   "line": 819,
+   "scoreInRevision": [
+    1,
+    3
+   ],
+   "scoreInRecord": [
+    1,
+    3
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 2946326,
+   "revid": 1385103416,
+   "cell": "match_SIE_CHV",
+   "line": 820,
+   "scoreInRevision": [
+    0,
+    1
+   ],
+   "scoreInRecord": [
+    0,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "A.C. ChievoVerona = AC ChievoVerona (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946327,
+   "revid": 1385103416,
+   "cell": "match_SIE_FIO",
+   "line": 821,
+   "scoreInRevision": [
+    0,
+    1
+   ],
+   "scoreInRecord": [
+    0,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 2946328,
+   "revid": 1385103416,
+   "cell": "match_SIE_GEN",
+   "line": 822,
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Genoa C.F.C. = Genoa CFC (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946329,
+   "revid": 1385103416,
+   "cell": "match_SIE_INT",
+   "line": 823,
+   "scoreInRevision": [
+    3,
+    1
+   ],
+   "scoreInRecord": [
+    3,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 2946330,
+   "revid": 1385103416,
+   "cell": "match_SIE_JUV",
+   "line": 824,
+   "scoreInRevision": [
+    1,
+    2
+   ],
+   "scoreInRecord": [
+    1,
+    2
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 2946331,
+   "revid": 1385103416,
+   "cell": "match_SIE_LAZ",
+   "line": 825,
+   "scoreInRevision": [
+    3,
+    0
+   ],
+   "scoreInRecord": [
+    3,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "S.S. Lazio = SS Lazio (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946332,
+   "revid": 1385103416,
+   "cell": "match_SIE_MIL",
+   "line": 826,
+   "scoreInRevision": [
+    1,
+    2
+   ],
+   "scoreInRecord": [
+    1,
+    2
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "A.C. Milan = AC Milan (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946333,
+   "revid": 1385103416,
+   "cell": "match_SIE_NAP",
+   "line": 827,
+   "scoreInRevision": [
+    0,
+    2
+   ],
+   "scoreInRecord": [
+    0,
+    2
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "S.S.C. Napoli = SSC Napoli (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946334,
+   "revid": 1385103416,
+   "cell": "match_SIE_PAL",
+   "line": 828,
+   "scoreInRevision": [
+    0,
+    0
+   ],
+   "scoreInRecord": [
+    0,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "U.S. Città di Palermo = US Città di Palermo (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946335,
+   "revid": 1385103416,
+   "cell": "match_SIE_PAR",
+   "line": 829,
+   "scoreInRevision": [
+    0,
+    0
+   ],
+   "scoreInRecord": [
+    0,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Parma F.C. = Parma FC (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946336,
+   "revid": 1385103416,
+   "cell": "match_SIE_PES",
+   "line": 830,
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 2946337,
+   "revid": 1385103416,
+   "cell": "match_SIE_ROM",
+   "line": 831,
+   "scoreInRevision": [
+    1,
+    3
+   ],
+   "scoreInRecord": [
+    1,
+    3
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "A.S. Roma = AS Roma (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946338,
+   "revid": 1385103416,
+   "cell": "match_SIE_SAM",
+   "line": 832,
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "U.C. Sampdoria = UC Sampdoria (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946339,
+   "revid": 1385103416,
+   "cell": "match_SIE_TOR",
+   "line": 833,
+   "scoreInRevision": [
+    0,
+    0
+   ],
+   "scoreInRecord": [
+    0,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 2946340,
+   "revid": 1385103416,
+   "cell": "match_SIE_UDI",
+   "line": 834,
+   "scoreInRevision": [
+    2,
+    2
+   ],
+   "scoreInRecord": [
+    2,
+    2
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 2946341,
+   "revid": 1385103416,
+   "cell": "match_TOR_ATA",
+   "line": 837,
+   "scoreInRevision": [
+    2,
+    1
+   ],
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Atalanta B.C. = Atalanta BC (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946342,
+   "revid": 1385103416,
+   "cell": "match_TOR_BOL",
+   "line": 838,
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Bologna F.C. 1909 = Bologna FC 1909 (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946343,
+   "revid": 1385103416,
+   "cell": "match_TOR_CAG",
+   "line": 839,
+   "scoreInRevision": [
+    0,
+    1
+   ],
+   "scoreInRecord": [
+    0,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 2946344,
+   "revid": 1385103416,
+   "cell": "match_TOR_CTN",
+   "line": 840,
+   "scoreInRevision": [
+    2,
+    2
+   ],
+   "scoreInRecord": [
+    2,
+    2
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 2946345,
+   "revid": 1385103416,
+   "cell": "match_TOR_CHV",
+   "line": 841,
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "A.C. ChievoVerona = AC ChievoVerona (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946346,
+   "revid": 1385103416,
+   "cell": "match_TOR_FIO",
+   "line": 842,
+   "scoreInRevision": [
+    2,
+    2
+   ],
+   "scoreInRecord": [
+    2,
+    2
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 2946347,
+   "revid": 1385103416,
+   "cell": "match_TOR_GEN",
+   "line": 843,
+   "scoreInRevision": [
+    0,
+    0
+   ],
+   "scoreInRecord": [
+    0,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Genoa C.F.C. = Genoa CFC (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946348,
+   "revid": 1385103416,
+   "cell": "match_TOR_INT",
+   "line": 844,
+   "scoreInRevision": [
+    0,
+    2
+   ],
+   "scoreInRecord": [
+    0,
+    2
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 2946349,
+   "revid": 1385103416,
+   "cell": "match_TOR_JUV",
+   "line": 845,
+   "scoreInRevision": [
+    0,
+    2
+   ],
+   "scoreInRecord": [
+    0,
+    2
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 2946350,
+   "revid": 1385103416,
+   "cell": "match_TOR_LAZ",
+   "line": 846,
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "S.S. Lazio = SS Lazio (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946351,
+   "revid": 1385103416,
+   "cell": "match_TOR_MIL",
+   "line": 847,
+   "scoreInRevision": [
+    2,
+    4
+   ],
+   "scoreInRecord": [
+    2,
+    4
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "A.C. Milan = AC Milan (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946352,
+   "revid": 1385103416,
+   "cell": "match_TOR_NAP",
+   "line": 848,
+   "scoreInRevision": [
+    3,
+    5
+   ],
+   "scoreInRecord": [
+    3,
+    5
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "S.S.C. Napoli = SSC Napoli (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946353,
+   "revid": 1385103416,
+   "cell": "match_TOR_PAL",
+   "line": 849,
+   "scoreInRevision": [
+    0,
+    0
+   ],
+   "scoreInRecord": [
+    0,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "U.S. Città di Palermo = US Città di Palermo (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946354,
+   "revid": 1385103416,
+   "cell": "match_TOR_PAR",
+   "line": 850,
+   "scoreInRevision": [
+    1,
+    3
+   ],
+   "scoreInRecord": [
+    1,
+    3
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Parma F.C. = Parma FC (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946355,
+   "revid": 1385103416,
+   "cell": "match_TOR_PES",
+   "line": 851,
+   "scoreInRevision": [
+    3,
+    0
+   ],
+   "scoreInRecord": [
+    3,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 2946356,
+   "revid": 1385103416,
+   "cell": "match_TOR_ROM",
+   "line": 852,
+   "scoreInRevision": [
+    1,
+    2
+   ],
+   "scoreInRecord": [
+    1,
+    2
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "A.S. Roma = AS Roma (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946357,
+   "revid": 1385103416,
+   "cell": "match_TOR_SAM",
+   "line": 853,
+   "scoreInRevision": [
+    0,
+    0
+   ],
+   "scoreInRecord": [
+    0,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "U.C. Sampdoria = UC Sampdoria (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946358,
+   "revid": 1385103416,
+   "cell": "match_TOR_SIE",
+   "line": 854,
+   "scoreInRevision": [
+    3,
+    2
+   ],
+   "scoreInRecord": [
+    3,
+    2
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 2946359,
+   "revid": 1385103416,
+   "cell": "match_TOR_UDI",
+   "line": 855,
+   "scoreInRevision": [
+    0,
+    0
+   ],
+   "scoreInRecord": [
+    0,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 2946360,
+   "revid": 1385103416,
+   "cell": "match_UDI_ATA",
+   "line": 858,
+   "scoreInRevision": [
+    2,
+    1
+   ],
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Atalanta B.C. = Atalanta BC (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946361,
+   "revid": 1385103416,
+   "cell": "match_UDI_BOL",
+   "line": 859,
+   "scoreInRevision": [
+    0,
+    0
+   ],
+   "scoreInRecord": [
+    0,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Bologna F.C. 1909 = Bologna FC 1909 (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946362,
+   "revid": 1385103416,
+   "cell": "match_UDI_CAG",
+   "line": 860,
+   "scoreInRevision": [
+    4,
+    1
+   ],
+   "scoreInRecord": [
+    4,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 2946363,
+   "revid": 1385103416,
+   "cell": "match_UDI_CTN",
+   "line": 861,
+   "scoreInRevision": [
+    2,
+    2
+   ],
+   "scoreInRecord": [
+    2,
+    2
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 2946364,
+   "revid": 1385103416,
+   "cell": "match_UDI_CHV",
+   "line": 862,
+   "scoreInRevision": [
+    3,
+    1
+   ],
+   "scoreInRecord": [
+    3,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "A.C. ChievoVerona = AC ChievoVerona (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946365,
+   "revid": 1385103416,
+   "cell": "match_UDI_FIO",
+   "line": 863,
+   "scoreInRevision": [
+    3,
+    1
+   ],
+   "scoreInRecord": [
+    3,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 2946366,
+   "revid": 1385103416,
+   "cell": "match_UDI_GEN",
+   "line": 864,
+   "scoreInRevision": [
+    0,
+    0
+   ],
+   "scoreInRecord": [
+    0,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Genoa C.F.C. = Genoa CFC (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946367,
+   "revid": 1385103416,
+   "cell": "match_UDI_INT",
+   "line": 865,
+   "scoreInRevision": [
+    3,
+    0
+   ],
+   "scoreInRecord": [
+    3,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 2946368,
+   "revid": 1385103416,
+   "cell": "match_UDI_JUV",
+   "line": 866,
+   "scoreInRevision": [
+    1,
+    4
+   ],
+   "scoreInRecord": [
+    1,
+    4
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 2946369,
+   "revid": 1385103416,
+   "cell": "match_UDI_LAZ",
+   "line": 867,
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "S.S. Lazio = SS Lazio (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946370,
+   "revid": 1385103416,
+   "cell": "match_UDI_MIL",
+   "line": 868,
+   "scoreInRevision": [
+    2,
+    1
+   ],
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "A.C. Milan = AC Milan (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946371,
+   "revid": 1385103416,
+   "cell": "match_UDI_NAP",
+   "line": 869,
+   "scoreInRevision": [
+    0,
+    0
+   ],
+   "scoreInRecord": [
+    0,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "S.S.C. Napoli = SSC Napoli (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946372,
+   "revid": 1385103416,
+   "cell": "match_UDI_PAL",
+   "line": 870,
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "U.S. Città di Palermo = US Città di Palermo (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946373,
+   "revid": 1385103416,
+   "cell": "match_UDI_PAR",
+   "line": 871,
+   "scoreInRevision": [
+    2,
+    2
+   ],
+   "scoreInRecord": [
+    2,
+    2
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Parma F.C. = Parma FC (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946374,
+   "revid": 1385103416,
+   "cell": "match_UDI_PES",
+   "line": 872,
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 2946375,
+   "revid": 1385103416,
+   "cell": "match_UDI_ROM",
+   "line": 873,
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "A.S. Roma = AS Roma (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946376,
+   "revid": 1385103416,
+   "cell": "match_UDI_SAM",
+   "line": 874,
+   "scoreInRevision": [
+    3,
+    1
+   ],
+   "scoreInRecord": [
+    3,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "U.C. Sampdoria = UC Sampdoria (same title up to punctuation)"
+   ]
+  },
+  {
+   "matchId": 2946377,
+   "revid": 1385103416,
+   "cell": "match_UDI_SIE",
+   "line": 875,
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 2946378,
+   "revid": 1385103416,
+   "cell": "match_UDI_TOR",
+   "line": 876,
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
   {
    "matchId": 3178570,
    "revid": 1378085900,
@@ -212,6 +7486,182 @@
    ],
    "confirmed": true,
    "evidenceAgrees": true
+  },
+  {
+   "matchId": 3180024,
+   "revid": 1386880712,
+   "cell": "match_COM_INT",
+   "line": 740,
+   "scoreInRevision": [
+    0,
+    2
+   ],
+   "scoreInRecord": [
+    0,
+    2
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3180025,
+   "revid": 1386880712,
+   "cell": "match_NAP_CAG",
+   "line": 955,
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3180026,
+   "revid": 1386880712,
+   "cell": "match_BOL_GEN",
+   "line": 698,
+   "scoreInRevision": [
+    1,
+    3
+   ],
+   "scoreInRecord": [
+    1,
+    3
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3180027,
+   "revid": 1386880712,
+   "cell": "match_MIL_MON",
+   "line": 925,
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "AC Monza = A.C. Monza (Q289482, Wikidata sitelink)"
+   ]
+  },
+  {
+   "matchId": 3180028,
+   "revid": 1386880712,
+   "cell": "match_ATA_PAR",
+   "line": 687,
+   "scoreInRevision": [
+    2,
+    3
+   ],
+   "scoreInRecord": [
+    2,
+    3
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Parma Calcio 1913 = Parma FC (Q2693, Wikidata sitelink)"
+   ]
+  },
+  {
+   "matchId": 3180029,
+   "revid": 1386880712,
+   "cell": "match_EMP_VER",
+   "line": 759,
+   "scoreInRevision": [
+    1,
+    2
+   ],
+   "scoreInRecord": [
+    1,
+    2
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Empoli FC = Empoli F.C. (Q6703, Wikidata sitelink)",
+    "Hellas Verona FC = Hellas Verona F.C. (Q8639, Wikidata sitelink)"
+   ]
+  },
+  {
+   "matchId": 3180030,
+   "revid": 1386880712,
+   "cell": "match_LAZ_LEC",
+   "line": 883,
+   "scoreInRevision": [
+    0,
+    1
+   ],
+   "scoreInRecord": [
+    0,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3180031,
+   "revid": 1386880712,
+   "cell": "match_TOR_ROM",
+   "line": 1029,
+   "scoreInRevision": [
+    0,
+    2
+   ],
+   "scoreInRecord": [
+    0,
+    2
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Torino FC = Torino F.C. (Q2768, Wikidata sitelink)"
+   ]
+  },
+  {
+   "matchId": 3180032,
+   "revid": 1386880712,
+   "cell": "match_UDI_FIO",
+   "line": 1038,
+   "scoreInRevision": [
+    2,
+    3
+   ],
+   "scoreInRecord": [
+    2,
+    3
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3180033,
+   "revid": 1386880712,
+   "cell": "match_VEN_JUV",
+   "line": 1062,
+   "scoreInRevision": [
+    2,
+    3
+   ],
+   "scoreInRecord": [
+    2,
+    3
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Venezia FC = Venezia F.C. (Q501245, Wikidata sitelink)"
+   ]
   },
   {
    "matchId": 3191903,
@@ -1156,6 +8606,1767 @@
    ],
    "confirmed": true,
    "evidenceAgrees": true
+  },
+  {
+   "matchId": 3192821,
+   "revid": null,
+   "cell": null,
+   "line": null,
+   "scoreInRevision": null,
+   "scoreInRecord": [
+    2,
+    2
+   ],
+   "confirmed": false,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3192822,
+   "revid": null,
+   "cell": null,
+   "line": null,
+   "scoreInRevision": null,
+   "scoreInRecord": [
+    3,
+    4
+   ],
+   "confirmed": false,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3192823,
+   "revid": null,
+   "cell": null,
+   "line": null,
+   "scoreInRevision": null,
+   "scoreInRecord": [
+    0,
+    2
+   ],
+   "confirmed": false,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3192824,
+   "revid": null,
+   "cell": null,
+   "line": null,
+   "scoreInRevision": null,
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "confirmed": false,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3192825,
+   "revid": null,
+   "cell": null,
+   "line": null,
+   "scoreInRevision": null,
+   "scoreInRecord": [
+    2,
+    3
+   ],
+   "confirmed": false,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3192826,
+   "revid": null,
+   "cell": null,
+   "line": null,
+   "scoreInRevision": null,
+   "scoreInRecord": [
+    2,
+    2
+   ],
+   "confirmed": false,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3192827,
+   "revid": null,
+   "cell": null,
+   "line": null,
+   "scoreInRevision": null,
+   "scoreInRecord": [
+    6,
+    0
+   ],
+   "confirmed": false,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3192829,
+   "revid": null,
+   "cell": null,
+   "line": null,
+   "scoreInRevision": null,
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "confirmed": false,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3192831,
+   "revid": null,
+   "cell": null,
+   "line": null,
+   "scoreInRevision": null,
+   "scoreInRecord": [
+    0,
+    0
+   ],
+   "confirmed": false,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3192832,
+   "revid": null,
+   "cell": null,
+   "line": null,
+   "scoreInRevision": null,
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "confirmed": false,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3192833,
+   "revid": null,
+   "cell": null,
+   "line": null,
+   "scoreInRevision": null,
+   "scoreInRecord": [
+    2,
+    2
+   ],
+   "confirmed": false,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3192834,
+   "revid": null,
+   "cell": null,
+   "line": null,
+   "scoreInRevision": null,
+   "scoreInRecord": [
+    4,
+    3
+   ],
+   "confirmed": false,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3192835,
+   "revid": null,
+   "cell": null,
+   "line": null,
+   "scoreInRevision": null,
+   "scoreInRecord": [
+    0,
+    1
+   ],
+   "confirmed": false,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3192836,
+   "revid": null,
+   "cell": null,
+   "line": null,
+   "scoreInRevision": null,
+   "scoreInRecord": [
+    6,
+    1
+   ],
+   "confirmed": false,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3192837,
+   "revid": null,
+   "cell": null,
+   "line": null,
+   "scoreInRevision": null,
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "confirmed": false,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3192840,
+   "revid": null,
+   "cell": null,
+   "line": null,
+   "scoreInRevision": null,
+   "scoreInRecord": [
+    2,
+    3
+   ],
+   "confirmed": false,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3192842,
+   "revid": null,
+   "cell": null,
+   "line": null,
+   "scoreInRevision": null,
+   "scoreInRecord": [
+    4,
+    0
+   ],
+   "confirmed": false,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3192843,
+   "revid": null,
+   "cell": null,
+   "line": null,
+   "scoreInRevision": null,
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "confirmed": false,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3192844,
+   "revid": null,
+   "cell": null,
+   "line": null,
+   "scoreInRevision": null,
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "confirmed": false,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3192845,
+   "revid": null,
+   "cell": null,
+   "line": null,
+   "scoreInRevision": null,
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "confirmed": false,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3192846,
+   "revid": null,
+   "cell": null,
+   "line": null,
+   "scoreInRevision": null,
+   "scoreInRecord": [
+    3,
+    0
+   ],
+   "confirmed": false,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3192847,
+   "revid": null,
+   "cell": null,
+   "line": null,
+   "scoreInRevision": null,
+   "scoreInRecord": [
+    1,
+    3
+   ],
+   "confirmed": false,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3192848,
+   "revid": null,
+   "cell": null,
+   "line": null,
+   "scoreInRevision": null,
+   "scoreInRecord": [
+    4,
+    1
+   ],
+   "confirmed": false,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3192850,
+   "revid": null,
+   "cell": null,
+   "line": null,
+   "scoreInRevision": null,
+   "scoreInRecord": [
+    0,
+    2
+   ],
+   "confirmed": false,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3192851,
+   "revid": null,
+   "cell": null,
+   "line": null,
+   "scoreInRevision": null,
+   "scoreInRecord": [
+    1,
+    2
+   ],
+   "confirmed": false,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3192852,
+   "revid": null,
+   "cell": null,
+   "line": null,
+   "scoreInRevision": null,
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "confirmed": false,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3192853,
+   "revid": null,
+   "cell": null,
+   "line": null,
+   "scoreInRevision": null,
+   "scoreInRecord": [
+    2,
+    4
+   ],
+   "confirmed": false,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3192854,
+   "revid": null,
+   "cell": null,
+   "line": null,
+   "scoreInRevision": null,
+   "scoreInRecord": [
+    2,
+    2
+   ],
+   "confirmed": false,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3192856,
+   "revid": null,
+   "cell": null,
+   "line": null,
+   "scoreInRevision": null,
+   "scoreInRecord": [
+    3,
+    1
+   ],
+   "confirmed": false,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3192858,
+   "revid": null,
+   "cell": null,
+   "line": null,
+   "scoreInRevision": null,
+   "scoreInRecord": [
+    5,
+    2
+   ],
+   "confirmed": false,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3192859,
+   "revid": null,
+   "cell": null,
+   "line": null,
+   "scoreInRevision": null,
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "confirmed": false,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3192860,
+   "revid": null,
+   "cell": null,
+   "line": null,
+   "scoreInRevision": null,
+   "scoreInRecord": [
+    1,
+    2
+   ],
+   "confirmed": false,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3192861,
+   "revid": null,
+   "cell": null,
+   "line": null,
+   "scoreInRevision": null,
+   "scoreInRecord": [
+    2,
+    2
+   ],
+   "confirmed": false,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3192862,
+   "revid": null,
+   "cell": null,
+   "line": null,
+   "scoreInRevision": null,
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "confirmed": false,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3192864,
+   "revid": null,
+   "cell": null,
+   "line": null,
+   "scoreInRevision": null,
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "confirmed": false,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3192865,
+   "revid": null,
+   "cell": null,
+   "line": null,
+   "scoreInRevision": null,
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "confirmed": false,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3192867,
+   "revid": null,
+   "cell": null,
+   "line": null,
+   "scoreInRevision": null,
+   "scoreInRecord": [
+    4,
+    0
+   ],
+   "confirmed": false,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3192868,
+   "revid": null,
+   "cell": null,
+   "line": null,
+   "scoreInRevision": null,
+   "scoreInRecord": [
+    1,
+    5
+   ],
+   "confirmed": false,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3192869,
+   "revid": null,
+   "cell": null,
+   "line": null,
+   "scoreInRevision": null,
+   "scoreInRecord": [
+    0,
+    1
+   ],
+   "confirmed": false,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3192871,
+   "revid": null,
+   "cell": null,
+   "line": null,
+   "scoreInRevision": null,
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "confirmed": false,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3192872,
+   "revid": null,
+   "cell": null,
+   "line": null,
+   "scoreInRevision": null,
+   "scoreInRecord": [
+    0,
+    0
+   ],
+   "confirmed": false,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3192873,
+   "revid": null,
+   "cell": null,
+   "line": null,
+   "scoreInRevision": null,
+   "scoreInRecord": [
+    3,
+    1
+   ],
+   "confirmed": false,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3192874,
+   "revid": null,
+   "cell": null,
+   "line": null,
+   "scoreInRevision": null,
+   "scoreInRecord": [
+    4,
+    0
+   ],
+   "confirmed": false,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3193827,
+   "revid": 1387224122,
+   "cell": "match_GEN_FIO",
+   "line": 820,
+   "scoreInRevision": [
+    2,
+    1
+   ],
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3193828,
+   "revid": 1387224122,
+   "cell": "match_INT_PAR",
+   "line": 849,
+   "scoreInRevision": [
+    3,
+    0
+   ],
+   "scoreInRecord": [
+    3,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Parma Calcio 1913 = Parma FC (Q2693, Wikidata sitelink)"
+   ]
+  },
+  {
+   "matchId": 3193829,
+   "revid": 1387224122,
+   "cell": "match_NAP_FRO",
+   "line": 961,
+   "scoreInRevision": [
+    3,
+    0
+   ],
+   "scoreInRecord": [
+    3,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3193830,
+   "revid": 1387224122,
+   "cell": "match_COM_ROM",
+   "line": 770,
+   "scoreInRevision": [
+    0,
+    0
+   ],
+   "scoreInRecord": [
+    0,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3193831,
+   "revid": 1387224122,
+   "cell": "match_LEC_BOL",
+   "line": 897,
+   "scoreInRevision": [
+    1,
+    2
+   ],
+   "scoreInRecord": [
+    1,
+    2
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3193832,
+   "revid": 1387224122,
+   "cell": "match_LAZ_MON",
+   "line": 887,
+   "scoreInRevision": [
+    3,
+    1
+   ],
+   "scoreInRecord": [
+    3,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "AC Monza = A.C. Monza (Q289482, Wikidata sitelink)"
+   ]
+  },
+  {
+   "matchId": 3193833,
+   "revid": 1387224122,
+   "cell": "match_SAS_MIL",
+   "line": 1027,
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "US Sassuolo Calcio = U.S. Sassuolo Calcio (Q8603, Wikidata sitelink)"
+   ]
+  },
+  {
+   "matchId": 3193834,
+   "revid": 1387224122,
+   "cell": "match_CAG_JUV",
+   "line": 743,
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3193835,
+   "revid": 1387224122,
+   "cell": "match_ATA_VEN",
+   "line": 714,
+   "scoreInRevision": [
+    3,
+    1
+   ],
+   "scoreInRecord": [
+    3,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Venezia FC = Venezia F.C. (Q501245, Wikidata sitelink)"
+   ]
+  },
+  {
+   "matchId": 3193836,
+   "revid": 1387224122,
+   "cell": "match_TOR_UDI",
+   "line": 1053,
+   "scoreInRevision": [
+    2,
+    1
+   ],
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Torino FC = Torino F.C. (Q2768, Wikidata sitelink)"
+   ]
+  },
+  {
+   "matchId": 3193837,
+   "revid": 1387224122,
+   "cell": "match_FRO_SAS",
+   "line": 811,
+   "scoreInRevision": [
+    4,
+    2
+   ],
+   "scoreInRecord": [
+    4,
+    2
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "US Sassuolo Calcio = U.S. Sassuolo Calcio (Q8603, Wikidata sitelink)"
+   ]
+  },
+  {
+   "matchId": 3193838,
+   "revid": 1387224122,
+   "cell": "match_VEN_NAP",
+   "line": 1089,
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Venezia FC = Venezia F.C. (Q501245, Wikidata sitelink)"
+   ]
+  },
+  {
+   "matchId": 3193839,
+   "revid": 1387224122,
+   "cell": "match_BOL_INT",
+   "line": 722,
+   "scoreInRevision": [
+    1,
+    3
+   ],
+   "scoreInRecord": [
+    1,
+    3
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3193840,
+   "revid": 1387224122,
+   "cell": "match_ROM_GEN",
+   "line": 1002,
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3193841,
+   "revid": 1387224122,
+   "cell": "match_UDI_LEC",
+   "line": 1066,
+   "scoreInRevision": [
+    0,
+    3
+   ],
+   "scoreInRecord": [
+    0,
+    3
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3193842,
+   "revid": 1387224122,
+   "cell": "match_FIO_COM",
+   "line": 779,
+   "scoreInRevision": [
+    1,
+    3
+   ],
+   "scoreInRecord": [
+    1,
+    3
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3193843,
+   "revid": 1387224122,
+   "cell": "match_MIL_ATA",
+   "line": 916,
+   "scoreInRevision": [
+    3,
+    2
+   ],
+   "scoreInRecord": [
+    3,
+    2
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3193844,
+   "revid": 1387224122,
+   "cell": "match_JUV_LAZ",
+   "line": 864,
+   "scoreInRevision": [
+    0,
+    3
+   ],
+   "scoreInRecord": [
+    0,
+    3
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3193845,
+   "revid": 1387224122,
+   "cell": "match_MON_CAG",
+   "line": 938,
+   "scoreInRevision": [
+    4,
+    0
+   ],
+   "scoreInRecord": [
+    4,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "AC Monza = A.C. Monza (Q289482, Wikidata sitelink)"
+   ]
+  },
+  {
+   "matchId": 3193846,
+   "revid": 1387224122,
+   "cell": "match_PAR_TOR",
+   "line": 992,
+   "scoreInRevision": [
+    0,
+    3
+   ],
+   "scoreInRecord": [
+    0,
+    3
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Parma Calcio 1913 = Parma FC (Q2693, Wikidata sitelink)",
+    "Torino FC = Torino F.C. (Q2768, Wikidata sitelink)"
+   ]
+  },
+  {
+   "matchId": 3193847,
+   "revid": 1387224122,
+   "cell": "match_TOR_MON",
+   "line": 1048,
+   "scoreInRevision": [
+    3,
+    2
+   ],
+   "scoreInRecord": [
+    3,
+    2
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Torino FC = Torino F.C. (Q2768, Wikidata sitelink)",
+    "AC Monza = A.C. Monza (Q289482, Wikidata sitelink)"
+   ]
+  },
+  {
+   "matchId": 3193848,
+   "revid": 1387224122,
+   "cell": "match_CAG_BOL",
+   "line": 737,
+   "scoreInRevision": [
+    0,
+    2
+   ],
+   "scoreInRecord": [
+    0,
+    2
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3193849,
+   "revid": 1387224122,
+   "cell": "match_COM_SAS",
+   "line": 771,
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "US Sassuolo Calcio = U.S. Sassuolo Calcio (Q8603, Wikidata sitelink)"
+   ]
+  },
+  {
+   "matchId": 3193850,
+   "revid": 1387224122,
+   "cell": "match_NAP_ROM",
+   "line": 970,
+   "scoreInRevision": [
+    3,
+    3
+   ],
+   "scoreInRecord": [
+    3,
+    3
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3193851,
+   "revid": 1387224122,
+   "cell": "match_LAZ_PAR",
+   "line": 889,
+   "scoreInRevision": [
+    2,
+    1
+   ],
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Parma Calcio 1913 = Parma FC (Q2693, Wikidata sitelink)"
+   ]
+  },
+  {
+   "matchId": 3193852,
+   "revid": 1387224122,
+   "cell": "match_INT_FIO",
+   "line": 840,
+   "scoreInRevision": [
+    2,
+    1
+   ],
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3193853,
+   "revid": 1387224122,
+   "cell": "match_ATA_FRO",
+   "line": 700,
+   "scoreInRevision": [
+    4,
+    4
+   ],
+   "scoreInRecord": [
+    4,
+    4
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3193854,
+   "revid": 1387224122,
+   "cell": "match_GEN_VEN",
+   "line": 834,
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Venezia FC = Venezia F.C. (Q501245, Wikidata sitelink)"
+   ]
+  },
+  {
+   "matchId": 3193855,
+   "revid": 1387224122,
+   "cell": "match_LEC_JUV",
+   "line": 904,
+   "scoreInRevision": [
+    0,
+    2
+   ],
+   "scoreInRecord": [
+    0,
+    2
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3193856,
+   "revid": 1387224122,
+   "cell": "match_UDI_MIL",
+   "line": 1067,
+   "scoreInRevision": [
+    0,
+    2
+   ],
+   "scoreInRecord": [
+    0,
+    2
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3193857,
+   "revid": 1387224122,
+   "cell": "match_SAS_LAZ",
+   "line": 1025,
+   "scoreInRevision": [
+    2,
+    6
+   ],
+   "scoreInRecord": [
+    2,
+    6
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "US Sassuolo Calcio = U.S. Sassuolo Calcio (Q8603, Wikidata sitelink)"
+   ]
+  },
+  {
+   "matchId": 3193858,
+   "revid": 1387224122,
+   "cell": "match_ROM_CAG",
+   "line": 998,
+   "scoreInRevision": [
+    4,
+    2
+   ],
+   "scoreInRecord": [
+    4,
+    2
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3193859,
+   "revid": 1387224122,
+   "cell": "match_TOR_COM",
+   "line": 1039,
+   "scoreInRevision": [
+    1,
+    3
+   ],
+   "scoreInRecord": [
+    1,
+    3
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Torino FC = Torino F.C. (Q2768, Wikidata sitelink)"
+   ]
+  },
+  {
+   "matchId": 3193860,
+   "revid": 1387224122,
+   "cell": "match_MIL_BOL",
+   "line": 917,
+   "scoreInRevision": [
+    2,
+    4
+   ],
+   "scoreInRecord": [
+    2,
+    4
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3193861,
+   "revid": 1387224122,
+   "cell": "match_VEN_INT",
+   "line": 1083,
+   "scoreInRevision": [
+    0,
+    2
+   ],
+   "scoreInRecord": [
+    0,
+    2
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Venezia FC = Venezia F.C. (Q501245, Wikidata sitelink)"
+   ]
+  },
+  {
+   "matchId": 3193862,
+   "revid": 1387224122,
+   "cell": "match_PAR_UDI",
+   "line": 993,
+   "scoreInRevision": [
+    0,
+    0
+   ],
+   "scoreInRecord": [
+    0,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Parma Calcio 1913 = Parma FC (Q2693, Wikidata sitelink)"
+   ]
+  },
+  {
+   "matchId": 3193863,
+   "revid": 1387224122,
+   "cell": "match_GEN_JUV",
+   "line": 823,
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3193864,
+   "revid": 1387224122,
+   "cell": "match_MON_NAP",
+   "line": 948,
+   "scoreInRevision": [
+    1,
+    4
+   ],
+   "scoreInRecord": [
+    1,
+    4
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "AC Monza = A.C. Monza (Q289482, Wikidata sitelink)"
+   ]
+  },
+  {
+   "matchId": 3193865,
+   "revid": 1387224122,
+   "cell": "match_FRO_LEC",
+   "line": 805,
+   "scoreInRevision": [
+    5,
+    1
+   ],
+   "scoreInRecord": [
+    5,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3193866,
+   "revid": 1387224122,
+   "cell": "match_FIO_ATA",
+   "line": 776,
+   "scoreInRevision": [
+    2,
+    2
+   ],
+   "scoreInRecord": [
+    2,
+    2
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3193867,
+   "revid": 1387224122,
+   "cell": "match_BOL_MON",
+   "line": 727,
+   "scoreInRevision": [
+    2,
+    1
+   ],
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "AC Monza = A.C. Monza (Q289482, Wikidata sitelink)"
+   ]
+  },
+  {
+   "matchId": 3193868,
+   "revid": 1387224122,
+   "cell": "match_UDI_ROM",
+   "line": 1071,
+   "scoreInRevision": [
+    2,
+    5
+   ],
+   "scoreInRecord": [
+    2,
+    5
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3193869,
+   "revid": 1387224122,
+   "cell": "match_MIL_INT",
+   "line": 923,
+   "scoreInRevision": [
+    3,
+    1
+   ],
+   "scoreInRecord": [
+    3,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3193870,
+   "revid": 1387224122,
+   "cell": "match_COM_VEN",
+   "line": 774,
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Venezia FC = Venezia F.C. (Q501245, Wikidata sitelink)"
+   ]
+  },
+  {
+   "matchId": 3193871,
+   "revid": 1387224122,
+   "cell": "match_FRO_TOR",
+   "line": 812,
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Torino FC = Torino F.C. (Q2768, Wikidata sitelink)"
+   ]
+  },
+  {
+   "matchId": 3193872,
+   "revid": 1387224122,
+   "cell": "match_LAZ_CAG",
+   "line": 878,
+   "scoreInRevision": [
+    2,
+    1
+   ],
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3193873,
+   "revid": 1387224122,
+   "cell": "match_LEC_GEN",
+   "line": 902,
+   "scoreInRevision": [
+    1,
+    2
+   ],
+   "scoreInRecord": [
+    1,
+    2
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3193874,
+   "revid": 1387224122,
+   "cell": "match_JUV_NAP",
+   "line": 868,
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3193875,
+   "revid": 1387224122,
+   "cell": "match_SAS_FIO",
+   "line": 1020,
+   "scoreInRevision": [
+    2,
+    4
+   ],
+   "scoreInRecord": [
+    2,
+    4
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "US Sassuolo Calcio = U.S. Sassuolo Calcio (Q8603, Wikidata sitelink)"
+   ]
+  },
+  {
+   "matchId": 3193876,
+   "revid": 1387224122,
+   "cell": "match_ATA_PAR",
+   "line": 709,
+   "scoreInRevision": [
+    0,
+    3
+   ],
+   "scoreInRecord": [
+    0,
+    3
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Parma Calcio 1913 = Parma FC (Q2693, Wikidata sitelink)"
+   ]
+  },
+  {
+   "matchId": 3193877,
+   "revid": 1387224122,
+   "cell": "match_VEN_UDI",
+   "line": 1094,
+   "scoreInRevision": [
+    2,
+    1
+   ],
+   "scoreInRecord": [
+    2,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Venezia FC = Venezia F.C. (Q501245, Wikidata sitelink)"
+   ]
+  },
+  {
+   "matchId": 3193878,
+   "revid": 1387224122,
+   "cell": "match_TOR_LEC",
+   "line": 1046,
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Torino FC = Torino F.C. (Q2768, Wikidata sitelink)"
+   ]
+  },
+  {
+   "matchId": 3193879,
+   "revid": 1387224122,
+   "cell": "match_CAG_FRO",
+   "line": 740,
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3193880,
+   "revid": 1387224122,
+   "cell": "match_PAR_BOL",
+   "line": 977,
+   "scoreInRevision": [
+    1,
+    2
+   ],
+   "scoreInRecord": [
+    1,
+    2
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Parma Calcio 1913 = Parma FC (Q2693, Wikidata sitelink)"
+   ]
+  },
+  {
+   "matchId": 3193881,
+   "revid": 1387224122,
+   "cell": "match_ROM_SAS",
+   "line": 1011,
+   "scoreInRevision": [
+    3,
+    0
+   ],
+   "scoreInRecord": [
+    3,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "US Sassuolo Calcio = U.S. Sassuolo Calcio (Q8603, Wikidata sitelink)"
+   ]
+  },
+  {
+   "matchId": 3193882,
+   "revid": 1387224122,
+   "cell": "match_NAP_LAZ",
+   "line": 965,
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3193883,
+   "revid": 1387224122,
+   "cell": "match_GEN_MIL",
+   "line": 826,
+   "scoreInRevision": [
+    1,
+    2
+   ],
+   "scoreInRecord": [
+    1,
+    2
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3193884,
+   "revid": 1387224122,
+   "cell": "match_MON_ATA",
+   "line": 936,
+   "scoreInRevision": [
+    0,
+    1
+   ],
+   "scoreInRecord": [
+    0,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "AC Monza = A.C. Monza (Q289482, Wikidata sitelink)"
+   ]
+  },
+  {
+   "matchId": 3193885,
+   "revid": 1387224122,
+   "cell": "match_INT_COM",
+   "line": 839,
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3193886,
+   "revid": 1387224122,
+   "cell": "match_FIO_JUV",
+   "line": 783,
+   "scoreInRevision": [
+    2,
+    2
+   ],
+   "scoreInRecord": [
+    2,
+    2
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3193887,
+   "revid": 1387224122,
+   "cell": "match_COM_CAG",
+   "line": 758,
+   "scoreInRevision": [
+    2,
+    0
+   ],
+   "scoreInRecord": [
+    2,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3193888,
+   "revid": 1387224122,
+   "cell": "match_LAZ_LEC",
+   "line": 885,
+   "scoreInRevision": [
+    3,
+    0
+   ],
+   "scoreInRecord": [
+    3,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3193889,
+   "revid": 1387224122,
+   "cell": "match_PAR_ROM",
+   "line": 990,
+   "scoreInRevision": [
+    1,
+    5
+   ],
+   "scoreInRecord": [
+    1,
+    5
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Parma Calcio 1913 = Parma FC (Q2693, Wikidata sitelink)"
+   ]
+  },
+  {
+   "matchId": 3193890,
+   "revid": 1387224122,
+   "cell": "match_NAP_TOR",
+   "line": 972,
+   "scoreInRevision": [
+    1,
+    0
+   ],
+   "scoreInRecord": [
+    1,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Torino FC = Torino F.C. (Q2768, Wikidata sitelink)"
+   ]
+  },
+  {
+   "matchId": 3193891,
+   "revid": 1387224122,
+   "cell": "match_SAS_GEN",
+   "line": 1022,
+   "scoreInRevision": [
+    0,
+    2
+   ],
+   "scoreInRecord": [
+    0,
+    2
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "US Sassuolo Calcio = U.S. Sassuolo Calcio (Q8603, Wikidata sitelink)"
+   ]
+  },
+  {
+   "matchId": 3193892,
+   "revid": 1387224122,
+   "cell": "match_MIL_FRO",
+   "line": 921,
+   "scoreInRevision": [
+    5,
+    1
+   ],
+   "scoreInRecord": [
+    5,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3193893,
+   "revid": 1387224122,
+   "cell": "match_BOL_UDI",
+   "line": 733,
+   "scoreInRevision": [
+    1,
+    1
+   ],
+   "scoreInRecord": [
+    1,
+    1
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3193894,
+   "revid": 1387224122,
+   "cell": "match_ATA_INT",
+   "line": 702,
+   "scoreInRevision": [
+    4,
+    4
+   ],
+   "scoreInRecord": [
+    4,
+    4
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true
+  },
+  {
+   "matchId": 3193896,
+   "revid": 1387224122,
+   "cell": "match_JUV_VEN",
+   "line": 874,
+   "scoreInRevision": [
+    4,
+    0
+   ],
+   "scoreInRecord": [
+    4,
+    0
+   ],
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "Venezia FC = Venezia F.C. (Q501245, Wikidata sitelink)"
+   ]
   }
  ]
 }

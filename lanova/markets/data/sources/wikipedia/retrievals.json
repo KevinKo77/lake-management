@@ -46,7 +46,9 @@
     }
    ],
    "licence": "CC BY-SA 4.0",
-   "attribution": "Wikipedia contributors, \"2026–27 Premier League\", revision 1387135459 (2026-11-22T18:52:30Z), https://en.wikipedia.org/w/index.php?oldid=1387135459 — CC BY-SA 4.0"
+   "attribution": "Wikipedia contributors, \"2026–27 Premier League\", revision 1387135459 (2026-11-22T18:52:30Z), https://en.wikipedia.org/w/index.php?oldid=1387135459 — CC BY-SA 4.0",
+   "competition": "en-premier-league",
+   "season": "2026/27"
   },
   {
    "key": "ll2425",
@@ -102,7 +104,393 @@
    ],
    "licence": "CC BY-SA 4.0",
    "attribution": "Wikipedia contributors, \"2024–25 La Liga\", revision 1378085900 (2026-10-02T22:06:25Z), https://en.wikipedia.org/w/index.php?oldid=1378085900 — CC BY-SA 4.0",
-   "note": "Action API content requests were refused with HTTP 429 from 14:57 to 16:15 UTC; the request at 16:20:41 UTC succeeded."
+   "note": "Action API content requests were refused with HTTP 429 from 14:57 to 16:15 UTC; the request at 16:20:41 UTC succeeded.",
+   "competition": "es-laliga",
+   "season": "2024/25"
+  },
+  {
+   "key": "deu-bl-2012",
+   "lang": "en",
+   "page": "2012–13 Bundesliga",
+   "pageid": 34845601,
+   "revid": 1381749588,
+   "timestamp": "2026-10-24T15:16:07Z",
+   "size": 47157,
+   "mediawikiSha1": "1fec542d25875eea0b0824e876407ce9cf268fe4",
+   "file": "lanova/markets/data/sources/wikipedia/deu-bl-2012-1381749588.wikitext",
+   "selection": {
+    "rule": "latest revision at or before 2026-11-23T13:49:13Z (generation time of OpenFootballBase data-1.24.6)",
+    "query": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvlimit=1&rvstart=2026-11-23T13:49:13Z&rvdir=older&rvprop=ids%7Ctimestamp%7Csha1%7Csize&format=json&formatversion=2&titles=2012%E2%80%9313%20Bundesliga",
+    "answeredAt": "2026-11-30T17:00:31Z",
+    "answer": {
+     "revid": 1381749588,
+     "sha1": "1fec542d25875eea0b0824e876407ce9cf268fe4",
+     "size": 47157
+    }
+   },
+   "retrievals": [
+    {
+     "route": "index.php raw (action=raw&oldid)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1381749588&action=raw",
+     "retrievedAt": "2026-11-30T17:00:37Z",
+     "httpStatus": 200,
+     "lastModified": "Sat, 24 Oct 2026 15:16:07 GMT",
+     "sha1": "1fec542d25875eea0b0824e876407ce9cf268fe4",
+     "sha256": "ed4be2decb02f26796d352735f5055277d312d6d4a33cf2a4cf9cf9c9efab7a1",
+     "bytes": 47157
+    },
+    {
+     "route": "index.php raw (action=raw&oldid&ctype), second retrieval",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1381749588&action=raw&ctype=text/x-wiki",
+     "retrievedAt": "2026-11-30T18:52:33Z",
+     "httpStatus": 200,
+     "lastModified": "Sat, 24 Oct 2026 15:16:07 GMT",
+     "sha1": "1fec542d25875eea0b0824e876407ce9cf268fe4",
+     "sha256": "ed4be2decb02f26796d352735f5055277d312d6d4a33cf2a4cf9cf9c9efab7a1",
+     "bytes": 47157
+    }
+   ],
+   "competition": "de-bundesliga",
+   "season": "2012/13",
+   "role": "season page",
+   "licence": "CC BY-SA 4.0",
+   "attribution": "Wikipedia contributors, \"2012–13 Bundesliga\", revision 1381749588 (2026-10-24T15:16:07Z), https://en.wikipedia.org/w/index.php?oldid=1381749588 — CC BY-SA 4.0"
+  },
+  {
+   "key": "deu-bl-2013",
+   "lang": "en",
+   "page": "2013–14 Bundesliga",
+   "pageid": 38585153,
+   "revid": 1381749602,
+   "timestamp": "2026-10-24T15:16:14Z",
+   "size": 52665,
+   "mediawikiSha1": "aac9978f634f791e6a0afd578db2dcc59f2d6293",
+   "file": "lanova/markets/data/sources/wikipedia/deu-bl-2013-1381749602.wikitext",
+   "selection": {
+    "rule": "latest revision at or before 2026-11-23T13:49:13Z (generation time of OpenFootballBase data-1.24.6)",
+    "query": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvlimit=1&rvstart=2026-11-23T13:49:13Z&rvdir=older&rvprop=ids%7Ctimestamp%7Csha1%7Csize&format=json&formatversion=2&titles=2013%E2%80%9314%20Bundesliga",
+    "answeredAt": "2026-11-30T17:03:09Z",
+    "answer": {
+     "revid": 1381749602,
+     "sha1": "aac9978f634f791e6a0afd578db2dcc59f2d6293",
+     "size": 52665
+    }
+   },
+   "retrievals": [
+    {
+     "route": "index.php raw (action=raw&oldid)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1381749602&action=raw",
+     "retrievedAt": "2026-11-30T17:03:15Z",
+     "httpStatus": 200,
+     "lastModified": "Sat, 24 Oct 2026 15:16:14 GMT",
+     "sha1": "aac9978f634f791e6a0afd578db2dcc59f2d6293",
+     "sha256": "d31ab5374de01c6a928e81b1035b5e102a23920754670247c6912ca46f0dfcee",
+     "bytes": 52665
+    },
+    {
+     "route": "index.php raw (action=raw&oldid&ctype), second retrieval",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1381749602&action=raw&ctype=text/x-wiki",
+     "retrievedAt": "2026-11-30T18:52:41Z",
+     "httpStatus": 200,
+     "lastModified": "Sat, 24 Oct 2026 15:16:14 GMT",
+     "sha1": "aac9978f634f791e6a0afd578db2dcc59f2d6293",
+     "sha256": "d31ab5374de01c6a928e81b1035b5e102a23920754670247c6912ca46f0dfcee",
+     "bytes": 52665
+    }
+   ],
+   "competition": "de-bundesliga",
+   "season": "2013/14",
+   "role": "season page",
+   "licence": "CC BY-SA 4.0",
+   "attribution": "Wikipedia contributors, \"2013–14 Bundesliga\", revision 1381749602 (2026-10-24T15:16:14Z), https://en.wikipedia.org/w/index.php?oldid=1381749602 — CC BY-SA 4.0"
+  },
+  {
+   "key": "deu-bl-2026",
+   "lang": "en",
+   "page": "2026–27 Bundesliga",
+   "pageid": 82424396,
+   "revid": 1387133088,
+   "timestamp": "2026-11-22T18:37:30Z",
+   "size": 28386,
+   "mediawikiSha1": "52b85cb08f9d1e6fbc3d80caefa9e5423d80992e",
+   "file": "lanova/markets/data/sources/wikipedia/deu-bl-2026-1387133088.wikitext",
+   "selection": {
+    "rule": "latest revision at or before 2026-11-23T13:49:13Z (generation time of OpenFootballBase data-1.24.6)",
+    "query": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvlimit=1&rvstart=2026-11-23T13:49:13Z&rvdir=older&rvprop=ids%7Ctimestamp%7Csha1%7Csize&format=json&formatversion=2&titles=2026%E2%80%9327%20Bundesliga",
+    "answeredAt": "2026-11-30T17:12:09Z",
+    "answer": {
+     "revid": 1387133088,
+     "sha1": "52b85cb08f9d1e6fbc3d80caefa9e5423d80992e",
+     "size": 28386
+    }
+   },
+   "retrievals": [
+    {
+     "route": "index.php raw (action=raw&oldid)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1387133088&action=raw",
+     "retrievedAt": "2026-11-30T17:12:15Z",
+     "httpStatus": 200,
+     "lastModified": "Sun, 22 Nov 2026 18:37:30 GMT",
+     "sha1": "52b85cb08f9d1e6fbc3d80caefa9e5423d80992e",
+     "sha256": "d136de93a4ceb3242235b882cc6629bcf98c93d7831e777b6c17fdac52edb2d3",
+     "bytes": 28386
+    },
+    {
+     "route": "index.php raw (action=raw&oldid&ctype), second retrieval",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1387133088&action=raw&ctype=text/x-wiki",
+     "retrievedAt": "2026-11-30T18:52:00Z",
+     "httpStatus": 200,
+     "lastModified": "Sun, 22 Nov 2026 18:37:30 GMT",
+     "sha1": "52b85cb08f9d1e6fbc3d80caefa9e5423d80992e",
+     "sha256": "d136de93a4ceb3242235b882cc6629bcf98c93d7831e777b6c17fdac52edb2d3",
+     "bytes": 28386
+    }
+   ],
+   "competition": "de-bundesliga",
+   "season": "2026/27",
+   "role": "season page",
+   "licence": "CC BY-SA 4.0",
+   "attribution": "Wikipedia contributors, \"2026–27 Bundesliga\", revision 1387133088 (2026-11-22T18:37:30Z), https://en.wikipedia.org/w/index.php?oldid=1387133088 — CC BY-SA 4.0"
+  },
+  {
+   "key": "eng-ch-2012",
+   "lang": "en",
+   "page": "2012–13 Football League Championship",
+   "pageid": 35473278,
+   "revid": 1374527595,
+   "timestamp": "2026-09-12T16:38:09Z",
+   "size": 80698,
+   "mediawikiSha1": "956098e0daba0eecec8b55496d94609c0c400e13",
+   "file": "lanova/markets/data/sources/wikipedia/eng-ch-2012-1374527595.wikitext",
+   "selection": {
+    "rule": "latest revision at or before 2026-11-23T13:49:13Z (generation time of OpenFootballBase data-1.24.6)",
+    "query": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvlimit=1&rvstart=2026-11-23T13:49:13Z&rvdir=older&rvprop=ids%7Ctimestamp%7Csha1%7Csize&format=json&formatversion=2&titles=2012%E2%80%9313%20Football%20League%20Championship",
+    "answeredAt": "2026-11-30T17:01:13Z",
+    "answer": {
+     "revid": 1374527595,
+     "sha1": "956098e0daba0eecec8b55496d94609c0c400e13",
+     "size": 80698
+    }
+   },
+   "retrievals": [
+    {
+     "route": "index.php raw (action=raw&oldid)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1374527595&action=raw",
+     "retrievedAt": "2026-11-30T17:01:20Z",
+     "httpStatus": 200,
+     "lastModified": "Sat, 12 Sep 2026 16:38:09 GMT",
+     "sha1": "956098e0daba0eecec8b55496d94609c0c400e13",
+     "sha256": "5124c6f094605a643b5b16184f74182f8ee2ca1e78fa2c02fb401653042e5bd2",
+     "bytes": 80698
+    },
+    {
+     "route": "index.php raw (action=raw&oldid&ctype), second retrieval",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1374527595&action=raw&ctype=text/x-wiki",
+     "retrievedAt": "2026-11-30T18:52:49Z",
+     "httpStatus": 200,
+     "lastModified": "Sat, 12 Sep 2026 16:38:09 GMT",
+     "sha1": "956098e0daba0eecec8b55496d94609c0c400e13",
+     "sha256": "5124c6f094605a643b5b16184f74182f8ee2ca1e78fa2c02fb401653042e5bd2",
+     "bytes": 80698
+    }
+   ],
+   "competition": "en-championship",
+   "season": "2012/13",
+   "role": "season page",
+   "licence": "CC BY-SA 4.0",
+   "attribution": "Wikipedia contributors, \"2012–13 Football League Championship\", revision 1374527595 (2026-09-12T16:38:09Z), https://en.wikipedia.org/w/index.php?oldid=1374527595 — CC BY-SA 4.0"
+  },
+  {
+   "key": "ita-sa-2012",
+   "lang": "en",
+   "page": "2012–13 Serie A",
+   "pageid": 35227593,
+   "revid": 1385103416,
+   "timestamp": "2026-11-11T22:06:09Z",
+   "size": 54121,
+   "mediawikiSha1": "767b59296364f4aaa990fee77e89ce87b1041c52",
+   "file": "lanova/markets/data/sources/wikipedia/ita-sa-2012-1385103416.wikitext",
+   "selection": {
+    "rule": "latest revision at or before 2026-11-23T13:49:13Z (generation time of OpenFootballBase data-1.24.6)",
+    "query": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvlimit=1&rvstart=2026-11-23T13:49:13Z&rvdir=older&rvprop=ids%7Ctimestamp%7Csha1%7Csize&format=json&formatversion=2&titles=2012%E2%80%9313%20Serie%20A",
+    "answeredAt": "2026-11-30T17:00:18Z",
+    "answer": {
+     "revid": 1385103416,
+     "sha1": "767b59296364f4aaa990fee77e89ce87b1041c52",
+     "size": 54121
+    }
+   },
+   "retrievals": [
+    {
+     "route": "index.php raw (action=raw&oldid)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1385103416&action=raw",
+     "retrievedAt": "2026-11-30T17:00:25Z",
+     "httpStatus": 200,
+     "lastModified": "Wed, 11 Nov 2026 22:06:09 GMT",
+     "sha1": "767b59296364f4aaa990fee77e89ce87b1041c52",
+     "sha256": "9a248b8c3ccfa4ac57d8843a50f5e88761e3f5d9a0d7b28ace471fdec7f4051a",
+     "bytes": 54121
+    },
+    {
+     "route": "index.php raw (action=raw&oldid&ctype), second retrieval",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1385103416&action=raw&ctype=text/x-wiki",
+     "retrievedAt": "2026-11-30T18:52:08Z",
+     "httpStatus": 200,
+     "lastModified": "Wed, 11 Nov 2026 22:06:09 GMT",
+     "sha1": "767b59296364f4aaa990fee77e89ce87b1041c52",
+     "sha256": "9a248b8c3ccfa4ac57d8843a50f5e88761e3f5d9a0d7b28ace471fdec7f4051a",
+     "bytes": 54121
+    }
+   ],
+   "competition": "it-serie-a",
+   "season": "2012/13",
+   "role": "season page",
+   "licence": "CC BY-SA 4.0",
+   "attribution": "Wikipedia contributors, \"2012–13 Serie A\", revision 1385103416 (2026-11-11T22:06:09Z), https://en.wikipedia.org/w/index.php?oldid=1385103416 — CC BY-SA 4.0"
+  },
+  {
+   "key": "ita-sa-2013",
+   "lang": "en",
+   "page": "2013–14 Serie A",
+   "pageid": 38731467,
+   "revid": 1385154650,
+   "timestamp": "2026-11-12T04:11:15Z",
+   "size": 45587,
+   "mediawikiSha1": "3abaf5ad18db0bc0e7d8d77f5eb16e0e3fa15d9a",
+   "file": "lanova/markets/data/sources/wikipedia/ita-sa-2013-1385154650.wikitext",
+   "selection": {
+    "rule": "latest revision at or before 2026-11-23T13:49:13Z (generation time of OpenFootballBase data-1.24.6)",
+    "query": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvlimit=1&rvstart=2026-11-23T13:49:13Z&rvdir=older&rvprop=ids%7Ctimestamp%7Csha1%7Csize&format=json&formatversion=2&titles=2013%E2%80%9314%20Serie%20A",
+    "answeredAt": "2026-11-30T17:01:26Z",
+    "answer": {
+     "revid": 1385154650,
+     "sha1": "3abaf5ad18db0bc0e7d8d77f5eb16e0e3fa15d9a",
+     "size": 45587
+    }
+   },
+   "retrievals": [
+    {
+     "route": "index.php raw (action=raw&oldid)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1385154650&action=raw",
+     "retrievedAt": "2026-11-30T17:01:32Z",
+     "httpStatus": 200,
+     "lastModified": "Thu, 12 Nov 2026 04:11:15 GMT",
+     "sha1": "3abaf5ad18db0bc0e7d8d77f5eb16e0e3fa15d9a",
+     "sha256": "e4a13a04b1db637fce4a8269537240c012dc4d2a75161e389343c6223fcf497d",
+     "bytes": 45587
+    },
+    {
+     "route": "index.php raw (action=raw&oldid&ctype), second retrieval",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1385154650&action=raw&ctype=text/x-wiki",
+     "retrievedAt": "2026-11-30T18:52:57Z",
+     "httpStatus": 200,
+     "lastModified": "Thu, 12 Nov 2026 04:11:15 GMT",
+     "sha1": "3abaf5ad18db0bc0e7d8d77f5eb16e0e3fa15d9a",
+     "sha256": "e4a13a04b1db637fce4a8269537240c012dc4d2a75161e389343c6223fcf497d",
+     "bytes": 45587
+    }
+   ],
+   "competition": "it-serie-a",
+   "season": "2013/14",
+   "role": "season page",
+   "licence": "CC BY-SA 4.0",
+   "attribution": "Wikipedia contributors, \"2013–14 Serie A\", revision 1385154650 (2026-11-12T04:11:15Z), https://en.wikipedia.org/w/index.php?oldid=1385154650 — CC BY-SA 4.0"
+  },
+  {
+   "key": "ita-sa-2024",
+   "lang": "en",
+   "page": "2024–25 Serie A",
+   "pageid": 75868529,
+   "revid": 1386880712,
+   "timestamp": "2026-11-21T04:46:42Z",
+   "size": 64093,
+   "mediawikiSha1": "9eca16f1f9df1451fa498f07b0c1de79fa0f8e2d",
+   "file": "lanova/markets/data/sources/wikipedia/ita-sa-2024-1386880712.wikitext",
+   "selection": {
+    "rule": "latest revision at or before 2026-11-23T13:49:13Z (generation time of OpenFootballBase data-1.24.6)",
+    "query": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvlimit=1&rvstart=2026-11-23T13:49:13Z&rvdir=older&rvprop=ids%7Ctimestamp%7Csha1%7Csize&format=json&formatversion=2&titles=2024%E2%80%9325%20Serie%20A",
+    "answeredAt": "2026-11-30T17:08:12Z",
+    "answer": {
+     "revid": 1386880712,
+     "sha1": "9eca16f1f9df1451fa498f07b0c1de79fa0f8e2d",
+     "size": 64093
+    }
+   },
+   "retrievals": [
+    {
+     "route": "index.php raw (action=raw&oldid)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1386880712&action=raw",
+     "retrievedAt": "2026-11-30T17:08:19Z",
+     "httpStatus": 200,
+     "lastModified": "Sat, 21 Nov 2026 04:46:42 GMT",
+     "sha1": "9eca16f1f9df1451fa498f07b0c1de79fa0f8e2d",
+     "sha256": "09a3c8afcd4f92edca6011ed029023b49f0482bf9d40b694d552eae6ff674141",
+     "bytes": 64093
+    },
+    {
+     "route": "index.php raw (action=raw&oldid&ctype), second retrieval",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1386880712&action=raw&ctype=text/x-wiki",
+     "retrievedAt": "2026-11-30T18:52:16Z",
+     "httpStatus": 200,
+     "lastModified": "Sat, 21 Nov 2026 04:46:42 GMT",
+     "sha1": "9eca16f1f9df1451fa498f07b0c1de79fa0f8e2d",
+     "sha256": "09a3c8afcd4f92edca6011ed029023b49f0482bf9d40b694d552eae6ff674141",
+     "bytes": 64093
+    }
+   ],
+   "competition": "it-serie-a",
+   "season": "2024/25",
+   "role": "season page",
+   "licence": "CC BY-SA 4.0",
+   "attribution": "Wikipedia contributors, \"2024–25 Serie A\", revision 1386880712 (2026-11-21T04:46:42Z), https://en.wikipedia.org/w/index.php?oldid=1386880712 — CC BY-SA 4.0"
+  },
+  {
+   "key": "ita-sa-2026",
+   "lang": "en",
+   "page": "2026–27 Serie A",
+   "pageid": 82778276,
+   "revid": 1387224122,
+   "timestamp": "2026-11-23T02:14:04Z",
+   "size": 51836,
+   "mediawikiSha1": "3cf6aa2d1aa122e9fb6306cc8e9432f48017d0fe",
+   "file": "lanova/markets/data/sources/wikipedia/ita-sa-2026-1387224122.wikitext",
+   "selection": {
+    "rule": "latest revision at or before 2026-11-23T13:49:13Z (generation time of OpenFootballBase data-1.24.6)",
+    "query": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvlimit=1&rvstart=2026-11-23T13:49:13Z&rvdir=older&rvprop=ids%7Ctimestamp%7Csha1%7Csize&format=json&formatversion=2&titles=2026%E2%80%9327%20Serie%20A",
+    "answeredAt": "2026-11-30T17:11:26Z",
+    "answer": {
+     "revid": 1387224122,
+     "sha1": "3cf6aa2d1aa122e9fb6306cc8e9432f48017d0fe",
+     "size": 51836
+    }
+   },
+   "retrievals": [
+    {
+     "route": "index.php raw (action=raw&oldid)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1387224122&action=raw",
+     "retrievedAt": "2026-11-30T17:11:32Z",
+     "httpStatus": 200,
+     "lastModified": "Mon, 23 Nov 2026 02:14:04 GMT",
+     "sha1": "3cf6aa2d1aa122e9fb6306cc8e9432f48017d0fe",
+     "sha256": "15ab3fdcd54a3965d01ca676729d531f146bcf804f93e52a2fd7fdde110413de",
+     "bytes": 51836
+    },
+    {
+     "route": "index.php raw (action=raw&oldid&ctype), second retrieval",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1387224122&action=raw&ctype=text/x-wiki",
+     "retrievedAt": "2026-11-30T18:52:25Z",
+     "httpStatus": 200,
+     "lastModified": "Mon, 23 Nov 2026 02:14:04 GMT",
+     "sha1": "3cf6aa2d1aa122e9fb6306cc8e9432f48017d0fe",
+     "sha256": "15ab3fdcd54a3965d01ca676729d531f146bcf804f93e52a2fd7fdde110413de",
+     "bytes": 51836
+    }
+   ],
+   "competition": "it-serie-a",
+   "season": "2026/27",
+   "role": "season page",
+   "licence": "CC BY-SA 4.0",
+   "attribution": "Wikipedia contributors, \"2026–27 Serie A\", revision 1387224122 (2026-11-23T02:14:04Z), https://en.wikipedia.org/w/index.php?oldid=1387224122 — CC BY-SA 4.0"
   }
  ]
 }

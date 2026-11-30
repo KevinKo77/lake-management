@@ -1,0 +1,1648 @@
+{{Use British English|date=April 2014}}
+{{Use dmy dates|date=September 2019}}
+{{Infobox football league season
+| competition        = [[Football League Championship]]
+| season             = 2012–13
+| winners            = [[Cardiff City F.C.|Cardiff City]]<br />1st Championship title<br />1st [[List of winners of the EFL Championship and predecessors|2nd tier]] title
+| promoted           = [[Cardiff City F.C.|Cardiff City]]<br />[[Hull City A.F.C.|Hull City]]<br />[[Crystal Palace F.C.|Crystal Palace]]
+| relegated          = [[Peterborough United F.C.|Peterborough United]]<br />[[Wolverhampton Wanderers F.C.|Wolverhampton Wanderers]]<br />[[Bristol City F.C.|Bristol City]]
+| matches            = 552<!--Matches and goals as of games played 4 May 2013-->
+| total goals        = 1494
+| league topscorer   = [[Glenn Murray]] ~ 30 goals
+| biggest home win   = [[Blackpool F.C.|Blackpool]] 6–0 [[Ipswich Town F.C.|Ipswich Town]]<br />[[Leicester City F.C.|Leicester City]] 6–0 [[Ipswich Town F.C.|Ipswich Town]] 
+| biggest away win   = [[Barnsley F.C.|Barnsley]] 0–6 [[Charlton Athletic F.C.|Charlton Athletic]]
+| highest scoring    = (9 goals) <br /> [[Charlton Athletic F.C.|Charlton Athletic]] 5–4 [[Cardiff City F.C.|Cardiff City]]<br />[[Peterborough United F.C.|Peterborough United]] 5–4 [[Bolton Wanderers F.C.|Bolton Wanderers]]
+| longest wins       = 6 games<br />[[Nottingham Forest F.C.|Nottingham Forest]]
+| longest unbeaten   = 14 games<br /> [[Crystal Palace F.C.|Crystal Palace]]
+| longest winless    = 12 games<br />[[Huddersfield Town A.F.C.|Huddersfield Town]]<br />[[Wolverhampton Wanderers F.C.|Wolverhampton Wanderers]]
+| longest losses     = 7 games<br />[[Bristol City F.C.|Bristol City]]<br />[[Peterborough United F.C.|Peterborough United]]<br />[[Sheffield Wednesday F.C.|Sheffield Wednesday]]
+| highest attendance = {{nobreak|33,010<ref name=stats>{{cite web|title=English League Championship Stats – 2012–13|url=http://soccernet.espn.go.com/stats/_/league/eng.2/english-league-championship?cc=5739|publisher=ESPN|access-date=19 August 2012|archive-date=24 October 2012|archive-url=https://web.archive.org/web/20121024154204/http://soccernet.espn.go.com/stats/_/league/eng.2/english-league-championship?cc=5739|url-status=dead}}</ref><br />[[Derby County F.C.|Derby County]] v [[Nottingham Forest F.C.|Nottingham Forest]]}}
+| lowest attendance  = 5,435<ref name=stats /><br />[[Peterborough United F.C.|Peterborough United]] v [[Bristol City F.C.|Bristol City]]
+| average attendance = 17,331<ref name=stats />
+| prevseason         = [[2011–12 Football League Championship|2011–12]]
+| nextseason         = [[2013–14 Football League Championship|2013–14]]
+}}
+The '''2012–13 Football League Championship''' (known as the '''[[Npower (UK)|npower]] Championship''' for sponsorship reasons) was the ninth season of the league under its current title and twentieth season under its current league division format. The season began on 17 August 2012 with promotion candidates [[Cardiff City F.C.|Cardiff City]] hosting newly promoted [[Huddersfield Town A.F.C.|Huddersfield Town]] at [[Cardiff City Stadium]] and finished on 27 May 2013 with the [[2013 Football League Championship play-off final|play-off final]].
+
+Of the 24 teams which participate, eighteen of these remain following the [[2011–12 Football League Championship]]. They were joined by [[Charlton Athletic F.C.|Charlton Athletic]], [[Sheffield Wednesday F.C.|Sheffield Wednesday]] and [[Huddersfield Town A.F.C.|Huddersfield Town]] from [[2011–12 Football League One]], and [[Blackburn Rovers F.C.|Blackburn Rovers]], [[Bolton Wanderers F.C.|Bolton Wanderers]] and [[Wolverhampton Wanderers F.C.|Wolverhampton Wanderers]] from the [[2011–12 Premier League]]. The final place was decided on 26 May 2012, as [[Huddersfield Town A.F.C.|Huddersfield Town]] defeated [[Sheffield United F.C.|Sheffield United]] 8–7 on penalties, in the [[2012 Football League One play-off final]].
+
+[[Cardiff City F.C.|Cardiff City]] won the league in their first season since a controversial rebrand; they achieved promotion to the top flight for the first time since 1960 and became the second Welsh club to play in the Premier League. The second automatic promotion spot was won by [[Hull City A.F.C.|Hull City]] with a 2–2 draw against Cardiff on the final day after a dramatic finale to the season. [[Watford F.C.|Watford]], just two points behind, had to settle for a place in the playoffs, joining [[Brighton & Hove Albion F.C.|Brighton & Hove Albion]], [[Crystal Palace F.C.|Crystal Palace]], and [[Leicester City F.C.|Leicester City]], who secured their place with a last-minute goal over rivals [[Nottingham Forest F.C.|Nottingham Forest]]. In the playoffs, Watford defeated Leicester City 3–2, Crystal Palace defeated Brighton 2–0, and in the final Watford was upset by Crystal Palace to gain the promotion. [[Bristol City F.C.|Bristol City]], [[Wolverhampton Wanderers F.C.|Wolverhampton Wanderers]], and [[Peterborough United F.C.|Peterborough United]] were relegated. Peterborough gained 54 points, the highest ever for a relegated team in Championship history. Wolves' relegation was the first time a team had been relegated from the top tier to the third tier in consecutive seasons since [[Swindon Town F.C.|Swindon Town]] [[1993–94 in English football|in 1994]] [[1994–95 in English football|and 1995]]. They also became the first team to suffer this fate twice.
+
+==Changes from last season==
+
+===Team changes===
+{{col-begin}}
+{{col-2}}
+
+====To Championship====
+'''Promoted from [[2011–12 Football League One|League One]]'''
+* [[Charlton Athletic F.C.|Charlton Athletic]]
+* [[Sheffield Wednesday F.C.|Sheffield Wednesday]]
+* [[Huddersfield Town A.F.C.|Huddersfield Town]]
+
+'''Relegated from [[2011–12 Premier League|Premier League]]'''
+* [[Wolverhampton Wanderers F.C.|Wolverhampton Wanderers]]
+* [[Blackburn Rovers F.C.|Blackburn Rovers]]
+* [[Bolton Wanderers F.C.|Bolton Wanderers]]
+{{col-2}}
+
+====From Championship====
+'''Promoted to [[2012–13 Premier League|Premier League]]'''
+* [[Reading F.C.|Reading]]
+* [[Southampton F.C.|Southampton]]
+* [[West Ham United F.C.|West Ham United]]
+
+'''Relegated to [[2012–13 Football League One|League One]]'''
+* [[Doncaster Rovers F.C.|Doncaster Rovers]]
+* [[Coventry City F.C.|Coventry City]]
+* [[Portsmouth F.C.|Portsmouth]]
+{{col-end}}
+
+===Rules changes===
+On 25 April 2012, it was announced that financial fair play rules would be introduced for teams within The Championship.<ref>{{cite news|title=Financial Fair Play in the football league |url=http://www.football-league.co.uk/page/FLExplainedDetail/0,,10794~2748246,00.html |access-date=25 April 2012 |newspaper=Football League |url-status=dead |archive-url=https://web.archive.org/web/20140604195858/http://www.football-league.co.uk/page/FLExplainedDetail/0%2C%2C10794~2748246%2C00.html |archive-date=4 June 2014 }}</ref> This means that clubs have agreed to new rules on sustainable financing which includes:
+
+* Acceptable losses of £4&nbsp;million in the 2011–12 and 2012–13 seasons, reducing to £2&nbsp;million in 2015–16 season
+* Acceptable amounts of shareholder investment of £8&nbsp;million in the 2011–12 season, £6&nbsp;million in the 2012–13 season, reducing to £3&nbsp;million in 2015–16 season
+* New rules on providing accounts
+* New penalties for teams that fail to abide by the rules
+
+Also the 2011–12 season saw Football League clubs vote for five substitutes instead of seven. However, on 1 June 2012, Football League clubs re-voted with the outcome of seven substitutes instead of five, ahead of the 2012–13 Football League season.<ref>{{cite news |url=https://www.bbc.co.uk/sport/football/18297359 |title=Football League clubs vote in favour of return to seven subs |work=BBC Sport |date=1 June 2012|access-date=24 July 2012}}</ref>
+
+==Team overview==
+
+===Stadia and locations===
+<!--The stadia code is below this code of the map-->
+{{location map+ |England |float=right |width=450 |caption=Locations of teams in the 2012–13 Football League Championship |places=
+{{location map~ |England |lat=53.552222 |long=-1.4675 |label= <div style="font-size:80%;">[[Barnsley F.C.|Barnsley]]</div>|position=right}}
+{{location map~ |England |lat=52.475703 |long=-1.868189 |label= <div style="font-size:80%;">[[Birmingham City F.C.|Birmingham&nbsp;City]]</div>|position=bottom}}
+{{location map~ |England |lat=53.728611 |long=-2.489167 |label= <div style="font-size:80%;">[[Blackburn Rovers F.C.|Blackburn&nbsp;Rovers]]</div>|position=left}}
+{{location map~ |England |lat=53.804722 |long=-3.048056 |label= <div style="font-size:80%;">[[Blackpool F.C.|Blackpool]]</div>|position=top}}
+{{location map~ |England |lat=53.580556 |long=-2.535556 |label= <div style="font-size:80%;">[[Bolton Wanderers F.C.|Bolton&nbsp;Wanderers]]</div>|position=bottom}}
+{{location map~ |England |lat=50.861822 |long=-0.083278 |label= <div style="font-size:80%;">[[Brighton & Hove Albion F.C.|Brighton&nbsp;<nowiki>&</nowiki>&nbsp;Hove&nbsp;Albion]]</div>|position=bottom}}
+{{location map~ |England |lat=51.44 |long=-2.620278 |label= <div style="font-size:80%;">[[Bristol City F.C.|Bristol&nbsp;City]]</div>|position=bottom}}
+{{location map~ |England |lat=53.789167 |long=-2.230278 |label= <div style="font-size:80%;">[[Burnley F.C.|Burnley]]</div>|position=top}}
+{{location map~ |England |lat=51.472778 |long=-3.203056 |label= <div style="font-size:80%;">[[Cardiff City F.C.|Cardiff&nbsp;City]]</div>|position=top}}
+{{location map~ |England |lat=51.486389 |long=0.036389 |label= <div style="font-size:80%;">[[Charlton Athletic F.C.|Charlton&nbsp;Athletic]]</div>|position=right}}
+{{location map~ |England |lat=51.398333 |long=-0.085556 |label= <div style="font-size:80%;">[[Crystal Palace F.C.|Crystal&nbsp;Palace]]</div>|position=bottom}}
+{{location map~ |England |lat=52.915 |long=-1.447222 |label= <div style="font-size:80%;">[[Derby County F.C.|Derby&nbsp;County]]</div>|position=left}}
+{{location map~ |England |lat=53.654167 |long=-1.768333 |label= <div style="font-size:80%;">[[Huddersfield Town A.F.C.|Huddersfield&nbsp;Town]]</div>|position=right}}
+{{location map~ |England |lat=53.746111 |long=-0.367778 |label= <div style="font-size:80%;">[[Hull City A.F.C.|Hull&nbsp;City]]</div>|position=right}}
+{{location map~ |England |lat=52.055061 |long=1.144831 |label= <div style="font-size:80%;">[[Ipswich Town F.C.|Ipswich&nbsp;Town]]</div>|position=bottom}}
+{{location map~ |England |lat=53.777778 |long=-1.572222 |label= <div style="font-size:80%;">[[Leeds United A.F.C.|Leeds&nbsp;United]]</div>|position=right}}
+{{location map~ |England |lat=52.620278 |long=-1.142222 |label= <div style="font-size:80%;">[[Leicester City F.C.|Leicester&nbsp;City]]</div>|position=bottom}}
+{{location map~ |England |lat=54.578333 |long=-1.216944 |label= <div style="font-size:80%;">[[Middlesbrough F.C.|Middlesbrough]]</div>|position=right}}
+{{location map~ |England |lat=51.485953 |long=-0.05095 |label= <div style="font-size:80%;">[[Millwall F.C.|Millwall]]</div>|position=left}}
+{{location map~ |England |lat=52.94 |long=-1.132778 |label= <div style="font-size:80%;">[[Nottingham Forest F.C.|Nottingham&nbsp;Forest]]</div>|position=right}}
+{{location map~ |England |lat=52.564697 |long=-0.240406 |label= <div style="font-size:80%;">[[Peterborough United F.C.|Peterborough&nbsp;United]]</div>|position=right}}
+{{location map~ |England |lat=53.411389 |long=-1.500556 |label= <div style="font-size:80%;">[[Sheffield Wednesday F.C.|Sheffield&nbsp;Wednesday]]</div>|position=bottom}}
+{{location map~ |England |lat=51.649836 |long=-0.401486 |label= <div style="font-size:80%;">[[Watford F.C.|Watford]]</div>|position=top}}
+{{location map~ |England |lat=52.590278 |long=-2.130278 |label= <div style="font-size:80%;">[[Wolverhampton Wanderers F.C.|Wolverhampton&nbsp;Wanderers]]</div>|position=left}}
+}}
+<!--Stadia code starts below this line-->
+{| class="wikitable sortable"
+|-
+! Team
+! Location
+! Stadium
+! Capacity
+|-
+| [[Barnsley F.C.|Barnsley]] || [[Barnsley]] || [[Oakwell]] || style="text-align:center;"| 23,009
+|-
+| [[Birmingham City F.C.|Birmingham City]] || [[Birmingham]] || [[St Andrew's (stadium)|St Andrew's]] ||style="text-align:center;"| 30,079
+|-
+| [[Blackburn Rovers F.C.|Blackburn Rovers]] || [[Blackburn]] || [[Ewood Park]] ||style="text-align:center;"| 31,154
+|-
+| [[Blackpool F.C.|Blackpool]] || [[Blackpool]] || [[Bloomfield Road]] ||style="text-align:center;"| 17,338
+|-
+| [[Bolton Wanderers F.C.|Bolton Wanderers]] || [[Bolton]] || [[Reebok Stadium]] ||style="text-align:center;"| 28,100
+|-
+| [[Brighton & Hove Albion F.C.|Brighton & Hove Albion]] || [[Brighton]] || [[Falmer Stadium]] ||style="text-align:center;"|  30,750
+|-
+| [[Bristol City F.C.|Bristol City]] || [[Bristol]] || [[Ashton Gate Stadium|Ashton Gate]] || style="text-align:center;"| 21,497
+|-
+| [[Burnley F.C.|Burnley]]  || [[Burnley]] ||  [[Turf Moor]] || style="text-align:center;"| 22,546
+|-
+| [[Cardiff City F.C.|Cardiff City]]  || [[Cardiff]] ||  [[Cardiff City Stadium]] || style="text-align:center;"| 26,828
+|-
+| [[Charlton Athletic F.C.|Charlton Athletic]] || [[Charlton, London]] || [[The Valley (London)|The Valley]] || style="text-align:center;"| 27,111
+|-
+| [[Crystal Palace F.C.|Crystal Palace]] || [[South Norwood, London]] || [[Selhurst Park]] || style="text-align:center;"| 26,309
+|-
+| [[Derby County F.C.|Derby County]] || [[Derby]] || [[Pride Park Stadium]] || style="text-align:center;"| 33,597
+|-
+| [[Huddersfield Town A.F.C.|Huddersfield Town]] || [[Huddersfield]] || [[John Smith's Stadium]] || style="text-align:center;"| 24,500
+|-
+| [[Hull City A.F.C.|Hull City]] || [[Kingston upon Hull]] || [[KC Stadium]] || style="text-align:center;"| 25,586
+|-
+| [[Ipswich Town F.C.|Ipswich Town]] || [[Ipswich]] || [[Portman Road]] || style="text-align:center;"| 30,311
+|-
+| [[Leeds United F.C.|Leeds United]] || [[Leeds]] || [[Elland Road]] || style="text-align:center;"| 39,460
+|-
+| [[Leicester City F.C.|Leicester City]] || [[Leicester]] || [[King Power Stadium]] || style="text-align:center;"| 32,500
+|-
+| [[Middlesbrough F.C.|Middlesbrough]] || [[Middlesbrough]] || [[Riverside Stadium]] || style="text-align:center;"| 34,988
+|-
+| [[Millwall F.C.|Millwall]] || [[South Bermondsey]], London || [[The Den]] || style="text-align:center;"| 20,146
+|-
+| [[Nottingham Forest F.C.|Nottingham Forest]] || [[Nottingham]] || [[City Ground]] || style="text-align:center;"| 30,576
+|-
+| [[Peterborough United F.C.|Peterborough United]] || [[Peterborough]] || [[London Road Stadium]] ||style="text-align:center;"| 15,460
+|-
+| [[Sheffield Wednesday F.C.|Sheffield Wednesday]] || [[Sheffield]] || [[Hillsborough Stadium|Hillsborough]] || style="text-align:center;"| 39,812
+|-
+| [[Watford F.C.|Watford]] || [[Watford]] || [[Vicarage Road]]  || style="text-align:center;"| 17,477
+|-
+| [[Wolverhampton Wanderers F.C.|Wolverhampton Wanderers]] ||| [[Wolverhampton]] || [[Molineux Stadium|Molineux]] || align="center" | 31,700
+|-
+|}
+{{Clear}}
+
+===Personnel and sponsoring===
+{| class="wikitable sortable" style="text-align: left;"
+|-
+! Team
+! Manager
+! Chairman
+! Team captain
+! width=40|Kit maker
+! Sponsor
+|-
+| [[Barnsley F.C.|Barnsley]]
+| {{sortname|David|Flitcroft}}
+| {{sortname|Patrick|Cryne|nolink=1}}
+| {{sortname|Bobby|Hassell}}
+| [[Nike, Inc.|Nike]]
+| C.K. Beckett
+|-
+| [[Birmingham City F.C.|Birmingham City]]
+| {{sortname|Lee|Clark|dab=footballer}}
+| {{sortname|Peter|Pannu|nolink=1}}
+| {{sortname|Stephen|Carr}}
+| [[Diadora]]<ref>{{cite web|title=Birmingham City agree 3-year deal with Diadora|url=http://www.football-shirts.co.uk/fans/birmingham-city-agree-3-year-deal-with-diadora_16168|publisher=football-shirts.co.uk|access-date=29 June 2012}}</ref>
+| EZE Group
+|-
+| [[Blackburn Rovers F.C.|Blackburn Rovers]]
+| {{sortname|Gary|Bowyer}} <small>(caretaker)</small>
+| {{sortname|Paul|Agnew}}
+| {{sortname|Scott|Dann}}
+|[[Umbro]]
+| PROBIZ
+|-
+| [[Blackpool F.C.|Blackpool]]
+| {{sortname|Paul|Ince}}
+| {{sortname|Karl|Oyston}}
+| {{sortname|Alex|Baptiste}}
+| [[Fila (company)|Fila]]
+| [[Wonga.com|Wonga]]
+|-
+| [[Bolton Wanderers F.C.|Bolton Wanderers]]
+| {{sortname|Dougie|Freedman}}
+| {{sortname|Phil|Gartside}}
+| {{sortname|Kevin|Davies}}
+| [[adidas]]
+| [[188BET]]
+|-
+| [[Brighton & Hove Albion F.C.|Brighton & Hove Albion]]
+| {{sortname|Gus|Poyet}} <small>''(suspended)''</small>
+| {{sortname|Tony|Bloom}}
+| {{sortname|Gordon|Greer}}
+| [[Erreà]]
+| [http://BrightonandHoveJobs.com BrightonandHoveJobs.com]
+|-
+| [[Bristol City F.C.|Bristol City]]
+| {{sortname|Sean|O'Driscoll}}
+| {{sortname|Keith|Dawe|nolink=1}}
+| {{sortname|Liam|Fontaine}}
+| adidas
+| [[Blackthorn Cider|Blackthorn]]
+|-
+| [[Burnley F.C.|Burnley]]
+| {{sortname|Sean|Dyche}}
+| {{sortname|Mike|Garlick|nolink=1}}<br />{{sortname|John|Banaszkiewicz|nolink=1}}
+| {{sortname|Jason|Shackell}}
+| [[Puma SE|Puma]]
+| Premier Range
+|-
+| [[Cardiff City F.C.|Cardiff City]]
+| {{sortname|Malky|Mackay}}
+| {{sortname|Mehmet|Dalman}}
+| {{sortname|Mark|Hudson|dab=footballer born 1982}}
+| Puma
+| [[Malaysia]]
+|-
+| [[Charlton Athletic F.C.|Charlton Athletic]]
+| {{sortname|Chris|Powell}}
+| {{sortname|Michael|Slater|nolink=y}}
+| {{sortname|Johnnie|Jackson}}
+| Nike
+| Andrews Air-conditioning
+|-
+| [[Crystal Palace F.C.|Crystal Palace]]
+| {{sortname|Ian|Holloway}}
+| {{sortname|Steve|Parish|dab=businessman}}<br />{{sortname|Martin|Long|dab=businessman}}
+| {{sortname|Paddy|McCarthy| |Mccarthy, Paddy}}
+| Avec
+| [[GAC Logistics]] (front), Jelly Communications (back)
+|-
+| [[Derby County F.C.|Derby County]]
+| {{sortname|Nigel|Clough}}
+| {{sortname|Andrew|Appleby|nolink=1}}
+| {{sortname|Richard|Keogh}}
+| [[Kappa (company)|Kappa]]
+| buymobiles.net
+|-
+| [[Huddersfield Town A.F.C.|Huddersfield Town]]
+| {{sortname|Mark|Robins}}
+| {{sortname|Dean|Hoyle}}
+| {{sortname|Peter|Clarke|dab=footballer}}
+| Umbro
+| Rekorderlig Cider (H)<br />RadianB (A)
+|-
+| [[Hull City A.F.C.|Hull City]]
+| {{sortname|Steve|Bruce}}
+| {{sortname|Assem|Allam}}
+| {{sortname|Jack|Hobbs|dab=footballer}}
+| adidas
+| [[Cash Converters]]
+|-
+| [[Ipswich Town F.C.|Ipswich Town]]
+| {{sortname|Mick|McCarthy}}
+| {{sortname|Marcus|Evans}}
+| {{sortname|Carlos|Edwards}}
+| [[Mitre Sports International|Mitre]]
+| [[Marcus Evans]]
+|-
+| [[Leeds United A.F.C.|Leeds United]]
+| {{sortname|Brian|McDermott|dab=footballer}}
+| {{sortname|Ken|Bates}}
+| {{sortname|Lee|Peltier}}
+| [[Macron (sportswear)|Macron]]
+| Enterprise Insurance
+|-
+| [[Leicester City F.C.|Leicester City]]
+| {{sortname|Nigel|Pearson}}
+| [[Vichai Raksriaksorn|Vichai Srivaddhanaprabha]]
+| [[Wes Morgan]]
+| Puma
+| [[King Power]] (Front), [[Amazing Thailand]] (Back)
+|-
+| [[Middlesbrough F.C.|Middlesbrough]]
+| {{sortname|Tony|Mowbray}}
+| {{sortname|Steve|Gibson|dab=chairman}}
+| {{sortname|Rhys|Williams|dab=soccer, born 1988}}
+| adidas
+| Ramsdens
+|-
+| [[Millwall F.C.|Millwall]]
+| {{sortname|Steve|Lomas}}
+| {{sortname|John|Berylson}}
+| {{sortname|Paul|Robinson|dab=footballer born 1982}}
+| Macron
+| racing+
+|-
+| [[Nottingham Forest F.C.|Nottingham Forest]]
+| {{sortname|Billy|Davies}}
+| {{sortname|Fawaz|Al-Hasawi|nolink=1}}
+| {{sortname|Danny|Collins|dab=footballer}}
+| Umbro
+| John Pye Auctions
+|-
+| [[Peterborough United F.C.|Peterborough United]]
+| {{sortname|Darren|Ferguson}}
+| {{sortname|Darragh|MacAnthony}}
+| {{sortname|Gabriel|Zakuani}}
+| Nike
+| Energy Park Peterborough
+|-
+| [[Sheffield Wednesday F.C.|Sheffield Wednesday]]
+| {{sortname|Dave|Jones|dab=footballer born 1956}}
+| {{sortname|Milan|Mandarić}}
+| {{sortname|Martin|Taylor|Martin Taylor (footballer born 1979)}}
+| Puma
+| Front: Gilder Group [[Honda]] (H), Westfield Health (A)<br />Back: [[GCI (company)|GCI Com]]
+|-
+| [[Watford F.C.|Watford]]
+| {{sortname|Gianfranco|Zola}}
+| {{sortname|Gino|Pozzo|Giampaolo Pozzo}}
+| {{sortname|John|Eustace}}
+| Puma
+| Football Manager/Football Manager Handheld
+|-
+| [[Wolverhampton Wanderers F.C.|Wolverhampton Wanderers]]
+| {{sortname|Kenny|Jackett}}
+| {{sortname|Steve|Morgan|dab=businessman}}
+| {{sortname|Karl|Henry}}
+| [[BURRDA]]
+| [[Sportingbet]] (front), [[What House?]] (back)
+|}
+
+====Managerial changes====
+{| class="wikitable sortable"
+|-
+!Team
+!Outgoing manager
+!Manner of departure
+!Date of vacancy
+!width=70|Position in table
+!Incoming manager
+!Date of appointment
+|-
+| [[Hull City A.F.C.|Hull City]]
+| {{flagicon|ENG}} {{sortname|Nick|Barmby}}
+| Sacked
+| 8 May 2012<ref>{{cite news |title=Hull City sack manager Nick Barmby |url=https://www.bbc.co.uk/sport/football/17927073 |work=BBC Sport |publisher=British Broadcasting Corporation |date=8 May 2012 |access-date=8 May 2012}}</ref>
+| rowspan=5|''Pre-season''
+| {{flagicon|ENG}} {{sortname|Steve|Bruce}}
+| 8 June 2012<ref>{{cite news |title=Steve Bruce targets Premier League after being named new Hull manager |url=https://www.theguardian.com/football/2012/jun/08/steve-bruce-premier-league-hull |access-date=6 September 2020 |work=The Guardian |date=8 June 2012}}</ref>
+|-
+| [[Birmingham City F.C.|Birmingham City]]
+| {{flagicon|IRL}} {{sortname|Chris|Hughton}}
+| Signed by [[Norwich City F.C.|Norwich City]]
+| 7 June 2012<ref>{{cite web|title=Chris Hughton appointed as new Norwich City manager|url=https://www.bbc.co.uk/sport/football/18356657|publisher=BBC Sport|access-date=29 June 2012}}</ref>
+| {{flagicon|ENG}} [[Lee Clark (footballer)|Lee Clark]]
+| 26 June 2012
+|-
+| [[Wolverhampton Wanderers F.C.|Wolverhampton Wanderers]]
+| {{flagicon|ENG}} {{sortname|Terry|Connor}}
+| End of contract
+| 30 June 2012<ref>{{cite web |url=https://www.bbc.co.uk/sport/football/18030227 |title=Wolves appoint Norwegian Stale Solbakken as new manager |date=11 May 2012 |publisher=[[BBC Sport]]}}</ref>
+| {{flagicon|NOR}} {{sortname|Ståle|Solbakken}}
+| 1 July 2012<sup>1</sup>
+|-
+| [[Watford F.C.|Watford]]
+| {{flagicon|ENG}} {{sortname|Sean|Dyche}}
+| rowspan=2|Sacked
+| 2 July 2012<ref>{{cite web |url=https://www.bbc.co.uk/sport/football/18687313 |date= 3 July 2012 |publisher=[[BBC Sport]] |title=Watford sack Sean Dyche to clear way for Zola}}</ref>
+| {{flagicon|ITA}} [[Gianfranco Zola]]
+| 7 July 2012<ref>{{cite web|url=http://www.watfordfc.com/page/NewsDetail/0,,10400~2834991,00.html |date=7 July 2012 |publisher=[[Watford F.C.]] |title=Official: Gianfranco Zola Appointed |url-status=dead |archive-url=https://web.archive.org/web/20120708223417/http://www.watfordfc.com/page/NewsDetail/0%2C%2C10400~2834991%2C00.html |archive-date=8 July 2012  }}</ref>
+|-
+| [[Nottingham Forest F.C.|Nottingham Forest]]
+| {{flagicon|ENG}} {{sortname|Steve|Cotterill}}
+| 12 July 2012<ref>{{cite web|title=Steve Cotterill: Nottingham Forest owners Al-Hasawi family sack boss|url=https://www.bbc.co.uk/sport/football/18812339|publisher=BBC Sport|access-date=12 July 2012}}</ref>
+| {{flagicon|IRL}} {{sortname|Sean|O'Driscoll}}
+| 19 July 2012<ref>{{cite web|title=O'Driscoll Appointed Manager |url=http://www.nottinghamforest.co.uk/page/NewsDetail/0,,10308~2853892,00.html |publisher=Nottingham Forest Football Club |access-date=20 July 2012 |url-status=dead |archive-url=https://web.archive.org/web/20120721082715/http://www.nottinghamforest.co.uk/page/NewsDetail/0%2C%2C10308~2853892%2C00.html |archive-date=21 July 2012 }}</ref>
+|-
+| [[Blackburn Rovers F.C.|Blackburn Rovers]]
+| {{flagicon|SCO}} {{sortname|Steve|Kean}}
+| Resigned
+| 28 September 2012<ref>{{cite web|title=Steve Kean "forced to resign"|url=https://www.bbc.co.uk/sport/football/19766783|publisher=BBC Sport|access-date=28 September 2012| date=28 September 2012}}</ref>
+| 3rd
+| {{flagicon|NOR}} {{sortname|Henning|Berg}}
+|  31 October 2012<ref>{{cite news| url=https://www.theguardian.com/football/2012/nov/01/henning-berg-blackburn-faint-praise-owners | location=London | work=The Guardian | first=Andy | last=Hunter | title=Henning Berg unveiled at Blackburn amid faint praise from the owners | date=1 November 2012}}</ref>
+|-
+| [[Bolton Wanderers F.C.|Bolton Wanderers]]
+| {{flagicon|IRL}} {{sortname|Owen|Coyle}}
+| Sacked
+| 9 October 2012<ref>{{cite web|title=Bolton sack Owen Coyle|url=https://www.bbc.co.uk/sport/football/19869286|publisher=BBC Sport|access-date=9 October 2012| date= 9 October 2012}}</ref>
+| 18th
+| {{flagicon|SCO}} {{sortname|Dougie|Freedman}}
+| 23 October 2012<ref name="Mirror">{{cite news |title=Trotters get their man: Dougie Freedman will be new boss of Bolton |url=https://www.mirror.co.uk/sport/football/transfer-news/bolton-wanderers-to-appoint-crystal-palace-1394640 |publisher=Mirror |date=23 October 2012 |access-date=23 October 2012}}</ref>
+|-
+| [[Burnley F.C.|Burnley]]
+| {{flagicon|ENG}} {{sortname|Eddie|Howe}}
+| Signed by [[A.F.C. Bournemouth|Bournemouth]]
+| 12 October 2012<ref>{{cite news |title=Eddie Howe: Bournemouth agree deal with Burnley for manager |url=https://www.bbc.co.uk/sport/football/19927379 |publisher=BBC Sport |date=12 October 2012 |access-date=12 October 2012}}</ref>
+| 16th
+| {{flagicon|ENG}} {{sortname|Sean|Dyche}}
+| 30 October 2012<ref>{{cite news |title=Arrivé-Dyche! |url=http://www.burnleyfootballclub.com/news/article/dyche-appointed-291012-455083.aspx |publisher=Burnley Official Site |date=30 October 2012 |access-date=30 October 2012 |archive-date=24 March 2016 |archive-url=https://web.archive.org/web/20160324092606/http://www.burnleyfootballclub.com/news/article/dyche-appointed-291012-455083.aspx |url-status=dead }}</ref>
+|-
+| [[Crystal Palace F.C.|Crystal Palace]]
+| {{flagicon|SCO}} {{sortname|Dougie|Freedman}}
+| Signed by [[Bolton Wanderers F.C.|Bolton Wanderers]]
+| 23 October 2012<ref name="Mirror"/>
+| 4th
+| {{flagicon|ENG}} {{sortname|Ian|Holloway}}
+|  3 November 2012<ref name="bbc">{{cite web|url=https://www.bbc.co.uk/sport/football/20176036|title=BBC Sport - Ian Holloway appointed as Crystal Palace manager|publisher=bbc.co.uk|access-date=7 October 2015}}</ref>
+|-
+| [[Ipswich Town F.C.|Ipswich Town]]
+| {{flagicon|ENG}} {{sortname|Paul|Jewell}}
+| Mutual consent
+| 24 October 2012<ref>{{cite news |title=Paul Jewell leaves as Ipswich Town manager |url=https://www.bbc.co.uk/sport/football/20048196 |publisher=BBC |date=24 October 2012 |access-date=24 October 2012}}</ref>
+| 24th
+| {{flagicon|IRL}} {{sortname|Mick|McCarthy}}
+| 1 November 2012<ref>{{cite news |title=McCarthy named as Ipswich manager |url=https://www.bbc.co.uk/sport/football/20153642 |publisher=BBC |date=1 November 2012 |access-date=1 November 2012}}</ref>
+|-
+| [[Blackpool F.C.|Blackpool]]
+| {{flagicon|ENG}} {{sortname|Ian|Holloway}}
+| Signed by [[Crystal Palace F.C.|Crystal Palace]]
+| 2 November 2012<ref>{{cite news |title=Ian Holloway appointed as Crystal Palace manager |url=https://www.bbc.co.uk/sport/football/20176036 |publisher=BBC |date=3 November 2012 |access-date=26 December 2012}}</ref>
+| 12th
+| {{flagicon|ENG}} {{sortname|Michael|Appleton}}
+| 7 November 2012<ref>{{cite news |title=Michael Appleton: Blackpool name Portsmouth manager as new boss |url=https://www.bbc.co.uk/sport/football/20236445 |publisher=BBC |date=7 November 2012 |access-date=7 November 2012}}</ref>
+|-
+| [[Nottingham Forest F.C.|Nottingham Forest]]
+| {{flagicon|ENG}} [[Sean O'Driscoll]]
+| rowspan=4|Sacked
+| 26 December 2012<ref>{{cite news |title=Nottingham Forest sack Sean O'Driscoll as manager |url=https://www.bbc.co.uk/sport/football/20847476 |publisher=BBC |date=26 December 2012 |access-date=26 December 2012}}</ref>
+| 8th
+| {{flagicon|SCO}} {{sortname|Alex|McLeish}}
+| 27 December 2012<ref>{{cite news |title=New Manager Appointed |url=http://www.nottinghamforest.co.uk/news/article/new-manager-appointed-563994.aspx |publisher=Nottingham Forest.co.uk |date=27 December 2012 |access-date=27 December 2012}}</ref>
+|-
+| [[Blackburn Rovers F.C.|Blackburn Rovers]]
+| {{flagicon|NOR}} [[Henning Berg]]
+| 27 December 2012<ref>{{cite news |title=Henning Berg: Blackburn Rovers sack manager after 57 days |url=https://www.bbc.co.uk/sport/football/20679610 |publisher=BBC |date=27 December 2012 |access-date=27 December 2012}}</ref>
+| 17th
+| {{flagicon|ENG}} {{sortname|Michael|Appleton}}
+| 11 January 2013<ref>{{cite news |title=Michael Appleton: Blackburn Rovers announce new manager |url=https://www.bbc.co.uk/sport/football/20972061 |publisher=BBC |date=11 January 2013 |access-date=11 January 2013}}</ref>
+|-
+| [[Barnsley F.C.|Barnsley]]
+| {{flagicon|ENG}} {{sortname|Keith|Hill|dab=footballer}}
+| 29 December 2012<ref>{{cite news |title=Keith Hill: Barnsley sack manager after defeat by Blackburn |url=https://www.bbc.co.uk/sport/football/20867629 |publisher=BBC |date=29 December 2012 |access-date=29 December 2012}}</ref>
+| 24th
+| {{flagicon|ENG}} {{sortname|David |Flitcroft}}
+| 13 January 2013<ref>{{cite news |title=Barnsley appoint David Flitcroft manager after Leeds win |url=https://www.bbc.co.uk/sport/football/21004180 |publisher=BBC |date=13 January 2012 |access-date=13 January 2013}}</ref>
+|-
+| [[Wolverhampton Wanderers F.C.|Wolverhampton Wanderers]]
+| {{flagicon|NOR}} {{sortname|Ståle|Solbakken}}
+| 5 January 2013<ref>{{cite news |title=Wolves sack manager Stale Solbakken after FA Cup exit |url=https://www.bbc.co.uk/sport/football/20870241 |publisher=BBC |date=5 January 2012 |access-date=5 January 2013}}</ref>
+| 18th
+| {{flagicon|WAL}} {{sortname|Dean|Saunders}}
+| 7 January 2013<ref>{{cite news |title=Wolves job: Dean Saunders agrees to become new manager |url=https://www.bbc.co.uk/sport/football/20925600 |publisher=BBC |date=7 January 2012 |access-date=7 January 2013}}</ref>
+|-
+| [[Blackpool F.C.|Blackpool]]
+| {{flagicon|ENG}} {{sortname|Michael|Appleton}}
+| Signed by [[Blackburn Rovers F.C.|Blackburn Rovers]]
+| 11 January 2013<ref>{{cite news |title=Micael Appleton signed by Blackburn |url=https://www.bbc.co.uk/sport/football/20972061 |publisher=BBC |date=11 January 2012 |access-date=11 January 2013}}</ref>
+| 14th
+| {{flagicon|ENG}} {{sortname|Paul|Ince}}
+| 18 February 2013<ref>{{cite news |title=Ince appointed Blackpool manager |url=https://www.bbc.co.uk/sport/football/21497896 |publisher=BBC |date=18 February 2013 |access-date=18 February 2013}}</ref>
+|-
+| [[Bristol City F.C.|Bristol City]]
+| {{flagicon|SCO}} {{sortname|Derek|McInnes}}
+| rowspan=2|Sacked
+| 12 January 2013<ref>{{cite news |title=Derek McInnes sacked by Bristol City |url=https://www.bbc.co.uk/sport/football/21001780 |publisher=BBC |date=12 January 2012 |access-date=12 January 2013}}</ref>
+| 24th
+| {{flagicon|ENG}} {{sortname|Sean|O'Driscoll}}
+| 14 January 2013<ref>{{cite news |title=Sean O'Driscoll: Bristol City appoint ex-Nottingham Forest boss |url=https://www.bbc.co.uk/sport/football/21010274 |publisher=BBC |date=14 January 2013 |access-date=14 January 2013}}</ref>
+|-
+| [[Huddersfield Town A.F.C.|Huddersfield Town]]
+| {{flagicon|ENG}} {{sortname|Simon|Grayson}}
+| 24 January 2013<ref>{{cite news |title=Simon Grayson sacked by Huddersfield |url=https://www.bbc.co.uk/sport/football/21184105 |publisher=BBC |date=24 January 2013 |access-date=24 January 2013}}</ref>
+| 18th
+| {{flagicon|ENG}} [[Mark Robins]]
+| 14 February 2013<ref>{{cite news |title=Mark Robins appointed as Huddersfield manager |url=https://www.bbc.co.uk/sport/football/21450038 |publisher=BBC |date=24 January 2013 |access-date=14 February 2013}}</ref>
+|-
+| [[Nottingham Forest F.C.|Nottingham Forest]]
+| {{flagicon|SCO}} {{sortname|Alex|McLeish}}
+| Mutual consent
+| 5 February 2013<ref>{{cite news|title=Alex McLeish: Nottingham Forest manager exits City Ground |url=https://www.bbc.co.uk/sport/football/21338533 |publisher=BBC |date=5 February 2013 |access-date=5 February 2013}}</ref>
+| 11th
+| {{flagicon|SCO}} {{sortname|Billy|Davies}}
+| 7 February 2013<ref>{{cite news|title=Billy Davies: Nottingham Forest re-appoint ex-manager |url=https://www.bbc.co.uk/sport/football/21343978 |publisher=BBC |date=7 February 2013 |access-date=7 February 2013}}</ref>
+|-
+| [[Blackburn Rovers F.C.|Blackburn Rovers]]
+| {{flagicon|ENG}} {{sortname|Michael|Appleton}}
+| Sacked
+| 19 March 2013<ref>{{cite news|title=Blackburn sack manager Appleton |url=https://www.bbc.co.uk/sport/football/21843906 |publisher=BBC |date=19 March 2013 |access-date=19 March 2013}}</ref>
+| 18th
+| {{flagicon|ENG}} {{sortname|Gary|Bowyer}}
+| 24 May 2013<ref>{{cite news|title=Blackburn Rovers hand Gary Bowyer 12-month rolling contract as manager|url=https://www.theguardian.com/football/2013/may/24/blackburn-rovers-gary-bowyer-manager|access-date=15 June 2013|newspaper=guardian|date=24 May 2013|location=London}}</ref>
+|-
+| [[Leeds United A.F.C.|Leeds United]]
+| {{flagicon|ENG}} {{sortname|Neil|Warnock}}
+| Resigned
+| 1 April 2013<ref>{{cite web|title=Neil Warnock 'parts company' with Leeds United|url=https://www.bbc.co.uk/sport/football/21998112|publisher=BBC Sport|access-date=2 April 2013}}</ref>
+| 12th
+| {{flagicon|ENG}} {{sortname|Brian|McDermott|Brian McDermott (footballer)}}
+| 12 April 2013<ref>{{cite news|title=Leeds United appoint ex-Reading boss |url=https://www.bbc.co.uk/sport/football/22107062 |publisher=BBC |date=12 April 2013 |access-date=12 April 2013}}</ref>
+|-
+| [[Wolverhampton Wanderers F.C.|Wolverhampton Wanderers]]
+| {{flagicon|WAL}} {{sortname|Dean|Saunders}}
+| Sacked
+| 7 May 2013<ref>{{cite news |title=Dean Saunders sacked after relegation to League One |url=https://www.bbc.co.uk/sport/football/22432597 |publisher=BBC |date=7 May 2012 |access-date=7 May 2013}}</ref>
+| 23rd
+| {{flagicon|WAL}} {{sortname|Kenny|Jackett}}
+| 1 June 2013<ref>{{cite news|title=Wolves appoint Kenny Jackett as their new head coach|url=https://www.theguardian.com/football/2013/may/31/wolves-kenny-jackett-head-coach|access-date=15 June 2013|newspaper=guardian|date=31 May 2013|location=London}}</ref>
+|}
+
+* <small>''23 Managerial changes ~ 12 sacked + 5 changed club + 3 resigned + 2 mutual consent + 1 contract finished'' </small>
+
+==League table==
+A total of 24 teams contest the division: 18 sides remaining in the division from last season, three relegated from the [[Premier League]], and three promoted from the [[Football League One|League One]].
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|res_col_header=PR
+|show_limit=5
+
+|team1=CAR|name_CAR=[[Cardiff City F.C.|Cardiff City]]
+|team2=HUL|name_HUL=[[Hull City A.F.C.|Hull City]]
+|team3=WAT|name_WAT=[[Watford F.C.|Watford]]
+|team4=BHA|name_BHA=[[Brighton & Hove Albion F.C.|Brighton & Hove Albion]]
+|team5=CRY|name_CRY=[[Crystal Palace F.C.|Crystal Palace]]
+|team6=LEI|name_LEI=[[Leicester City F.C.|Leicester City]]
+|team7=BOL|name_BOL=[[Bolton Wanderers F.C.|Bolton Wanderers]]
+|team8=NOT|name_NOT=[[Nottingham Forest F.C.|Nottingham Forest]]
+|team9=CHA|name_CHA=[[Charlton Athletic F.C.|Charlton Athletic]]
+|team10=DER|name_DER=[[Derby County F.C.|Derby County]]
+|team11=BUR|name_BUR=[[Burnley F.C.|Burnley]]
+|team12=BIR|name_BIR=[[Birmingham City F.C.|Birmingham City]]
+|team13=LEE|name_LEE=[[Leeds United F.C.|Leeds United]]
+|team14=IPS|name_IPS=[[Ipswich Town F.C.|Ipswich Town]]
+|team15=BLP|name_BLP=[[Blackpool F.C.|Blackpool]]
+|team16=MID|name_MID=[[Middlesbrough F.C.|Middlesbrough]]
+|team17=BLB|name_BLB=[[Blackburn Rovers F.C.|Blackburn Rovers]]
+|team18=SHW|name_SHW=[[Sheffield Wednesday F.C.|Sheffield Wednesday]]
+|team19=HUD|name_HUD=[[Huddersfield Town A.F.C.|Huddersfield Town]]
+|team20=MIL|name_MIL=[[Millwall F.C.|Millwall]]
+|team21=BAR|name_BAR=[[Barnsley F.C.|Barnsley]]
+|team22=PET|name_PET=[[Peterborough United F.C.|Peterborough United]]
+|team23=WOL|name_WOL=[[Wolverhampton Wanderers F.C.|Wolverhampton Wanderers]]
+|team24=BRI|name_BRI=[[Bristol City F.C.|Bristol City]]
+|win_CAR=25|draw_CAR=12|loss_CAR=9|gf_CAR=72|ga_CAR=45|status_CAR=C,P
+|win_HUL=24|draw_HUL=7|loss_HUL=15|gf_HUL=61|ga_HUL=52|status_HUL=P
+|win_WAT=23|draw_WAT=8|loss_WAT=15|gf_WAT=85|ga_WAT=58
+|win_BHA=19|draw_BHA=18|loss_BHA=9|gf_BHA=69|ga_BHA=43
+|win_CRY=19|draw_CRY=15|loss_CRY=12|gf_CRY=73|ga_CRY=62|status_CRY=O,P
+|win_LEI=19|draw_LEI=11|loss_LEI=16|gf_LEI=71|ga_LEI=48
+|win_BOL=18|draw_BOL=14|loss_BOL=14|gf_BOL=69|ga_BOL=61
+|win_NOT=17|draw_NOT=16|loss_NOT=13|gf_NOT=63|ga_NOT=59
+|win_CHA=17|draw_CHA=14|loss_CHA=15|gf_CHA=65|ga_CHA=59
+|win_DER=16|draw_DER=13|loss_DER=17|gf_DER=65|ga_DER=62
+|win_BUR=16|draw_BUR=13|loss_BUR=17|gf_BUR=62|ga_BUR=60
+|win_BIR=15|draw_BIR=16|loss_BIR=15|gf_BIR=63|ga_BIR=69
+|win_LEE=17|draw_LEE=10|loss_LEE=19|gf_LEE=57|ga_LEE=66
+|win_IPS=16|draw_IPS=12|loss_IPS=18|gf_IPS=48|ga_IPS=61
+|win_BLP=14|draw_BLP=17|loss_BLP=15|gf_BLP=62|ga_BLP=63
+|win_MID=18|draw_MID=5|loss_MID=23|gf_MID=61|ga_MID=70
+|win_BLB=14|draw_BLB=16|loss_BLB=16|gf_BLB=55|ga_BLB=62
+|win_SHW=16|draw_SHW=10|loss_SHW=20|gf_SHW=53|ga_SHW=61
+|win_HUD=15|draw_HUD=13|loss_HUD=18|gf_HUD=53|ga_HUD=73
+|win_MIL=15|draw_MIL=11|loss_MIL=20|gf_MIL=51|ga_MIL=62
+|win_BAR=14|draw_BAR=13|loss_BAR=19|gf_BAR=56|ga_BAR=70
+|win_PET=15|draw_PET=9|loss_PET=22|gf_PET=66|ga_PET=75|status_PET=R
+|win_WOL=14|draw_WOL=9|loss_WOL=23|gf_WOL=55|ga_WOL=69|status_WOL=R
+|win_BRI=11|draw_BRI=8|loss_BRI=27|gf_BRI=59|ga_BRI=84|status_BRI=R
+|col_P=green1|text_P=Promotion to the [[2013–14 Premier League|Premier League]]
+|result1=P|result2=P
+|col_Q=yellow1|text_Q=Qualification for [[2013 Football League play-offs|Championship play-offs]]
+|result3=Q|result4=Q|result5=Q|result6=Q
+|col_R=red1|text_R=Relegation to [[2013–14 Football League One|Football League One]]
+|result22=R|result23=R|result24=R
+|class_rules=1) points; 2) goal difference; 3) number of goals scored.
+|update=4 May 2013
+|source=[https://www.bbc.co.uk/sport/football/championship/table BBC Sport]
+}}</onlyinclude>
+
+==Play-offs==
+{{See also|2013 Football League play-offs}}
+{{4TeamBracket
+| sets=2/1 | aggregate=y | nowrap=y
+ | RD1=Semifinals
+| RD2=Final
+| RD1-seed1=3
+| RD1-team1='''[[Watford F.C.|Watford]]'''
+| RD1-score1-1=0
+| RD1-score1-2=3
+| RD1-score1-agg='''3'''
+| RD1-seed2=6
+| RD1-team2=[[Leicester City F.C.|Leicester City]]
+| RD1-score2-1=1
+| RD1-score2-2=1
+| RD1-score2-agg='''2'''
+| RD1-seed3=4
+| RD1-team3=[[Brighton & Hove Albion F.C.|Brighton & Hove Albion]]
+| RD1-score3-1=0
+| RD1-score3-2=0
+| RD1-score3-agg='''0'''
+| RD1-seed4=5
+| RD1-team4='''[[Crystal Palace F.C.|Crystal Palace]]'''
+| RD1-score4-1=0
+| RD1-score4-2=2
+| RD1-score4-agg='''2'''
+| RD2-seed1=3
+| RD2-team1=[[Watford F.C.|Watford]]
+| RD2-score1=0
+| RD2-seed2=5
+| RD2-team2='''[[Crystal Palace F.C.|Crystal Palace]]''' [[Overtime (association football)|(a.e.t.)]]
+| RD2-score2='''1'''
+}}
+
+==Results==
+{{#invoke:Sports results|main
+|matches_style=FBR|solid_cell=grey
+|team1=BAR|team2=BIR|team3=BLB|team4=BLP|team5=BOL
+|team6=B&HA|team7=BRI|team8=BUR|team9=CAR|team10=CHA
+|team11=CRY|team12=DER|team13=HUD|team14=HUL|team15=IPS
+|team16=LEE|team17=LEI|team18=MID|team19=MIL|team20=NOT
+|team21=PET|team22=SHW|team23=WAT|team24=WOL
+
+|name_BAR=[[Barnsley F.C.|Barnsley]]
+|match_BAR_BIR=1–2
+|match_BAR_BLB=1–3
+|match_BAR_BLP=1–1
+|match_BAR_BOL=2–3
+|match_BAR_B&HA=2–1
+|match_BAR_BRI=1–0
+|match_BAR_BUR=1–1
+|match_BAR_CAR=1–2
+|match_BAR_CHA=0–6
+|match_BAR_CRY=1–1
+|match_BAR_DER=1–1
+|match_BAR_HUD=0–1
+|match_BAR_HUL=2–0
+|match_BAR_IPS=1–1
+|match_BAR_LEE=2–0
+|match_BAR_LEI=2–0
+|match_BAR_MID=1–0
+|match_BAR_MIL=2–0
+|match_BAR_NOT=1–4
+|match_BAR_PET=0–2
+|match_BAR_SHW=0–1
+|match_BAR_WAT=1–0
+|match_BAR_WOL=2–1
+
+|name_BIR=[[Birmingham City F.C.|Birmingham City]]
+|match_BIR_BAR=0–5
+|match_BIR_BLB=1–1
+|match_BIR_BLP=1–1
+|match_BIR_BOL=2–1
+|match_BIR_B&HA=2–2
+|match_BIR_BRI=2–0
+|match_BIR_BUR=2–2
+|match_BIR_CAR=0–1
+|match_BIR_CHA=1–1
+|match_BIR_CRY=2–2
+|match_BIR_DER=3–1
+|match_BIR_HUD=0–1
+|match_BIR_HUL=2–3
+|match_BIR_IPS=0–1
+|match_BIR_LEE=1–0
+|match_BIR_LEI=1–1
+|match_BIR_MID=3–2
+|match_BIR_MIL=1–1
+|match_BIR_NOT=2–1
+|match_BIR_PET=1–0
+|match_BIR_SHW=0–0
+|match_BIR_WAT=0–4
+|match_BIR_WOL=2–3
+
+|name_BLB=[[Blackburn Rovers F.C.|Blackburn Rovers]]
+|match_BLB_BAR=2–1
+|match_BLB_BIR=1–1
+|match_BLB_BLP=1–1
+|match_BLB_BOL=1–2
+|match_BLB_B&HA=1–1
+|match_BLB_BRI=2–0
+|match_BLB_BUR=[[East Lancashire derby|1–1]]
+|match_BLB_CAR=1–4
+|match_BLB_CHA=1–2
+|match_BLB_CRY=1–1
+|match_BLB_DER=2–0
+|match_BLB_HUD=1–0
+|match_BLB_HUL=1–0
+|match_BLB_IPS=1–0
+|match_BLB_LEE=0–0
+|match_BLB_LEI=2–1
+|match_BLB_MID=1–2
+|match_BLB_MIL=0–2
+|match_BLB_NOT=3–0
+|match_BLB_PET=2–3
+|match_BLB_SHW=1–0
+|match_BLB_WAT=1–0
+|match_BLB_WOL=0–1
+
+|name_BLP=[[Blackpool F.C.|Blackpool]]
+|match_BLP_BAR=1–2
+|match_BLP_BIR=1–1
+|match_BLP_BLB=2–0
+|match_BLP_BOL=2–2
+|match_BLP_B&HA=1–1
+|match_BLP_BRI=0–0
+|match_BLP_BUR=1–0
+|match_BLP_CAR=1–2
+|match_BLP_CHA=0–2
+|match_BLP_CRY=1–0
+|match_BLP_DER=2–1
+|match_BLP_HUD=1–3
+|match_BLP_HUL=0–0
+|match_BLP_IPS=6–0
+|match_BLP_LEE=2–1
+|match_BLP_LEI=0–0
+|match_BLP_MID=4–1
+|match_BLP_MIL=2–1
+|match_BLP_NOT=2–2
+|match_BLP_PET=0–1
+|match_BLP_SHW=0–0
+|match_BLP_WAT=2–2
+|match_BLP_WOL=1–2
+
+|name_BOL=[[Bolton Wanderers F.C.|Bolton Wanderers]]
+|match_BOL_BAR=1–1
+|match_BOL_BIR=3–1
+|match_BOL_BLB=1–0
+|match_BOL_BLP=2–2
+|match_BOL_B&HA=1–0
+|match_BOL_BRI=3–2
+|match_BOL_BUR=2–1
+|match_BOL_CAR=2–1
+|match_BOL_CHA=2–0
+|match_BOL_CRY=0–1
+|match_BOL_DER=2–0
+|match_BOL_HUD=1–0
+|match_BOL_HUL=4–1
+|match_BOL_IPS=1–2
+|match_BOL_LEE=2–2
+|match_BOL_LEI=0–0
+|match_BOL_MID=2–1
+|match_BOL_MIL=1–1
+|match_BOL_NOT=2–2
+|match_BOL_PET=1–0
+|match_BOL_SHW=0–1
+|match_BOL_WAT=2–1
+|match_BOL_WOL=2–0
+
+|name_B&HA=[[Brighton & Hove Albion F.C.|Brighton & Hove Albion]]
+|match_B&HA_BAR=5–1
+|match_B&HA_BIR=0–1
+|match_B&HA_BLB=1–1
+|match_B&HA_BLP=6–1
+|match_B&HA_BOL=1–1
+|match_B&HA_BRI=2–0
+|match_B&HA_BUR=1–0
+|match_B&HA_CAR=0–0
+|match_B&HA_CHA=0–0
+|match_B&HA_CRY=[[M23 derby|3–0]]
+|match_B&HA_DER=2–1
+|match_B&HA_HUD=4–1
+|match_B&HA_HUL=1–0
+|match_B&HA_IPS=1–1
+|match_B&HA_LEE=2–2
+|match_B&HA_LEI=1–1
+|match_B&HA_MID=0–1
+|match_B&HA_MIL=2–2
+|match_B&HA_NOT=0–0
+|match_B&HA_PET=1–0
+|match_B&HA_SHW=3–0
+|match_B&HA_WAT=1–3
+|match_B&HA_WOL=2–0
+
+|name_BRI=[[Bristol City F.C.|Bristol City]]
+|match_BRI_BAR=5–3
+|match_BRI_BIR=0–1
+|match_BRI_BLB=3–5
+|match_BRI_BLP=1–1
+|match_BRI_BOL=1–2
+|match_BRI_B&HA=0–0
+|match_BRI_BUR=3–4
+|match_BRI_CAR=[[Severnside derby|4–2]]
+|match_BRI_CHA=0–2
+|match_BRI_CRY=4–1
+|match_BRI_DER=0–2
+|match_BRI_HUD=1–3
+|match_BRI_HUL=1–2
+|match_BRI_IPS=2–1
+|match_BRI_LEE=2–3
+|match_BRI_LEI=0–4
+|match_BRI_MID=2–0
+|match_BRI_MIL=1–1
+|match_BRI_NOT=2–0
+|match_BRI_PET=4–2
+|match_BRI_SHW=1–1
+|match_BRI_WAT=2–0
+|match_BRI_WOL=1–4
+
+|name_BUR=[[Burnley F.C.|Burnley]]
+|match_BUR_BAR=1–1
+|match_BUR_BIR=1–2
+|match_BUR_BLB=[[East Lancashire derby|1–1]]
+|match_BUR_BLP=1–0
+|match_BUR_BOL=2–0
+|match_BUR_B&HA=1–3
+|match_BUR_BRI=3–1
+|match_BUR_CAR=1–1
+|match_BUR_CHA=0–1
+|match_BUR_CRY=1–0
+|match_BUR_DER=2–0
+|match_BUR_HUD=0–1
+|match_BUR_HUL=0–1
+|match_BUR_IPS=2–0
+|match_BUR_LEE=1–0
+|match_BUR_LEI=0–1
+|match_BUR_MID=0–0
+|match_BUR_MIL=2–2
+|match_BUR_NOT=1–1
+|match_BUR_PET=5–2
+|match_BUR_SHW=3–3
+|match_BUR_WAT=1–1
+|match_BUR_WOL=2–0
+
+|name_CAR=[[Cardiff City F.C.|Cardiff City]]
+|match_CAR_BAR=1–1
+|match_CAR_BIR=2–1
+|match_CAR_BLB=3–0
+|match_CAR_BLP=3–0
+|match_CAR_BOL=1–1
+|match_CAR_B&HA=0–2
+|match_CAR_BRI=[[Severnside derby|2–1]]
+|match_CAR_BUR=4–0
+|match_CAR_CHA=0–0
+|match_CAR_CRY=2–1
+|match_CAR_DER=1–1
+|match_CAR_HUD=1–0
+|match_CAR_HUL=2–1
+|match_CAR_IPS=0–0
+|match_CAR_LEE=2–1
+|match_CAR_LEI=1–1
+|match_CAR_MID=1–0
+|match_CAR_MIL=1–0
+|match_CAR_NOT=3–0
+|match_CAR_PET=1–2
+|match_CAR_SHW=1–0
+|match_CAR_WAT=2–1
+|match_CAR_WOL=3–1
+
+|name_CHA=[[Charlton Athletic F.C.|Charlton Athletic]]
+|match_CHA_BAR=0–1
+|match_CHA_BIR=1–1
+|match_CHA_BLB=1–1
+|match_CHA_BLP=2–1
+|match_CHA_BOL=3–2
+|match_CHA_B&HA=2–2
+|match_CHA_BRI=4–1
+|match_CHA_BUR=0–1
+|match_CHA_CAR=5–4
+|match_CHA_CRY=[[South London derby|0–1]]
+|match_CHA_DER=1–1
+|match_CHA_HUD=1–1
+|match_CHA_HUL=0–0
+|match_CHA_IPS=1–2
+|match_CHA_LEE=2–1
+|match_CHA_LEI=2–1
+|match_CHA_MID=1–4
+|match_CHA_MIL=[[South London derby|0–2]]
+|match_CHA_NOT=0–2
+|match_CHA_PET=2–0
+|match_CHA_SHW=1–2
+|match_CHA_WAT=1–2
+|match_CHA_WOL=2–1
+
+|name_CRY=[[Crystal Palace F.C.|Crystal Palace]]
+|match_CRY_BAR=0–0
+|match_CRY_BIR=0–4
+|match_CRY_BLB=2–0
+|match_CRY_BLP=2–2
+|match_CRY_BOL=0–0
+|match_CRY_B&HA=[[M23 derby|3–0]]
+|match_CRY_BRI=2–1
+|match_CRY_BUR=4–3
+|match_CRY_CAR=3–2
+|match_CRY_CHA=[[South London derby|2–1]]
+|match_CRY_DER=3–0
+|match_CRY_HUD=1–1
+|match_CRY_HUL=4–2
+|match_CRY_IPS=5–0
+|match_CRY_LEE=2–2
+|match_CRY_LEI=2–2
+|match_CRY_MID=4–1
+|match_CRY_MIL=[[South London derby|2–2]]
+|match_CRY_NOT=1–1
+|match_CRY_PET=3–2
+|match_CRY_SHW=2–1
+|match_CRY_WAT=2–3
+|match_CRY_WOL=3–1
+
+|name_DER=[[Derby County F.C.|Derby County]]
+|match_DER_BAR=2–0
+|match_DER_BIR=3–2
+|match_DER_BLB=1–1
+|match_DER_BLP=4–1
+|match_DER_BOL=1–1
+|match_DER_B&HA=0–0
+|match_DER_BRI=3–0
+|match_DER_BUR=1–2
+|match_DER_CAR=1–1
+|match_DER_CHA=3–2
+|match_DER_CRY=0–1
+|match_DER_HUD=3–0
+|match_DER_HUL=1–2
+|match_DER_IPS=0–1
+|match_DER_LEE=3–1
+|match_DER_LEI=[[Derby County F.C.–Leicester City F.C. rivalry|2–1]]
+|match_DER_MID=3–1
+|match_DER_MIL=1–0
+|match_DER_NOT=[[Derby County F.C.–Nottingham Forest F.C. rivalry|1–1]]
+|match_DER_PET=3–1
+|match_DER_SHW=2–2
+|match_DER_WAT=5–1
+|match_DER_WOL=0–0
+
+|name_HUD=[[Huddersfield Town A.F.C.|Huddersfield Town]]
+|match_HUD_BAR=2–2
+|match_HUD_BIR=1–1
+|match_HUD_BLB=2–2
+|match_HUD_BLP=1–1
+|match_HUD_BOL=2–2
+|match_HUD_B&HA=1–2
+|match_HUD_BRI=1–0
+|match_HUD_BUR=2–0
+|match_HUD_CAR=0–0
+|match_HUD_CHA=0–1
+|match_HUD_CRY=1–0
+|match_HUD_DER=1–0
+|match_HUD_HUL=0–1
+|match_HUD_IPS=0–0
+|match_HUD_LEE=[[West Yorkshire derby|2–4]]
+|match_HUD_LEI=0–2
+|match_HUD_MID=2–1
+|match_HUD_MIL=3–0
+|match_HUD_NOT=1–1
+|match_HUD_PET=2–2
+|match_HUD_SHW=0–0
+|match_HUD_WAT=2–3
+|match_HUD_WOL=2–1
+
+|name_HUL=[[Hull City A.F.C.|Hull City]]
+|match_HUL_BAR=1–0
+|match_HUL_BIR=5–2
+|match_HUL_BLB=2–0
+|match_HUL_BLP=2–3
+|match_HUL_BOL=3–1
+|match_HUL_B&HA=1–0
+|match_HUL_BRI=0–0
+|match_HUL_BUR=0–1
+|match_HUL_CAR=2–2
+|match_HUL_CHA=1–0
+|match_HUL_CRY=0–0
+|match_HUL_DER=2–1
+|match_HUL_HUD=2–0
+|match_HUL_IPS=2–1
+|match_HUL_LEE=2–0
+|match_HUL_LEI=0–0
+|match_HUL_MID=1–0
+|match_HUL_MIL=4–1
+|match_HUL_NOT=1–2
+|match_HUL_PET=1–3
+|match_HUL_SHW=1–3
+|match_HUL_WAT=0–1
+|match_HUL_WOL=2–1
+
+|name_IPS=[[Ipswich Town F.C.|Ipswich Town]]
+|match_IPS_BAR=1–1
+|match_IPS_BIR=3–1
+|match_IPS_BLB=1–1
+|match_IPS_BLP=1–0
+|match_IPS_BOL=1–0
+|match_IPS_B&HA=0–3
+|match_IPS_BRI=1–1
+|match_IPS_BUR=2–1
+|match_IPS_CAR=1–2
+|match_IPS_CHA=1–2
+|match_IPS_CRY=3–0
+|match_IPS_DER=1–2
+|match_IPS_HUD=2–2
+|match_IPS_HUL=1–2
+|match_IPS_LEE=3–0
+|match_IPS_LEI=1–0
+|match_IPS_MID=4–0
+|match_IPS_MIL=3–0
+|match_IPS_NOT=3–1
+|match_IPS_PET=1–1
+|match_IPS_SHW=0–3
+|match_IPS_WAT=0–2
+|match_IPS_WOL=0–2
+
+|name_LEE=[[Leeds United F.C.|Leeds United]]
+|match_LEE_BAR=1–0
+|match_LEE_BIR=0–1
+|match_LEE_BLB=3–3
+|match_LEE_BLP=2–0
+|match_LEE_BOL=1–0
+|match_LEE_B&HA=1–2
+|match_LEE_BRI=1–0
+|match_LEE_BUR=1–0
+|match_LEE_CAR=0–1
+|match_LEE_CHA=1–1
+|match_LEE_CRY=2–1
+|match_LEE_DER=1–2
+|match_LEE_HUD=[[West Yorkshire derby|1–2]]
+|match_LEE_HUL=2–3
+|match_LEE_IPS=2–0
+|match_LEE_LEI=1–0
+|match_LEE_MID=2–1
+|match_LEE_MIL=[[Leeds United F.C.–Millwall F.C. rivalry|1–0]]
+|match_LEE_NOT=2–1
+|match_LEE_PET=1–1
+|match_LEE_SHW=2–1
+|match_LEE_WAT=1–6
+|match_LEE_WOL=1–0
+
+|name_LEI=[[Leicester City F.C.|Leicester City]]
+|match_LEI_BAR=2–2
+|match_LEI_BIR=2–2
+|match_LEI_BLB=3–0
+|match_LEI_BLP=1–0
+|match_LEI_BOL=3–2
+|match_LEI_B&HA=1–0
+|match_LEI_BRI=2–0
+|match_LEI_BUR=2–1
+|match_LEI_CAR=0–1
+|match_LEI_CHA=1–2
+|match_LEI_CRY=1–2
+|match_LEI_DER=[[Derby County F.C.–Leicester City F.C. rivalry|4–1]]
+|match_LEI_HUD=6–1
+|match_LEI_HUL=3–1
+|match_LEI_IPS=6–0
+|match_LEI_LEE=1–1
+|match_LEI_MID=1–0
+|match_LEI_MIL=0–1
+|match_LEI_NOT=[[Leicester City F.C.–Nottingham Forest F.C. rivalry|2–2]]
+|match_LEI_PET=2–0
+|match_LEI_SHW=0–1
+|match_LEI_WAT=1–2
+|match_LEI_WOL=2–1
+
+|name_MID=[[Middlesbrough F.C.|Middlesbrough]]
+|match_MID_BAR=2–3
+|match_MID_BIR=0–1
+|match_MID_BLB=1–0
+|match_MID_BLP=4–2
+|match_MID_BOL=2–1
+|match_MID_B&HA=0–2
+|match_MID_BRI=1–3
+|match_MID_BUR=3–2
+|match_MID_CAR=2–1
+|match_MID_CHA=2–2
+|match_MID_CRY=2–1
+|match_MID_DER=2–2
+|match_MID_HUD=3–0
+|match_MID_HUL=2–0
+|match_MID_IPS=2–0
+|match_MID_LEE=1–0
+|match_MID_LEI=1–2
+|match_MID_MIL=1–2
+|match_MID_NOT=1–0
+|match_MID_PET=0–0
+|match_MID_SHW=3–1
+|match_MID_WAT=1–2
+|match_MID_WOL=2–0
+
+|name_MIL=[[Millwall F.C.|Millwall]]
+|match_MIL_BAR=1–2
+|match_MIL_BIR=3–3
+|match_MIL_BLB=1–2
+|match_MIL_BLP=0–2
+|match_MIL_BOL=2–1
+|match_MIL_B&HA=1–2
+|match_MIL_BRI=2–1
+|match_MIL_BUR=0–2
+|match_MIL_CAR=0–2
+|match_MIL_CHA=[[South London derby|0–0]]
+|match_MIL_CRY=[[South London derby|0–0]]
+|match_MIL_DER=2–1
+|match_MIL_HUD=4–0
+|match_MIL_HUL=0–1
+|match_MIL_IPS=0–0
+|match_MIL_LEE=[[Leeds United F.C.–Millwall F.C. rivalry|1–0]]
+|match_MIL_LEI=1–0
+|match_MIL_MID=3–1
+|match_MIL_NOT=0–1
+|match_MIL_PET=1–5
+|match_MIL_SHW=1–2
+|match_MIL_WAT=1–0
+|match_MIL_WOL=0–2
+
+|name_NOT=[[Nottingham Forest F.C.|Nottingham Forest]]
+|match_NOT_BAR=0–0
+|match_NOT_BIR=2–2
+|match_NOT_BLB=0–0
+|match_NOT_BLP=1–1
+|match_NOT_BOL=1–1
+|match_NOT_B&HA=2–2
+|match_NOT_BRI=1–0
+|match_NOT_BUR=2–0
+|match_NOT_CAR=3–1
+|match_NOT_CHA=2–1
+|match_NOT_CRY=2–2
+|match_NOT_DER=[[Derby County F.C.–Nottingham Forest F.C. rivalry|0–1]]
+|match_NOT_HUD=6–1
+|match_NOT_HUL=1–2
+|match_NOT_IPS=1–0
+|match_NOT_LEE=4–2
+|match_NOT_LEI=[[Leicester City F.C.–Nottingham Forest F.C. rivalry|2–3]]
+|match_NOT_MID=0–0
+|match_NOT_MIL=1–4
+|match_NOT_PET=2–1
+|match_NOT_SHW=1–0
+|match_NOT_WAT=0–3
+|match_NOT_WOL=3–1
+
+|name_PET=[[Peterborough United F.C.|Peterborough United]]
+|match_PET_BAR=2–1
+|match_PET_BIR=0–2
+|match_PET_BLB=1–4
+|match_PET_BLP=1–4
+|match_PET_BOL=5–4
+|match_PET_B&HA=0–0
+|match_PET_BRI=1–2
+|match_PET_BUR=2–2
+|match_PET_CAR=2–1
+|match_PET_CHA=2–2
+|match_PET_CRY=1–2
+|match_PET_DER=3–0
+|match_PET_HUD=3–1
+|match_PET_HUL=1–1
+|match_PET_IPS=0–0
+|match_PET_LEE=1–2
+|match_PET_LEI=2–1
+|match_PET_MID=2–3
+|match_PET_MIL=1–2
+|match_PET_NOT=0–1
+|match_PET_SHW=1–0
+|match_PET_WAT=3–2
+|match_PET_WOL=0–2
+
+|name_SHW=[[Sheffield Wednesday F.C.|Sheffield Wednesday]]
+|match_SHW_BAR=2–1
+|match_SHW_BIR=3–2
+|match_SHW_BLB=3–2
+|match_SHW_BLP=0–2
+|match_SHW_BOL=1–2
+|match_SHW_B&HA=3–1
+|match_SHW_BRI=2–3
+|match_SHW_BUR=0–2
+|match_SHW_CAR=0–2
+|match_SHW_CHA=2–0
+|match_SHW_CRY=1–0
+|match_SHW_DER=2–2
+|match_SHW_HUD=1–3
+|match_SHW_HUL=0–1
+|match_SHW_IPS=1–1
+|match_SHW_LEE=1–1
+|match_SHW_LEI=0–2
+|match_SHW_MID=2–0
+|match_SHW_MIL=3–2
+|match_SHW_NOT=0–1
+|match_SHW_PET=2–1
+|match_SHW_WAT=1–4
+|match_SHW_WOL=0–0
+
+|name_WAT=[[Watford F.C.|Watford]]
+|match_WAT_BAR=4–1
+|match_WAT_BIR=2–0
+|match_WAT_BLB=4–0
+|match_WAT_BLP=1–2
+|match_WAT_BOL=2–1
+|match_WAT_B&HA=0–1
+|match_WAT_BRI=2–2
+|match_WAT_BUR=3–3
+|match_WAT_CAR=0–0
+|match_WAT_CHA=3–4
+|match_WAT_CRY=2–2
+|match_WAT_DER=2–1
+|match_WAT_HUD=4–0
+|match_WAT_HUL=1–2
+|match_WAT_IPS=0–1
+|match_WAT_LEE=1–2
+|match_WAT_LEI=2–1
+|match_WAT_MID=1–2
+|match_WAT_MIL=0–0
+|match_WAT_NOT=2–0
+|match_WAT_PET=1–0
+|match_WAT_SHW=2–1
+|match_WAT_WOL=2–1
+
+|name_WOL=[[Wolverhampton Wanderers F.C.|Wolverhampton Wanderers]]
+|match_WOL_BAR=3–1
+|match_WOL_BIR=1–0
+|match_WOL_BLB=1–1
+|match_WOL_BLP=1–2
+|match_WOL_BOL=2–2
+|match_WOL_B&HA=3–3
+|match_WOL_BRI=2–1
+|match_WOL_BUR=1–2
+|match_WOL_CAR=1–2
+|match_WOL_CHA=1–1
+|match_WOL_CRY=1–2
+|match_WOL_DER=1–1
+|match_WOL_HUD=1–3
+|match_WOL_HUL=1–0
+|match_WOL_IPS=0–2
+|match_WOL_LEE=2–2
+|match_WOL_LEI=2–1
+|match_WOL_MID=3–2
+|match_WOL_MIL=0–1
+|match_WOL_NOT=1–2
+|match_WOL_PET=0–3
+|match_WOL_SHW=1–0
+|match_WOL_WAT=1–1
+
+|update=4 May 2013
+|source=[http://www.football-league.co.uk/page/ResultsSearch/0,,10794~201000007,00.html The Football League]
+}}
+
+==Season statistics==
+
+{{col-begin}}
+{{col-2}}
+
+===Top scorers===
+{{updated|13 May 2013.}}
+{| class="wikitable" style="text-align:center"
+|-
+!Rank
+!width=160|Player
+!width=160|Club
+!Goals<ref name=topscorer>{{cite web|url=http://www.football-league.co.uk/page/DivisionalScorers/0,,10794~20127,00.html|title=Championship Top Scorers|date=30 April 2013|access-date=30 April 2013|archive-url=https://web.archive.org/web/20120921060908/http://www.football-league.co.uk/page/DivisionalScorers/0,,10794~20127,00.html|archive-date=21 September 2012|url-status=dead}}</ref>
+|-
+|rowspan="1"|1
+|align="left"|{{flagicon|ENG}} [[Glenn Murray]]
+|align="left"|Crystal Palace
+|rowspan="1"|30
+|-
+|rowspan="1"|2
+|align="left"|{{flagicon|SCO}} [[Jordan Rhodes]]
+|align="left"|Blackburn Rovers<sup>1</sup>
+|rowspan="1"|29
+|-
+|rowspan="1"|3
+|align="left"|{{flagicon|ENG}} [[Charlie Austin]]
+|align="left"|Burnley
+|rowspan="1"|24
+|-
+|rowspan="2"|4
+|align="left"|{{flagicon|CZE}} [[Matěj Vydra]]
+|align="left"|Watford<sup>3</sup>
+|rowspan="2"|22
+|-
+|align="left"|{{flagicon|NZL}} [[Chris Wood (footballer, born 1991)|Chris Wood]]
+|align="left"|Leicester City<sup>2</sup>
+|-
+|rowspan="1"|6
+|align="left"|{{flagicon|ENG}} [[Troy Deeney]]
+|align="left"|Watford<sup>4</sup>
+|rowspan="1"|20
+|-
+|rowspan="1"|7
+|align="left"|{{flagicon|ENG}} [[Tom Ince]]
+|align="left"|Blackpool
+|rowspan="1"|18
+|-
+|rowspan="1"|8
+|align="left"|{{flagicon|ENG}} [[David Nugent]]
+|align="left"|Leicester City<sup>3</sup>
+|rowspan="1"|16
+|-
+|rowspan="1"|9
+|align="left"|{{flagicon|ARG}} [[Luciano Becchio]]
+|align="left"|Leeds United
+|rowspan="1"|15
+|-
+|rowspan="1"|10
+|align="left"|{{flagicon|ENG}} [[Sylvan Ebanks-Blake]]
+|align="left"|Wolverhampton Wanderers
+|rowspan="1"|14
+|}
+
+#– includes two goals for Huddersfield Town
+#– includes eleven goals for Millwall
+#– includes two goals in the play-offs
+#– includes one goal in the play-offs
+
+{{col-2}}
+
+===Assists===
+{{updated|4 May 2013.}}
+{| class="wikitable" style="text-align:center"
+|-
+!Rank
+!Player
+!Club
+!Assists<ref name="assists">{{cite web |url=http://soccernet.espn.go.com/stats/assists/_/league/eng.2/english-league-championship?cc=5739 |title=English League Championship Stats: Assists Leaders – 2012–13 |work=ESPN Soccernet |publisher=Entertainment and Sports Programming Network (ESPN) |date=19 January 2013 |access-date=20 January 2013 |archive-date=21 May 2013 |archive-url=https://web.archive.org/web/20130521065219/http://espnfc.com/stats/assists/_/league/eng.2/english-league-championship?cc=5739 |url-status=dead }}</ref>
+|-
+|1
+|align="left"|{{flagicon|ENG}} [[Tom Ince]]
+|align="left"|Blackpool
+|14
+|-
+|rowspan="1"|2
+|align="left"|{{flagicon|IRL}} [[Robbie Brady]]
+|align="left"|Hull City
+|rowspan="1"|13
+|-
+|rowspan="1"|3
+|align="left"|{{flagicon|ENG}} [[Chris Eagles]]
+|align="left"|Bolton Wanderers
+|rowspan="1"|12
+|-
+|rowspan="6"|4
+|align="left"|{{flagicon|IRL}} [[Andy Reid (Irish footballer)|Andy Reid]]
+|align="left"|Nottingham Forest
+|rowspan="6"|11
+|-
+|align="left"|{{flagicon|SCO}} [[Ross McCormack]]
+|align="left"|Leeds United
+|-
+|align="left"|{{flagicon|MLI}} [[Bakary Sako]]
+|align="left"|Wolverhampton Wanderers
+|-
+|align="left"|{{flagicon|ESP}} [[Andrea Orlandi]]
+|align="left"|Brighton
+|-
+|align="left"|{{flagicon|ZIM}} [[Bradley Pritchard]]
+|align="left"|Charlton Athletic
+|-
+|align="left"|{{flagicon|ENG}} [[Kieran Trippier]]
+|align="left"|Burnley
+|-
+|rowspan="2"|10
+|align="left"|{{flagicon|IRL}} [[Simon Cox (footballer born 1987)|Simon Cox]]
+|align="left"|Nottingham Forest
+|rowspan="2"|10
+|-
+|align="left"|{{flagicon|ENG}} [[Troy Deeney]]
+|align="left"|Watford<sup>1</sup>
+|}
+
+#– includes one assist in the play-offs
+
+{{col-end}}
+
+===Penalties===
+{{updated|4 May 2013.}}
+{| class="wikitable" style="text-align:center"
+|-
+!Rank
+!Player
+!Club
+!Scored (Miss)
+|-
+|1
+|align="left"|{{flagicon|ENG}} [[Glenn Murray]]
+|align="left"|Crystal Palace
+|8 (3)
+|-
+|2
+|align="left"|{{flagicon|SCO}} [[Jordan Rhodes]]
+|align="left"|Blackburn Rovers<sup>1</sup>
+|6
+|-
+|rowspan="2"|3
+|align="left"|{{flagicon|ARG}} [[Luciano Becchio]]
+|align="left"|Leeds United
+|rowspan="2"|5
+|-
+|align="left"|{{flagicon|NIR}} [[Grant McCann]]
+|align="left"|Peterborough United
+|-
+|rowspan="7"|5
+|align="left"|{{flagicon|JAM}} [[Marlon King]]
+|align="left"|Birmingham City
+|rowspan="7"|4
+|-
+|align="left"|{{flagicon|ENG}} [[Sam Baldock]]
+|align="left"|Bristol City
+|-
+|align="left"|{{flagicon|IRL}} [[Keith Andrews (footballer)|Keith Andrews]]
+|align="left"|Bolton Wanderers
+|-
+|align="left"|{{flagicon|NIR}} [[Jamie Ward]]
+|align="left"|Derby County
+|-
+|align="left"|{{flagicon|ENG}} [[Peter Whittingham]]
+|align="left"|Cardiff City
+|-
+|align="left"|{{flagicon|ENG}} [[Charlie Austin]]
+|align="left"|Burnley
+|-
+|align="left"|{{flagicon|ESP}} [[David López Moreno|David López]]
+|align="left"|Brighton
+|-
+|}
+
+#– includes one penalty for Huddersfield Town
+
+===Hat-tricks===
+{{main|List of Football League Championship hat-tricks}}
+{| class="wikitable sortable"
+|-
+! Player|| For !! Against !! style="text-align:center;"| Result !! Date
+|-
+| {{flagicon|ENG}} {{sortname|Peter|Whittingham}} || Cardiff City || Wolverhampton Wanderers || 3–1<ref>{{cite news |url=https://www.bbc.co.uk/sport/football/19384124 |title=Cardiff 3–1 Wolves |date=2 September 2012 |publisher=[[BBC Sport]] |access-date=22 September 2012}}</ref> || 2 September 2012
+|-
+| {{flagicon|ENG}} {{sortname|Charlie|Austin}} <small>(#1)</small> || Burnley || Peterborough United || 5–2<ref>{{cite web|url=https://www.bbc.co.uk/sport/football/19528133 |title=Burnley 5–2 Peterborough |date=15 September 2012 |publisher=BBC Sport |access-date=10 October 2012 }}</ref> || 15 September 2012
+|-
+| {{flagicon|WAL}} {{sortname|Craig|Davies|Craig Davies (footballer)}}<sup>4</sup> || Barnsley || Birmingham City || 0–5<ref>{{cite news |url=https://www.bbc.co.uk/sport/football/19615055 |title=Birmingham 0–5 Barnsley |date=22 September 2012 |publisher=[[BBC Sport]] |access-date=22 September 2012}}</ref> || 22 September 2012
+|-
+| {{flagicon|ENG}} {{sortname|Glenn|Murray}} <small>(#1)</small>|| Crystal Palace || Cardiff City || 3–2<ref>{{cite news |url=https://www.bbc.co.uk/sport/football/19614999 |title=Crystal Palace 3–2 Cardiff |date=22 September 2012 |publisher=[[BBC Sport]] |access-date=22 September 2012}}</ref> || 22 September 2012
+|-
+| {{flagicon|ENG}} {{sortname|David|Nugent}} || Leicester City || Hull City || 3–1<ref>{{cite news |url=https://www.bbc.co.uk/sport/football/19615321 |title=Leicester 3–1 Hull |date=23 September 2012 |publisher=[[BBC Sport]] |access-date=24 September 2012 }}</ref> || 23 September 2012
+|-
+| {{flagicon|ENG}} {{sortname|Emile|Sinclair}} || Peterborough || Hull City || 1–3<ref>{{cite news |url=https://www.bbc.co.uk/sport/football/19684174 |title=Hull 1–3 Peterborough |date=29 September 2012 |publisher=[[BBC Sport]] |access-date=29 September 2012 }}</ref> || 29 September 2012
+|-
+| {{flagicon|ENG}} {{sortname|Charlie|Austin}} <small>(#2)</small> || Burnley || Sheffield Wednesday || 3–3<ref>{{cite news |url=https://www.bbc.co.uk/sport/football/19709923 |title=Burnley 3–3 Sheffield Wed |date=2 October 2012 |publisher=[[BBC Sport]] |access-date=24 September 2012 }}</ref> || 2 October 2012
+|-
+| {{flagicon|JAM}} {{sortname|Marlon|King}} || Birmingham City || Millwall || 3–3<ref>{{cite news |url=https://www.bbc.co.uk/sport/football/19958399 |title=Millwall 3–3 Birmingham |date=23 October 2012 |publisher=[[BBC Sport]] |access-date=23 October 2012 }}</ref> || 23 October 2012
+|-
+| {{flagicon|ENG}} {{sortname|Glenn|Murray}} <small>(#2)</small> || Crystal Palace || Ipswich Town || 5–0<ref>{{cite news |url=https://www.bbc.co.uk/sport/football/20134371 |title=Crystal Palace 5–0 Ipswich |date=6 November 2012 |publisher=[[BBC Sport]] |access-date=6 November 2012 }}</ref> || 6 November 2012
+|-
+| {{flagicon|SCO}} {{sortname|Jordan|Rhodes}} || Blackburn Rovers || Peterborough United || 1–4<ref>{{cite news |url=https://www.bbc.co.uk/sport/football/20278418 |title= Peterborough 1–4 Blackburn |date=17 November 2012 |publisher=[[BBC Sport]] |access-date=17 September 2012 }}</ref> || 17 November 2012
+|-
+| {{flagicon|NZL}} {{sortname|Chris|Wood|Chris Wood (footballer, born 1991)}} || Leicester City || Bristol City || 0–4<ref>{{cite news |url=https://www.bbc.co.uk/sport/football/20919094 |title=Bristol City 0–3 Leicester |date=12 January 2013 |publisher=[[BBC Sport]] |access-date=12 January 2013 }}</ref> || 12 January 2013
+|-
+| {{flagicon|POL}} {{sortname|Radosław|Majewski}} || Nottingham Forest || Huddersfield Town || 6–1<ref>{{cite news |url=https://www.bbc.co.uk/sport/football/21448640 |title=Nott'm Forest 6–1 Huddersfield |date=19 February 2013 |publisher=[[BBC Sport]] |access-date=19 February 2013 }}</ref> || 19 February 2013
+|-
+| {{flagicon|ENG}} {{sortname|Dwight|Gayle}} || Peterborough || Blackburn Rovers || 2–3<ref>{{cite news |url=https://www.bbc.co.uk/sport/football/21556879 |title= Blackburn 2–3 Peterborough |date=2 March 2013 |publisher=[[BBC Sport]] |access-date=2 March 2013 }}</ref> || 2 March 2013
+|-
+| {{flagicon|ARG}} {{sortname|Leonardo|Ulloa}} || Brighton || Huddersfield Town || 4–1<ref>{{cite news |url=https://www.bbc.co.uk/sport/football/21556893 |title  =Brighton 2–3 Huddersfield |date=2 March 2013 |publisher=[[BBC Sport]] |access-date=2 March 2013 }}</ref> || 2 March 2013
+|-
+| {{flagicon|ENG}} {{sortname|Kevin|Phillips|Kevin Phillips (footballer)}} || Crystal Palace || Hull City || 4–2<ref>{{cite news |url=https://www.bbc.co.uk/sport/football/21583879 |title=Crystal Palace 4–2 Hull City |date=5 March 2013 |publisher=[[BBC Sport]] |access-date=5 March 2013 }}</ref> || 5 March 2013
+|-
+| {{flagicon|ENG}} {{sortname|James|Vaughan|James Vaughan (footballer born 1988)}} || Huddersfield Town || Bristol City || 1–3<ref>{{cite news |url=https://www.bbc.co.uk/sport/football/22229065 |title=Bristol City 1–3 Huddersfield Town |date=27 April 2013 |publisher=[[BBC Sport]] |access-date=27 April 2013 }}</ref> || 27 April 2013
+|}
+
+* <small><sup>4</sup> Player scored 4 goals</small>
+
+===Scoring===
+*First goal of the season: [[Mark Hudson (footballer born 1982)|Mark Hudson]] for Cardiff City against Huddersfield Town (<small>''17 August 2012''</small>)
+*Fastest goal of the season: '''30 seconds''', [[Glenn Murray]] for Crystal Palace against Sheffield Wednesday (<small>''1 September 2012''</small>)<ref>{{cite web|title=Crystal Palace 2 Sheffield Wednesday 1|url=https://www.bbc.co.uk/sport/football/19378118|publisher=BBC Sport|access-date=23 September 2012}}</ref>
+*Latest goal of the season: '''98 minutes and 23 seconds''', [[Troy Deeney]] for Watford against Leeds United (<small>''10 November 2012''</small>)<ref>{{cite web|title=Leeds United 1–6 Watford|url=https://www.bbc.co.uk/sport/football/20189850|publisher=BBC Sport|access-date=10 November 2012}}</ref>
+*Largest winning margin: '''6 goals'''
+**Blackpool 6–0 Ipswich Town (<small>''25 August 2012''</small>)
+**Leicester City 6–0 Ipswich Town (<small>''17 November 2012''</small>)
+**Barnsley 0–6 Charlton Athletic (<small>''13 April 2013''</small>)
+*Highest scoring game: '''9 goals'''
+**Charlton Athletic 5–4 Cardiff City (<small>''6 November 2012''</small>)
+**Peterborough United 5–4 Bolton Wanderers (<small>''22 December 2012''</small>)
+*Most goals scored in a match by a single team: '''6 goals'''
+**Blackpool 6–0 Ipswich Town (<small>''25 August 2012''</small>)
+**Leeds United 1–6 Watford (<small>''10 November 2012''</small>)
+**Leicester City 6–0 Ipswich Town (<small>''17 November 2012''</small>)
+**Leicester City 6–1 Huddersfield Town (<small>''1 January 2013''</small>)
+**Nottingham Forest 6–1 Huddersfield Town (<small>''19 February 2013''</small>)
+**Barnsley 0–6 Charlton Athletic (<small>''13 April 2013''</small>)
+**Brighton & Hove Albion 6–1 Blackpool (<small>''20 April 2013''</small>)
+*Most goals scored in a match by a losing team: '''4 goals'''
+**Charlton Athletic 5–4 Cardiff City (<small>''6 November 2012''</small>)
+**Peterborough United 5–4 Bolton Wanderers (<small>''22 December 2012''</small>)
+
+===Clean sheets===
+*Most [[Shutout|clean sheets]]: '''18'''<ref name=stats />
+**Cardiff City
+*Fewest clean sheets: '''5'''<ref name=stats />
+**Bristol City
+
+===Discipline===
+*Most yellow cards (club): '''93'''<ref name=teamdiscipline>{{cite web|title=English League Championship Stats: Team Discipline – 2012–13|url=http://soccernet.espn.go.com/stats/fairplay/_/league/eng.2/english-league-championship?cc=5739|work=ESPN|access-date=23 August 2012|archive-date=2 November 2011|archive-url=https://web.archive.org/web/20111102004725/http://soccernet.espn.go.com/stats/fairplay/_/league/eng.2/english-league-championship?cc=5739|url-status=dead}}</ref>
+**Sheffield Wednesday
+*Most yellow cards (player): '''13'''<ref name=playerdiscipline>{{cite web|title=English League Championship Stats: Player Discipline – 2012–13|url=http://soccernet.espn.go.com/stats/discipline/_/league/eng.2/english-league-championship?cc=5739|archive-url=https://archive.today/20130103004107/http://soccernet.espn.go.com/stats/discipline/_/league/eng.2/english-league-championship?cc=5739|url-status=dead|archive-date=3 January 2013|work=ESPN|access-date=23 August 2012}}</ref>
+**[[Shane Lowry (footballer)|Shane Lowry]] (Millwall)
+*Most red cards (club): '''5'''<ref name=teamdiscipline />
+**Nottingham Forest
+**Watford
+**Wolverhampton Wanderers
+*Most red cards (player): '''2'''<ref name=playerdiscipline />
+**[[Adlène Guedioura]] (Nottingham Forest)
+**[[Nikola Žigić]] (Birmingham City)
+
+==Monthly awards==
+{| class="wikitable"
+|-
+!rowspan="2"|Month
+!colspan="2"|[[Football League Championship Manager of the Month|Manager of the Month]]
+!colspan="2"|[[Football League Championship Player of the Month|Player of the Month]]
+!rowspan="2"|Reference
+|-
+!Manager
+!Club
+!Player
+!Club
+|-
+|August
+|{{flagicon|ENG}} [[Ian Holloway]]
+|Blackpool
+|{{flagicon|ENG}} [[Tom Ince]]
+|Blackpool
+|align=center|<ref>{{cite news|url=http://www.football-league.co.uk/championship/news/20120914/holloway-named-manager-of-the-month_2293322_2913036 |title=Holloway named Manager of the Month |work=football-league.co.uk |publisher=The Football League |date=14 September 2012 |access-date=14 September 2012 |url-status=dead |archive-url=https://web.archive.org/web/20140409065708/http://www.football-league.co.uk/championship/news/20120914/holloway-named-manager-of-the-month_2293322_2913036 |archive-date=9 April 2014 }}</ref><ref>{{cite news|url=http://www.football-league.co.uk/championship/news/20120914/ince-named-player-of-the-month_2293322_2913100 |title=Ince named Player of the Month |work=football-league.co.uk |publisher=The Football League |date=14 September 2012 |access-date=14 September 2012 |url-status=dead |archive-url=https://web.archive.org/web/20121018045747/http://www.football-league.co.uk/championship/news/20120914/ince-named-player-of-the-month_2293322_2913100 |archive-date=18 October 2012 }}</ref>
+|-
+|September
+|{{flagicon|SCO}} [[Dougie Freedman]]
+|Crystal Palace
+|{{flagicon|ENG}} [[Glenn Murray]]
+|Crystal Palace
+|align=center|<ref>{{cite news|url=http://www.football-league.co.uk/championship/news/20121012/freedman-named-manager-of-the-month_2293322_2946677 |title=Freedman named Manager of the Month |work=football-league.co.uk |publisher=The Football League |date=12 October 2012 |access-date=12 October 2012 |url-status=dead |archive-url=https://web.archive.org/web/20130511083442/http://www.football-league.co.uk/championship/news/20121012/freedman-named-manager-of-the-month_2293322_2946677 |archive-date=11 May 2013 }}</ref><ref>{{cite news|url=http://www.football-league.co.uk/championship/news/20121012/murray-named-player-of-the-month_2293322_2946680 |title=Murray named Player of the Month |work=football-league.co.uk |publisher=The Football League |date=12 October 2012 |access-date=12 October 2012 |url-status=dead |archive-url=https://web.archive.org/web/20121015023142/http://www.football-league.co.uk/championship/news/20121012/murray-named-player-of-the-month_2293322_2946680 |archive-date=15 October 2012 }}</ref>
+|-
+|October
+|{{flagicon|ENG}} [[Tony Mowbray]]
+|Middlesbrough
+|{{flagicon|ENG}} [[Charlie Austin]]
+|Burnley
+|align=center|<ref>{{cite news|url=http://www.football-league.co.uk/championship/news/20121116/mowbray-named-manager-of-the-month_2293322_2975690 |title=Mowbray named Manager of the Month |work=football-league.co.uk |publisher=The Football League |date=16 November 2012 |access-date=16 November 2012 |url-status=dead |archive-url=https://web.archive.org/web/20130808120410/http://www.football-league.co.uk/championship/news/20121116/mowbray-named-manager-of-the-month_2293322_2975690 |archive-date=8 August 2013 }}</ref><ref>{{cite news|url=http://www.football-league.co.uk/championship/news/20121116/austin-named-player-of-the-month_2293322_2975693 |title=Austin named Player of the Month |work=football-league.co.uk |publisher=The Football League |date=16 November 2012 |access-date=16 November 2012 |url-status=dead |archive-url=https://web.archive.org/web/20130328225157/http://www.football-league.co.uk/championship/news/20121116/austin-named-player-of-the-month_2293322_2975693 |archive-date=28 March 2013 }}</ref>
+|-
+|November
+|{{flagicon|ENG}} [[Kenny Jackett]]
+|Millwall
+|{{flagicon|NGA}} [[Sone Aluko]]
+|Hull City
+|align=center|<ref>{{cite news|url=http://www.football-league.co.uk/championship/news/20121214/jackett-named-manager-of-the-month_2293322_3005905 |title=Jackett named Manager of the Month |work=football-league.co.uk |publisher=The Football League |date=14 December 2012 |access-date=14 December 2012 |url-status=dead |archive-url=https://web.archive.org/web/20131003144330/http://www.football-league.co.uk/championship/news/20121214/jackett-named-manager-of-the-month_2293322_3005905 |archive-date=3 October 2013 }}</ref><ref>{{cite news|url=http://www.football-league.co.uk/championship/news/20121214/aluko-named-player-of-the-month_2293322_3005912 |title=Aluko named Player of the Month |work=football-league.co.uk |publisher=The Football League |date=14 December 2012 |access-date=14 December 2012 |url-status=dead |archive-url=https://web.archive.org/web/20130328210553/http://www.football-league.co.uk/championship/news/20121214/aluko-named-player-of-the-month_2293322_3005912 |archive-date=28 March 2013 }}</ref>
+|-
+|December
+|{{flagicon|ENG}} [[Steve Bruce]]
+|Hull City
+|{{flagicon|ENG}} [[Dwight Gayle]]
+|Peterborough United
+|align=center|<ref>{{cite news|url=http://www.football-league.co.uk/championship/news/20130111/bruce-named-manager-of-the-month_2293322_3030899 |title=Bruce named Manager of the Month |work=football-league.co.uk |publisher=The Football League |date=11 January 2013 |access-date=11 January 2013 |url-status=dead |archive-url=https://web.archive.org/web/20130808120416/http://www.football-league.co.uk/championship/news/20130111/bruce-named-manager-of-the-month_2293322_3030899 |archive-date=8 August 2013 }}</ref><ref>{{cite news|url=http://www.football-league.co.uk/championship/news/20130111/gayle-named-player-of-the-month_2293322_3030894 |title=Gayle named Player of the Month |work=football-league.co.uk |publisher=The Football League |date=11 January 2013 |access-date=11 January 2013 |url-status=dead |archive-url=https://web.archive.org/web/20130328180448/http://www.football-league.co.uk/championship/news/20130111/gayle-named-player-of-the-month_2293322_3030894 |archive-date=28 March 2013 }}</ref>
+|-
+|January
+|{{flagicon|ENG}} [[Nigel Pearson]]
+|Leicester City
+|{{flagicon|CZE}} [[Matěj Vydra]]
+|Watford
+|align=center|<ref name="football-league">{{cite web|url=http://www.football-league.co.uk/championship/news/20130215/pearson-named-manager-of-the-month_2293322_3069175 |title=Latest Sky Bet Championship News |publisher=football-league.co.uk |access-date=7 October 2015 |url-status=dead |archive-url=https://web.archive.org/web/20140202184056/http://www.football-league.co.uk/championship/news/20130215/pearson-named-manager-of-the-month_2293322_3069175 |archive-date=2 February 2014 }}</ref><ref name="football-league2">{{cite web|url=http://www.football-league.co.uk/championship/news/20130215/vydra-named-player-of-the-month_2293322_3069558 |title=Latest Sky Bet Championship News |publisher=football-league.co.uk |access-date=7 October 2015 |url-status=dead |archive-url=https://web.archive.org/web/20130513015148/http://www.football-league.co.uk/championship/news/20130215/vydra-named-player-of-the-month_2293322_3069558 |archive-date=13 May 2013 }}</ref>
+|-
+|February
+|{{flagicon|ITA}} [[Gianfranco Zola]]
+|Watford
+|{{flagicon|ENG}} [[Fraizer Campbell]]
+|Cardiff City
+|align=center|<ref name="football-league3">{{cite web|url=http://www.football-league.co.uk/championship/news/20130315/zola-named-manager-of-the-month_2293322_3105018 |title=Latest Sky Bet Championship News |publisher=football-league.co.uk |access-date=7 October 2015 |url-status=dead |archive-url=https://web.archive.org/web/20131004030056/http://www.football-league.co.uk/championship/news/20130315/zola-named-manager-of-the-month_2293322_3105018 |archive-date=4 October 2013 }}</ref><ref name="football-league4">{{cite web|url=http://www.football-league.co.uk/championship/news/20130315/campbell-named-player-of-the-month_2293322_3105041 |title=Latest Sky Bet Championship News |publisher=football-league.co.uk |access-date=7 October 2015 |url-status=dead |archive-url=https://web.archive.org/web/20130510063409/http://www.football-league.co.uk/championship/news/20130315/campbell-named-player-of-the-month_2293322_3105041 |archive-date=10 May 2013 }}</ref>
+|-
+|March
+|{{flagicon|SCO}} [[Billy Davies]]
+|Nottingham Forest
+|{{flagicon|SCO}} [[George Boyd (footballer)|George Boyd]]
+|Hull City
+|align=center|
+|-
+|April
+|{{flagicon|SCO}} [[Dougie Freedman]]
+|Bolton Wanderers
+|{{flagicon|ENG}} [[James Vaughan (footballer born 1988)|James Vaughan]]
+|Huddersfield Town
+|align=center|
+|}
+
+==Final day of the season==
+The final day of the season fell on 4 May 2013. Watford and Hull City were both fighting for 2nd place and automatic promotion to the [[2013–14 Premier League]].<ref name="footballtradedirectory">{{cite web|url=http://www.footballtradedirectory.com/news/2013/may/championship-d-day-as-premier-league.html|title=Championship D Day as Premier League beckons for Hull or Watford / Football Trade Directory / From Premier League to grass roots|publisher=footballtradedirectory.com|access-date=7 October 2015}}</ref> Crystal Palace, Leicester City, Bolton Wanderers and Nottingham Forest were all fighting for 5th and 6th place, and for a play-off spot. However, on the final day, it was mathematically possible for any 2 of 7 teams to get relegated alongside already relegated Bristol City. These teams were Wolverhampton Wanderers, Peterborough United, Huddersfield Town, Blackburn Rovers, Millwall, Barnsley and Sheffield Wednesday.
+
+Late drama occupied all three battles, with the headlines inevitably going to Hull, who won promotion to the [[Premier League]]<ref>{{cite news |last1=Osborne |first1=Chris |last2=Woodcock |first2=Ian |title=Hull City promotion: 'People were hiding in toilets' |url=https://www.bbc.com/sport/football/22416103 |access-date=7 September 2020 |work=BBC Sport |date=4 May 2013}}</ref> after a 2–2 draw with newly crowned champions Cardiff City and Watford being beaten 2–1 by Leeds United. Hull were 2–1 up and in the 91st minute when they were awarded a penalty which could have sealed their 2nd place spot. Hull missed their penalty and in the 93rd minute, Cardiff were awarded a penalty, which was converted by [[Nicky Maynard]], bringing the score to 2–2. After a serious injury delayed the match, the Watford game was fifteen minutes behind the other games, so with the score at 1–1, Watford knew that a win would secure their promotion to the Premier League. In the 89th minute Leeds scored to make it 2–1. The scores stayed that way and promotion for Hull was assured.
+
+In the play-off battle between Leicester City, Crystal Palace, Nottingham Forest and Bolton, there was a late goal for Leicester (vs Nottingham Forest) that secured a 3–2 victory, meaning that the 2–2 draw between Bolton Wanderers and Blackpool left them in 6th place. As the other results turned out, Crystal Palace would have remained in 5th place with a loss, but also scored late on to beat Peterborough 3–2. This left Bolton in 7th place, missing out on play-offs via goal difference.<ref name="yahoo">{{cite web|url=http://uk.eurosport.yahoo.com/news/football-foxes-sneak-play-offs-145707008.html|title=Championship - Leicester and Crystal Palace seal play-off spots - Yahoo Sport|publisher=uk.eurosport.yahoo.com|access-date=7 October 2015}}</ref>
+
+The relegation battle ended in disappointment for Wolves and Peterborough. The late goal for Crystal Palace against Peterborough meant that a 1–1 draw was enough for Blackburn, a 2–0 win for Sheffield Wednesday over Middlesbrough was enough to secure their safety, a 1–0 defeat for Millwall against Derby County was enough for them and a 2–2 draw between Huddersfield and Barnsley was enough for both teams. Wolves lost 2–0 to Brighton, having started the day in the most difficult situation of the threatened teams.<ref name="yahoo2">{{cite web|url=http://uk.eurosport.yahoo.com/news/football-jedinak-sends-posh-141416877.html|title=Championship - Wolves and Peterborough relegated on dramatic final day - Yahoo Sport|publisher=uk.eurosport.yahoo.com|access-date=7 October 2015}}</ref>
+
+==Attendances==
+Source:<ref>{{Cite web|url=https://www.european-football-statistics.co.uk/attn/archive/eng/aveeng2013.htm|title=Attendances England average|website=European-football-statistics.co.uk|access-date=1 July 2026}}</ref>
+
+{| class="wikitable sortable"
+! No. !! Club !! Average !! Change !! Highest !! Lowest
+|-
+| 1 || [[Brighton & Hove Albion FC|Brighton & Hove Albion]] || 26,236 || 31.0% || 30,003 || 23,703
+|-
+| 2 || [[Sheffield Wednesday FC|Sheffield Wednesday]] || 24,078 || 12.9% || 31,375 || 18,922
+|-
+| 3 || [[Derby County FC|Derby County]] || 23,228 || -10.7% || 33,010 || 20,063
+|-
+| 4 || [[Nottingham Forest FC|Nottingham Forest]] || 23,082 || 5.1% || 28,707 || 18,748
+|-
+| 5 || [[Cardiff City FC|Cardiff City]] || 22,999 || 4.1% || 26,588 || 20,058
+|-
+| 6 || [[Leicester City FC|Leicester City]] || 22,054 || -4.3% || 25,913 || 8,585
+|-
+| 7 || [[Wolverhampton Wanderers FC|Wolverhampton Wanderers]] || 21,773 || -15.2% || 28,595 || 18,174
+|-
+| 8 || [[Leeds United FC|Leeds United]] || 21,572 || -7.4% || 25,532 || 16,788
+|-
+| 9 || [[Charlton Athletic FC|Charlton Athletic]] || 18,499 || 6.3% || 26,185 || 15,585
+|-
+| 10 || [[Bolton Wanderers FC|Bolton Wanderers]] || 18,034 || -23.8% || 24,844 || 15,675
+|-
+| 11 || [[Ipswich Town FC|Ipswich Town]] || 17,526 || -4.1% || 21,988 || 15,417
+|-
+| 12 || [[Hull City AFC|Hull City]] || 17,369 || -7.6% || 23,812 || 14,756
+|-
+| 13 || [[Crystal Palace FC|Crystal Palace]] || 17,280 || 13.5% || 22,154 || 12,757
+|-
+| 14 || [[Middlesbrough FC|Middlesbrough]] || 16,794 || -4.3% || 28,229 || 13,377
+|-
+| 15 || [[Birmingham City FC|Birmingham City]] || 16,703 || -12.7% || 19,630 || 13,532
+|-
+| 16 || [[Blackburn Rovers FC|Blackburn Rovers]] || 14,997 || -33.5% || 20,735 || 12,230
+|-
+| 17 || [[Huddersfield Town AFC|Huddersfield Town]] || 14,978 || 5.9% || 21,614 || 11,840
+|-
+| 18 || [[Blackpool FC|Blackpool]] || 13,917 || 9.0% || 15,907 || 12,653
+|-
+| 19 || [[Watford FC|Watford]] || 13,454 || 5.9% || 16,968 || 11,022
+|-
+| 20 || [[Bristol City FC|Bristol City]] || 13,348 || -3.6% || 19,148 || 11,836
+|-
+| 21 || [[Burnley FC|Burnley]] || 12,928 || -8.0% || 21,341 || 10,450
+|-
+| 22 || [[Millwall FC|Millwall]] || 10,559 || -8.1% || 18,013 || 8,607
+|-
+| 23 || [[Barnsley FC|Barnsley]] || 10,207 || -1.2% || 15,744 || 7,844
+|-
+| 24 || [[Peterborough United FC|Peterborough United]] || 8,215 || -9.8% || 13,938 || 5,435
+|}
+
+==References==
+{{Reflist|30em}}
+
+{{Football League Championship}}
+{{Football League Championship seasons}}
+{{2012–13 in English football}}
+
+{{DEFAULTSORT:Football League Championship}}
+[[Category:2012–13 Football League Championship| ]]
+[[Category:EFL Championship seasons|2012–13]]
+[[Category:2012–13 Football League|1]]
+[[Category:2012–13 in European men's second-tier association football leagues|England]]

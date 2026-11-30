@@ -3,7 +3,8 @@ Market Intelligence V1 — extracts league results and club identities from the 
 (data-1.24.6, verified by scripts/spain/verify_ofb_archive.py) into one compact, committed input file:
   lanova/markets/data/inputs/ofb-results-2012-2027.cc-by-sa.json
 
-Scope: Premier League (ENG-PL), LaLiga (ESP-LL) and LaLiga 2 (ESP-SD), seasons 2012/13 to 2026/27.
+Scope: Premier League (ENG-PL), LaLiga (ESP-LL), LaLiga 2 (ESP-SD), Serie A (ITA-SA), EFL Championship (ENG-CH) and
+Bundesliga (DEU-BL), seasons 2012/13 to 2026/27, league (regular-season) matches only: a second meeting of the same home/away pair in a season (play-off) is excluded.
 Each result keeps its origin: "openfootball" (CC0) or "wikipedia" (CC BY-SA 4.0, results matrix of the season page).
 Club identities: Wikipedia page title (the join key of the release) and Wikidata QID (CC0); also the club facts the
 release reads from the Wikipedia infobox (city, stadium, founded) — CC BY-SA 4.0, published as reported, unverified.
@@ -16,7 +17,7 @@ import duckdb
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 OUT = os.path.join(ROOT, 'lanova/markets/data/inputs/ofb-results-2012-2027.cc-by-sa.json')
-COMPS = {'ENG-PL': 'en-premier-league', 'ESP-LL': 'es-laliga', 'ESP-SD': 'es-laliga-2'}
+COMPS = {'ENG-PL': 'en-premier-league', 'ESP-LL': 'es-laliga', 'ESP-SD': 'es-laliga-2', 'ITA-SA': 'it-serie-a', 'ENG-CH': 'en-championship', 'DEU-BL': 'de-bundesliga'}
 SEASONS = [f'{y}/{str(y + 1)[2:]}' for y in range(2012, 2027)]
 
 
@@ -27,11 +28,16 @@ def main():
     mt = os.path.join(a.ofb, man['tables']['match']['path']); cl = os.path.join(a.ofb, man['tables']['club']['path'])
     # LaLiga 2026/27 is NOT extracted: Markets uses the approved LANOVA Spain dataset for it (official corrections).
     rows = con.execute(f"""SELECT match_id, competition, season, match_date::VARCHAR, round, home_club, away_club, ft_home, ft_away, coalesce(result_source, ''), source_ref
-        FROM read_parquet('{mt}') WHERE competition IN ('ENG-PL','ESP-LL','ESP-SD') AND season IN ({','.join(repr(s) for s in SEASONS)})
+        FROM read_parquet('{mt}') WHERE competition IN ({','.join(repr(c) for c in COMPS)}) AND season IN ({','.join(repr(s) for s in SEASONS)})
           AND NOT (competition = 'ESP-LL' AND season = '2026/27')
         ORDER BY competition, season, match_date, home_club, away_club, match_id""").fetchall()
-    matches, problems, titles = [], [], set()
+    matches, problems, titles, seen = [], [], set(), set()
     for mid, comp, season, date, rnd, h, aw, fh, fa, src, ref in rows:
+        # In a double round-robin each ordered (home, away) pair meets once: a later meeting of the same pair in the
+        # season is a play-off (semi-final, final, Serie A tie-break match) and is excluded from the league table.
+        if comp in ('ITA-SA', 'ENG-CH', 'DEU-BL'):
+            if (comp, season, h, aw) in seen: problems.append(f'{comp} {season} {date}: {h} v {aw} already met in this season (round "{rnd}") — play-off match {mid} excluded from the league table'); continue
+            seen.add((comp, season, h, aw))
         if not h or not aw: problems.append(f'{comp} {season} {date}: club not identified in the release ({h or "?"} v {aw or "?"}) — match {mid} excluded'); continue
         titles.update([h, aw]); played = fh is not None
         matches.append([mid, COMPS[comp], season, date, rnd, h, aw, fh if played else None, fa if played else None, ('wikipedia' if src == 'wikipedia' else 'openfootball') if played else None, ref])

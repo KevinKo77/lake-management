@@ -1,0 +1,1367 @@
+{{Short description|125th season of top-tier Italian football}}
+{{Use dmy dates|date=March 2026}}
+{{Infobox football league season
+| competition = [[Serie A]]
+| season = [[2026–27 in Italian football|2026–27]]
+| dates = 22 August 2026 – 30 May 2027
+| winners = 
+| continentalcup1 = [[2027–28 UEFA Champions League|Champions League]]
+| continentalcup1 qualifiers = 
+| continentalcup2 = [[2027–28 UEFA Europa League|Europa League]]
+| continentalcup2 qualifiers = 
+| continentalcup3 = [[2027–28 UEFA Conference League|Conference League]]
+| continentalcup3 qualifiers = 
+| relegated = 
+| matches = 119
+| total goals = 376
+| league topscorer = [[Donyell Malen]]<br>(12 goals)
+| biggest home win = {{nowrap|[[AS Roma|Roma]] 4–0 [[ACF Fiorentina|Fiorentina]]}}<br/>(24 August 2026)<br/>{{nowrap|[[Frosinone Calcio|Frosinone]] 5–1 [[US Lecce|Lecce]]}}<br/>(29 October 2026)<br/>{{nowrap|[[Juventus FC|Juventus]] 4–0 [[Venezia FC|Venezia]]}}<br/>(22 November 2026)<br/>{{nowrap|[[AC Milan]] 5–1 Frosinone}}<br/>(22 November 2026)
+| biggest away win = {{nowrap|Lecce 0–4 Roma}}<br/>(31 August 2026)<br>[[US Sassuolo Calcio|Sassuolo]] 2–6 [[SS Lazio|Lazio]]<br>(27 October 2026)
+<br>[[Parma Calcio 1913|Parma]] 1–5 Roma<br>(21 November 2026)
+| highest scoring = {{nowrap|[[Inter Milan]] 5–3 [[Udinese Calcio|Udinese]]}}<br>(14 September 2026)<br>[[Atalanta BC|Atalanta]] 4–4 Frosinone<br>(25 October 2026)<br>Sassuolo 2–6 Lazio<br>(27 October 2026)<br>Atalanta 4–4 Inter Milan<br>(22 November 2026)
+| longest wins = Lazio<br/>(6 matches)
+| longest unbeaten = Lazio<br/>Roma<br/>(11 matches)
+| longest winless = Udinese<br>(9 matches)
+| longest losses = Udinese<br>[[Venezia FC|Venezia]]<br/>(6 matches)
+| highest attendance = 77,691<br/>[[AC Milan]] 3–1 Inter Milan<br/>(31 October 2026)
+| lowest attendance = 6,058<br/>Lazio 1–0 [[Genoa CFC|Genoa]]<br/>(30 August 2026)
+| attendancecalc = 
+| attendance note = 
+| prevseason = [[2025–26 Serie A|2025–26]]
+| nextseason = ''[[2027–28 Serie A|2027–28]]''
+| updated = 23 November 2026
+}}
+
+The '''2026–27 Serie A''' (known as the '''Serie A [[Eni]]live''' for sponsorship reasons)  is the 125th season of top-tier Italian [[Association football|football]], the 95th in a [[round-robin tournament]], and the 17th since its organization under an own league committee, the [[Lega Serie A]]. The season started on 22 August 2026 and is scheduled to conclude on 30 May 2027.<ref>{{cite news |title=Serie A 2026-27, si parte il 23 agosto. E ci sono anche le date della Supercoppa |url=https://www.gazzetta.it/Calcio/Serie-A/24-10-2025/serie-a-2026-27-le-date-della-stagione.shtml |date=25 October 2025 |publisher=Gazzetta dello Sport |language=it}}</ref> [[Inter Milan|Inter]] are the defending champions, having won their 21st title (''[[scudetto]]'') the previous season.<ref>{{Cite news |date=3 May 2026 |title=Inter cruise to Serie A title triumph after Thuram sparks victory over Parma |url=https://www.theguardian.com/football/2026/may/03/inter-win-serie-a-title-parma-football-italy |access-date=3 May 2026 |work=The Guardian |issn=0261-3077}}</ref>
+
+== Teams ==
+Twenty teams are competing, including the top seventeen teams from the previous season and three promoted teams from [[2025–26 Serie B|Serie B]]. [[Venezia FC|Venezia]], [[Frosinone Calcio|Frosinone]] and [[AC Monza|Monza]] return to the top tier after one-, two- and one-year absences, respectively. They replace [[US Cremonese|Cremonese]], [[Hellas Verona FC|Hellas Verona]] and [[Pisa SC|Pisa]], who were relegated to [[2026–27 Serie B|Serie B]] after one, seven and one year in the top flight, respectively.
+
+=== Team changes ===
+{| class="wikitable"
+!Promoted from<br>[[2025–26 Serie B]]
+!Relegated from<br>[[2025–26 Serie A]]
+|-
+|[[Venezia FC|Venezia]]
+|[[US Cremonese|Cremonese]]
+|-
+|[[Frosinone Calcio|Frosinone]]
+|[[Hellas Verona FC|Hellas Verona]]
+|-
+|[[AC Monza|Monza]]
+|[[Pisa SC|Pisa]]
+|}
+
+=== Stadiums and locations ===
+{{Location map+
+| Italy
+| width   = 390
+| float   = right
+| caption = Locations of the 2026–27 Serie A teams
+| places  = 
+{{Location map~ | Italy | lat=45.7092 | long=9.6803 | label_size=80 | label={{background color|white|[[Atalanta BC|Atalanta]]}} | position=right }}
+{{Location map~ | Italy | lat=44.4939 | long=11.3428 | label_size=80 | label={{background color|white|[[Bologna FC 1909|Bologna]]}} | position=bottom }} 
+{{Location map~ | Italy | lat=39.2238 | long=9.1217 | label_size=80 | label={{background color|white|[[Cagliari Calcio|Cagliari]]}} | position=right }} 
+{{Location map~ | Italy | lat=45.8139 | long=9.0722 | label_size=80 | label={{background color|white|[[Como 1907|Como]]}} | position=left }}
+{{Location map~ | Italy | lat=43.7714 | long=11.2542 | label_size=80 | label={{background color|white|[[ACF Fiorentina|Fiorentina]]}} | position=right }}
+{{Location map~ |Italy |lat=41.6340696 |long=13.3196937 |label={{background color|white|[[Frosinone Calcio|Frosinone]]}}     |label_size=80 |position=right}}
+{{Location map~ | Italy | lat=44.4165 | long=8.9525 | label_size=80 | label={{background color|white|[[Genoa CFC|Genoa]]}} | position=bottom }}
+{{Location map~ | Italy | lat=45.4781 | long=9.1238 | label_size=80 | label={{background color|white|[[Inter Milan|Inter]]}} | position=bottom }}
+{{Location map~ | Italy | lat=45.0418 | long=7.6479 | label_size=80 | label={{background color|white|[[Juventus FC|Juventus]]}} | position=bottom }}
+{{Location map~ | Italy | lat=41.9339 | long=12.4547 | label_size=80 | label={{background color|white|[[SS Lazio|Lazio]]}} | position=left }} 
+{{Location map~ | Italy | lat=40.3651 | long=18.2090 | label_size=80 | label={{background color|white|[[US Lecce|Lecce]]}} | position=left }}
+{{Location map~ | Italy | lat=45.4850 | long=9.1900 | label_size=80 | label={{background color|white|[[AC Milan|Milan]]}} | position=left }}
+{{Location map~| Italy| lat=45.5829270| long=9.30801800| label_size=80 | label={{background color|white|[[AC Monza|Monza]]}} <br>│  | position=top }}
+{{Location map~ | Italy | lat=41.9000 | long=12.5000 | label_size=80 | label={{background color|white|[[AS Roma|Roma]]}} | position=right }}
+{{Location map~ | Italy | lat=40.8279 | long=14.1909 | label_size=80 | label={{background color|white|[[SSC Napoli|Napoli]]}} | position=left }}
+{{Location map~ | Italy | lat=44.7949 | long=10.3363 | label_size=80 | label={{background color|white|[[Parma Calcio 1913|Parma]]}} | position=left }} 
+{{Location map~ | Italy | lat=44.7000 | long=10.6333 | label_size=80 | label={{background color|white|[[US Sassuolo Calcio|Sassuolo]]}} | position=right }}
+{{Location map~ | Italy | lat=45.0700 | long=7.6900 | label_size=80 | label={{background color|white|[[Torino FC|Torino]]}} | position=left }}
+{{Location map~ | Italy | lat=46.0815 | long=13.1976 | label_size=80 | label={{background color|white|[[Udinese Calcio|Udinese]]}} | position=left }}
+{{Location map~ | Italy | lat=45.427 | long=12.3634 | label_size=80 | label={{background color|white|[[Venezia FC|Venezia]]}} | position=right }}
+}}
+{{Location map+
+| Italy Lombardy
+| width   = 390
+| float   = right
+| caption = Location of teams in 2026–27 Serie A (Lombardy)
+| places  = 
+{{Location map~ | Italy Lombardy| lat=45.8139 | long=9.0722 | label_size=80 | label={{background color|white|[[Como 1907|Como]]}} | position=left }}
+{{Location map~ | Italy Lombardy| lat=45.7092 | long=9.6803 | label_size=80 | label={{background color|white|[[Atalanta BC|Atalanta]]}} | position=top }}
+{{Location map~ | Italy Lombardy| lat=45.4781 | long=9.1238 | label_size=80 | label={{background color|white|[[Inter Milan|Inter]]}} | position=top }}
+{{Location map~ | Italy Lombardy| lat=45.4850 | long=9.1900 | label_size=80 | label={{background color|white|[[AC Milan|Milan]]}} | position=bottom }}
+{{Location map~| Italy Lombardy| lat=45.5829270| long=9.30801800| label_size=80 | label={{background color|white|[[AC Monza|Monza]]}} | position=right }}
+}}
+{|class="wikitable sortable"
+|-
+! Team
+! Location
+! Stadium
+! Capacity
+|-
+| [[Atalanta BC|Atalanta]]
+| [[Bergamo]]
+| [[Stadio di Bergamo|New Balance Arena]]
+| style="text-align:center;"| {{Nts|23439}}
+|-
+| [[Bologna FC 1909|Bologna]]
+| [[Bologna]]
+| [[Stadio Renato Dall'Ara]]
+| style="text-align:center;"| {{Nts|38279}}
+|-
+| [[Cagliari Calcio|Cagliari]]
+| [[Cagliari]]
+| [[Unipol Domus]]
+| style="text-align:center;"| {{Nts|16416}}
+|- 
+| [[Como 1907|Como]]
+| [[Como]]
+| [[Stadio Giuseppe Sinigaglia]]
+| style="text-align:center;"| {{Nts|13602}}
+|-
+| [[ACF Fiorentina|Fiorentina]]
+| [[Florence]]
+| [[Stadio Artemio Franchi]]
+| style="text-align:center;"| {{Nts|43118}}
+|-
+| [[Frosinone Calcio|Frosinone]]
+| [[Frosinone]]
+| [[Stadio Benito Stirpe]]
+| style="text-align:center;"| {{Nts|16227}}
+|-
+| [[Genoa CFC|Genoa]]
+| [[Genoa]]
+| [[Stadio Luigi Ferraris]]
+| style="text-align:center;" | {{Nts|33205}}
+|-
+| [[Inter Milan]]
+| [[Milan]]
+| [[Stadio Giuseppe Meazza]]
+| style="text-align:center;" |{{Nts|75710}}
+|-
+| [[Juventus FC|Juventus]]
+| [[Turin]]
+| [[Juventus Stadium|Allianz Stadium]]
+| style="text-align:center;" |{{Nts|41507}}
+|-
+| [[SS Lazio|Lazio]] 
+| [[Rome]]
+| [[Stadio Olimpico]]
+| style="text-align:center;" |{{Nts|70634}}
+|-
+| [[US Lecce|Lecce]]
+| [[Lecce]]
+| [[Stadio Via del mare|Stadio Via del Mare-Ettore Giardiniero]]
+| style="text-align:center;"| {{Nts|30354}}
+|-
+| [[AC Milan]]
+| [[Milan]]
+| [[San Siro]]
+| style="text-align:center;" |{{Nts|75710}}
+|-
+| [[AC Monza|Monza]]
+| [[Monza]]
+| [[Stadio Brianteo]]
+| style="text-align:center;"| {{Nts|17102}}
+|- 
+| [[SSC Napoli|Napoli]]
+| [[Naples]]
+| [[Stadio Diego Armando Maradona]]
+| style="text-align:center;"| {{Nts|54732}}
+|-
+| [[Parma Calcio 1913|Parma]]
+| [[Parma]]
+| [[Stadio Ennio Tardini]]
+| style="text-align:center;"| {{Nts|22352}}
+|-
+| [[AS Roma|Roma]]
+| [[Rome]]
+| [[Stadio Olimpico]]
+| style="text-align:center;" |{{Nts|70634}}
+|-
+| [[US Sassuolo Calcio|Sassuolo]]
+| [[Reggio Emilia]]
+| [[Mapei Stadium – Città del Tricolore]]
+| style="text-align:center;"| {{Nts|21515}}
+|-
+| [[Torino FC|Torino]]
+| [[Turin]]
+| [[Stadio Olimpico Grande Torino]]
+| style="text-align:center;" | {{Nts|28177}}
+|- 
+| [[Udinese Calcio|Udinese]]
+| [[Udine]]
+| [[Stadio Friuli|Bluenergy Stadium]]
+| style="text-align:center;"| {{Nts|25132}}
+|-
+| [[Venezia FC|Venezia]]
+| [[Venice]]
+| [[Stadio Pier Luigi Penzo]]
+| style="text-align:center;"| {{Nts|12048}}
+|- 
+|}
+{{clear}}
+
+=== Number of teams by regions ===
+{| class="wikitable" style="text-align:center"
+|-
+! {{longitem|No. of<br>teams}}
+! [[Regions of Italy|Region]]
+! Team(s)
+|-
+|5
+|align="left"|{{flag|Lombardy}}|| [[Atalanta BC|Atalanta]], [[Como 1907|Como]], [[Inter Milan]], [[AC Milan]] and [[AC Monza|Monza]]
+|-
+|rowspan="2" |3
+| align="left" |{{flag|Emilia-Romagna}}
+|[[Bologna FC 1909|Bologna]], [[Parma Calcio 1913|Parma]] and [[Sassuolo Calcio|Sassuolo]] 
+|-
+| align="left" |{{flag|Lazio}}|| [[Frosinone Calcio|Frosinone]], [[SS Lazio|Lazio]] and [[AS Roma|Roma]]
+|-
+|2
+|align="left"|{{flag|Piedmont}}||[[Juventus FC|Juventus]] and [[Torino FC|Torino]]
+|-
+| rowspan="7" |1
+| align="left" |{{flag|Apulia}}
+|[[US Lecce|Lecce]]
+|-
+| align="left" |{{Flag|Campania}}||[[SSC Napoli|Napoli]]
+|-
+| align="left" |{{flag|Friuli-Venezia Giulia}}||[[Udinese Calcio|Udinese]]
+|-
+|align="left"|{{flag|Liguria}}||[[Genoa CFC|Genoa]]
+|-
+|align="left"|{{flag|Sardinia}}||[[Cagliari Calcio|Cagliari]]
+|-
+|align="left"|{{flag|Tuscany}}||[[ACF Fiorentina|Fiorentina]]
+|-
+| align="left" |{{flag|Veneto}} || [[Venezia FC|Venezia]]
+|}
+
+=== Personnel and kits ===
+{| class="wikitable sortable"
+! rowspan="2" |Team
+! rowspan="2" |Chairman
+! rowspan="2" |Manager
+! rowspan="2" |Captain
+! rowspan="2" |Kit maker
+! colspan="2" |Shirt sponsor(s)
+|-
+!Main
+!Other(s){{0}}
+|-
+|[[Atalanta BC|Atalanta]]
+|{{Flagicon|ITA}} [[Antonio Percassi]]
+|{{Flagicon|ITA}} [[Maurizio Sarri]]
+|{{Flagicon|BRA}} [[Éderson (footballer, born 1999)|Éderson]]
+|[[New Balance]]
+|[[:it:Acqua_Lete|Lete]]
+|{{collapsible list|{{smalldiv|
+* '''Front:''' Snaifun
+* '''Back:''' Gewiss
+* '''Sleeves:''' ''None''
+}}
+}}
+|-
+|[[Bologna FC 1909|Bologna]]
+|{{flagicon|CAN}} [[Joey Saputo]]
+|{{flagicon|ITA}} [[Raffaele Palladino]]
+|{{Flagicon|ITA}} [[Lorenzo De Silvestri]]
+|[[Macron (sportswear)|Macron]]
+|[[Saputo Inc.|Saputo]]
+|{{collapsible list|{{smalldiv|
+* '''Front:''' ''None''
+* '''Back:''' Selenella
+* '''Sleeves:''' Lavoropiù
+}}
+}}
+|-
+|[[Cagliari Calcio|Cagliari]]
+|{{flagicon|ITA}} {{ill|Tommaso Giulini|it}}
+|{{flagicon|ITA}} [[Fabio Pisacane]]
+|{{flagicon|ITA}} [[Alessandro Deiola]]
+|[[:it:EYE_Sport|EYE Sport]]
+|Sardegna Turismo
+|{{collapsible list|{{smalldiv|
+* '''Front:''' Doppio Malto
+* '''Back:''' [[Banco di Sardegna]]
+* '''Sleeves:''' [[Bet365|Bet365 Scores]]
+}}
+}}
+|-
+|[[Como 1907|Como]]
+|{{Flagicon|INA}} [[Mirwan Suwarso]]
+|{{flagicon|ESP}} [[Cesc Fàbregas]]
+|{{Flagicon|FRA}} [[Lucas Da Cunha]]
+|[[Adidas]]
+|[[Revolut]]
+|{{collapsible list|{{smalldiv|
+* '''Front:''' ''None''
+* '''Back:''' [[Uber]]
+* '''Sleeves:''' [[PokerStars|PokerStars News]]
+}}
+}}
+|-
+|[[ACF Fiorentina|Fiorentina]]
+|{{flagicon|USA}} Giuseppe Commisso
+|{{flagicon|ITA}} [[Paolo Vanoli]]
+|{{flagicon|ESP}} [[David de Gea|David De Gea]]
+|[[Joma]]
+|[[Mediacom]]
+|{{collapsible list|{{smalldiv|
+* '''Front:''' ''None''
+* '''Back:''' ''None''
+* '''Sleeves:''' [[Bet365|Bet365 Scores]]
+}}
+}}
+|-
+| nowrap="" |[[Frosinone Calcio|Frosinone]]
+| nowrap="" |{{flagicon|ITA}} Maurizio Stirpe
+| nowrap="" |{{flagicon|ITA}} [[Massimiliano Alvini]]
+| nowrap="" |{{flagicon|ITA}} [[Ilario Monterisi]]
+| nowrap="" |[[:it:Zeus_Sport|Zeus]]
+|[[Banca Popolare del Frusinate]]
+|{{collapsible list|{{smalldiv|
+* '''Front:''' 958 Santero
+* '''Back:''' Dem Supermercati
+* '''Sleeves:''' ''None'' 
+}}
+}}
+|-
+|[[Genoa CFC|Genoa]]
+|{{flagicon|ROM}} {{ill|Dan Șucu|ro}}
+|{{flagicon|ITA}} [[Daniele De Rossi]]
+|{{flagicon|MEX}} [[Johan Vásquez (footballer, born 1998)|Johan Vásquez]]
+|[[Kappa (brand)|Kappa]]
+|Pulsee Luce e Gas (Home & Away) / [[Royal Unibrew|Ceres]] (Third)
+|{{collapsible list|{{smalldiv|
+* '''Front:''' Lino Sonego
+* '''Back:''' ''None''
+* '''Sleeves:''' [[Bet365|Bet365 Scores]] 
+}}
+}}
+|-
+|[[Inter Milan]]
+|{{flagicon|ITA}} [[Giuseppe Marotta]]
+|{{flagicon|ROU}} [[Cristian Chivu]]
+|{{flagicon|ARG}} [[Lautaro Martínez]]
+|[[Nike, Inc.|Nike]]
+|[[Betsson|Betsson.sport]]
+|{{collapsible list|{{smalldiv|
+* '''Front:''' ''None''
+* '''Back:''' U-Power
+* '''Sleeves:''' [[BBVA]]
+}}
+}}
+|-
+|[[Juventus FC|Juventus]]
+|{{flagicon|ITA}} [[Gianluca Ferrero]]
+|{{flagicon|ITA}} [[Luciano Spalletti]]
+|{{flagicon|ITA}} [[Manuel Locatelli]]
+|[[Adidas]]
+|[[Jeep]]
+|{{collapsible list|{{smalldiv|
+* '''Front:''' [[Detroit|Visit Detroit]]
+* '''Back:''' [[Cygames]]
+* '''Sleeves:''' WhiteBIT
+}}
+}}
+|-
+|[[SS Lazio|Lazio]]
+|{{flagicon|ITA}} [[Claudio Lotito]]
+|{{flagicon|ITA}} [[Gennaro Gattuso]]
+|{{flagicon|ITA}} [[Mattia Zaccagni]]
+|[[Mizuno]]
+|''None''
+|{{collapsible list|{{smalldiv|
+* '''Front:''' ''None''
+* '''Back:''' ''None''
+* '''Sleeves:''' [[TGP Europe|kaiyunsports.news]]
+}}
+}}
+|-
+|[[US Lecce|Lecce]]
+|{{flagicon|ITA}} {{ill|Saverio Sticchi Damiani|it}}
+|{{flagicon|ITA}} [[Eusebio Di Francesco]]
+|{{flagicon|ITA}} [[Wladimiro Falcone]]
+|[[Adidas]]
+|DEGHI
+|{{collapsible list|{{smalldiv|
+* '''Front:''' BetItalyPay
+* '''Back:''' [[DR Automobiles]]
+* '''Sleeves:''' [[Banca Popolare Pugliese]]
+}}
+}}
+|-
+|[[AC Milan]]
+|{{flagicon|ITA}} [[Paolo Scaroni]]
+|{{flagicon|POR}} [[Ruben Amorim]]
+|{{flagicon|FRA}} [[Mike Maignan]]
+|[[Puma (brand)|Puma]]
+|[[Emirates (airline)|Emirates]]
+|{{collapsible list|{{smalldiv|
+* '''Front:''' ''None''
+* '''Back:''' [[Bitpanda]]
+* '''Sleeves:''' [[MSC Cruises]]
+}}
+}}
+|-
+|[[AC Monza|Monza]]
+|{{flagicon|USA}} Lauren Crampsie
+|{{flagicon|CRO}} [[Ivan Jurić]]
+|{{flagicon|ITA}} [[Matteo Pessina]]
+|[[Nike, Inc.|Nike]]
+|[[DAZN|DAZN Bet Club]]
+|{{collapsible list|{{smalldiv|
+* '''Front:''' ''None''
+* '''Back:''' ''None''
+* '''Sleeves:''' ZeroPlayer
+}}
+}}
+|-
+|[[SSC Napoli|Napoli]]
+|{{flagicon|ITA}} [[Aurelio De Laurentiis]]
+|{{flagicon|ITA}} [[Massimiliano Allegri]]
+|{{flagicon|ITA}} [[Giovanni Di Lorenzo]]
+|[[Armani|EA7]]
+|[[MSC Cruises]]
+|{{collapsible list|{{smalldiv|
+* '''Front:''' ''None''
+* '''Back:''' Sorgesana
+* '''Sleeves:''' [[Dongfeng Motor Corporation|Dongfeng]]
+}}
+}}
+|-
+|[[Parma Calcio 1913|Parma]]
+|{{flagicon|USA}} [[Kyle Krause]]
+|{{flagicon|ITA}} [[Alberto Gilardino]]
+|{{flagicon|ITA}} [[Enrico Delprato]]
+|[[Puma (brand)|Puma]]
+|Prometeon
+|{{collapsible list|{{smalldiv|
+* '''Front:''' AdmiralBet.news
+* '''Back:''' [[Moby Lines|Moby]]
+* '''Sleeves:''' [[Crédit Agricole Italia]]
+}}
+}}
+|-
+|[[AS Roma|Roma]]
+|{{flagicon|USA}} [[Dan Friedkin]]
+|{{flagicon|ITA}} [[Gian Piero Gasperini]]
+|{{flagicon|ITA}} [[Bryan Cristante]]
+|[[Adidas]]
+|[[Eurobet.live]]
+|{{collapsible list|{{smalldiv|
+* '''Front:''' ''None''
+* '''Back:''' [[Auberge Resorts|Auberge Collection]]
+* '''Sleeves:''' [[Wizz Air]]
+}}
+}}
+|-
+|[[US Sassuolo Calcio|Sassuolo]]
+|{{flagicon|ITA}} Carlo Rossi
+|{{flagicon|ITA}} [[Roberto D'Aversa]]
+|{{Flagicon|ITA}} [[Domenico Berardi]]
+|[[Puma (brand)|Puma]]
+|[[Mapei]]
+|{{collapsible list|{{smalldiv|
+* '''Front:''' ''None''
+* '''Back:''' ''None''
+* '''Sleeves:''' ''None''
+}}
+}}
+|-
+|[[Torino FC|Torino]]
+|{{flagicon|ITA}} [[Urbano Cairo]]
+|{{flagicon|ITA}} [[Ignazio Abate]]
+|{{flagicon|COL}} [[Duván Zapata]]
+|[[Joma]]
+|[[Suzuki]]
+|{{collapsible list|{{smalldiv|
+* '''Front:''' [[Bet365|Bet365 Scores]]
+* '''Back:''' EdiliziAcrobatica
+* '''Sleeves:''' [[Fratelli Beretta]]
+}}
+}}
+|-
+|[[Udinese Calcio|Udinese]]
+|{{flagicon|ITA}} [[Franco Soldati]]
+|{{flagicon|ITA}} [[Paolo Zanetti]]
+|{{flagicon|SWE}} [[Jesper Karlström]]
+|[[Macron (sportswear)|Macron]]
+|Io sono Friuli-Venezia Giulia 
+|{{collapsible list|{{smalldiv|
+* '''Front:''' [[Cassa Centrale Banca - Credito Cooperativo Italiano|Banca 360 FVG]]
+* '''Back:''' Bluenergy
+* '''Sleeves:''' [[Bet365|Bet365 Scores]]
+}}
+}}
+|-
+|[[Venezia FC|Venezia]]
+|{{flagicon|USA}} [[Francesca Bodie]]
+|{{flagicon|ITA}} [[Davide Nicola]]
+|{{flagicon|USA}} [[Gianluca Busio]]
+|[[Nike, Inc.|Nocta]]
+|[[Cynar|Cynar Spritz]]
+|{{collapsible list|{{smalldiv|
+* '''Front:''' ''None''
+* '''Back:''' [[Great Wall Motor]]
+* '''Sleeves:''' [[PokerStars|PokerStars News]]
+}}
+}}
+|}
+
+;Notes
+*[[Puma (brand)|Puma]] is the official ball supplier for [[Serie A]].<ref>{{cite web |url=https://www.footyheadlines.com/2026/05/top-5-leagues-26-27-balls-revealedleaked.html#google_vignette |title=Top 5 Leagues 26-27 Balls Revealed/Leaked |date=17 May 2026 |work=Footy Headlines |access-date=14 June 2026}}</ref>
+*[[Givova]] is the official sponsor of the Referee's Committee of the [[Italian Football Federation]].<ref>{{cite web |url=https://refereekithistory.com/serie-a/ |title=Serie A - Referee Kit History |date= |work=Referee Kit History |access-date=14 June 2026}}</ref>
+*Net Insurance, Acqua Lete and Dan John are the official sponsors of the Referee's Committee of the Italian Football Federation.<ref>{{cite web |title=Net Insurance rinnova fino al 2027 la sponsorship degli arbitri italiani di calcio |url=https://www.figc.it/it/federazione/news/net-insurance-rinnova-fino-al-2027-la-sponsorship-degli-arbitri-italiani-di-calcio-jxvfnwb1 |website=figc.it |publisher=Federazione Italiana Giuoco Calcio (FIGC) |access-date=21 November 2026 |language=it |date=25 February 2025}}</ref><ref>{{cite web |title=Acqua Lete nuovo sponsor degli arbitri |url=https://www.repubblica.it/sport/calcio/2025/07/01/news/acqua_lete_nuovo_sponsor_degli_arbitri-424704342/ |website=repubblica.it |publisher=GEDI Gruppo Editoriale |access-date=21 November 2026 |language=it |date=1 July 2025}}</ref><ref>{{cite web |last=Marchi |first=Federico |date=1 July 2025 |title=Presentate le nuove divise per la Stagione Sportiva 2025/2026 |trans-title=New uniforms for the 2025/2026 Sports Season presented |url=https://www.aia-figc.it/news/presentate-le-nuove-divise-per-la-stagione-sportiva-20252026-25461/ |website=Associazione Italiana Arbitri |publisher=FIGC |language=it |access-date=21 November 2026}}</ref>
+*[[Bancomat (interbank network)|Bancomat]] is the official sponsor for the fourth official boards to indicate [[Association football#Duration and tie-breaking methods|additional time]] at the end of a match, as well as [[Substitute (association football)|player substitutions]].<ref>{{cite web |title=BANCOMAT is the new Official Partner of the Serie A League |url=https://bancomat.it/en/press-releases/bancomat-official-partner-serie-a-league |website=bancomat.it |access-date=21 November 2026 |date=31 January 2026}}</ref>
+*[[Haier]] is the [[Refcam]] sponsor.<ref>{{cite web |title=Haier and Lega Calcio Serie A tell the story of a partnership that brings technology closer to people’s passions |url=https://corporate.haier-europe.com/press-release/haier-and-lega-calcio-serie-a-tell-the-story-of-a-partnership-that-brings-technology-closer-to-peoples-passions/ |website=haier-europe.com |access-date=21 November 2026 |date=5 February 2026}}</ref>
+
+=== Managerial changes ===
+{| class="wikitable sortable"
+|-
+!Team
+!Outgoing manager
+!Manner of departure
+!Date of vacancy
+!Position in the table
+!Incoming manager
+!Date of appointment
+|-
+|Napoli
+|{{flagicon|ITA}} [[Antonio Conte]]
+|Mutual consent
+|24 May 2026<ref>{{cite news |title=Club statement |date=4 June 2026 |url=https://sscnapoli.it/en/nota-del-club-6/ |access-date=4 June 2026 |publisher=SSC Napoli}}</ref>
+|rowspan="9"|''Pre-season''
+|{{flagicon|ITA}} [[Massimiliano Allegri]]
+|3 July 2026<ref>{{cite news |date=3 July 2026 |title=Massimiliano Allegri appointed Napoli head coach |url=https://sscnapoli.it/en/massimiliano-allegri-e-il-nuovo-allenatore-del-napoli/ |access-date=3 July 2026 |publisher=SSC Napoli}}</ref>
+|-
+|AC Milan
+|{{flagicon|ITA}} [[Massimiliano Allegri]]
+|Sacked
+|25 May 2026<ref>{{cite news |date=25 May 2026 |title=RedBird Capital Partners Official Statement |url=https://www.acmilan.com/en/news/articles/club/2026-05-25/redbird-capital-partners-official-statement |access-date=25 May 2026 |publisher=AC Milan}}</ref>
+|{{flagicon|POR}} [[Ruben Amorim]]
+|16 June 2026<ref>{{cite news |date=16 June 2026 |title=AC Milan appoints Rúben Amorim as Head Coach of the men's First Team |url=https://www.acmilan.com/en/news/articles/media/2026-06-16/ac-milan-appoints-ruben-amorim-as-head-coach-of-the-men-s-first-team |access-date=16 June 2026 |publisher=AC Milan}}</ref>
+|-
+|Lazio
+|{{flagicon|ITA}} [[Maurizio Sarri]]
+|rowspan="3"|Mutual consent
+|27 May 2026<ref>{{cite news |date=27 May 2026 |title=Comunicato ufficiale |url=https://www.sslazio.it/en/news/comunicati/comunicato-ufficiale-df |publisher=SS Lazio |access-date=27 May 2026 |language=it}}</ref>
+|{{flagicon|ITA}} [[Gennaro Gattuso]]
+|23 June 2026<ref>{{cite news |date=23 June 2026 |title=Comunicato ufficiale Gennaro Gattuso |url=https://www.sslazio.it/en/news/comunicati/comunicato-ufficiale-or-gennaro-gattuso |publisher=SS Lazio |access-date=23 June 2026 |language=it}}</ref>
+|-
+|Bologna
+|{{flagicon|ITA}} [[Vincenzo Italiano]]
+|28 May 2026<ref>{{cite news |date=28 May 2026 |title=Club Statement |url=https://www.bolognafc.it/en/club-statement-17/ |publisher=Bologna FC 1909 |access-date=28 May 2026}}</ref>
+|{{flagicon|GER}} [[Domenico Tedesco]]
+|2 June 2026<ref>{{cite news |date=2 June 2026 |title=Domenico Tedesco is the new Head Coach of Bologna |url=https://www.bolognafc.it/en/domenico-tedesco-is-the-new-head-coach-of-bologna/ |url-status=live |access-date=2 June 2026 |publisher=Bologna FC 1909}}</ref>
+|-
+|Sassuolo
+|{{flagicon|ITA}} [[Fabio Grosso]]
+|4 June 2026<ref>{{cite news |date=4 June 2026 |title=Official statement Fabio Grosso |url=https://www.sassuolocalcio.it/en/featured/official-statement-fabio-grosso/ |publisher=US Sassuolo Calcio |access-date=5 June 2026}}</ref>
+|{{flagicon|ITA}} [[Alberto Aquilani]]
+|12 June 2026<ref>{{cite news |date=12 June 2026 |title=Alberto Aquilani is the new manager of the first team |url=https://www.sassuolocalcio.it/en/featured/alberto-aquilani-is-the-new-manager-of-the-first-team/ |access-date=12 June 2026 |publisher=US Sassuolo Calcio}}</ref>
+|-
+|Fiorentina
+|{{flagicon|ITA}} [[Paolo Vanoli]]
+|End of contract
+|5 June 2026<ref>{{cite news |date=5 June 2026 |title=Thank you, Mister Vanoli |url=https://www.acffiorentina.com/en/news/vanoli-040626 |url-status=live |publisher=ACF Fiorentina |access-date=5 June 2026}}</ref>
+|{{flagicon|ITA}} [[Fabio Grosso]]
+|8 June 2026<ref>{{cite news |date=8 June 2026 |title=Grosso is the new Fiorentina head coach |url=https://www.acffiorentina.com/en/news/eng-grosso-e%E2%80%99-il-nuovo-allenatore-della-fiorentina-080626 |url-status=live |publisher=ACF Fiorentina |access-date=8 June 2026}}</ref>
+|-
+|Atalanta
+|{{flagicon|ITA}} [[Raffaele Palladino]]
+|Sacked
+|9 June 2026<ref>{{cite news |url=https://en.atalanta.it/news/raffaele-palladino-is-no-longer-atalanta-head-coach |title=Raffaele Palladino is no longer Atalanta Head Coach |publisher=Atalanta BC |date=9 June 2026 |access-date=9 June 2026}}</ref>
+|{{flagicon|ITA}} [[Maurizio Sarri]]
+|15 June 2026<ref>{{cite news |url=https://en.atalanta.it/news/atalanta-appoint-maurizio-sarri-as-head-coach-welcome-mister |title=Atalanta appoint Maurizio Sarri as Head Coach: welcome, "Mister"! |publisher=Atalanta BC |date=15 June 2026 |access-date=15 June 2026}}</ref>
+|-
+|Torino
+|{{flagicon|ITA}} [[Roberto D'Aversa]]
+|rowspan=2|Mutual consent
+|12 June 2026<ref>{{cite news |date=12 June 2026 |title=Nota del club |url=https://www.torinofc.it/news/12/06/2026/nota-del-club_43457 |access-date=12 June 2026 |publisher=Torino FC |language=it}}</ref>
+|{{flagicon|ITA}} [[Ignazio Abate]]
+|12 June 2026<ref>{{cite news |date=12 June 2026 |title=Abate al Toro |url=https://www.torinofc.it/news/12/06/2026/abate-al-toro_43458 |access-date=12 June 2026 |publisher=Torino FC |language=it}}</ref>
+|-
+|Monza
+|{{flagicon|ITA}} [[Paolo Bianco]]
+|19 June 2026<ref>{{cite news |date=19 June 2026 |title=AC Monza Official Statement |url=https://www.acmonza.com/en/news/ac-monza-official-statement-paolo-bianco-19062026/ |access-date=19 June 2026 |publisher=AC Monza}}</ref>
+|{{flagicon|CRO}} [[Ivan Jurić]]
+|29 June 2026<ref>{{cite news |date=29 June 2026 |title=Welcome Ivan Juric |url=https://www.acmonza.com/en/news/benvenuto-ivan-juric-290626/ |access-date=29 June 2026 |publisher=AC Monza}}</ref>
+|-
+|Fiorentina
+|{{flagicon|ITA}} [[Fabio Grosso]]
+|rowspan="2"|Sacked
+|6 September 2026<ref>{{cite news |date=6 September 2026 |title=Fabio Grosso dismissed as first-team head coach |url=https://www.acffiorentina.com/en/news/fabio-grosso-sollevato-dall-incarico-di-allenatore-della-prima-squadra |access-date=6 September 2026 |publisher=ACF Fiorentina}}</ref>
+|20th
+|{{flagicon|ITA}} [[Paolo Vanoli]]
+|7 September 2026<ref>{{cite news |date=7 September 2026 |title=Vanoli appointed head coach |url=https://www.acffiorentina.com/en/news/vanoli-e-il-nuovo-allenatore-della-fiorentina |access-date=7 September 2026 |publisher=ACF Fiorentina}}</ref>
+|-
+|Bologna
+|{{flagicon|GER}} [[Domenico Tedesco]]
+|16 September 2026<ref name=":1">{{cite news |date=16 September 2026 |title=Club Statement |url=https://www.bolognafc.it/en/club-statement-19/ |access-date=16 September 2026 |publisher=Bologna FC 1909}}</ref>
+|16th
+|{{flagicon|ITA}} [[Raffaele Palladino]]
+|16 September 2026<ref name=":1" />
+|-
+|Parma
+|{{flagicon|ESP}} [[Carlos Cuesta (football manager)|Carlos Cuesta]]
+|Mutual consent
+|27 September 2026<ref>{{cite news |date=27 September 2026 |title=Club Statement - Carlos Cuesta |url=https://www.parmacalcio1913.com/en/main-news/nota-del-club-carlos-cuesta/ |access-date=27 September 2026 |publisher=Parma Calcio 1913}}</ref>
+|15th
+|{{flagicon|ITA}} [[Alberto Gilardino]]
+|29 September 2026<ref>{{cite news |date=29 September 2026 |title=Alberto Gilardino is the new head coach of Parma Calcio |url=https://www.parmacalcio1913.com/en/main-news/alberto-gilardino-e-il-nuovo-allenatore-del-parma-calcio/ |access-date=29 September 2026 |publisher=Parma Calcio 1913}}</ref>
+|-
+|Venezia
+|{{flagicon|ITA}} [[Giovanni Stroppa]]
+|rowspan="3"|Sacked
+|13 October 2026<ref>{{cite news |date=13 October 2026 |title=Giovanni Stroppa relieved of his duties as First Team Head Coach |url=https://en.veneziafc.it/news/giovanni-stroppa-relieved-of-his-duties-as-first-team-head-coach |access-date=13 October 2026 |publisher=Venezia FC}}</ref>
+|20th
+|{{flagicon|ITA}} [[Davide Nicola]]
+|14 October 2026<ref>{{cite news |date=14 October 2026 |title=Davide Nicola appointed Venezia FC First-Team Head Coach |url=https://en.veneziafc.it/news/davide-nicola-appointed-venezia-fc-first-team-head-coach |access-date=14 October 2026 |publisher=Venezia FC}}</ref>
+|-
+|Udinese
+|{{flagicon|GER}} [[Kosta Runjaić]]
+|2 November 2026<ref>{{cite news |date=2 November 2026 |title=Official statement: Kosta Runjaic |url=https://www.udinese.it/news/squad/official-statement-kosta-runjaic |access-date=2 November 2026 |publisher=Udinese Calcio}}</ref>
+|19th
+|{{flagicon|ITA}} [[Paolo Zanetti]]
+|2 November 2026<ref>{{cite news |date=2 November 2026 |title=Welcome, Paolo Zanetti! |url=https://www.udinese.it/news/squad/welcome-paolo-zanetti |access-date=2 November 2026 |publisher=Udinese Calcio}}</ref>
+|-
+|Sassuolo
+|{{flagicon|ITA}} [[Alberto Aquilani]]
+|9 November 2026<ref>{{cite news |date=9 November 2026 |title=Official statement |url=https://www.sassuolocalcio.it/en/featured/official-statement/ |access-date=22 November 2026 |publisher=U.S. Sassuolo Calcio}}</ref>
+|17th
+|{{flagicon|ITA}} [[Roberto D'Aversa]]
+|10 November 2026<ref>{{cite news |date=10 November 2026 |title=Roberto D’Aversa is the new Men’s First Team coach |url=https://www.sassuolocalcio.it/en/featured/roberto-daversa-is-the-new-mens-first-team-coach/ |access-date=22 November 2026 |publisher=U.S. Sassuolo Calcio}}</ref>
+|}
+
+== League table ==
+<onlyinclude>{{#invoke:Sports table|main|style=WDL
+|source=[https://www.legaseriea.it/en Serie A]
+|show_limit=5
+|class_rules=1) Points; 2) Head-to-head points; 3) Head-to-head goal difference; 4) Goal difference; 5) Goals scored; 6) Drawing of lots.<br>End-of-season ties on points for 1st or 17th are instead decided by a one- or two-leg play-off, respectively, unless the play-off would involve a UEFA competition finalist (in which case rules 2–6 apply). Rules 2–6 determine home advantage (for 17th, the better-ranked team hosts the second leg); if three or more teams are tied, they also select the two play-off teams.<ref>{{cite press release |location=Rome |url=https://files.figc.it/version/c:ZmUzYzk0MzUtMzU0Zi00:YTk3YzZiZGEtYmExYi00/244%20-%20Deroga%20art.%2051%20NOIF%20-%20Determinazione%20classifica%20Campionato%20Serie%20A%20ss%202026%20-%202027.pdf |title=Comunicato Ufficiale n° 244/A: Deroga art. 51 NOIF – Determinazione classifica Campionato Serie A ss 2026 – 2027 |trans-title=Official Communiqué No. 244/A: Derogation from Art. 51 of the NOIF – Determination of the Serie A Championship standings for the 2026–2027 season |publisher=[[Italian Football Federation]] |date=27 May 2026 |access-date=12 September 2026 |language=it}}</ref>
+
+<!--Automatically generate standings-->
+|auto_generate_standings=y
+|ranking_criteria=pts, h2h_pts, h2h_gd, gd, gf
+|h2h_after_complete=y
+
+<!--Team definitions (wikilinks in table)-->
+|name_ATA=[[Atalanta BC|Atalanta]]
+|name_BOL=[[Bologna FC 1909|Bologna]]
+|name_CAG=[[Cagliari Calcio|Cagliari]]
+|name_COM=[[Como 1907|Como]]
+|name_FIO=[[ACF Fiorentina|Fiorentina]]
+|name_FRO=[[Frosinone Calcio|Frosinone]]
+|name_GEN=[[Genoa CFC|Genoa]]
+|name_INT=[[Inter Milan]]
+|name_JUV=[[Juventus FC|Juventus]]
+|name_LAZ=[[SS Lazio|Lazio]]
+|name_LEC=[[US Lecce|Lecce]]
+|name_MIL=[[AC Milan]]
+|name_MON=[[AC Monza|Monza]]
+|name_NAP=[[SSC Napoli|Napoli]]
+|name_PAR=[[Parma Calcio 1913|Parma]]
+|name_ROM=[[AS Roma|Roma]]
+|name_SAS=[[US Sassuolo Calcio|Sassuolo]]
+|name_TOR=[[Torino FC|Torino]]
+|name_UDI=[[Udinese Calcio|Udinese]]
+|name_VEN=[[Venezia FC|Venezia]]
+
+<!--Default order of teams when tied-->
+|default_order=<!--DO NOT CHANGE, THIS DOESN'T DETERMINE THE ACTUAL RANKING-->ATA, BOL, CAG, COM, FIO, FRO, GEN, INT, JUV, LAZ, LEC, MIL, MON, NAP, PAR, ROM, SAS, TOR, UDI, VEN
+
+<!--Results settings-->
+|matches_style=FBR
+|a_note=yes
+|show_matches=below
+
+<!--Qualification and relegation column definitions-->
+|result1=CLGS |result2=CLGS |result3=CLGS |result4=CLGS
+|result5=ELGS
+|result6=ECLPO
+|result18=REL |result19=REL |result20=REL
+|res_col_header=QR
+|col_CLGS=green1   |text_CLGS=Qualification for the [[2027–28 UEFA Champions League#League phase|Champions League league phase]]
+|col_ELGS=blue1    |text_ELGS=Qualification for the [[2027–28 UEFA Europa League#League phase|Europa League league phase]]
+|col_ECLPO=yellow1 |text_ECLPO={{nowrap|Qualification for the [[2027–28 UEFA Conference League#Play-off round|Conference League play-off round]]}}
+|col_REL=red1      |text_REL=Relegation to [[2027–28 Serie B|Serie B]]
+
+|note_res_ELGS=The winners of the [[2026–27 Coppa Italia]] and the fifth-placed team both qualify for the Europa League league phase. If the Coppa Italia winners finish in the top five, the sixth-placed team will qualify for the Europa League league phase. If Italy are one of the two associations with the highest UEFA coefficient points, fifth place will qualify for the Champions League league phase and the other qualifying spots will move down one position.
+
+<!--Update team match results here to generate the standings. Don't forget to update the date (update parameter).-->
+|update=22 November 2026
+
+|match_ATA_BOL = 1–0
+|match_ATA_CAG = 1–2
+|match_ATA_COM =  
+|match_ATA_FIO = 
+|match_ATA_FRO = 4–4
+|match_ATA_GEN = 
+|match_ATA_INT = 4–4
+|match_ATA_JUV =  
+|match_ATA_LAZ =  
+|match_ATA_LEC =  
+|match_ATA_MIL =  
+|match_ATA_MON = 
+|match_ATA_NAP =  
+|match_ATA_PAR = 0–3 
+|match_ATA_ROM = 
+|match_ATA_SAS = 2–1 
+|match_ATA_TOR =  
+|match_ATA_UDI =  
+|match_ATA_VEN = 3–1  
+
+|match_BOL_ATA =  
+|match_BOL_CAG =  
+|match_BOL_COM =  
+|match_BOL_FIO = [[Derby dell'Appennino|a]]  
+|match_BOL_FRO =  
+|match_BOL_GEN =  
+|match_BOL_INT = 1–3
+|match_BOL_JUV =  
+|match_BOL_LAZ = 0–1 
+|match_BOL_LEC =  
+|match_BOL_MIL =   
+|match_BOL_MON = 2–1
+|match_BOL_NAP =  
+|match_BOL_PAR = [[Derby dell'Emilia|a]] 
+|match_BOL_ROM =
+|match_BOL_SAS = 2–2
+|match_BOL_TOR = 1–1
+|match_BOL_UDI = 1–1
+|match_BOL_VEN =  
+
+|match_CAG_ATA =  
+|match_CAG_BOL = 0–2 
+|match_CAG_COM =
+|match_CAG_FIO =
+|match_CAG_FRO = 1–0  
+|match_CAG_GEN =  
+|match_CAG_INT = 0–1
+|match_CAG_JUV = 1–1
+|match_CAG_LAZ =   
+|match_CAG_LEC = 1–0
+|match_CAG_MIL =  
+|match_CAG_MON =  
+|match_CAG_NAP = 
+|match_CAG_PAR =  
+|match_CAG_ROM = 
+|match_CAG_SAS =
+|match_CAG_TOR =  
+|match_CAG_UDI =  
+|match_CAG_VEN =  
+
+|match_COM_ATA =  
+|match_COM_BOL =  
+|match_COM_CAG = 2–0
+|match_COM_FIO =  
+|match_COM_FRO =  
+|match_COM_GEN =  
+|match_COM_INT =  
+|match_COM_JUV =  
+|match_COM_LAZ =   
+|match_COM_LEC = 
+|match_COM_MIL =  
+|match_COM_MON =   
+|match_COM_NAP = 
+|match_COM_PAR = 2–1 
+|match_COM_ROM = 0–0
+|match_COM_SAS = 2–0
+|match_COM_TOR =  
+|match_COM_UDI =  
+|match_COM_VEN = 1–0 
+
+|match_FIO_ATA = 2–2 
+|match_FIO_BOL =   
+|match_FIO_CAG =  
+|match_FIO_COM = 1–3 
+|match_FIO_FRO = 0–3
+|match_FIO_GEN =   
+|match_FIO_INT =   
+|match_FIO_JUV = [[ACF Fiorentina–Juventus FC rivalry|2–2]]  
+|match_FIO_LAZ =   
+|match_FIO_LEC =  
+|match_FIO_MIL =  
+|match_FIO_MON =  
+|match_FIO_NAP = 1–1 
+|match_FIO_PAR =  
+|match_FIO_ROM =
+|match_FIO_SAS =
+|match_FIO_TOR = 1–2
+|match_FIO_UDI =  
+|match_FIO_VEN =  
+
+|match_FRO_ATA =  
+|match_FRO_BOL =  
+|match_FRO_CAG =  
+|match_FRO_COM = 2-0 
+|match_FRO_FIO =  
+|match_FRO_GEN = 
+|match_FRO_INT =  
+|match_FRO_JUV = 0-1
+|match_FRO_LAZ =  
+|match_FRO_LEC = 5-1 
+|match_FRO_MIL =  
+|match_FRO_MON =  
+|match_FRO_NAP =  
+|match_FRO_PAR =  
+|match_FRO_ROM =
+|match_FRO_SAS = 4–2
+|match_FRO_TOR = 2–0
+|match_FRO_UDI =  
+|match_FRO_VEN = 3–2
+
+|match_GEN_ATA =  
+|match_GEN_BOL =  
+|match_GEN_CAG =  
+|match_GEN_COM = 1–4  
+|match_GEN_FIO = 2–1
+|match_GEN_FRO = 1–1
+|match_GEN_INT =  
+|match_GEN_JUV = 2–0
+|match_GEN_LAZ =  
+|match_GEN_LEC =  
+|match_GEN_MIL = 1–2 
+|match_GEN_MON = 
+|match_GEN_NAP = 0–2 
+|match_GEN_PAR =  
+|match_GEN_ROM =
+|match_GEN_SAS =
+|match_GEN_TOR = 
+|match_GEN_UDI = 
+|match_GEN_VEN = 1–0
+
+|match_INT_ATA =  
+|match_INT_BOL = 
+|match_INT_CAG =  
+|match_INT_COM = 2–0 
+|match_INT_FIO = 2–1 
+|match_INT_FRO =  
+|match_INT_GEN = 
+|match_INT_JUV = [[Derby d'Italia|a]] 
+|match_INT_LAZ =  
+|match_INT_LEC =  
+|match_INT_MIL = [[Derby della Madonnina|a]] 
+|match_INT_MON = 4–1 
+|match_INT_NAP = 3–2  
+|match_INT_PAR = 3–0
+|match_INT_ROM =
+|match_INT_SAS =
+|match_INT_TOR =  
+|match_INT_UDI = 5–3
+|match_INT_VEN =  
+
+|match_JUV_ATA = 2–0  
+|match_JUV_BOL =  
+|match_JUV_CAG =  
+|match_JUV_COM =  
+|match_JUV_FIO = [[ACF Fiorentina–Juventus FC rivalry|a]] 
+|match_JUV_FRO =  
+|match_JUV_GEN =  
+|match_JUV_INT = [[Derby d'Italia|a]] 
+|match_JUV_LAZ = 0–3
+|match_JUV_LEC =  
+|match_JUV_MIL = [[Juventus FC–AC Milan rivalry|1–1]] 
+|match_JUV_MON =  
+|match_JUV_NAP = [[Juventus FC–SSC Napoli rivalry|2–0]] 
+|match_JUV_PAR = 2–0 
+|match_JUV_ROM =
+|match_JUV_SAS =
+|match_JUV_TOR = [[Derby della Mole|a]]  
+|match_JUV_UDI =  
+|match_JUV_VEN = 4–0
+
+|match_LAZ_ATA =  
+|match_LAZ_BOL =  
+|match_LAZ_CAG = 2–1
+|match_LAZ_COM =  
+|match_LAZ_FRO =  
+|match_LAZ_FIO =  
+|match_LAZ_GEN = 1–0 
+|match_LAZ_INT =   
+|match_LAZ_JUV =  
+|match_LAZ_LEC = 3–0 
+|match_LAZ_MIL = 2–2
+|match_LAZ_MON = 3–1
+|match_LAZ_NAP =  
+|match_LAZ_PAR = 2–1
+|match_LAZ_ROM = [[Derby della Capitale|a]]
+|match_LAZ_SAS =
+|match_LAZ_TOR =  
+|match_LAZ_UDI =  
+|match_LAZ_VEN =  
+
+|match_LEC_ATA =  
+|match_LEC_BOL = 1–2
+|match_LEC_CAG =  
+|match_LEC_COM =  
+|match_LEC_FIO =  
+|match_LEC_FRO =  
+|match_LEC_GEN = 1–2   
+|match_LEC_INT =  
+|match_LEC_JUV = 0–2
+|match_LEC_LAZ =  
+|match_LEC_MIL = 
+|match_LEC_MON = 3–2
+|match_LEC_NAP =  
+|match_LEC_PAR =  
+|match_LEC_ROM = 0–4
+|match_LEC_SAS =
+|match_LEC_TOR =  
+|match_LEC_UDI =  
+|match_LEC_VEN =  
+
+|match_MIL_ATA = 3–2
+|match_MIL_BOL = 2–4  
+|match_MIL_CAG =  
+|match_MIL_COM =  
+|match_MIL_FIO =  
+|match_MIL_FRO = 5–1 
+|match_MIL_GEN =  
+|match_MIL_INT = [[Derby della Madonnina|3–1]]
+|match_MIL_JUV = [[Juventus FC–AC Milan rivalry|a]]
+|match_MIL_LAZ =  
+|match_MIL_LEC = 3–0
+|match_MIL_MON =  
+|match_MIL_NAP =  
+|match_MIL_PAR =  
+|match_MIL_ROM =
+|match_MIL_SAS =
+|match_MIL_TOR =  
+|match_MIL_UDI =  
+|match_MIL_VEN = 2–0
+
+|match_MON_ATA = 0–1  
+|match_MON_BOL =  
+|match_MON_CAG = 4–0 
+|match_MON_COM =  
+|match_MON_FIO =  
+|match_MON_FRO =  
+|match_MON_GEN =  
+|match_MON_INT = 
+|match_MON_JUV = 
+|match_MON_LAZ = 
+|match_MON_LEC =  
+|match_MON_MIL = 
+|match_MON_NAP = 1–4
+|match_MON_PAR = 
+|match_MON_ROM =
+|match_MON_SAS = 2–1
+|match_MON_TOR = 
+|match_MON_UDI = 2–3
+|match_MON_VEN = 
+
+|match_NAP_ATA = 
+|match_NAP_BOL = 1–0
+|match_NAP_CAG =  
+|match_NAP_COM = 1–2
+|match_NAP_FIO =  
+|match_NAP_FRO = 3–0
+|match_NAP_GEN =  
+|match_NAP_INT =  
+|match_NAP_JUV = [[Juventus FC–SSC Napoli rivalry|a]] 
+|match_NAP_LAZ = 1–1 
+|match_NAP_LEC =  
+|match_NAP_MIL =  
+|match_NAP_MON =  
+|match_NAP_PAR =  
+|match_NAP_ROM = [[Derby del Sole|3–3]]
+|match_NAP_SAS =
+|match_NAP_TOR = 1–0 
+|match_NAP_UDI =  
+|match_NAP_VEN =  
+
+|match_PAR_ATA =  
+|match_PAR_BOL = [[Derby dell'Emilia|1–2]] 
+|match_PAR_CAG = 0–1 
+|match_PAR_COM =  
+|match_PAR_FIO =  
+|match_PAR_FRO =  
+|match_PAR_GEN = 2–1  
+|match_PAR_INT =  
+|match_PAR_JUV =  
+|match_PAR_LAZ =  
+|match_PAR_LEC =  
+|match_PAR_MIL =  
+|match_PAR_MON = 1–1
+|match_PAR_NAP =  
+|match_PAR_ROM = 1–5
+|match_PAR_SAS =
+|match_PAR_TOR = 0–3 
+|match_PAR_UDI = 0–0  
+|match_PAR_VEN =  
+
+|match_ROM_ATA = 2–1
+|match_ROM_BOL =  
+|match_ROM_CAG = 4–2 
+|match_ROM_COM =  
+|match_ROM_FIO = 4–0
+|match_ROM_FRO = 
+|match_ROM_GEN = 2–0 
+|match_ROM_INT = 2–2
+|match_ROM_JUV =  
+|match_ROM_LAZ = [[Derby della Capitale|a]] 
+|match_ROM_LEC =  
+|match_ROM_MIL =  
+|match_ROM_MON =  
+|match_ROM_NAP = [[Derby del Sole|a]] 
+|match_ROM_PAR =
+|match_ROM_SAS = 3–0
+|match_ROM_TOR =  
+|match_ROM_UDI =  
+|match_ROM_VEN =  
+
+|match_SAS_ATA =  
+|match_SAS_BOL =  
+|match_SAS_CAG =  
+|match_SAS_COM = 
+|match_SAS_FIO = 2–4
+|match_SAS_FRO =  
+|match_SAS_GEN = 0–2
+|match_SAS_INT =  
+|match_SAS_JUV = 3–2  
+|match_SAS_LAZ = 2–6 
+|match_SAS_LEC =  
+|match_SAS_MIL = 1–1
+|match_SAS_MON =  
+|match_SAS_NAP =  
+|match_SAS_PAR =   
+|match_SAS_ROM =  
+|match_SAS_TOR = 2–1
+|match_SAS_UDI =   
+|match_SAS_VEN =  
+
+|match_TOR_ATA =  
+|match_TOR_BOL =  
+|match_TOR_CAG =  
+|match_TOR_COM = 1–3  
+|match_TOR_FIO =  
+|match_TOR_FRO =  
+|match_TOR_GEN = 
+|match_TOR_INT =  
+|match_TOR_JUV = [[Derby della Mole|a]] 
+|match_TOR_LAZ =  
+|match_TOR_LEC = 1–1 
+|match_TOR_MIL = 1–2 
+|match_TOR_MON = 3–2  
+|match_TOR_NAP =  
+|match_TOR_PAR =  
+|match_TOR_ROM = 0–2
+|match_TOR_SAS =   
+|match_TOR_UDI = 2–1 
+|match_TOR_VEN =  
+
+|match_UDI_ATA =  
+|match_UDI_BOL =  
+|match_UDI_CAG = 0–1
+|match_UDI_COM = 1–1 
+|match_UDI_FIO =  
+|match_UDI_FRO =  
+|match_UDI_GEN =  
+|match_UDI_INT =  
+|match_UDI_JUV =  
+|match_UDI_LAZ = 1–2
+|match_UDI_LEC = 0–3  
+|match_UDI_MIL = 0–2 
+|match_UDI_MON =  
+|match_UDI_NAP =  
+|match_UDI_PAR =  
+|match_UDI_ROM = 2–5 
+|match_UDI_SAS =
+|match_UDI_TOR =  
+|match_UDI_VEN =  
+
+|match_VEN_ATA =  
+|match_VEN_BOL =  
+|match_VEN_CAG =  
+|match_VEN_COM =  
+|match_VEN_FIO = 2–4
+|match_VEN_FRO =  
+|match_VEN_GEN =  
+|match_VEN_INT = 0–2 
+|match_VEN_JUV =  
+|match_VEN_LAZ = 0–2
+|match_VEN_LEC = 0–2 
+|match_VEN_MIL =  
+|match_VEN_MON =  
+|match_VEN_NAP = 1–0  
+|match_VEN_PAR =  
+|match_VEN_ROM =
+|match_VEN_SAS = 
+|match_VEN_TOR =  
+|match_VEN_UDI = 2–1  
+}}</onlyinclude>
+
+== Season statistics ==
+{{updated|matches played 22 November 2026}}
+=== Top goalscorers ===
+{| class="wikitable" style="text-align:center"
+|-
+!Rank
+!Player
+!Club
+!Goals<ref name="stats">{{cite web |title=Official Players and Club Statistics |url=https://en.legaseriea.it/serie-a/statistiche |access-date=23 August 2026 |publisher=Serie A}}</ref>
+|-
+|1
+|align="left"|{{#invoke:flag|icon|NED}} [[Donyell Malen]]
+|align="left"|Roma
+|12
+|-
+|2
+|align="left"|{{#invoke:flag|icon|POR}} [[Gustavo Varela (footballer, born 2005)|Gustavo Varela]]
+|align="left"|Monza
+|9
+|-
+|3
+|align="left"|{{#invoke:flag|icon|ITA}} [[Antonio Raimondo]]
+|align="left"|Frosinone
+|8
+|-
+|4
+|align="left"|{{#invoke:flag|icon|MNE}} [[Nikola Krstović]]
+|align="left"|Atalanta
+|7
+|-
+|rowspan="5"|5
+|align="left"|{{#invoke:flag|icon|ITA}} [[Alphadjo Cisse]]
+|align="left"|AC Milan
+|rowspan="5"|6
+|-
+|align="left"|{{#invoke:flag|icon|ITA}} [[Pio Esposito]]
+|align="left"|Inter Milan
+|-
+|align="left"|{{#invoke:flag|icon|NED}} [[Tijjani Noslin]]
+|align="left"|Lazio
+|-
+|align="left"|{{#invoke:flag|icon|MNE}} [[Milutin Osmajić]]
+|align="left"|Genoa
+|-
+|align="left"|{{#invoke:flag|icon|FRA}} [[Marcus Thuram]]
+|align="left"|Inter Milan
+|-
+|rowspan="7"|10
+|align="left"|{{#invoke:flag|icon|ITA}} [[Giacomo Calò]]
+|align="left"|Frosinone
+|rowspan="7"|5
+|-
+|align="left"|{{#invoke:flag|icon|GRE}} [[Anastasios Douvikas]]
+|align="left"|Como
+|-
+|align="left"|{{#invoke:flag|icon|ITA}} [[Davide Frattesi]]
+|align="left"|Lazio
+|-
+|align="left"|{{#invoke:flag|icon|ITA}} [[Daniel Maldini]]
+|align="left"|Cagliari
+|-
+|align="left"|{{#invoke:flag|icon|POR}} [[Rodrigo Mora (footballer, born 2007)|Rodrigo Mora]]
+|align="left"|Roma
+|-
+|align="left"|{{#invoke:flag|icon|USA}} [[Christian Pulisic]]
+|align="left" rowspan="2"|AC Milan
+|-
+|align="left"|{{#invoke:flag|icon|FRA}} [[Adrien Rabiot]]
+|-
+|}
+
+=== Hat-tricks ===
+{{main|List of Serie A hat-tricks}}
+{| class="wikitable sortable"
+|-
+!Player
+!Club
+!Against
+!style="text-align:center;" |Result
+!Date
+|-
+|{{#invoke:flag|icon|NED}} [[Donyell Malen]]
+|Roma
+|Fiorentina
+|style="text-align:center;"| [https://en.legaseriea.it/serie-a/match/8555be7ed28343a196cce24873f245e2/roma-vs-fiorentina 4–0 (H)]
+|{{dts|format=dmy|2026|8|24}}
+|-
+|{{#invoke:flag|icon|ARG}} [[Franco Mastantuono]]
+|Fiorentina
+|Venezia
+|style="text-align:center;"| [https://en.legaseriea.it/serie-a/match/e32f1d77a1aa4798845a2d0239cbaf5a/venezia-vs-fiorentina 4–2 (A)]
+|{{dts|format=dmy|2026|9|11}}
+|-
+|{{#invoke:flag|icon|ITA}} [[Antonio Raimondo]]
+|Frosinone
+|Sassuolo
+|style="text-align:center;"| [https://en.legaseriea.it/serie-a/match/23709b4adf6845aa9dd6cd12e68918bb/frosinone-vs-sassuolo 4–2 (H)]
+|{{dts|format=dmy|2026|10|16}}
+|-
+|{{#invoke:flag|icon|BEL}} [[Samuel Mbangula]]
+|Bologna
+|AC Milan
+|style="text-align:center;"| [https://en.legaseriea.it/serie-a/match/cc0031f17e30431f8d97e2a220243d76/milan-vs-bologna 4–2 (A)]
+|{{dts|format=dmy|2026|10|28}}
+|-
+|{{#invoke:flag|icon|NED}} [[Donyell Malen]]<sup>4</sup>
+|Roma
+|Parma
+|style="text-align:center;"| [https://en.legaseriea.it/serie-a/match/97ef80e0aff84867ae6f6c53b2be31e5/parma-vs-roma 5–1 (A)]
+|{{dts|format=dmy|2026|11|21}}
+|-
+|{{#invoke:flag|icon|ITA}} [[Pio Esposito]]
+|Inter Milan
+|Atalanta
+|style="text-align:center;"| [https://en.legaseriea.it/serie-a/match/adf3ede422464ba7bbdb8f1c90332b29/atalanta-vs-inter 4–4 (A)]
+|{{dts|format=dmy|2026|11|22}}
+|}
+
+:'''Note:''' <sup>4</sup> – player scored 4 goals
+
+=== Clean sheets ===
+{| class="wikitable" style="text-align:center"
+|-
+!Rank
+!Player
+!Club
+!Clean<br>sheets<ref>{{cite web|url=https://footystats.org/italy/serie-a/clean-sheets-table|title=Serie A Clean Sheets|website=FootyStats|access-date=23 August 2026}}</ref>
+|-
+|1
+|align="left"|{{#invoke:flag|icon|ITA}} [[Guglielmo Vicario]]
+|align="left"|Juventus
+|6
+|-
+|2
+|align="left"|{{#invoke:flag|icon|GRE}} [[Christos Mandas]]
+|align="left"|Lazio
+|5
+|-
+|rowspan="2"|3
+|align="left"|{{#invoke:flag|icon|FRA}} [[Jean Butez]]
+|align="left"|Como
+|rowspan="2"|4
+|-
+|align="left"|{{#invoke:flag|icon|ITA}} [[Elia Caprile]]
+|align="left"|Cagliari
+|-
+|rowspan="5"|5
+|align="left"|{{#invoke:flag|icon|NED}} [[Justin Bijlow]]
+|align="left"|Genoa
+|rowspan="5"|3
+|-
+|align="left"|{{#invoke:flag|icon|FRA}} [[Mike Maignan]]
+|align="left"|AC Milan
+|-
+|align="left"|{{#invoke:flag|icon|ESP}} [[Josep Martínez]]
+|align="left"|Inter Milan
+|-
+|align="left"|{{#invoke:flag|icon|ITA}} [[Lorenzo Palmisani]]
+|align="left"|Frosinone
+|-
+|align="left"|{{#invoke:flag|icon|SRB}} [[Mile Svilar]]
+|align="left"|Roma
+|-
+|rowspan="6"|10
+|align="left"|{{#invoke:flag|icon|ITA}} [[Marco Carnesecchi]]
+|align="left"|Atalanta
+|rowspan="6"|2
+|-
+|align="left"|{{#invoke:flag|icon|ITA}} [[Giovanni Daffara]]
+|align="left"|Parma
+|-
+|align="left"|{{#invoke:flag|icon|ITA}} [[Wladimiro Falcone]]
+|align="left"|Lecce
+|-
+|align="left"|{{#invoke:flag|icon|ITA}} [[Pierluigi Gollini]]
+|align="left"|Roma
+|-
+|align="left"|{{#invoke:flag|icon|ITA}} [[Alex Meret]]
+|align="left" rowspan="2"|Napoli
+|-
+|align="left"|{{#invoke:flag|icon|SRB}} [[Vanja Milinković-Savić]]
+|-
+|}
+
+=== Discipline ===
+==== Player ====
+* '''Most yellow cards:''' 5<ref name="stats" />
+**{{#invoke:flag|icon|ITA}} [[Gabriele Bracaglia]] (Frosinone)
+* '''Most red cards:''' 1<ref name="stats" />
+**{{#invoke:flag|icon|MKD}} [[Eljif Elmas]] (Atalanta)
+**{{#invoke:flag|icon|ITA}} [[Gianluca Gaetano]] (Atalanta)
+**{{#invoke:flag|icon|ANG}} [[Kialonda Gaspar]] (Lecce)
+**{{#invoke:flag|icon|ITA}} [[Lorenzo Lucchesi]] (Monza)
+**{{#invoke:flag|icon|NED}} [[Donyell Malen]] (Roma)
+**{{#invoke:flag|icon|ITA}} [[Luca Marianucci]] (Napoli)
+**{{#invoke:flag|icon|SEN}} [[Abdoulaye Ndiaye (footballer)|Abdoulaye Ndiaye]] (Parma)
+**{{#invoke:flag|icon|SVK}} [[Adam Obert]] (Cagliari)
+**{{#invoke:flag|icon|NOR}} [[Kristian Thorstvedt]] (Sassuolo)
+**{{#invoke:flag|icon|MEX}} [[Johan Vásquez (footballer, born 1998)|Johan Vásquez]] (Genoa)
+
+==== Club ====
+* '''Most yellow cards:''' 24<ref name="stats"/>
+**Fiorentina
+* '''Fewest yellow cards:''' 12<ref name="stats"/>
+**Como
+**Torino
+* '''Most red cards:''' 2<ref name="stats"/>
+**Atalanta
+* '''Fewest red cards:''' 0<ref name="stats"/>
+**''Eleven teams''
+
+== Awards ==
+=== Monthly awards ===
+{| class="wikitable"
+|-
+!rowspan="2"|Month
+!colspan="2"|[[Serie A Player of the Month|Player of the Month]]
+!colspan="2"|[[Serie A Rising Star of the Month|Rising Star of the Month]]
+!colspan="2"|[[Serie A Coach of the Month|Coach of the Month]]
+!colspan="2"|[[Serie A Goal of the Month|Goal of the Month]]
+!rowspan="2"|{{Abbr|Ref.|Reference}}
+|-
+!Player!!Club!!Player!!Club!!Coach!!Club!!Player!!Club
+|-
+|August–September
+|{{#invoke:flag|icon|NED}} [[Donyell Malen]]
+|Roma
+|{{#invoke:flag|icon|ITA}} [[Antonio Raimondo]]
+|Frosinone
+|{{#invoke:flag|icon|ITA}} [[Massimiliano Alvini]]
+|Frosinone
+|{{#invoke:flag|icon|TUR}} [[Hakan Çalhanoğlu]]
+|Inter Milan
+|<ref>{{cite press release |url=https://en.legaseriea.it/serie-a/news/donyell-malen-ea-sports-fc-player-of-the-month-for-august-september |publisher=Serie A |access-date=1 October 2026 |date=1 October 2026 |title=Donyell Malen EA SPORTS FC Player Of The Month for August-September}}</ref><ref>{{cite press release |url=https://en.legaseriea.it/serie-a/news/antonio-raimondo-rising-star-of-the-month-for-august-september |publisher=Serie A |access-date=30 September 2026 |date=30 September 2026 |title=Antonio Raimondo "Rising Star Of The Month" for August-September}}</ref><ref>{{cite press release |url=https://en.legaseriea.it/serie-a/news/massimiliano-alvini-philadelphia-coach-of-the-month-for-august-september |publisher=Serie A |access-date=2 October 2026 |date=2 October 2026 |title=Massimiliano Alvini Philadelphia Coach Of The Month for August-September}}</ref><ref>{{cite press release |url=https://en.legaseriea.it/serie-a/news/the-iliad-goal-of-the-month-for-august-september |publisher=Serie A |access-date=30 September 2026 |date=30 September 2026 |title=The iliad Goal Of The Month for August-September}}</ref>
+|-
+|October
+|{{#invoke:flag|icon|ITA}} [[Giacomo Calò]]
+|Frosinone
+|{{#invoke:flag|icon|POR}} [[Gustavo Varela (footballer, born 2005)|Gustavo Varela]]
+|Monza
+|{{#invoke:flag|icon|ITA}} [[Gennaro Gattuso]]
+|Lazio
+|{{#invoke:flag|icon|ARG}} [[Santiago Castro (footballer, born 2004)|Santiago Castro]]
+|Roma
+|<ref>{{cite press release |url=https://en.legaseriea.it/serie-a/news/giacomo-calo-ea-sports-fc-player-of-the-month-fot-october |publisher=Serie A |access-date=12 November 2026 |date=12 November 2026 |title=Giacomo Calò EA SPORTS FC Player Of The Month fot October}}</ref><ref>{{cite press release |url=https://en.legaseriea.it/serie-a/news/gustavo-varela-rising-star-of-the-month-for-october |publisher=Serie A |access-date=6 November 2026 |date=4 November 2026 |title=Gustavo Varela Rising Star Of The Month for October}}</ref><ref>{{cite press release |url=https://en.legaseriea.it/serie-a/news/gennaro-gattuso-philadelphia-coach-of-the-month-for-october|publisher=Serie A |access-date=6 November 2026 |date=6 November 2026 |title=Gennaro Gattuso Philadelphia Coach Of The Month for October}}</ref><ref>{{cite press release |url=https://en.legaseriea.it/serie-a/news/the-iliad-goal-of-the-month-for-october-x4115|publisher=Serie A |access-date=11 November 2026 |date=11 November 2026 |title=Santiago Castro won the iliad Goal Of The Month award for October}}</ref>
+|}
+{{notelist}}
+
+== See also ==
+* [[2026–27 Serie B]]
+* [[2026–27 Serie C]]
+* [[2026–27 Coppa Italia]]
+
+== References ==
+{{reflist}}
+
+== External links ==
+* [http://www.legaseriea.it/en Official website]
+
+{{Serie A seasons}}
+{{Serie A teamlist}}
+{{2026–27 in Italian football}}
+{{2026–27 in European football (UEFA)}}
+{{Portal bar |Association football|Italy}}
+
+{{DEFAULTSORT:2026-27 Serie A}}
+[[Category:Serie A seasons]]
+[[Category:2026–27 in European association football leagues|Italy]]
+[[Category:2026–27 in Italian football leagues|1]]
+[[Category:Current association football seasons|Italy]]
+[[Category:2026–27 in European men's top-tier association football leagues|Italy]]

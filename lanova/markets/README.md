@@ -4,6 +4,26 @@ Public, read-only market intelligence for clubs and competitions, built into the
 
 **Status:** development preview, **not approved for publication**. The page is `noindex` (not access control: see [PUBLICATION-AND-ACCESS.md](PUBLICATION-AND-ACCESS.md)) and has no navigation link yet. Draft PR, stacked on Player Intelligence (PR #31). P1 remediation of 30 Nov 2026: publication trust boundary, evidence for every value, Wikipedia provenance, financial schema.
 
+## Football Coverage Expansion V1 (30 Nov 2026)
+Serie A (20), EFL Championship (24) and Bundesliga (18) were added, bringing Markets to **124 clubs in six competitions**, 2012/13–2026/27. Details and gaps are in [COVERAGE.md](COVERAGE.md), which is generated from the data. Integration notes are in [INTEGRATION.md](INTEGRATION.md) §4.
+
+- **Results:** the same pinned OpenFootballBase release. A second meeting of a home/away pair (Championship play-offs) is excluded from the league table.
+- **Identities:** release title → Wikidata QID, checked against a committed Wikidata extract (CC0): football club, country, same Wikipedia page. Official names (P1448) and aliases also come from it.
+- **Ranking rules:**
+  - FIGC: same steps as RFEF, through `ranking.js`;
+  - DFL: goal difference first, then head-to-head and away goals;
+  - EFL: points, goal difference, goals scored.
+
+  Ties that need lots or play-offs are shown as shared positions.
+- **Points deductions:**
+  - applied only from Wikipedia season revisions committed byte for byte and retrieved twice;
+  - every applied deduction is re-extracted and re-verified by the checker;
+  - other seasons say "not verified".
+- **External check:** each complete season with a verified revision is compared with the published final table (position, W/D/L, goals).
+- **Promotions and relegations:** derived from season membership. The direction is stated only where the covered leagues show it.
+- **Squads:** not available (no rights-verified source).
+- **Finances:** 62 more clubs on the same financial schema, every value null. Italian and German sources are registered as pending review. Acquisition is not done here (financial data mission).
+
 ## 1. Audit summary (30 November 2026)
 | Asset | Where | Reused here |
 |---|---|---|
@@ -90,7 +110,10 @@ node scripts/markets/verify_wikipedia_sources.mjs --check                       
 node scripts/markets/build_markets.mjs --check                                                    # published data, byte for byte
 node scripts/markets/check_markets.mjs                                                             # publication check (CI)
 node scripts/markets/propose_policy.mjs --check                                                    # policy pins the current files
-node --test tests/markets.test.mjs tests/markets-gate.test.mjs                                     # incl. adversarial tests
+node --test tests/markets.test.mjs tests/markets-gate.test.mjs tests/markets-coverage.test.mjs     # incl. adversarial tests
+python3 scripts/markets/extract_wikidata_clubs.py --raw <wbgetentities dump> --check               # Wikidata identities
+node scripts/markets/wikipedia_season_tables.mjs --check                                         # deductions, published tables
+node scripts/markets/coverage_report.mjs --check                                                 # COVERAGE.md
 node tests/markets-e2e.mjs out/markets                                                            # desktop + iPhone 13
 ```
 

@@ -34,19 +34,23 @@ async function open(opts, hash = 'overview') {
 const go = async (page, hash) => { await page.evaluate(h => { location.hash = h; }, hash); await page.waitForFunction(h => location.hash === `#${h}` && document.querySelector('#mk section'), hash); };
 const {page, c: desk} = await open({viewport: {width: 1440, height: 900}});
 
-await t('1 · overview: three competitions with counts equal to the data; financial coverage 0; noindex preview', async () => {
+await t('1 · overview: six competitions with counts equal to the data; financial coverage 0; noindex preview', async () => {
   assert.equal(await page.getAttribute('meta[name="robots"]', 'content'), 'noindex, nofollow');
   for (const c of COV.competitions) {
     const card = page.locator(`[data-comp="${c.competition}"]`); const txt = await card.innerText();
     assert.match(txt, new RegExp(`CLUBS\\s*${c.clubs}`, 'i')); assert.match(txt, new RegExp(`${c.current.matchesPlayed}\\s*/${c.current.matchesExpected}`));
     assert.equal(await card.locator('[data-fin-coverage]').innerText(), `0/${c.clubs}`);
   }
-  assert.match(await page.innerText('[data-source-status]'), /3 verified · 3 pending review · 1 blocked · 3 excluded/);
+  const n = st => REG.sources.filter(s => s.rights.status === st).length;
+  assert.match(await page.innerText('[data-source-status]'), new RegExp(`${n('verified')} verified · ${n('pending-review')} pending review · ${n('blocked')} blocked · ${n('excluded')} excluded`));
+  assert.equal(await page.locator('[data-comp]').count(), 6); assert.equal(await page.locator('[data-availability]').count(), 3);
   await page.screenshot({path: join(out, 'markets_overview_desktop.png'), fullPage: true});
 });
 
-await t('2 · directory: 62 clubs; search and competition filter; positions equal the computed table', async () => {
-  await go(page, 'clubs'); assert.equal(Number(await page.getAttribute('[data-count]', 'data-count')), 62);
+await t('2 · directory: 124 clubs; search and competition filter; positions equal the computed table', async () => {
+  await go(page, 'clubs'); assert.equal(Number(await page.getAttribute('[data-count]', 'data-count')), 124);
+  for (const [c, k] of [['it-serie-a', 20], ['en-championship', 24], ['de-bundesliga', 18]]) { await page.selectOption('#comp', c); assert.equal(await page.locator('tr[data-club]').count(), k, c); }
+  await page.selectOption('#comp', 'all');
   await page.fill('#q', 'arsenal'); assert.equal(await page.locator('tr[data-club]').count(), 1);
   await page.fill('#q', ''); await page.selectOption('#comp', 'es-laliga-2'); assert.equal(await page.locator('tr[data-club]').count(), 22);
   await page.selectOption('#comp', 'en-premier-league');
@@ -99,13 +103,27 @@ await t('7 · feed and sources: empty feed with admission rules; registry lists 
 
 await t('8 · phone (iPhone 13, touch): no horizontal overflow on any view; tabs and links usable by tap', async () => {
   const {page: ph, c} = await open({...devices['iPhone 13']});
-  for (const h of ['overview', 'clubs', 'club/en-liverpool', 'compare/en-liverpool,es-real-madrid-cf', 'tables/es-laliga,2025/26', 'feed', 'sources']) {
+  for (const h of ['overview', 'clubs', 'club/en-liverpool', 'compare/en-liverpool,es-real-madrid-cf', 'tables/es-laliga,2025/26', 'feed', 'sources', 'club/it-juventus', 'tables/en-championship,2012/13', 'tables/it-serie-a,2012/13', 'compare/it-juventus,de-bayern-munich']) {
     await go(ph, h); const over = await ph.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth); assert.ok(over <= 1, `${h}: ${over}px`);
   }
   await go(ph, 'overview'); await ph.locator('[data-tab="clubs"]').tap(); await ph.waitForSelector('tr[data-club]'); await ph.locator('tr[data-club] a').first().tap();
   await ph.waitForSelector('[data-profile]'); await ph.screenshot({path: join(out, 'markets_profile_phone.png')});
   await go(ph, 'overview'); await ph.screenshot({path: join(out, 'markets_overview_phone.png')});
   await c.close();
+});
+
+await t('8b · Serie A, Championship, Bundesliga: verified deductions and external check shown; cross-league profile and comparison', async () => {
+  await go(page, 'tables/it-serie-a,2012/13'); assert.equal(await page.getAttribute('[data-table-status]', 'data-table-status'), 'complete');
+  assert.equal(await page.locator('[data-table] sup').count(), 4); assert.match(await page.innerText('[data-crosscheck]'), /agrees \(20\/20/);
+  const siena = await page.locator('[data-table] tbody tr', {hasText: 'Siena'}).innerText(); assert.match(siena, /30-6$/);
+  await go(page, 'tables/en-championship,2016/17'); assert.equal(await page.getAttribute('[data-table-status]', 'data-table-status'), 'unavailable');
+  await go(page, 'tables/en-championship,2013/14'); assert.match(await page.innerText('[data-movements]'), /Wigan Athletic F\.C\. \(en-premier-league \(relegated\)\)/);
+  await go(page, 'club/de-bayern-munich'); const prof = await page.innerText('[data-profile]'); assert.match(prof, /Q15789/); assert.match(prof, /Squad/);
+  assert.equal(/Official name/.test(prof), !!CL.clubs.find(c => c.id === 'de-bayern-munich').officialName, 'official name row only when Wikidata gives one');
+  const named = CL.clubs.find(c => c.competition === 'de-bundesliga' && c.officialName); await go(page, `club/${named.id}`); assert.ok((await page.innerText('[data-profile]')).includes(named.officialName));
+  assert.equal(await page.locator('[data-financial] tr[data-metric]').count(), 7);
+  await go(page, 'compare/it-juventus,de-bayern-munich,en-arsenal'); assert.match(await page.locator('[data-compare] thead').innerText(), /Juventus[\s\S]*Bayern[\s\S]*Arsenal/);
+  await page.screenshot({path: join(out, 'markets_compare_6leagues_desktop.png'), fullPage: true});
 });
 
 await t('9 · integrity: a data file that differs from the publication policy is refused in the browser — nothing is shown', async () => {

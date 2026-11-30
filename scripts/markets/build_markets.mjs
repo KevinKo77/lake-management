@@ -20,6 +20,7 @@ const J = f => JSON.parse(readFileSync(f, 'utf8'));
 const reg = J(`${D}/source-registry.json`), sources = checkRegistry(reg), comps = J(`${D}/competitions.json`).competitions;
 const INPUT = `${D}/inputs/ofb-results-2012-2027.cc-by-sa.json`, WPEV = `${D}/inputs/wikipedia-results-evidence.json`, ES_CLUBS = 'lanova/cases/spain-data/clubs-2026-27.cc-by-sa.json', ES_RES = 'lanova/cases/spain-data/results-laliga-2026-27.cc-by-sa.json';
 const DICT = loadDictionary(J(`${D}/financial-metrics.json`)), FIN = {dictionary: DICT};
+const WD = `${D}/inputs/wikidata-clubs.cc0.json`, WST = `${D}/inputs/wikipedia-season-tables.json`, wd = J(WD).entities, wst = J(WST);
 const ofbRaw = J(INPUT), wpev = J(WPEV), esClubs = J('lanova/cases/spain-data/clubs-2026-27.cc-by-sa.json'), esRes = J('lanova/cases/spain-data/results-laliga-2026-27.cc-by-sa.json');
 const problems = [], check = (dp, where) => { for (const p of validateDatapoint(dp, sources, FIN)) problems.push(`${where}: ${p}`); return dp; };
 const shaFile = f => createHash('sha256').update(readFileSync(f)).digest('hex');
@@ -33,8 +34,21 @@ const DOCS = {
   input: {id: 'markets-input:ofb-results', path: INPUT, sha256: shaFile(INPUT), derivedFrom: {url: ofbRaw.source.archive, file: ofbRaw.source.files.match.path, sha256: ofbRaw.source.files.match.sha256}},
   esClubs: {id: 'lanova:spain-data:clubs-2026-27', path: ES_CLUBS, sha256: shaFile(ES_CLUBS)},
   esRes: {id: 'lanova:spain-data:results-laliga-2026-27', path: ES_RES, sha256: shaFile(ES_RES)},
+  wikidata: {id: 'markets-input:wikidata-clubs', path: WD, sha256: shaFile(WD)},
+  seasonTables: {id: 'markets-input:wikipedia-season-tables', path: WST, sha256: shaFile(WST)},
 };
 const slug = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/\b(f\.?c|a\.?f\.?c|c\.?f)\b\.?/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const NATIVE = {IT: 'it', DE: 'de', 'GB-ENG': 'en'}, FOOTBALL_CLUB = new Set(['Q476028', 'Q103229495']);
+const COUNTRY = {IT: {Q38: 'IT', Q172579: 'IT'}, DE: {Q183: 'DE'}, 'GB-ENG': {Q145: 'GB-ENG', Q21: 'GB-ENG', Q25: 'GB-WLS'}};
+const norm = s => (s ?? '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]/g, '');
+/** Identity of a release club against Wikidata: football club, country of the competition, same Wikipedia page (or renamed page). */
+function identityCheck(o, w, comp) {
+  if (!w) return {verified: false, country: comp.country, note: `Wikidata ${o.wikidataQid} not retrieved: identity from the release only`};
+  const country = w.country.map(c => COUNTRY[comp.country]?.[c]).find(Boolean) ?? null;
+  const club = w.instanceOf.some(x => FOOTBALL_CLUB.has(x)), same = w.enwiki === o.wikipediaTitle || norm(w.enwiki) === norm(o.wikipediaTitle);
+  if (club && country && same) return {verified: true, country, note: `Wikidata ${o.wikidataQid} is a football club in the competition's country and links the same Wikipedia page${w.enwiki === o.wikipediaTitle ? '' : ` (renamed "${w.enwiki}")`}`};
+  return {verified: false, country: country ?? comp.country, note: `Wikidata ${o.wikidataQid}: ${[!club && 'not typed as a football club', !country && 'country differs', !same && `Wikipedia page now "${w.enwiki}" (refounded or renamed club)`].filter(Boolean).join('; ')}`};
+}
 const SEASONS = [...new Set(ofb.rows.map(r => r.season))].sort(), CURRENT = '2026/27';
 const OFB_REF = `${ofb.source.release} (${ofb.source.releaseCommit.slice(0, 7)}), match table ${ofb.source.files.match.path}`;
 const prov = (sourceId, ref, period, extra = {}) => ({source: {id: sourceId, ref}, period, updated: {read: READ, source: extra.sourceDate ?? null}, rights: {status: sources.get(sourceId).rights.status, licence: sources.get(sourceId).licence}});
@@ -56,7 +70,7 @@ for (const comp of comps) {
           evidence: {document: DOCS.esClubs, locator: {clubs: {id: c.id}, field: 'wikidataQid'}, transformation: 'copied (identity verified in Spain Real Football Data V1)'}}, `${c.id}.identity`),
         facts: o ? {city: fact('city', o.city, o), stadium: fact('stadium', o.stadium, o), stadiumCapacity: fact('stadiumCapacity', o.stadiumCapacity, o, 'seats'), founded: fact('founded', o.founded, o)} : null});
     }
-  } else {
+  } else if (!comp.idPrefix) {
     const titles = [...new Set(ofb.rows.filter(r => r.competition === comp.id && r.season === CURRENT).flatMap(r => [r.home, r.away]))].sort();
     for (const t of titles) {
       const o = ofb.clubs[t], id = `en-${slug(o.name ?? t)}`; titleToId.set(t, id);
@@ -64,6 +78,20 @@ for (const comp of comps) {
         identity: check({metric: 'identity', value: o.wikidataQid, nature: 'OBSERVED', quality: 'SINGLE_SOURCE', ...prov('ofb-data-1.24.6', `${ofb.source.files.club.path}: Wikipedia title "${t}" → Wikidata ${o.wikidataQid}; 2026/27 ENG-PL fixtures`, {label: '2026/27'}),
           evidence: {document: DOCS.ofbClub, locator: {table: 'club', wikipedia_title: t, field: 'wikidata_qid'}, via: {path: INPUT, key: ['clubs', t, 'wikidataQid']}, transformation: 'copied (Wikidata identifier read by the release)'}}, `${id}.identity`),
         facts: {city: fact('city', o.city, o), stadium: fact('stadium', o.stadium, o), stadiumCapacity: fact('stadiumCapacity', o.stadiumCapacity, o, 'seats'), founded: fact('founded', o.founded, o)}});
+    }
+  } else {   // Serie A, Championship, Bundesliga: release identity (Wikipedia title → Wikidata), checked against Wikidata
+    const titles = [...new Set(ofb.rows.filter(r => r.competition === comp.id && r.season === CURRENT).flatMap(r => [r.home, r.away]))].sort();
+    for (const t of titles) {
+      const o = ofb.clubs[t], id = `${comp.idPrefix}-${slug(o.name ?? t)}`, w = wd[o.wikidataQid] ?? null; titleToId.set(t, id);
+      const ic = identityCheck(o, w, comp), official = w ? (w.officialNames.find(n => n.lang === NATIVE[comp.country]) ?? w.officialNames.find(n => n.lang === 'en') ?? w.officialNames[0] ?? null) : null;
+      const aliases = [...new Set([t, o.name, ...(w ? [...Object.values(w.labels), ...Object.values(w.aliases).flat()] : [])].filter(Boolean))].sort();
+      clubs.push({id, name: w?.labels.en ?? o.name ?? t, officialName: official?.text ?? null, officialNameSource: official ? `Wikidata ${o.wikidataQid} P1448 (${official.lang}), CC0` : 'no official name (P1448) in Wikidata',
+        wikidataQid: o.wikidataQid, competition: comp.id, country: ic.country, aliases,
+        identity: check({metric: 'identity', value: o.wikidataQid, nature: 'OBSERVED', quality: ic.verified ? 'VERIFIED' : 'SINGLE_SOURCE', ...prov('ofb-data-1.24.6', `${ofb.source.files.club.path}: Wikipedia title "${t}" → Wikidata ${o.wikidataQid}; ${CURRENT} ${comp.ofbCode} fixtures. ${ic.note}`, {label: CURRENT}),
+          evidence: {document: DOCS.ofbClub, locator: {table: 'club', wikipedia_title: t, field: 'wikidata_qid'}, via: {path: INPUT, key: ['clubs', t, 'wikidataQid']}, transformation: 'copied (Wikidata identifier read by the release)',
+            crossCheck: {document: DOCS.wikidata, locator: {entity: o.wikidataQid}, result: ic.note}}}, `${id}.identity`),
+        facts: {city: fact('city', o.city, o), stadium: fact('stadium', o.stadium, o), stadiumCapacity: fact('stadiumCapacity', o.stadiumCapacity, o, 'seats'), founded: fact('founded', o.founded, o)},
+        squad: unavailable({metric: 'squad', period: {label: CURRENT}, reason: 'no squad source with verified publication rights (player data: see Player Intelligence source rights)', read: READ})});
     }
   }
 }
@@ -73,7 +101,7 @@ for (const comp of comps) if (clubs.filter(c => c.competition === comp.id).lengt
 // ---------------------------------------------------------------- standings
 const tables = [];
 for (const comp of comps) for (const season of SEASONS) {
-  const rule = comp.country === 'ES' ? 'rfef' : 'points-gd-gf';
+  const rule = comp.rule;
   let fixtures, teams, origin, ref, sourceId, extraNote = null, evidence = null;
   if (comp.id === 'es-laliga' && season === CURRENT) {   // the approved, corrected LANOVA dataset (official corrections, suspended match)
     fixtures = esRes.matches.map(m => ({h: m.home, a: m.away, hg: m.status === 'completed' ? m.score[0] : null, ag: m.status === 'completed' ? m.score[1] : null}));
@@ -90,23 +118,70 @@ for (const comp of comps) for (const season of SEASONS) {
       ...(origin.wikipedia ? {supporting: {path: WPEV, sha256: shaFile(WPEV), documents: wpev.documents.map(d => ({id: d.id, url: d.url, wikitextSha256: d.wikitextSha256})), rows: origin.wikipedia}} : {})};
   }
   const played = fixtures.filter(f => f.hg !== null).length, lastDate = season === CURRENT && comp.id === 'es-laliga' ? esRes.matches.filter(m => m.status === 'completed').map(m => m.date).sort().at(-1) : (ofb.rows.filter(r => r.competition === comp.id && r.season === season && r.homeGoals !== null).map(r => r.date).sort().at(-1) ?? null);
-  const excluded = ofb.problems.filter(p => p.startsWith(`${comp.ofbCode} ${season}`)).length;
+  const excluded = ofb.problems.filter(p => p.startsWith(`${comp.ofbCode} ${season}`) && /not identified/.test(p)).length, playOffs = ofb.problems.filter(p => p.startsWith(`${comp.ofbCode} ${season}`) && /play-off match/.test(p)).length;
   const status = season === CURRENT ? 'in-progress' : played === comp.matchesPerSeason && teams.length === comp.clubs ? 'complete' : 'incomplete-source';
-  const t = computeTable(rule, teams, fixtures);
+  // Points adjustments: only for competitions that take them from verified season tables, and only from a usable page.
+  const page = comp.adjustments ? wst.pages.find(x => x.competition === comp.id && x.season === season) : null;
+  const adjust = page?.usable ? Object.fromEntries(page.adjustments.map(a => [a.club, a.points])) : {};
+  const adjNote = !comp.adjustments ? null : !page ? 'points deductions not verified (season revision not retrieved): computed from results only'
+    : !page.usable ? `points deductions not verified (${page.problems[0]}): computed from results only`
+    : page.adjustments.length ? `points adjustments applied: ${page.adjustments.map(a => `${ofb.clubs[a.club]?.name ?? a.club} ${a.points > 0 ? '+' : ''}${a.points}`).join(', ')} (${page.document})` : `no points adjustment in ${page.document}`;
+  const t = computeTable(rule, teams, fixtures, adjust);
   const singleSource = (origin.wikipedia ?? 0) > 0 || season === CURRENT;
   const provenance = check({metric: 'league table', value: `${played} results`, nature: 'DERIVED', quality: status === 'complete' && !singleSource ? 'SINGLE_SOURCE' : status === 'complete' ? 'SINGLE_SOURCE' : 'UNVERIFIED',
-    method: `${RULES[rule]}; computed by LANOVA from match results; sanctions and points deductions are not in the source`, ...prov(sourceId, ref, {label: season, end: lastDate}, {sourceDate: lastDate}),
-    evidence: {...evidence, transformation: `league table: ${RULES[rule]} (lanova/markets/standings.js, rule "${rule}") over the listed results`}}, `${comp.id} ${season}`);
+    method: `${RULES[rule]}; computed by LANOVA from match results; ${comp.adjustments ? (page?.usable ? 'points adjustments as published in the season revision' : 'points deductions not verified for this season') : 'sanctions and points deductions are not in the source'}`, ...prov(sourceId, ref, {label: season, end: lastDate}, {sourceDate: lastDate}),
+    evidence: {...evidence, ...(page?.usable ? {adjustments: {document: DOCS.seasonTables, page: page.document, items: page.adjustments.map(a => ({club: a.club, points: a.points, locator: a.locator}))}} : {}),
+      transformation: `league table: ${RULES[rule]} (lanova/markets/standings.js, rule "${rule}") over the listed results${page?.usable && page.adjustments.length ? ', with the listed points adjustments' : ''}`}}, `${comp.id} ${season}`);
   tables.push({competition: comp.id, season, status, rule, matchesExpected: comp.matchesPerSeason, matchesPlayed: played, matchesExcluded: excluded, clubsInSource: teams.length, lastResult: lastDate, origin,
-    licence: (origin.wikipedia ?? 0) > 0 || sourceId === 'lanova-spain-data-v1' ? 'CC BY-SA 4.0' : 'CC0 1.0', note: [status === 'incomplete-source' ? `the source has ${played} of ${comp.matchesPerSeason} results${excluded ? ` (${excluded} excluded: club not identified)` : ''}: not a final table` : null, status === 'in-progress' ? `in progress: results up to ${lastDate}` : null, extraNote].filter(Boolean).join('; ') || null,
+    licence: (origin.wikipedia ?? 0) > 0 || sourceId === 'lanova-spain-data-v1' ? 'CC BY-SA 4.0' : 'CC0 1.0', note: [status === 'incomplete-source' ? `the source has ${played} of ${comp.matchesPerSeason} results${excluded ? ` (${excluded} excluded: club not identified)` : ''}: not a final table` : null, status === 'in-progress' ? `in progress: results up to ${lastDate}` : null, extraNote, playOffs ? `${playOffs} play-off match(es) excluded from the league table` : null, adjNote].filter(Boolean).join('; ') || null,
     provenance, unresolved: t.unresolved.map(u => ({clubs: u.teams.map(x => titleToId.get(x) ?? x), positions: u.positions})),
     rows: t.rows.map(r => { const id = titleToId.get(r.team) ?? (clubs.some(c => c.id === r.team) ? r.team : null); return {club: id, name: clubs.find(c => c.id === id)?.name ?? ofb.clubs[r.team]?.name ?? r.team, position: r.position, sharedPositions: r.sharedPositions,
-      played: r.played, won: r.won, drawn: r.drawn, lost: r.lost, goalsFor: r.gf, goalsAgainst: r.ga, goalDifference: r.gd, points: r.points}; })});
+      played: r.played, won: r.won, drawn: r.drawn, lost: r.lost, goalsFor: r.gf, goalsAgainst: r.ga, goalDifference: r.gd, points: r.points, ...(r.adjustment ? {pointsAdjustment: r.adjustment} : {})}; }),
+    ...(comp.adjustments ? {crossCheck: crossCheck(page, t, status)} : {})});
+}
+/** Compares a computed final table with the table published in the season revision (order, W/D/L, goals). */
+function crossCheck(page, t, status) {
+  if (!page) return {status: 'not available', reason: 'season revision not retrieved'};
+  if (status !== 'complete') return {status: 'not compared', reason: 'season not complete', document: page.document};
+  if (!page.usable) return {status: 'not compared', reason: page.problems[0], document: page.document};
+  const mine = new Map(t.rows.map(r => [r.team, r])), mismatches = [];
+  for (const p of page.rows) {
+    const r = mine.get(p.club);
+    if (!r) { mismatches.push({club: p.club, field: 'club', published: p.link, computed: null}); continue; }
+    for (const [f, a, b] of [['position', r.position, p.position], ['won', r.won, p.won], ['drawn', r.drawn, p.drawn], ['lost', r.lost, p.lost], ['goalsFor', r.gf, p.gf], ['goalsAgainst', r.ga, p.ga]])
+      if (b !== null && a !== b && !(f === 'position' && r.sharedPositions && b >= r.sharedPositions[0] && b <= r.sharedPositions[1])) mismatches.push({club: p.club, field: f, published: b, computed: a});
+  }
+  return {status: mismatches.length ? 'differences' : 'agrees', document: page.document, rowsCompared: page.rows.length, rowsAgree: page.rows.filter(p => !mismatches.some(m => m.club === p.club)).length, mismatches};
 }
 
 // ---------------------------------------------------------------- financial profiles: nothing published until a source is rights-verified
 const METRICS = ['revenue', 'staffCosts', 'staffCostRatio', 'operatingResult', 'netResult', 'netDebt', 'equity'].map(id => [id, DICT.get(id).label]);
-const pending = c => (c.country === 'ES' ? ['es-club-annual-accounts', 'laliga-economic-reports'] : ['companies-house-uk']);
+const pending = c => (c.country === 'ES' ? ['es-club-annual-accounts', 'laliga-economic-reports'] : c.country === 'IT' ? ['it-club-annual-accounts'] : c.country === 'DE' ? ['de-unternehmensregister'] : ['companies-house-uk']);
+
+// ---------------------------------------------------------------- promotions and relegations (new competitions): derived from season membership
+// Entering / leaving a competition between two consecutive seasons that are both in the data. The direction is stated
+// only when it follows from the covered leagues (a top division can only be left downwards and entered from below; an
+// English club moving between the Premier League and the Championship is seen in both).
+for (const comp of comps.filter(c => c.idPrefix)) for (let i = 1; i < SEASONS.length; i++) {
+  const t = tables.find(x => x.competition === comp.id && x.season === SEASONS[i]); if (!t) continue;
+  const prev = titlesOf(comp.id, SEASONS[i - 1]), cur = titlesOf(comp.id, SEASONS[i]);
+  if (!prev || !cur) { t.movements = {status: 'not available', reason: `${!prev ? SEASONS[i - 1] : SEASONS[i]} not in the data`}; continue; }
+  const other = comps.find(c => c.country === comp.country && c.id !== comp.id && c.tier < comp.tier) ?? null;   // the covered division above, if any
+  const otherPrev = other ? titlesOf(other.id, SEASONS[i - 1]) : null, otherCur = other ? titlesOf(other.id, SEASONS[i]) : null;
+  const label = x => ({club: titleToId.get(x) ?? null, name: ofb.clubs[x]?.name ?? x, wikidataQid: ofb.clubs[x]?.wikidataQid ?? null});
+  const entered = [...cur].filter(x => !prev.has(x)).sort().map(x => ({...label(x), from: otherPrev?.has(x) ? `${other.id} (relegated)` : 'lower division, not covered (promoted)'}));
+  const left = [...prev].filter(x => !cur.has(x)).sort().map(x => ({...label(x), to: otherCur?.has(x) ? `${other.id} (promoted)` : 'lower division, not covered (relegated)'}));
+  t.movements = {status: 'derived', method: `clubs of ${SEASONS[i]} not in ${SEASONS[i - 1]} (entered) and the reverse (left), from the release's results${other ? `; ${other.id} checked for the direction` : ''}`, entered, left};
+}
+function titlesOf(comp, season) { const ms = ofb.rows.filter(r => r.competition === comp && r.season === season); return ms.length ? new Set(ms.flatMap(r => [r.home, r.away])) : null; }
+
+// ---------------------------------------------------------------- historical identities (new competitions): every club of 2012/13–2026/27 not in the directory
+const inDirectory = new Set([...titleToId.keys()]);
+const historical = [...new Set(ofb.rows.filter(r => comps.some(c => c.idPrefix && c.id === r.competition)).flatMap(r => [r.home, r.away]))].filter(x => !inDirectory.has(x)).sort().map(x => {
+  const o = ofb.clubs[x], comp = comps.find(c => ofb.rows.some(r => r.competition === c.id && (r.home === x || r.away === x)) && c.idPrefix), ic = identityCheck(o, wd[o.wikidataQid] ?? null, comp);
+  return {wikipediaTitle: x, name: wd[o.wikidataQid]?.labels.en ?? o.name ?? x, wikidataQid: o.wikidataQid, identityVerified: ic.verified, identityNote: ic.note,
+    seasons: comps.filter(c => c.idPrefix).flatMap(c => SEASONS.filter(se => ofb.rows.some(r => r.competition === c.id && r.season === se && (r.home === x || r.away === x))).map(se => ({competition: c.id, season: se})))};
+});
 const financials = clubs.map(c => ({club: c.id, reportingCurrency: comps.find(x => x.id === c.competition).defaultCurrency,
   metrics: Object.fromEntries(METRICS.map(([m, label]) => [m, check({domain: 'financial', ...unavailable({metric: m, unit: DICT.get(m).unit, currency: DICT.get(m).unit === 'ratio' ? null : comps.find(x => x.id === c.competition).defaultCurrency,
     period: {label: 'latest published fiscal year (not imported)'}, reason: 'no rights-verified source of club accounts has been imported yet', pendingSources: pending(c), read: READ}), label}, `${c.id}.${m}`)]))}));
@@ -124,16 +199,22 @@ const coverage = {schema: 'lanova-market-coverage-v1', updated: READ, competitio
   return {competition: comp.id, name: comp.name, clubs: clubs.filter(c => c.competition === comp.id).length, seasons: ts.length, completeSeasons: ts.filter(t => t.status === 'complete').length,
     incompleteSeasons: ts.filter(t => t.status === 'incomplete-source').map(t => t.season), unavailableSeasons: ts.filter(t => t.status === 'unavailable').map(t => t.season),
     current: {season: CURRENT, status: cur?.status ?? 'unavailable', matchesPlayed: cur?.matchesPlayed ?? 0, matchesExpected: comp.matchesPerSeason, lastResult: cur?.lastResult ?? null},
-    financialCoverage: {clubsWithReportedFigures: 0, clubs: clubs.filter(c => c.competition === comp.id).length, pendingSources: [...new Set(clubs.filter(c => c.competition === comp.id).flatMap(pending))]}};
+    financialCoverage: {clubsWithReportedFigures: 0, clubs: clubs.filter(c => c.competition === comp.id).length, pendingSources: [...new Set(clubs.filter(c => c.competition === comp.id).flatMap(pending))]},
+    ...(comp.idPrefix ? {identities: {verified: clubs.filter(c => c.competition === comp.id && c.identity.quality === 'VERIFIED').length, singleSource: clubs.filter(c => c.competition === comp.id && c.identity.quality !== 'VERIFIED').length},
+      officialNames: clubs.filter(c => c.competition === comp.id && c.officialName).length, squads: {available: 0, reason: 'no squad source with verified publication rights'},
+      pointsAdjustments: {seasonsVerified: ts.filter(t => t.provenance.evidence?.adjustments).map(t => t.season), seasonsNotVerified: ts.filter(t => t.status !== 'unavailable' && !t.provenance.evidence?.adjustments).map(t => t.season),
+        applied: ts.flatMap(t => (t.provenance.evidence?.adjustments?.items ?? []).map(a => ({season: t.season, club: ofb.clubs[a.club]?.name ?? a.club, points: a.points})))},
+      externalCheck: {complete: ts.filter(t => t.crossCheck?.status === 'agrees').length, withDifferences: ts.filter(t => t.crossCheck?.status === 'differences').map(t => t.season), notCompared: ts.filter(t => t.status === 'complete' && !['agrees', 'differences'].includes(t.crossCheck?.status)).map(t => t.season)}} : {})};
 }), sources: reg.sources.map(s => ({id: s.id, status: s.rights.status})), feedItems: 0};
 
 if (unconfirmed.length) console.warn(`${unconfirmed.length} Wikipedia-sourced result(s) excluded: provenance not confirmed`);
 if (problems.length) { console.error(`build refused — ${problems.length} problem(s):\n` + problems.slice(0, 30).join('\n')); process.exit(1); }
-const ATTR = ['League results and club facts: OpenFootballBase-Data release data-1.24.6 — results from openfootball (CC0) and Wikipedia season pages (CC BY-SA 4.0; the exact revisions, the attribution of their authors and the cell of every such result are in inputs/wikipedia-results-evidence.json); club facts from Wikipedia infoboxes (CC BY-SA 4.0). Identifiers: Wikidata (CC0).', 'LaLiga 2026/27 results and Spanish club registry: LANOVA Spain Real Football Data V1 (CC BY-SA 4.0).'];
+const ATTR = ['League results and club facts: OpenFootballBase-Data release data-1.24.6 — results from openfootball (CC0) and Wikipedia season pages (CC BY-SA 4.0; the exact revisions, the attribution of their authors and the cell of every such result are in inputs/wikipedia-results-evidence.json); club facts from Wikipedia infoboxes (CC BY-SA 4.0). Identifiers: Wikidata (CC0).', 'LaLiga 2026/27 results and Spanish club registry: LANOVA Spain Real Football Data V1 (CC BY-SA 4.0).', 'Serie A, Championship and Bundesliga points adjustments and the external check of the computed tables: Wikipedia season pages, exact revisions and attribution in sources/wikipedia/retrievals.json (CC BY-SA 4.0). Official club names and aliases: Wikidata (CC0).'];
 const out = {
-  'clubs.cc-by-sa.json': {schema: 'lanova-market-clubs-v1', datapointSchema: DATAPOINT_SCHEMA, licence: 'CC BY-SA 4.0', attribution: ATTR, modifiedByLanova: true, updated: READ, season: CURRENT, clubs},
+  'clubs.cc-by-sa.json': {schema: 'lanova-market-clubs-v1', datapointSchema: DATAPOINT_SCHEMA, licence: 'CC BY-SA 4.0', attribution: ATTR, modifiedByLanova: true, updated: READ, season: CURRENT, clubs,
+    historical: {note: 'Clubs of Serie A, the Championship and the Bundesliga in 2012/13–2026/27 that are not in a covered league in 2026/27 (identity only).', clubs: historical}},
   'standings.cc-by-sa.json': {schema: 'lanova-market-standings-v1', datapointSchema: DATAPOINT_SCHEMA, licence: 'CC BY-SA 4.0 (tables with Wikipedia-sourced or LANOVA results); CC0 1.0 otherwise — per table', attribution: ATTR, modifiedByLanova: true, updated: READ,
-    caveat: 'Computed by LANOVA from match results. Sanctions and points deductions are not in the source; tables can differ from the official ones.', tables},
+    caveat: 'Computed by LANOVA from match results. Premier League, LaLiga and LaLiga 2: sanctions and points deductions are not in the source. Serie A, Championship and Bundesliga: points adjustments applied only where the season revision was retrieved and verified (see each table). Tables can differ from the official ones.', tables},
   'financials.json': {schema: 'lanova-market-financials-v1', datapointSchema: DATAPOINT_SCHEMA, financialSchema: 'lanova/markets/financial-schema.js', metricsDictionary: 'lanova/markets/data/financial-metrics.json', documents: [], updated: READ, status: 'No reported figure is published yet: no source of club accounts has verified publication rights. Every value is null with its reason.', clubs: financials},
   'feed.json': feed, 'coverage.json': coverage,
 };

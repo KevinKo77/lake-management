@@ -150,7 +150,7 @@ test('Wikipedia-sourced results: used only with a confirmed revision cell', () =
   assert.ok(has(run(coordinated({[WP]: S(wp2)})), new RegExp(`match ${row.matchId}: Wikipedia-sourced result without revision evidence`)));
   const wp3 = J(WP), r3 = wp3.rows.find(r => r.agrees); r3.scoreInRevision = [9, 9]; r3.scoreInRecord = [9, 9];   // evidence edited to "agree" with nothing
   assert.ok(has(run(coordinated({[WP]: S(wp3)})), new RegExp(`Wikipedia evidence for match ${r3.matchId} is inconsistent`)));
-  const wp4 = J(WP); wp4.documents[0].url = 'https://example.invalid/'; assert.ok(has(run(coordinated({[WP]: S(wp4)})), /inconsistent/));
+  const wp4 = J(WP); wp4.documents.find(d => wp4.rows.some(r => r.agrees && r.document === d.id)).url = 'https://example.invalid/'; assert.ok(has(run(coordinated({[WP]: S(wp4)})), /inconsistent/));
   // every Wikipedia-sourced row of the input has an evidence row naming its revision and cell, or is unconfirmed and unused
   const inp = J(IN), ix = Object.fromEntries(inp.columns.map((c, i) => [c, i])), ev = new Map(J(WP).rows.map(r => [r.matchId, r]));
   const wrows = inp.matches.filter(m => m[ix.resultOrigin] === 'wikipedia');
@@ -246,11 +246,14 @@ test('no other workflow can report the required check name (a skipped job with t
 });
 
 // ------------------------------------------------------------------------------------------ Wikipedia sources (final re-audit)
-test('Wikipedia sources: committed revision bytes reproduce the recorded hashes and confirm all 69 retained records', () => {
+test('Wikipedia sources: committed revision bytes reproduce the recorded hashes; every confirmed record agrees with the evidence', () => {
   const v = verifySources();
   assert.deepEqual(v.problems, []); assert.equal(v.text, readFileSync(WP_RECORD, 'utf8'));
-  assert.deepEqual([v.record.summary.records, v.record.summary.confirmed, v.record.summary.evidenceAgrees], [69, 69, 69]);
-  assert.deepEqual(v.record.revisions.map(r => [r.revid, r.sha1]), [[1387135459, '189360730c9c5c8cdbb6c994b367e5add14cf636'], [1378085900, 'd23d93f335c03038d3866b44800f01d795464698']]);
+  const s = v.record.summary; assert.equal(s.evidenceAgrees, s.records, 'the two implementations agree on every record');
+  // the 69 Premier League 2026/27 and LaLiga 2024/25 records of the previous audit stay confirmed
+  const prev = v.record.rows.filter(r => [1387135459, 1378085900].includes(r.revid)); assert.equal(prev.length, 69); assert.ok(prev.every(r => r.confirmed));
+  assert.deepEqual(v.record.revisions.slice(0, 2).map(r => [r.revid, r.sha1]), [[1387135459, '189360730c9c5c8cdbb6c994b367e5add14cf636'], [1378085900, 'd23d93f335c03038d3866b44800f01d795464698']]);
+  assert.ok(s.confirmed >= 528, 'Serie A 2012/13, 2024/25, 2026/27 confirmed'); assert.ok(v.record.rows.every(r => r.confirmed || r.evidenceAgrees));
   for (const r of v.record.revisions) assert.ok(Object.values(r.checks).every(Boolean) && r.retrievals >= 2, r.revid);
 });
 
@@ -259,7 +262,7 @@ test('Wikipedia sources: altered revision bytes, a forged retrieval or a changed
   const ll = readFileSync(LL, 'utf8'), cell = ll.match(/\| match_RMA_RSO = [^\n]*/)[0];
   const swapped = ll.replace(cell, '| match_RMA_RSO = 0–2');   // a different score in the "revision"
   const p = verifySources(reader({[LL]: swapped})).problems;
-  assert.ok(p.some(x => /1378085900: sha1EqualsMediaWiki failed/.test(x)) && p.some(x => /not confirmed by revision 1378085900/.test(x)));
+  assert.ok(p.some(x => /1378085900: sha1EqualsMediaWiki failed/.test(x)) && p.some(x => /the evidence file differs from the independent reconciliation/.test(x)));
   assert.ok(has(run(coordinated({[LL]: swapped})), /Wikipedia source verification/));   // even with every hash re-pinned
   const log = J(LOG); log.revisions[1].retrievals[1].sha256 = '0'.repeat(64);
   assert.ok(verifySources(reader({[LOG]: S(log)})).problems.some(x => /1378085900: retrievalsIdentical failed/.test(x)));

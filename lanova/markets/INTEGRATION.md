@@ -62,3 +62,35 @@ If PR #31 receives new commits:
 - merge them into the PR #32 branch;
 - the two shared files (`CODEOWNERS`, `lanova-v3-validation.yml`) are the only possible conflicts;
 - both are publication-control files, so the result needs the independent approval anyway.
+
+## 4. Football Coverage Expansion V1 (Serie A, EFL Championship, Bundesliga) — stacked on PR #32
+
+| | Value (30 Nov 2026) |
+|---|---|
+| Branch | `development/lanova-football-coverage-v1-20261130` |
+| Explicit base | `ae0c88f3e812bb6eacf592234d3f546b5f91b3c4` (head of PR #32, which contains PR #31 `8af95e3`) |
+| Pull request base | `development/lanova-market-intelligence-v1-20261130` (PR #32's branch). PR #31, #32 and the coordination PR (lake-intelligence #62) are not modified. |
+
+**Dependency.** This work extends Markets, which exists only on the PR #32 branch. It reuses every Markets component unchanged in design:
+
+- data-point contract, schema and financial schema;
+- source registry, publication policy, checker and approval controls;
+- extraction from the pinned OpenFootballBase release;
+- Wikipedia evidence chain;
+- the RFEF engine `lanova/cases/ranking.js`, unchanged and also used for Serie A;
+- the UI.
+
+**Sequence** (extends section 3; nothing performed here):
+
+1. Steps 0–5 above: governance prerequisites, bootstrap of the approval controls, PR #31, then PR #32 into `main`.
+2. Retarget this pull request to `main`. GitHub does this when the PR #32 branch is deleted after its merge.
+   - If `main` moved, merge `main` into this branch (no rebase).
+   - Regenerate the policy proposal (`propose_policy.mjs`).
+3. Independent approval at the exact head. This PR is an authorisation change:
+   - new data;
+   - a newly approved source (`wikipedia-en-season-pages`, which widens publication authority);
+   - changed pinned code;
+   - a changed validation workflow.
+4. Merge by founder decision.
+
+**Expected conflicts:** none while PR #32 is unchanged (strict prefix). If PR #32 changes, its Markets data files and the policy will conflict by design. Rebuild and regenerate them; never hand-merge generated files.
