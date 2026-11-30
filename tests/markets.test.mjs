@@ -69,8 +69,11 @@ test('standings: computed from results; a complete season matches independently 
   assert.deepEqual([row(t, 'Manchester City').points, row(t, 'Arsenal').points, row(t, 'Liverpool').points], [91, 89, 82]);
   assert.deepEqual([row(t, 'Manchester City').position, row(t, 'Arsenal').position, row(t, 'Liverpool').position], [1, 2, 3]);
   // Independent recount: every played match gives 3 points (decisive) or 2 (draw).
+  const WSR = JSON.parse(readFileSync('lanova/markets/data/inputs/wikipedia-season-results.json', 'utf8')).pages;   // seasons absent from the release
   for (const tt of ST.tables.filter(x => x.status === 'complete')) {
-    const ms = IN.matches.filter(m => col(m, 'competition') === tt.competition && col(m, 'season') === tt.season && col(m, 'homeGoals') !== null), pts = ms.reduce((s, m) => s + (col(m, 'homeGoals') === col(m, 'awayGoals') ? 2 : 3), 0);
+    const gap = WSR.find(p => p.usable && p.competition === tt.competition && p.season === tt.season);
+    const ms = gap ? gap.matches.map(m => [m.homeGoals, m.awayGoals]) : IN.matches.filter(m => col(m, 'competition') === tt.competition && col(m, 'season') === tt.season && col(m, 'homeGoals') !== null).map(m => [col(m, 'homeGoals'), col(m, 'awayGoals')]);
+    const pts = ms.reduce((s, [h, a]) => s + (h === a ? 2 : 3), 0);
     // deductions applied (verified season revisions only) are the only difference from 3 / 2 points per match
     assert.equal(tt.rows.reduce((s, r) => s + r.points - (r.pointsAdjustment ?? 0), 0), pts, `${tt.competition} ${tt.season}`);
     assert.equal(tt.rows.reduce((s, r) => s + r.goalsFor, 0), tt.rows.reduce((s, r) => s + r.goalsAgainst, 0));
@@ -96,7 +99,7 @@ test('standings: LaLiga 2026/27 uses the approved LANOVA dataset (Málaga 13 pla
   assert.equal(epl.length, 59); assert.ok(epl.every(m => WPEV.rows.find(r => r.matchId === col(m, 'matchId'))?.agrees), 'all 59 Premier League 2026/27 results confirmed cell by cell');
   assert.equal(IN.matches.filter(m => col(m, 'competition') === 'es-laliga' && col(m, 'season') === '2026/27').length, 0, 'LaLiga 2026/27 comes from the approved Spain dataset only');
   if (ok) assert.equal(t2425.status, 'complete'); else { assert.equal(t2425.status, 'incomplete-source'); assert.match(t2425.note, /10 Wikipedia-sourced result\(s\) excluded: provenance not confirmed/); assert.equal(t2425.matchesPlayed, 370); }
-  assert.deepEqual(COV.competitions.map(c => [c.competition, c.completeSeasons, c.seasons]), [['en-premier-league', 14, 15], ['es-laliga', ok ? 14 : 13, 15], ['es-laliga-2', 7, 15], ['it-serie-a', 14, 15], ['en-championship', 12, 15], ['de-bundesliga', 14, 15]]);
+  assert.deepEqual(COV.competitions.map(c => [c.competition, c.completeSeasons, c.seasons]), [['en-premier-league', 14, 15], ['es-laliga', ok ? 14 : 13, 15], ['es-laliga-2', 7, 15], ['it-serie-a', 14, 15], ['en-championship', 14, 15], ['de-bundesliga', 14, 15]]);
 });
 
 test('Premier League ranking rule: points, goal difference, goals scored; remaining ties are shared, never guessed', () => {

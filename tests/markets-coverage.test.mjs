@@ -34,12 +34,13 @@ test('registry: 62 additional clubs (20 Serie A, 24 Championship, 18 Bundesliga)
   const en = CL.clubs.filter(c => c.id.startsWith('en-')); assert.equal(new Set(en.map(c => c.id)).size, en.length);
 });
 
-test('history: 2012/13–2026/27; Championship 2016/17 and 2017/18 not in the source; play-off matches excluded', () => {
+test('history: 2012/13–2026/27 complete in all three; Championship 2016/17 and 2017/18 from two agreeing sources; play-off matches excluded', () => {
   for (const c of NEW) assert.equal(ST.tables.filter(t => t.competition === c).length, 15);
-  assert.deepEqual(['2016/17', '2017/18'].map(s => T('en-championship', s).status), ['unavailable', 'unavailable']);
+  assert.deepEqual(['2016/17', '2017/18'].map(s => [T('en-championship', s).status, T('en-championship', s).matchesPlayed, T('en-championship', s).provenance.quality, T('en-championship', s).crossCheck.status]), [['complete', 552, 'VERIFIED', 'agrees'], ['complete', 552, 'VERIFIED', 'agrees']]);
+  for (const [s, n, p] of [['2016/17', 'Newcastle United', 94], ['2017/18', 'Wolverhampton Wanderers', 99]]) { const r = T('en-championship', s).rows[0]; assert.ok(r.name.startsWith(n), r.name); assert.equal(r.points, p, `independent: ${s} champion's points`); }
   for (const s of ['2021/22', '2022/23', '2023/24', '2024/25', '2025/26']) { const t = T('en-championship', s); assert.equal(t.matchesPlayed, 552); assert.match(t.note, /5 play-off match\(es\) excluded/); }
   for (const [c, n] of [['it-serie-a', 380], ['de-bundesliga', 306]]) for (const t of ST.tables.filter(x => x.competition === c && x.status === 'complete')) assert.equal(t.matchesPlayed, n);
-  assert.deepEqual(COV.competitions.filter(c => NEW.includes(c.competition)).map(c => [c.competition, c.completeSeasons, c.unavailableSeasons]), [['it-serie-a', 14, []], ['en-championship', 12, ['2016/17', '2017/18']], ['de-bundesliga', 14, []]]);
+  assert.deepEqual(COV.competitions.filter(c => NEW.includes(c.competition)).map(c => [c.competition, c.completeSeasons, c.unavailableSeasons]), [['it-serie-a', 14, []], ['en-championship', 14, []], ['de-bundesliga', 14, []]]);
 });
 
 test('independent check: champions and points of known final tables', () => {
@@ -74,6 +75,10 @@ test('ranking rules: FIGC uses head-to-head (as RFEF), DFL goal difference first
   const tie = computeTable('figc', ['A', 'B'], [{h: 'A', a: 'B', hg: 1, ag: 1}, {h: 'B', a: 'A', hg: 1, ag: 1}]);
   assert.deepEqual(tie.unresolved[0].positions, [1, 2]); assert.match(tie.rows[0].decidedBy, /drawing of lots or play-off/);
   assert.equal(computeTable('dfl', ['A', 'B'], [], {A: -3}).rows[1].points, -3, 'adjustments apply to every rule');
+  // FIGC from 2022/23: two clubs level on points at the relegation boundary go to a play-off (not in the data) → shared
+  const t2223 = T('it-serie-a', '2022/23'), ver = row(t2223, 'Hellas Verona'), spe = row(t2223, 'Spezia');
+  assert.deepEqual([ver.points, spe.points, ver.sharedPositions, spe.sharedPositions], [31, 31, [17, 18], [17, 18]]); assert.equal(t2223.crossCheck.status, 'agrees');
+  assert.ok(T('it-serie-a', '2012/13').rows.every(r => !/play-off match required/.test(r.decidedBy ?? '')), 'before 2022/23 head-to-head still decides');
   for (const r of ['figc', 'dfl']) assert.ok(RULES[r]);
 });
 
@@ -82,7 +87,8 @@ test('promotions and relegations are derived from season membership, direction o
   assert.deepEqual(m.entered.filter(x => /premier-league/.test(x.from)).map(x => x.name.split(' ')[0]).sort(), ['Queens', 'Reading', 'Wigan']);
   assert.deepEqual(m.left.filter(x => /premier-league/.test(x.to)).map(x => x.name.split(' ')[0]).sort(), ['Cardiff', 'Crystal', 'Hull']);
   for (const c of NEW) { const mm = T(c, '2014/15').movements; assert.equal(mm.status, 'derived'); assert.equal(mm.entered.length, mm.left.length); }
-  assert.equal(T('en-championship', '2018/19').movements.status, 'not available', 'no 2017/18 data: no movement claimed');
+  const b = T('en-championship', '2016/17').movements.entered.find(x => /Burton/.test(x.name)); assert.equal(b.from, 'lower division, not covered (promoted)'); assert.equal(b.wikidataQid, 'Q48929');
+  assert.equal(T('en-championship', '2018/19').movements.status, 'derived');
   assert.ok(CL.historical.clubs.length > 0 && CL.historical.clubs.every(h => h.wikidataQid && h.seasons.length));
 });
 
@@ -124,11 +130,13 @@ test('seasons absent from the release: read from the verified results matrix onl
   assert.deepEqual(sr.pages.map(p => [p.competition, p.season]), [['en-championship', '2016/17'], ['en-championship', '2017/18']], 'only seasons the release does not hold');
   const ix = Object.fromEntries(IN.columns.map((c, i) => [c, i]));
   for (const p of sr.pages) assert.ok(!IN.matches.some(x => x[ix.competition] === p.competition && x[ix.season] === p.season));
-  for (const p of sr.pages.filter(x => !x.usable)) { assert.ok(p.problems.length); assert.equal(T(p.competition, p.season).status, 'unavailable'); }
-  // with an identity for every club, the page becomes usable and complete (in memory only: nothing invented is committed)
-  const wd = J('inputs/wikidata-clubs.cc0.json'); wd.entities.Q0 = {enwiki: 'Burton Albion F.C.', labels: {en: 'test'}, instanceOf: ['Q476028'], country: ['Q145']};
+  for (const p of sr.pages) { assert.ok(p.usable, p.problems.join('; ')); assert.equal(p.matches.length, 552); assert.equal(p.clubs.length, 24); }
+  // the one club the release never lists (Burton Albion) is identified only through its Wikidata entity
+  assert.match(sr.pages[0].clubs.find(c => c.code === 'BRT').matchedVia, /Wikidata Q48929.*a club the release does not list/);
+  // without that entity the seasons are unusable (fail closed)
+  const wd = J('inputs/wikidata-clubs.cc0.json'); delete wd.entities.Q48929;
   const t = seasonResults(p => (p.endsWith('wikidata-clubs.cc0.json') ? Buffer.from(JSON.stringify(wd)) : readFileSync(p))).out.pages;
-  for (const p of t) { assert.ok(p.usable, p.problems.join('; ')); assert.equal(p.matches.length, 552); assert.equal(p.clubs.length, 24); }
+  for (const p of t) { assert.equal(p.usable, false); assert.match(p.problems.join(' '), /Burton Albion F\.C\.\" is not identified/); }
 });
 
 test('second source for the gap seasons: openfootball (CC0, cross-check only) equals the Wikipedia matrix on all 1104 results; one difference makes the page unusable', () => {
@@ -136,11 +144,10 @@ test('second source for the gap seasons: openfootball (CC0, cross-check only) eq
   for (const p of seasonResults().out.pages) assert.deepEqual([p.crossCheck.results, p.crossCheck.agree, p.crossCheck.differ.length, p.crossCheck.unmatched], [552, 552, 0, 0], p.season);
   const reg = J('source-registry.json').sources.find(s => s.id === 'openfootball-england-championship'); assert.equal(reg.rights.status, 'pending-review'); assert.deepEqual(reg.rights.permittedUses, []);
   // with every club identified, a single altered score in the second source (its recorded hash rewritten) is refused
-  const wd = J('inputs/wikidata-clubs.cc0.json'); wd.entities.Q0 = {enwiki: 'Burton Albion F.C.', labels: {en: 'test'}, instanceOf: ['Q476028'], country: ['Q145']};
   const F = 'lanova/markets/data/sources/openfootball/england/2016-17/2-championship.txt', R = 'lanova/markets/data/sources/openfootball/england/retrievals.json';
   const bad = readFileSync(F, 'utf8').replace('Fulham FC                1-0', 'Fulham FC                2-0'), log = JSON.parse(readFileSync(R, 'utf8'));
   log.files[0].sha256 = createHash('sha256').update(bad).digest('hex');
-  const mods = {[F]: bad, [R]: JSON.stringify(log), 'lanova/markets/data/inputs/wikidata-clubs.cc0.json': JSON.stringify(wd)};
+  const mods = {[F]: bad, [R]: JSON.stringify(log)};
   const pg = seasonResults(p => (p in mods ? Buffer.from(mods[p]) : readFileSync(p))).out.pages.find(p => p.season === '2016/17');
   assert.equal(pg.usable, false); assert.equal(pg.crossCheck.differ.length, 1); assert.match(pg.problems.join(' '), /second source disagrees: 1 different/);
 });

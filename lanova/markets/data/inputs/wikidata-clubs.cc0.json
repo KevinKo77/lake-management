@@ -4,7 +4,10 @@
  "source": {
   "api": "https://www.wikidata.org/w/api.php?action=wbgetentities (props labels|aliases|claims|sitelinks; languages en|it|de; sitefilter enwiki)",
   "retrievedAt": "2026-11-30T17:03:14Z",
-  "rawSha256": "22dcebe01e5cd5544c97daf31b4a31551a94c715a5efce78490a3443ce53cfc3"
+  "rawSha256": "22dcebe01e5cd5544c97daf31b4a31551a94c715a5efce78490a3443ce53cfc3",
+  "extraRetrievedAt": "2026-11-30T21:32:29Z",
+  "extraSha256": "acf592549400e910b607667e4181fd915a5b485aa9a4ecc7f92a89e272514537",
+  "extraNote": "clubs linked by a committed Wikipedia results matrix that the release does not list"
  },
  "entities": {
   "Q101859": {
@@ -4443,6 +4446,43 @@
    ],
    "inception": [
     "+1898-00-00T00:00:00Z"
+   ]
+  },
+  "Q48929": {
+   "enwiki": "Burton Albion F.C.",
+   "labels": {
+    "de": "Burton Albion",
+    "en": "Burton Albion F.C.",
+    "it": "Burton Albion Football Club"
+   },
+   "aliases": {
+    "en": [
+     "Albion",
+     "BAFC",
+     "Brewers",
+     "Burton",
+     "Burton Albion",
+     "Burton Albion FC",
+     "Burton Albion Football Club"
+    ]
+   },
+   "officialNames": [
+    {
+     "text": "Burton Albion Football Club",
+     "lang": "en"
+    }
+   ],
+   "instanceOf": [
+    "Q476028"
+   ],
+   "country": [
+    "Q145"
+   ],
+   "homeVenue": [
+    "Q619136"
+   ],
+   "inception": [
+    "+1950-00-00T00:00:00Z"
    ]
   },
   "Q48946": {

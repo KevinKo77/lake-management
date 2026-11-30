@@ -998,16 +998,250 @@
   {
    "competition": "de-bundesliga",
    "season": "2016/17",
-   "revid": 1385970138,
-   "document": "wikipedia:en:2016–17 Bundesliga@1385970138",
-   "file": "lanova/markets/data/sources/wikipedia/deu-bl-2016-1385970138.wikitext",
-   "sha256": "6edcf280c5f86c0b7c00f76abb5e00d6b0cafb3ae1331addb119b26e4bc38469",
+   "revid": 1287145786,
+   "document": "wikipedia:en:Template:2016–17 Bundesliga table@1287145786",
+   "file": "lanova/markets/data/sources/wikipedia/deu-bl-2016-tpl-1287145786.wikitext",
+   "sha256": "464e9aaad4457f39b94086eabe2679b93cb6379bce2e4e63fd3237c86a874a01",
    "adjustments": [],
-   "rows": [],
-   "usable": false,
-   "problems": [
-    "no sports table in the revision"
-   ]
+   "rows": [
+    {
+     "code": "MUN",
+     "position": 1,
+     "link": "FC Bayern Munich",
+     "won": 25,
+     "drawn": 7,
+     "lost": 2,
+     "gf": 89,
+     "ga": 22,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "FC Bayern Munich"
+    },
+    {
+     "code": "RBL",
+     "position": 2,
+     "link": "RB Leipzig",
+     "won": 20,
+     "drawn": 7,
+     "lost": 7,
+     "gf": 66,
+     "ga": 39,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "RB Leipzig"
+    },
+    {
+     "code": "DOR",
+     "position": 3,
+     "link": "Borussia Dortmund",
+     "won": 18,
+     "drawn": 10,
+     "lost": 6,
+     "gf": 72,
+     "ga": 40,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "Borussia Dortmund"
+    },
+    {
+     "code": "HOF",
+     "position": 4,
+     "link": "TSG 1899 Hoffenheim",
+     "won": 16,
+     "drawn": 14,
+     "lost": 4,
+     "gf": 64,
+     "ga": 37,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "TSG 1899 Hoffenheim"
+    },
+    {
+     "code": "KÖL",
+     "position": 5,
+     "link": "1. FC Köln",
+     "won": 12,
+     "drawn": 13,
+     "lost": 9,
+     "gf": 51,
+     "ga": 42,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "1. FC Köln"
+    },
+    {
+     "code": "BSC",
+     "position": 6,
+     "link": "Hertha BSC",
+     "won": 15,
+     "drawn": 4,
+     "lost": 15,
+     "gf": 43,
+     "ga": 47,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "Hertha BSC"
+    },
+    {
+     "code": "FRE",
+     "position": 7,
+     "link": "SC Freiburg",
+     "won": 14,
+     "drawn": 6,
+     "lost": 14,
+     "gf": 42,
+     "ga": 60,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "SC Freiburg"
+    },
+    {
+     "code": "BRE",
+     "position": 8,
+     "link": "SV Werder Bremen",
+     "won": 13,
+     "drawn": 6,
+     "lost": 15,
+     "gf": 61,
+     "ga": 64,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "SV Werder Bremen"
+    },
+    {
+     "code": "MGL",
+     "position": 9,
+     "link": "Borussia Mönchengladbach",
+     "won": 12,
+     "drawn": 9,
+     "lost": 13,
+     "gf": 45,
+     "ga": 49,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "Borussia Mönchengladbach"
+    },
+    {
+     "code": "S04",
+     "position": 10,
+     "link": "FC Schalke 04",
+     "won": 11,
+     "drawn": 10,
+     "lost": 13,
+     "gf": 45,
+     "ga": 40,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "FC Schalke 04"
+    },
+    {
+     "code": "FRA",
+     "position": 11,
+     "link": "Eintracht Frankfurt",
+     "won": 11,
+     "drawn": 9,
+     "lost": 14,
+     "gf": 36,
+     "ga": 43,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "Eintracht Frankfurt"
+    },
+    {
+     "code": "LEV",
+     "position": 12,
+     "link": "Bayer 04 Leverkusen",
+     "won": 11,
+     "drawn": 8,
+     "lost": 15,
+     "gf": 53,
+     "ga": 55,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "Bayer 04 Leverkusen"
+    },
+    {
+     "code": "AUG",
+     "position": 13,
+     "link": "FC Augsburg",
+     "won": 9,
+     "drawn": 11,
+     "lost": 14,
+     "gf": 35,
+     "ga": 51,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "FC Augsburg"
+    },
+    {
+     "code": "HAM",
+     "position": 14,
+     "link": "Hamburger SV",
+     "won": 10,
+     "drawn": 8,
+     "lost": 16,
+     "gf": 33,
+     "ga": 61,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "Hamburger SV"
+    },
+    {
+     "code": "MAI",
+     "position": 15,
+     "link": "1. FSV Mainz 05",
+     "won": 10,
+     "drawn": 7,
+     "lost": 17,
+     "gf": 44,
+     "ga": 55,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "FSV Mainz 05",
+     "matchedVia": "Wikidata Q105254 (enwiki \"1. FSV Mainz 05\")"
+    },
+    {
+     "code": "WOL",
+     "position": 16,
+     "link": "VfL Wolfsburg",
+     "won": 10,
+     "drawn": 7,
+     "lost": 17,
+     "gf": 34,
+     "ga": 52,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "VfL Wolfsburg"
+    },
+    {
+     "code": "ING",
+     "position": 17,
+     "link": "FC Ingolstadt 04",
+     "won": 8,
+     "drawn": 8,
+     "lost": 18,
+     "gf": 36,
+     "ga": 57,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "FC Ingolstadt 04"
+    },
+    {
+     "code": "DAR",
+     "position": 18,
+     "link": "SV Darmstadt 98",
+     "won": 7,
+     "drawn": 4,
+     "lost": 23,
+     "gf": 28,
+     "ga": 63,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "SV Darmstadt 98"
+    }
+   ],
+   "usable": true,
+   "problems": []
   },
   {
    "competition": "de-bundesliga",
@@ -4818,7 +5052,7 @@
      "ga": 40,
      "adjust": 0,
      "adjustParam": null,
-     "club": null
+     "club": "Newcastle United F.C."
     },
     {
      "code": "BHA",
@@ -4831,7 +5065,7 @@
      "ga": 40,
      "adjust": 0,
      "adjustParam": null,
-     "club": null
+     "club": "Brighton & Hove Albion F.C."
     },
     {
      "code": "REA",
@@ -4844,7 +5078,7 @@
      "ga": 64,
      "adjust": 0,
      "adjustParam": null,
-     "club": null
+     "club": "Reading F.C."
     },
     {
      "code": "SHW",
@@ -4857,7 +5091,7 @@
      "ga": 45,
      "adjust": 0,
      "adjustParam": null,
-     "club": null
+     "club": "Sheffield Wednesday F.C."
     },
     {
      "code": "HUD",
@@ -4870,7 +5104,7 @@
      "ga": 58,
      "adjust": 0,
      "adjustParam": null,
-     "club": null
+     "club": "Huddersfield Town A.F.C."
     },
     {
      "code": "FUL",
@@ -4883,7 +5117,7 @@
      "ga": 57,
      "adjust": 0,
      "adjustParam": null,
-     "club": null
+     "club": "Fulham F.C."
     },
     {
      "code": "LEE",
@@ -4896,7 +5130,7 @@
      "ga": 47,
      "adjust": 0,
      "adjustParam": null,
-     "club": null
+     "club": "Leeds United F.C."
     },
     {
      "code": "NOR",
@@ -4909,7 +5143,7 @@
      "ga": 69,
      "adjust": 0,
      "adjustParam": null,
-     "club": null
+     "club": "Norwich City F.C."
     },
     {
      "code": "DER",
@@ -4922,7 +5156,7 @@
      "ga": 50,
      "adjust": 0,
      "adjustParam": null,
-     "club": null
+     "club": "Derby County F.C."
     },
     {
      "code": "BRE",
@@ -4935,7 +5169,7 @@
      "ga": 65,
      "adjust": 0,
      "adjustParam": null,
-     "club": null
+     "club": "Brentford F.C."
     },
     {
      "code": "PNE",
@@ -4948,7 +5182,7 @@
      "ga": 63,
      "adjust": 0,
      "adjustParam": null,
-     "club": null
+     "club": "Preston North End F.C."
     },
     {
      "code": "CAR",
@@ -4961,7 +5195,7 @@
      "ga": 61,
      "adjust": 0,
      "adjustParam": null,
-     "club": null
+     "club": "Cardiff City F.C."
     },
     {
      "code": "AST",
@@ -4974,7 +5208,7 @@
      "ga": 48,
      "adjust": 0,
      "adjustParam": null,
-     "club": null
+     "club": "Aston Villa F.C."
     },
     {
      "code": "BAR",
@@ -4987,7 +5221,7 @@
      "ga": 67,
      "adjust": 0,
      "adjustParam": null,
-     "club": null
+     "club": "Barnsley F.C."
     },
     {
      "code": "WOL",
@@ -5000,7 +5234,7 @@
      "ga": 58,
      "adjust": 0,
      "adjustParam": null,
-     "club": null
+     "club": "Wolverhampton Wanderers F.C."
     },
     {
      "code": "IPS",
@@ -5013,7 +5247,7 @@
      "ga": 58,
      "adjust": 0,
      "adjustParam": null,
-     "club": null
+     "club": "Ipswich Town F.C."
     },
     {
      "code": "BRI",
@@ -5026,7 +5260,7 @@
      "ga": 66,
      "adjust": 0,
      "adjustParam": null,
-     "club": null
+     "club": "Bristol City F.C."
     },
     {
      "code": "QPR",
@@ -5039,7 +5273,7 @@
      "ga": 66,
      "adjust": 0,
      "adjustParam": null,
-     "club": null
+     "club": "Queens Park Rangers F.C."
     },
     {
      "code": "BIR",
@@ -5052,7 +5286,7 @@
      "ga": 64,
      "adjust": 0,
      "adjustParam": null,
-     "club": null
+     "club": "Birmingham City F.C."
     },
     {
      "code": "BRT",
@@ -5065,7 +5299,7 @@
      "ga": 63,
      "adjust": 0,
      "adjustParam": null,
-     "club": null
+     "club": "Burton Albion F.C."
     },
     {
      "code": "NOT",
@@ -5078,7 +5312,7 @@
      "ga": 72,
      "adjust": 0,
      "adjustParam": null,
-     "club": null
+     "club": "Nottingham Forest F.C."
     },
     {
      "code": "BLB",
@@ -5091,7 +5325,7 @@
      "ga": 65,
      "adjust": 0,
      "adjustParam": null,
-     "club": null
+     "club": "Blackburn Rovers F.C."
     },
     {
      "code": "WIG",
@@ -5104,7 +5338,7 @@
      "ga": 57,
      "adjust": 0,
      "adjustParam": null,
-     "club": null
+     "club": "Wigan Athletic F.C."
     },
     {
      "code": "ROT",
@@ -5117,37 +5351,11 @@
      "ga": 98,
      "adjust": 0,
      "adjustParam": null,
-     "club": null
+     "club": "Rotherham United F.C."
     }
    ],
-   "usable": false,
-   "problems": [
-    "NEW: \"Newcastle United F.C.\" does not match a club of the release for en-championship 2016/17",
-    "BHA: \"Brighton & Hove Albion F.C.\" does not match a club of the release for en-championship 2016/17",
-    "REA: \"Reading F.C.\" does not match a club of the release for en-championship 2016/17",
-    "SHW: \"Sheffield Wednesday F.C.\" does not match a club of the release for en-championship 2016/17",
-    "HUD: \"Huddersfield Town A.F.C.\" does not match a club of the release for en-championship 2016/17",
-    "FUL: \"Fulham F.C.\" does not match a club of the release for en-championship 2016/17",
-    "LEE: \"Leeds United F.C.\" does not match a club of the release for en-championship 2016/17",
-    "NOR: \"Norwich City F.C.\" does not match a club of the release for en-championship 2016/17",
-    "DER: \"Derby County F.C.\" does not match a club of the release for en-championship 2016/17",
-    "BRE: \"Brentford F.C.\" does not match a club of the release for en-championship 2016/17",
-    "PNE: \"Preston North End F.C.\" does not match a club of the release for en-championship 2016/17",
-    "CAR: \"Cardiff City F.C.\" does not match a club of the release for en-championship 2016/17",
-    "AST: \"Aston Villa F.C.\" does not match a club of the release for en-championship 2016/17",
-    "BAR: \"Barnsley F.C.\" does not match a club of the release for en-championship 2016/17",
-    "WOL: \"Wolverhampton Wanderers F.C.\" does not match a club of the release for en-championship 2016/17",
-    "IPS: \"Ipswich Town F.C.\" does not match a club of the release for en-championship 2016/17",
-    "BRI: \"Bristol City F.C.\" does not match a club of the release for en-championship 2016/17",
-    "QPR: \"Queens Park Rangers F.C.\" does not match a club of the release for en-championship 2016/17",
-    "BIR: \"Birmingham City F.C.\" does not match a club of the release for en-championship 2016/17",
-    "BRT: \"Burton Albion F.C.\" does not match a club of the release for en-championship 2016/17",
-    "NOT: \"Nottingham Forest F.C.\" does not match a club of the release for en-championship 2016/17",
-    "BLB: \"Blackburn Rovers F.C.\" does not match a club of the release for en-championship 2016/17",
-    "WIG: \"Wigan Athletic F.C.\" does not match a club of the release for en-championship 2016/17",
-    "ROT: \"Rotherham United F.C.\" does not match a club of the release for en-championship 2016/17",
-    "24 rows in the table, 0 clubs in the release"
-   ]
+   "usable": true,
+   "problems": []
   },
   {
    "competition": "en-championship",
@@ -5169,7 +5377,7 @@
      "ga": 39,
      "adjust": 0,
      "adjustParam": null,
-     "club": null
+     "club": "Wolverhampton Wanderers F.C."
     },
     {
      "code": "CAR",
@@ -5182,7 +5390,7 @@
      "ga": 39,
      "adjust": 0,
      "adjustParam": null,
-     "club": null
+     "club": "Cardiff City F.C."
     },
     {
      "code": "FUL",
@@ -5195,7 +5403,7 @@
      "ga": 46,
      "adjust": 0,
      "adjustParam": null,
-     "club": null
+     "club": "Fulham F.C."
     },
     {
      "code": "AST",
@@ -5208,7 +5416,7 @@
      "ga": 42,
      "adjust": 0,
      "adjustParam": null,
-     "club": null
+     "club": "Aston Villa F.C."
     },
     {
      "code": "MID",
@@ -5221,7 +5429,7 @@
      "ga": 45,
      "adjust": 0,
      "adjustParam": null,
-     "club": null
+     "club": "Middlesbrough F.C."
     },
     {
      "code": "DER",
@@ -5234,7 +5442,7 @@
      "ga": 48,
      "adjust": 0,
      "adjustParam": null,
-     "club": null
+     "club": "Derby County F.C."
     },
     {
      "code": "PNE",
@@ -5247,7 +5455,7 @@
      "ga": 46,
      "adjust": 0,
      "adjustParam": null,
-     "club": null
+     "club": "Preston North End F.C."
     },
     {
      "code": "MIL",
@@ -5260,7 +5468,7 @@
      "ga": 45,
      "adjust": 0,
      "adjustParam": null,
-     "club": null
+     "club": "Millwall F.C."
     },
     {
      "code": "BRE",
@@ -5273,7 +5481,7 @@
      "ga": 52,
      "adjust": 0,
      "adjustParam": null,
-     "club": null
+     "club": "Brentford F.C."
     },
     {
      "code": "SHU",
@@ -5286,7 +5494,7 @@
      "ga": 55,
      "adjust": 0,
      "adjustParam": null,
-     "club": null
+     "club": "Sheffield United F.C."
     },
     {
      "code": "BRI",
@@ -5299,7 +5507,7 @@
      "ga": 58,
      "adjust": 0,
      "adjustParam": null,
-     "club": null
+     "club": "Bristol City F.C."
     },
     {
      "code": "IPS",
@@ -5312,7 +5520,7 @@
      "ga": 60,
      "adjust": 0,
      "adjustParam": null,
-     "club": null
+     "club": "Ipswich Town F.C."
     },
     {
      "code": "LEE",
@@ -5325,7 +5533,7 @@
      "ga": 64,
      "adjust": 0,
      "adjustParam": null,
-     "club": null
+     "club": "Leeds United F.C."
     },
     {
      "code": "NOR",
@@ -5338,7 +5546,7 @@
      "ga": 60,
      "adjust": 0,
      "adjustParam": null,
-     "club": null
+     "club": "Norwich City F.C."
     },
     {
      "code": "SHW",
@@ -5351,7 +5559,7 @@
      "ga": 60,
      "adjust": 0,
      "adjustParam": null,
-     "club": null
+     "club": "Sheffield Wednesday F.C."
     },
     {
      "code": "QPR",
@@ -5364,7 +5572,7 @@
      "ga": 70,
      "adjust": 0,
      "adjustParam": null,
-     "club": null
+     "club": "Queens Park Rangers F.C."
     },
     {
      "code": "NOT",
@@ -5377,7 +5585,7 @@
      "ga": 65,
      "adjust": 0,
      "adjustParam": null,
-     "club": null
+     "club": "Nottingham Forest F.C."
     },
     {
      "code": "HUL",
@@ -5390,7 +5598,7 @@
      "ga": 70,
      "adjust": 0,
      "adjustParam": null,
-     "club": null
+     "club": "Hull City A.F.C."
     },
     {
      "code": "BIR",
@@ -5403,7 +5611,7 @@
      "ga": 68,
      "adjust": 0,
      "adjustParam": null,
-     "club": null
+     "club": "Birmingham City F.C."
     },
     {
      "code": "REA",
@@ -5416,7 +5624,7 @@
      "ga": 70,
      "adjust": 0,
      "adjustParam": null,
-     "club": null
+     "club": "Reading F.C."
     },
     {
      "code": "BOL",
@@ -5429,7 +5637,7 @@
      "ga": 74,
      "adjust": 0,
      "adjustParam": null,
-     "club": null
+     "club": "Bolton Wanderers F.C."
     },
     {
      "code": "BAR",
@@ -5442,7 +5650,7 @@
      "ga": 72,
      "adjust": 0,
      "adjustParam": null,
-     "club": null
+     "club": "Barnsley F.C."
     },
     {
      "code": "BRT",
@@ -5455,7 +5663,7 @@
      "ga": 81,
      "adjust": 0,
      "adjustParam": null,
-     "club": null
+     "club": "Burton Albion F.C."
     },
     {
      "code": "SUN",
@@ -5468,37 +5676,11 @@
      "ga": 80,
      "adjust": 0,
      "adjustParam": null,
-     "club": null
+     "club": "Sunderland A.F.C."
     }
    ],
-   "usable": false,
-   "problems": [
-    "WOL: \"Wolverhampton Wanderers F.C.\" does not match a club of the release for en-championship 2017/18",
-    "CAR: \"Cardiff City F.C.\" does not match a club of the release for en-championship 2017/18",
-    "FUL: \"Fulham F.C.\" does not match a club of the release for en-championship 2017/18",
-    "AST: \"Aston Villa F.C.\" does not match a club of the release for en-championship 2017/18",
-    "MID: \"Middlesbrough F.C.\" does not match a club of the release for en-championship 2017/18",
-    "DER: \"Derby County F.C.\" does not match a club of the release for en-championship 2017/18",
-    "PNE: \"Preston North End F.C.\" does not match a club of the release for en-championship 2017/18",
-    "MIL: \"Millwall F.C.\" does not match a club of the release for en-championship 2017/18",
-    "BRE: \"Brentford F.C.\" does not match a club of the release for en-championship 2017/18",
-    "SHU: \"Sheffield United F.C.\" does not match a club of the release for en-championship 2017/18",
-    "BRI: \"Bristol City F.C.\" does not match a club of the release for en-championship 2017/18",
-    "IPS: \"Ipswich Town F.C.\" does not match a club of the release for en-championship 2017/18",
-    "LEE: \"Leeds United F.C.\" does not match a club of the release for en-championship 2017/18",
-    "NOR: \"Norwich City F.C.\" does not match a club of the release for en-championship 2017/18",
-    "SHW: \"Sheffield Wednesday F.C.\" does not match a club of the release for en-championship 2017/18",
-    "QPR: \"Queens Park Rangers F.C.\" does not match a club of the release for en-championship 2017/18",
-    "NOT: \"Nottingham Forest F.C.\" does not match a club of the release for en-championship 2017/18",
-    "HUL: \"Hull City A.F.C.\" does not match a club of the release for en-championship 2017/18",
-    "BIR: \"Birmingham City F.C.\" does not match a club of the release for en-championship 2017/18",
-    "REA: \"Reading F.C.\" does not match a club of the release for en-championship 2017/18",
-    "BOL: \"Bolton Wanderers F.C.\" does not match a club of the release for en-championship 2017/18",
-    "BAR: \"Barnsley F.C.\" does not match a club of the release for en-championship 2017/18",
-    "BRT: \"Burton Albion F.C.\" does not match a club of the release for en-championship 2017/18",
-    "SUN: \"Sunderland A.F.C.\" does not match a club of the release for en-championship 2017/18",
-    "24 rows in the table, 0 clubs in the release"
-   ]
+   "usable": true,
+   "problems": []
   },
   {
    "competition": "en-championship",
@@ -9957,100 +10139,1982 @@
   {
    "competition": "it-serie-a",
    "season": "2017/18",
-   "revid": 1383809025,
-   "document": "wikipedia:en:2017–18 Serie A@1383809025",
-   "file": "lanova/markets/data/sources/wikipedia/ita-sa-2017-1383809025.wikitext",
-   "sha256": "4e5fa71fb0adecc71d37c53c9e4f23ada51aa3a5c009ac9c072528392d5da3bd",
+   "revid": 1386553866,
+   "document": "wikipedia:en:Template:2017–18 Serie A table@1386553866",
+   "file": "lanova/markets/data/sources/wikipedia/ita-sa-2017-tpl-1386553866.wikitext",
+   "sha256": "7b75f435c3b8c352b54dd06a07f52518d4f57cb47160c09f59a60043920dd671",
    "adjustments": [],
-   "rows": [],
-   "usable": false,
-   "problems": [
-    "no sports table in the revision"
-   ]
+   "rows": [
+    {
+     "code": "JUV",
+     "position": 1,
+     "link": "Juventus F.C.",
+     "won": 30,
+     "drawn": 5,
+     "lost": 3,
+     "gf": 86,
+     "ga": 24,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "Juventus FC",
+     "matchedVia": "Wikidata Q1422 (enwiki \"Juventus FC\", same title up to punctuation as \"Juventus F.C.\")"
+    },
+    {
+     "code": "NAP",
+     "position": 2,
+     "link": "S.S.C. Napoli",
+     "won": 28,
+     "drawn": 7,
+     "lost": 3,
+     "gf": 77,
+     "ga": 29,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "SSC Napoli",
+     "matchedVia": "Wikidata Q2641 (enwiki \"SSC Napoli\", same title up to punctuation as \"S.S.C. Napoli\")"
+    },
+    {
+     "code": "ROM",
+     "position": 3,
+     "link": "A.S. Roma",
+     "won": 23,
+     "drawn": 8,
+     "lost": 7,
+     "gf": 61,
+     "ga": 28,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "AS Roma",
+     "matchedVia": "Wikidata Q2739 (enwiki \"AS Roma\", same title up to punctuation as \"A.S. Roma\")"
+    },
+    {
+     "code": "INT",
+     "position": 4,
+     "link": "Inter Milan",
+     "won": 20,
+     "drawn": 12,
+     "lost": 6,
+     "gf": 66,
+     "ga": 30,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "Inter Milan"
+    },
+    {
+     "code": "LAZ",
+     "position": 5,
+     "link": "S.S. Lazio",
+     "won": 21,
+     "drawn": 9,
+     "lost": 8,
+     "gf": 89,
+     "ga": 49,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "SS Lazio",
+     "matchedVia": "Wikidata Q2609 (enwiki \"SS Lazio\", same title up to punctuation as \"S.S. Lazio\")"
+    },
+    {
+     "code": "MIL",
+     "position": 6,
+     "link": "A.C. Milan",
+     "won": 18,
+     "drawn": 10,
+     "lost": 10,
+     "gf": 56,
+     "ga": 42,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "AC Milan",
+     "matchedVia": "Wikidata Q1543 (enwiki \"AC Milan\", same title up to punctuation as \"A.C. Milan\")"
+    },
+    {
+     "code": "ATA",
+     "position": 7,
+     "link": "Atalanta B.C.",
+     "won": 16,
+     "drawn": 12,
+     "lost": 10,
+     "gf": 57,
+     "ga": 39,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "Atalanta BC",
+     "matchedVia": "Wikidata Q1886 (enwiki \"Atalanta BC\", same title up to punctuation as \"Atalanta B.C.\")"
+    },
+    {
+     "code": "FIO",
+     "position": 8,
+     "link": "ACF Fiorentina",
+     "won": 16,
+     "drawn": 9,
+     "lost": 13,
+     "gf": 54,
+     "ga": 46,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "ACF Fiorentina"
+    },
+    {
+     "code": "TOR",
+     "position": 9,
+     "link": "Torino F.C.",
+     "won": 13,
+     "drawn": 15,
+     "lost": 10,
+     "gf": 54,
+     "ga": 46,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "Torino F.C."
+    },
+    {
+     "code": "SAM",
+     "position": 10,
+     "link": "UC Sampdoria",
+     "won": 16,
+     "drawn": 6,
+     "lost": 16,
+     "gf": 56,
+     "ga": 60,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "UC Sampdoria"
+    },
+    {
+     "code": "SAS",
+     "position": 11,
+     "link": "US Sassuolo Calcio",
+     "won": 11,
+     "drawn": 10,
+     "lost": 17,
+     "gf": 29,
+     "ga": 59,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "U.S. Sassuolo Calcio",
+     "matchedVia": "Wikidata Q8603 (enwiki \"US Sassuolo Calcio\")"
+    },
+    {
+     "code": "GEN",
+     "position": 12,
+     "link": "Genoa C.F.C.",
+     "won": 11,
+     "drawn": 8,
+     "lost": 19,
+     "gf": 33,
+     "ga": 43,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "Genoa CFC",
+     "matchedVia": "Wikidata Q2074 (enwiki \"Genoa CFC\", same title up to punctuation as \"Genoa C.F.C.\")"
+    },
+    {
+     "code": "CHV",
+     "position": 13,
+     "link": "A.C. ChievoVerona",
+     "won": 10,
+     "drawn": 10,
+     "lost": 18,
+     "gf": 36,
+     "ga": 59,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "AC ChievoVerona",
+     "matchedVia": "Wikidata Q2037 (enwiki \"AC ChievoVerona\", same title up to punctuation as \"A.C. ChievoVerona\")"
+    },
+    {
+     "code": "UDI",
+     "position": 14,
+     "link": "Udinese Calcio",
+     "won": 12,
+     "drawn": 4,
+     "lost": 22,
+     "gf": 48,
+     "ga": 63,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "Udinese Calcio"
+    },
+    {
+     "code": "BOL",
+     "position": 15,
+     "link": "Bologna F.C. 1909",
+     "won": 11,
+     "drawn": 6,
+     "lost": 21,
+     "gf": 40,
+     "ga": 52,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "Bologna FC 1909",
+     "matchedVia": "Wikidata Q1893 (enwiki \"Bologna FC 1909\", same title up to punctuation as \"Bologna F.C. 1909\")"
+    },
+    {
+     "code": "CAG",
+     "position": 16,
+     "link": "Cagliari Calcio",
+     "won": 11,
+     "drawn": 6,
+     "lost": 21,
+     "gf": 33,
+     "ga": 61,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "Cagliari Calcio"
+    },
+    {
+     "code": "SPA",
+     "position": 17,
+     "link": "S.P.A.L.",
+     "won": 8,
+     "drawn": 14,
+     "lost": 16,
+     "gf": 39,
+     "ga": 59,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "S.P.A.L."
+    },
+    {
+     "code": "CRO",
+     "position": 18,
+     "link": "F.C. Crotone",
+     "won": 9,
+     "drawn": 8,
+     "lost": 21,
+     "gf": 40,
+     "ga": 66,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "F.C. Crotone"
+    },
+    {
+     "code": "HEL",
+     "position": 19,
+     "link": "Hellas Verona F.C.",
+     "won": 7,
+     "drawn": 4,
+     "lost": 27,
+     "gf": 30,
+     "ga": 78,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "Hellas Verona F.C."
+    },
+    {
+     "code": "BEN",
+     "position": 20,
+     "link": "Benevento Calcio",
+     "won": 6,
+     "drawn": 3,
+     "lost": 29,
+     "gf": 33,
+     "ga": 84,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "Benevento Calcio"
+    }
+   ],
+   "usable": true,
+   "problems": []
   },
   {
    "competition": "it-serie-a",
    "season": "2018/19",
-   "revid": 1380540864,
-   "document": "wikipedia:en:2018–19 Serie A@1380540864",
-   "file": "lanova/markets/data/sources/wikipedia/ita-sa-2018-1380540864.wikitext",
-   "sha256": "ea079f456f22d8b5e905d19b78883ee8d641edc6abdaa94a31058cb90d03b63a",
-   "adjustments": [],
-   "rows": [],
-   "usable": false,
-   "problems": [
-    "no sports table in the revision"
-   ]
+   "revid": 1386553953,
+   "document": "wikipedia:en:Template:2018–19 Serie A table@1386553953",
+   "file": "lanova/markets/data/sources/wikipedia/ita-sa-2018-tpl-1386553953.wikitext",
+   "sha256": "2c78de75e3acb0eb93fc85f423aa1795dc78d1db3e793dfe54836f359827a088",
+   "adjustments": [
+    {
+     "club": "AC ChievoVerona",
+     "code": "CHI",
+     "points": -3,
+     "locator": "adjust_points_CHI"
+    }
+   ],
+   "rows": [
+    {
+     "code": "JUV",
+     "position": 1,
+     "link": "Juventus F.C.",
+     "won": 28,
+     "drawn": 6,
+     "lost": 4,
+     "gf": 70,
+     "ga": 30,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "Juventus FC",
+     "matchedVia": "Wikidata Q1422 (enwiki \"Juventus FC\", same title up to punctuation as \"Juventus F.C.\")"
+    },
+    {
+     "code": "NAP",
+     "position": 2,
+     "link": "S.S.C. Napoli",
+     "won": 24,
+     "drawn": 7,
+     "lost": 7,
+     "gf": 74,
+     "ga": 36,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "SSC Napoli",
+     "matchedVia": "Wikidata Q2641 (enwiki \"SSC Napoli\", same title up to punctuation as \"S.S.C. Napoli\")"
+    },
+    {
+     "code": "ATA",
+     "position": 3,
+     "link": "Atalanta B.C.",
+     "won": 20,
+     "drawn": 9,
+     "lost": 9,
+     "gf": 77,
+     "ga": 46,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "Atalanta BC",
+     "matchedVia": "Wikidata Q1886 (enwiki \"Atalanta BC\", same title up to punctuation as \"Atalanta B.C.\")"
+    },
+    {
+     "code": "INT",
+     "position": 4,
+     "link": "Inter Milan",
+     "won": 20,
+     "drawn": 9,
+     "lost": 9,
+     "gf": 57,
+     "ga": 33,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "Inter Milan"
+    },
+    {
+     "code": "MIL",
+     "position": 5,
+     "link": "A.C. Milan",
+     "won": 19,
+     "drawn": 11,
+     "lost": 8,
+     "gf": 55,
+     "ga": 36,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "AC Milan",
+     "matchedVia": "Wikidata Q1543 (enwiki \"AC Milan\", same title up to punctuation as \"A.C. Milan\")"
+    },
+    {
+     "code": "ROM",
+     "position": 6,
+     "link": "A.S. Roma",
+     "won": 18,
+     "drawn": 12,
+     "lost": 8,
+     "gf": 66,
+     "ga": 48,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "AS Roma",
+     "matchedVia": "Wikidata Q2739 (enwiki \"AS Roma\", same title up to punctuation as \"A.S. Roma\")"
+    },
+    {
+     "code": "TOR",
+     "position": 7,
+     "link": "Torino F.C.",
+     "won": 16,
+     "drawn": 15,
+     "lost": 7,
+     "gf": 52,
+     "ga": 37,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "Torino F.C."
+    },
+    {
+     "code": "LAZ",
+     "position": 8,
+     "link": "S.S. Lazio",
+     "won": 17,
+     "drawn": 8,
+     "lost": 13,
+     "gf": 56,
+     "ga": 46,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "SS Lazio",
+     "matchedVia": "Wikidata Q2609 (enwiki \"SS Lazio\", same title up to punctuation as \"S.S. Lazio\")"
+    },
+    {
+     "code": "SAM",
+     "position": 9,
+     "link": "UC Sampdoria",
+     "won": 15,
+     "drawn": 8,
+     "lost": 15,
+     "gf": 60,
+     "ga": 51,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "UC Sampdoria"
+    },
+    {
+     "code": "BOL",
+     "position": 10,
+     "link": "Bologna F.C. 1909",
+     "won": 11,
+     "drawn": 11,
+     "lost": 16,
+     "gf": 48,
+     "ga": 56,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "Bologna FC 1909",
+     "matchedVia": "Wikidata Q1893 (enwiki \"Bologna FC 1909\", same title up to punctuation as \"Bologna F.C. 1909\")"
+    },
+    {
+     "code": "SAS",
+     "position": 11,
+     "link": "US Sassuolo Calcio",
+     "won": 9,
+     "drawn": 16,
+     "lost": 13,
+     "gf": 53,
+     "ga": 60,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "U.S. Sassuolo Calcio",
+     "matchedVia": "Wikidata Q8603 (enwiki \"US Sassuolo Calcio\")"
+    },
+    {
+     "code": "UDI",
+     "position": 12,
+     "link": "Udinese Calcio",
+     "won": 11,
+     "drawn": 10,
+     "lost": 17,
+     "gf": 39,
+     "ga": 53,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "Udinese Calcio"
+    },
+    {
+     "code": "SPA",
+     "position": 13,
+     "link": "S.P.A.L.",
+     "won": 11,
+     "drawn": 9,
+     "lost": 18,
+     "gf": 44,
+     "ga": 56,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "S.P.A.L."
+    },
+    {
+     "code": "PAR",
+     "position": 14,
+     "link": "Parma Calcio 1913",
+     "won": 10,
+     "drawn": 11,
+     "lost": 17,
+     "gf": 41,
+     "ga": 61,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "Parma FC",
+     "matchedVia": "Wikidata Q2693 (enwiki \"Parma Calcio 1913\")"
+    },
+    {
+     "code": "CAG",
+     "position": 15,
+     "link": "Cagliari Calcio",
+     "won": 10,
+     "drawn": 11,
+     "lost": 17,
+     "gf": 36,
+     "ga": 54,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "Cagliari Calcio"
+    },
+    {
+     "code": "FIO",
+     "position": 16,
+     "link": "ACF Fiorentina",
+     "won": 8,
+     "drawn": 17,
+     "lost": 13,
+     "gf": 47,
+     "ga": 45,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "ACF Fiorentina"
+    },
+    {
+     "code": "GEN",
+     "position": 17,
+     "link": "Genoa C.F.C.",
+     "won": 8,
+     "drawn": 14,
+     "lost": 16,
+     "gf": 39,
+     "ga": 57,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "Genoa CFC",
+     "matchedVia": "Wikidata Q2074 (enwiki \"Genoa CFC\", same title up to punctuation as \"Genoa C.F.C.\")"
+    },
+    {
+     "code": "EMP",
+     "position": 18,
+     "link": "Empoli F.C.",
+     "won": 10,
+     "drawn": 8,
+     "lost": 20,
+     "gf": 51,
+     "ga": 70,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "Empoli F.C."
+    },
+    {
+     "code": "FRO",
+     "position": 19,
+     "link": "Frosinone Calcio",
+     "won": 5,
+     "drawn": 10,
+     "lost": 23,
+     "gf": 29,
+     "ga": 69,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "Frosinone Calcio"
+    },
+    {
+     "code": "CHI",
+     "position": 20,
+     "link": "A.C. ChievoVerona",
+     "won": 2,
+     "drawn": 14,
+     "lost": 22,
+     "gf": 25,
+     "ga": 75,
+     "adjust": -3,
+     "adjustParam": "adjust_points",
+     "club": "AC ChievoVerona",
+     "matchedVia": "Wikidata Q2037 (enwiki \"AC ChievoVerona\", same title up to punctuation as \"A.C. ChievoVerona\")"
+    }
+   ],
+   "usable": true,
+   "problems": []
   },
   {
    "competition": "it-serie-a",
    "season": "2019/20",
-   "revid": 1375932850,
-   "document": "wikipedia:en:2019–20 Serie A@1375932850",
-   "file": "lanova/markets/data/sources/wikipedia/ita-sa-2019-1375932850.wikitext",
-   "sha256": "c1747da3663d2ccb4a9a9ee7b69eaa0b96dac9118d0b1db5e98bd9136900b15c",
+   "revid": 1386554075,
+   "document": "wikipedia:en:Template:2019–20 Serie A table@1386554075",
+   "file": "lanova/markets/data/sources/wikipedia/ita-sa-2019-tpl-1386554075.wikitext",
+   "sha256": "8d0eec2652750b330c5503996ec41e0df459c70598fa32dbe20e581ac223adaf",
    "adjustments": [],
-   "rows": [],
-   "usable": false,
-   "problems": [
-    "no sports table in the revision"
-   ]
+   "rows": [
+    {
+     "code": "JUV",
+     "position": 1,
+     "link": "Juventus FC",
+     "won": 26,
+     "drawn": 5,
+     "lost": 7,
+     "gf": 76,
+     "ga": 43,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "Juventus FC"
+    },
+    {
+     "code": "INT",
+     "position": 2,
+     "link": "Inter Milan",
+     "won": 24,
+     "drawn": 10,
+     "lost": 4,
+     "gf": 81,
+     "ga": 36,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "Inter Milan"
+    },
+    {
+     "code": "ATA",
+     "position": 3,
+     "link": "Atalanta BC",
+     "won": 23,
+     "drawn": 9,
+     "lost": 6,
+     "gf": 98,
+     "ga": 48,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "Atalanta BC"
+    },
+    {
+     "code": "LAZ",
+     "position": 4,
+     "link": "SS Lazio",
+     "won": 24,
+     "drawn": 6,
+     "lost": 8,
+     "gf": 79,
+     "ga": 42,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "SS Lazio"
+    },
+    {
+     "code": "ROM",
+     "position": 5,
+     "link": "AS Roma",
+     "won": 21,
+     "drawn": 7,
+     "lost": 10,
+     "gf": 77,
+     "ga": 51,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "AS Roma"
+    },
+    {
+     "code": "MIL",
+     "position": 6,
+     "link": "AC Milan",
+     "won": 19,
+     "drawn": 9,
+     "lost": 10,
+     "gf": 63,
+     "ga": 46,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "AC Milan"
+    },
+    {
+     "code": "NAP",
+     "position": 7,
+     "link": "SSC Napoli",
+     "won": 18,
+     "drawn": 8,
+     "lost": 12,
+     "gf": 61,
+     "ga": 50,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "SSC Napoli"
+    },
+    {
+     "code": "SAS",
+     "position": 8,
+     "link": "US Sassuolo Calcio",
+     "won": 14,
+     "drawn": 9,
+     "lost": 15,
+     "gf": 69,
+     "ga": 63,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "U.S. Sassuolo Calcio",
+     "matchedVia": "Wikidata Q8603 (enwiki \"US Sassuolo Calcio\")"
+    },
+    {
+     "code": "HEL",
+     "position": 9,
+     "link": "Hellas Verona FC",
+     "won": 12,
+     "drawn": 13,
+     "lost": 13,
+     "gf": 47,
+     "ga": 51,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "Hellas Verona F.C.",
+     "matchedVia": "Wikidata Q8639 (enwiki \"Hellas Verona FC\")"
+    },
+    {
+     "code": "FIO",
+     "position": 10,
+     "link": "ACF Fiorentina",
+     "won": 12,
+     "drawn": 13,
+     "lost": 13,
+     "gf": 51,
+     "ga": 48,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "ACF Fiorentina"
+    },
+    {
+     "code": "PAR",
+     "position": 11,
+     "link": "Parma Calcio 1913",
+     "won": 14,
+     "drawn": 7,
+     "lost": 17,
+     "gf": 56,
+     "ga": 57,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "Parma FC",
+     "matchedVia": "Wikidata Q2693 (enwiki \"Parma Calcio 1913\")"
+    },
+    {
+     "code": "BOL",
+     "position": 12,
+     "link": "Bologna FC 1909",
+     "won": 12,
+     "drawn": 11,
+     "lost": 15,
+     "gf": 52,
+     "ga": 65,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "Bologna FC 1909"
+    },
+    {
+     "code": "UDI",
+     "position": 13,
+     "link": "Udinese Calcio",
+     "won": 12,
+     "drawn": 9,
+     "lost": 17,
+     "gf": 37,
+     "ga": 51,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "Udinese Calcio"
+    },
+    {
+     "code": "CAG",
+     "position": 14,
+     "link": "Cagliari Calcio",
+     "won": 11,
+     "drawn": 12,
+     "lost": 15,
+     "gf": 52,
+     "ga": 56,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "Cagliari Calcio"
+    },
+    {
+     "code": "SAM",
+     "position": 15,
+     "link": "UC Sampdoria",
+     "won": 12,
+     "drawn": 6,
+     "lost": 20,
+     "gf": 48,
+     "ga": 65,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "UC Sampdoria"
+    },
+    {
+     "code": "TOR",
+     "position": 16,
+     "link": "Torino FC",
+     "won": 11,
+     "drawn": 7,
+     "lost": 20,
+     "gf": 46,
+     "ga": 68,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "Torino F.C.",
+     "matchedVia": "Wikidata Q2768 (enwiki \"Torino FC\")"
+    },
+    {
+     "code": "GEN",
+     "position": 17,
+     "link": "Genoa CFC",
+     "won": 10,
+     "drawn": 9,
+     "lost": 19,
+     "gf": 47,
+     "ga": 73,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "Genoa CFC"
+    },
+    {
+     "code": "LEC",
+     "position": 18,
+     "link": "US Lecce",
+     "won": 9,
+     "drawn": 8,
+     "lost": 21,
+     "gf": 52,
+     "ga": 85,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "US Lecce"
+    },
+    {
+     "code": "BRE",
+     "position": 19,
+     "link": "Brescia Calcio",
+     "won": 6,
+     "drawn": 7,
+     "lost": 25,
+     "gf": 35,
+     "ga": 79,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "Brescia Calcio"
+    },
+    {
+     "code": "SPA",
+     "position": 20,
+     "link": "SPAL",
+     "won": 5,
+     "drawn": 5,
+     "lost": 28,
+     "gf": 27,
+     "ga": 77,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "S.P.A.L.",
+     "matchedVia": "same title up to punctuation (\"SPAL\")"
+    }
+   ],
+   "usable": true,
+   "problems": []
   },
   {
    "competition": "it-serie-a",
    "season": "2020/21",
-   "revid": 1375819828,
-   "document": "wikipedia:en:2020–21 Serie A@1375819828",
-   "file": "lanova/markets/data/sources/wikipedia/ita-sa-2020-1375819828.wikitext",
-   "sha256": "30cf23107ba44af1400bd1c72a2ba82494cd0224c99e4905dca730467ac6948d",
+   "revid": 1386554163,
+   "document": "wikipedia:en:Template:2020–21 Serie A table@1386554163",
+   "file": "lanova/markets/data/sources/wikipedia/ita-sa-2020-tpl-1386554163.wikitext",
+   "sha256": "3732ca2eaccecb4cca276cca317805761f73a43f029f3e693bfc08c195ed063f",
    "adjustments": [],
-   "rows": [],
-   "usable": false,
-   "problems": [
-    "no sports table in the revision"
-   ]
+   "rows": [
+    {
+     "code": "INT",
+     "position": 1,
+     "link": "Inter Milan",
+     "won": 28,
+     "drawn": 7,
+     "lost": 3,
+     "gf": 89,
+     "ga": 35,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "Inter Milan"
+    },
+    {
+     "code": "MIL",
+     "position": 2,
+     "link": "A.C. Milan",
+     "won": 24,
+     "drawn": 7,
+     "lost": 7,
+     "gf": 74,
+     "ga": 41,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "AC Milan",
+     "matchedVia": "Wikidata Q1543 (enwiki \"AC Milan\", same title up to punctuation as \"A.C. Milan\")"
+    },
+    {
+     "code": "ATA",
+     "position": 3,
+     "link": "Atalanta B.C.",
+     "won": 23,
+     "drawn": 9,
+     "lost": 6,
+     "gf": 90,
+     "ga": 47,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "Atalanta BC",
+     "matchedVia": "Wikidata Q1886 (enwiki \"Atalanta BC\", same title up to punctuation as \"Atalanta B.C.\")"
+    },
+    {
+     "code": "JUV",
+     "position": 4,
+     "link": "Juventus F.C.",
+     "won": 23,
+     "drawn": 9,
+     "lost": 6,
+     "gf": 77,
+     "ga": 38,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "Juventus FC",
+     "matchedVia": "Wikidata Q1422 (enwiki \"Juventus FC\", same title up to punctuation as \"Juventus F.C.\")"
+    },
+    {
+     "code": "NAP",
+     "position": 5,
+     "link": "S.S.C. Napoli",
+     "won": 24,
+     "drawn": 5,
+     "lost": 9,
+     "gf": 86,
+     "ga": 41,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "SSC Napoli",
+     "matchedVia": "Wikidata Q2641 (enwiki \"SSC Napoli\", same title up to punctuation as \"S.S.C. Napoli\")"
+    },
+    {
+     "code": "LAZ",
+     "position": 6,
+     "link": "S.S. Lazio",
+     "won": 21,
+     "drawn": 5,
+     "lost": 12,
+     "gf": 61,
+     "ga": 55,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "SS Lazio",
+     "matchedVia": "Wikidata Q2609 (enwiki \"SS Lazio\", same title up to punctuation as \"S.S. Lazio\")"
+    },
+    {
+     "code": "ROM",
+     "position": 7,
+     "link": "A.S. Roma",
+     "won": 18,
+     "drawn": 8,
+     "lost": 12,
+     "gf": 68,
+     "ga": 58,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "AS Roma",
+     "matchedVia": "Wikidata Q2739 (enwiki \"AS Roma\", same title up to punctuation as \"A.S. Roma\")"
+    },
+    {
+     "code": "SAS",
+     "position": 8,
+     "link": "US Sassuolo Calcio",
+     "won": 17,
+     "drawn": 11,
+     "lost": 10,
+     "gf": 64,
+     "ga": 56,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "U.S. Sassuolo Calcio",
+     "matchedVia": "Wikidata Q8603 (enwiki \"US Sassuolo Calcio\")"
+    },
+    {
+     "code": "SAM",
+     "position": 9,
+     "link": "UC Sampdoria",
+     "won": 15,
+     "drawn": 7,
+     "lost": 16,
+     "gf": 52,
+     "ga": 54,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "UC Sampdoria"
+    },
+    {
+     "code": "VER",
+     "position": 10,
+     "link": "Hellas Verona F.C.",
+     "won": 11,
+     "drawn": 12,
+     "lost": 15,
+     "gf": 46,
+     "ga": 48,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "Hellas Verona F.C."
+    },
+    {
+     "code": "GEN",
+     "position": 11,
+     "link": "Genoa C.F.C.",
+     "won": 10,
+     "drawn": 12,
+     "lost": 16,
+     "gf": 47,
+     "ga": 58,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "Genoa CFC",
+     "matchedVia": "Wikidata Q2074 (enwiki \"Genoa CFC\", same title up to punctuation as \"Genoa C.F.C.\")"
+    },
+    {
+     "code": "BOL",
+     "position": 12,
+     "link": "Bologna F.C. 1909",
+     "won": 10,
+     "drawn": 11,
+     "lost": 17,
+     "gf": 51,
+     "ga": 65,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "Bologna FC 1909",
+     "matchedVia": "Wikidata Q1893 (enwiki \"Bologna FC 1909\", same title up to punctuation as \"Bologna F.C. 1909\")"
+    },
+    {
+     "code": "FIO",
+     "position": 13,
+     "link": "ACF Fiorentina",
+     "won": 9,
+     "drawn": 13,
+     "lost": 16,
+     "gf": 47,
+     "ga": 59,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "ACF Fiorentina"
+    },
+    {
+     "code": "UDI",
+     "position": 14,
+     "link": "Udinese Calcio",
+     "won": 10,
+     "drawn": 10,
+     "lost": 18,
+     "gf": 42,
+     "ga": 58,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "Udinese Calcio"
+    },
+    {
+     "code": "SPE",
+     "position": 15,
+     "link": "Spezia Calcio",
+     "won": 9,
+     "drawn": 12,
+     "lost": 17,
+     "gf": 52,
+     "ga": 72,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "Spezia Calcio"
+    },
+    {
+     "code": "CAG",
+     "position": 16,
+     "link": "Cagliari Calcio",
+     "won": 9,
+     "drawn": 10,
+     "lost": 19,
+     "gf": 43,
+     "ga": 59,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "Cagliari Calcio"
+    },
+    {
+     "code": "TOR",
+     "position": 17,
+     "link": "Torino F.C.",
+     "won": 7,
+     "drawn": 16,
+     "lost": 15,
+     "gf": 50,
+     "ga": 69,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "Torino F.C."
+    },
+    {
+     "code": "BEN",
+     "position": 18,
+     "link": "Benevento Calcio",
+     "won": 7,
+     "drawn": 12,
+     "lost": 19,
+     "gf": 40,
+     "ga": 75,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "Benevento Calcio"
+    },
+    {
+     "code": "CRO",
+     "position": 19,
+     "link": "F.C. Crotone",
+     "won": 6,
+     "drawn": 5,
+     "lost": 27,
+     "gf": 45,
+     "ga": 92,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "F.C. Crotone"
+    },
+    {
+     "code": "PAR",
+     "position": 20,
+     "link": "Parma Calcio 1913",
+     "won": 3,
+     "drawn": 11,
+     "lost": 24,
+     "gf": 39,
+     "ga": 83,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "Parma FC",
+     "matchedVia": "Wikidata Q2693 (enwiki \"Parma Calcio 1913\")"
+    }
+   ],
+   "usable": true,
+   "problems": []
   },
   {
    "competition": "it-serie-a",
    "season": "2021/22",
-   "revid": 1376310118,
-   "document": "wikipedia:en:2021–22 Serie A@1376310118",
-   "file": "lanova/markets/data/sources/wikipedia/ita-sa-2021-1376310118.wikitext",
-   "sha256": "62887a020d80a4af0bee0df2f4ccc5c9bba1a5ca6a49855e3c424babccdc18aa",
+   "revid": 1286346285,
+   "document": "wikipedia:en:Template:2021–22 Serie A table@1286346285",
+   "file": "lanova/markets/data/sources/wikipedia/ita-sa-2021-tpl-1286346285.wikitext",
+   "sha256": "2c050ccd26fb9b74edb7670d47fbb73af7698e95af3a6df4ba906ed8ee2d2428",
    "adjustments": [],
-   "rows": [],
-   "usable": false,
-   "problems": [
-    "no sports table in the revision"
-   ]
+   "rows": [
+    {
+     "code": "MIL",
+     "position": 1,
+     "link": "AC Milan",
+     "won": 26,
+     "drawn": 8,
+     "lost": 4,
+     "gf": 69,
+     "ga": 31,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "AC Milan"
+    },
+    {
+     "code": "INT",
+     "position": 2,
+     "link": "Inter Milan",
+     "won": 25,
+     "drawn": 9,
+     "lost": 4,
+     "gf": 84,
+     "ga": 32,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "Inter Milan"
+    },
+    {
+     "code": "NAP",
+     "position": 3,
+     "link": "SSC Napoli",
+     "won": 24,
+     "drawn": 7,
+     "lost": 7,
+     "gf": 74,
+     "ga": 31,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "SSC Napoli"
+    },
+    {
+     "code": "JUV",
+     "position": 4,
+     "link": "Juventus FC",
+     "won": 20,
+     "drawn": 10,
+     "lost": 8,
+     "gf": 57,
+     "ga": 37,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "Juventus FC"
+    },
+    {
+     "code": "LAZ",
+     "position": 5,
+     "link": "SS Lazio",
+     "won": 18,
+     "drawn": 10,
+     "lost": 10,
+     "gf": 77,
+     "ga": 58,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "SS Lazio"
+    },
+    {
+     "code": "ROM",
+     "position": 6,
+     "link": "AS Roma",
+     "won": 18,
+     "drawn": 9,
+     "lost": 11,
+     "gf": 59,
+     "ga": 43,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "AS Roma"
+    },
+    {
+     "code": "FIO",
+     "position": 7,
+     "link": "ACF Fiorentina",
+     "won": 19,
+     "drawn": 5,
+     "lost": 14,
+     "gf": 59,
+     "ga": 51,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "ACF Fiorentina"
+    },
+    {
+     "code": "ATA",
+     "position": 8,
+     "link": "Atalanta BC",
+     "won": 16,
+     "drawn": 11,
+     "lost": 11,
+     "gf": 65,
+     "ga": 48,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "Atalanta BC"
+    },
+    {
+     "code": "VER",
+     "position": 9,
+     "link": "Hellas Verona FC",
+     "won": 14,
+     "drawn": 11,
+     "lost": 13,
+     "gf": 65,
+     "ga": 59,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "Hellas Verona F.C.",
+     "matchedVia": "Wikidata Q8639 (enwiki \"Hellas Verona FC\")"
+    },
+    {
+     "code": "TOR",
+     "position": 10,
+     "link": "Torino FC",
+     "won": 13,
+     "drawn": 11,
+     "lost": 14,
+     "gf": 46,
+     "ga": 41,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "Torino F.C.",
+     "matchedVia": "Wikidata Q2768 (enwiki \"Torino FC\")"
+    },
+    {
+     "code": "SAS",
+     "position": 11,
+     "link": "US Sassuolo Calcio",
+     "won": 13,
+     "drawn": 11,
+     "lost": 14,
+     "gf": 64,
+     "ga": 66,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "U.S. Sassuolo Calcio",
+     "matchedVia": "Wikidata Q8603 (enwiki \"US Sassuolo Calcio\")"
+    },
+    {
+     "code": "UDI",
+     "position": 12,
+     "link": "Udinese Calcio",
+     "won": 11,
+     "drawn": 14,
+     "lost": 13,
+     "gf": 61,
+     "ga": 58,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "Udinese Calcio"
+    },
+    {
+     "code": "BOL",
+     "position": 13,
+     "link": "Bologna FC 1909",
+     "won": 12,
+     "drawn": 10,
+     "lost": 16,
+     "gf": 44,
+     "ga": 55,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "Bologna FC 1909"
+    },
+    {
+     "code": "EMP",
+     "position": 14,
+     "link": "Empoli FC",
+     "won": 10,
+     "drawn": 11,
+     "lost": 17,
+     "gf": 50,
+     "ga": 70,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "Empoli F.C.",
+     "matchedVia": "Wikidata Q6703 (enwiki \"Empoli FC\")"
+    },
+    {
+     "code": "SAM",
+     "position": 15,
+     "link": "UC Sampdoria",
+     "won": 10,
+     "drawn": 6,
+     "lost": 22,
+     "gf": 46,
+     "ga": 63,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "UC Sampdoria"
+    },
+    {
+     "code": "SPE",
+     "position": 16,
+     "link": "Spezia Calcio",
+     "won": 10,
+     "drawn": 6,
+     "lost": 22,
+     "gf": 41,
+     "ga": 71,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "Spezia Calcio"
+    },
+    {
+     "code": "SAL",
+     "position": 17,
+     "link": "US Salernitana 1919",
+     "won": 7,
+     "drawn": 10,
+     "lost": 21,
+     "gf": 33,
+     "ga": 78,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "U.S. Salernitana 1919",
+     "matchedVia": "Wikidata Q847587 (enwiki \"US Salernitana 1919\")"
+    },
+    {
+     "code": "CAG",
+     "position": 18,
+     "link": "Cagliari Calcio",
+     "won": 6,
+     "drawn": 12,
+     "lost": 20,
+     "gf": 34,
+     "ga": 68,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "Cagliari Calcio"
+    },
+    {
+     "code": "GEN",
+     "position": 19,
+     "link": "Genoa CFC",
+     "won": 4,
+     "drawn": 16,
+     "lost": 18,
+     "gf": 27,
+     "ga": 60,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "Genoa CFC"
+    },
+    {
+     "code": "VEN",
+     "position": 20,
+     "link": "Venezia FC",
+     "won": 6,
+     "drawn": 9,
+     "lost": 23,
+     "gf": 34,
+     "ga": 69,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "Venezia F.C.",
+     "matchedVia": "Wikidata Q501245 (enwiki \"Venezia FC\")"
+    }
+   ],
+   "usable": true,
+   "problems": []
   },
   {
    "competition": "it-serie-a",
    "season": "2022/23",
-   "revid": 1372820637,
-   "document": "wikipedia:en:2022–23 Serie A@1372820637",
-   "file": "lanova/markets/data/sources/wikipedia/ita-sa-2022-1372820637.wikitext",
-   "sha256": "07fec532c80df00f900fa55bdff197dd5ab91459a3066efd47bff947b31fb8b5",
-   "adjustments": [],
-   "rows": [],
-   "usable": false,
-   "problems": [
-    "no sports table in the revision"
-   ]
+   "revid": 1385085691,
+   "document": "wikipedia:en:Template:2022–23 Serie A table@1385085691",
+   "file": "lanova/markets/data/sources/wikipedia/ita-sa-2022-tpl-1385085691.wikitext",
+   "sha256": "de3a10b3382d20dbc64d137f0e9784dd8d3f02eb04929d66060b693be4b133c4",
+   "adjustments": [
+    {
+     "club": "Juventus FC",
+     "code": "JUV",
+     "points": -10,
+     "locator": "adjust_points_JUV"
+    }
+   ],
+   "rows": [
+    {
+     "code": "NAP",
+     "position": 1,
+     "link": "SSC Napoli",
+     "won": 28,
+     "drawn": 6,
+     "lost": 4,
+     "gf": 77,
+     "ga": 28,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "SSC Napoli"
+    },
+    {
+     "code": "LAZ",
+     "position": 2,
+     "link": "SS Lazio",
+     "won": 22,
+     "drawn": 8,
+     "lost": 8,
+     "gf": 60,
+     "ga": 30,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "SS Lazio"
+    },
+    {
+     "code": "INT",
+     "position": 3,
+     "link": "Inter Milan",
+     "won": 23,
+     "drawn": 3,
+     "lost": 12,
+     "gf": 71,
+     "ga": 42,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "Inter Milan"
+    },
+    {
+     "code": "MIL",
+     "position": 4,
+     "link": "AC Milan",
+     "won": 20,
+     "drawn": 10,
+     "lost": 8,
+     "gf": 64,
+     "ga": 43,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "AC Milan"
+    },
+    {
+     "code": "ATA",
+     "position": 5,
+     "link": "Atalanta BC",
+     "won": 19,
+     "drawn": 7,
+     "lost": 12,
+     "gf": 66,
+     "ga": 48,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "Atalanta BC"
+    },
+    {
+     "code": "ROM",
+     "position": 6,
+     "link": "AS Roma",
+     "won": 18,
+     "drawn": 9,
+     "lost": 11,
+     "gf": 50,
+     "ga": 38,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "AS Roma"
+    },
+    {
+     "code": "JUV",
+     "position": 7,
+     "link": "Juventus FC",
+     "won": 22,
+     "drawn": 6,
+     "lost": 10,
+     "gf": 56,
+     "ga": 33,
+     "adjust": -10,
+     "adjustParam": "adjust_points",
+     "club": "Juventus FC"
+    },
+    {
+     "code": "FIO",
+     "position": 8,
+     "link": "ACF Fiorentina",
+     "won": 15,
+     "drawn": 11,
+     "lost": 12,
+     "gf": 53,
+     "ga": 43,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "ACF Fiorentina"
+    },
+    {
+     "code": "BOL",
+     "position": 9,
+     "link": "Bologna FC 1909",
+     "won": 14,
+     "drawn": 12,
+     "lost": 12,
+     "gf": 53,
+     "ga": 49,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "Bologna FC 1909"
+    },
+    {
+     "code": "TOR",
+     "position": 10,
+     "link": "Torino FC",
+     "won": 14,
+     "drawn": 11,
+     "lost": 13,
+     "gf": 42,
+     "ga": 41,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "Torino F.C.",
+     "matchedVia": "Wikidata Q2768 (enwiki \"Torino FC\")"
+    },
+    {
+     "code": "MON",
+     "position": 11,
+     "link": "AC Monza",
+     "won": 14,
+     "drawn": 10,
+     "lost": 14,
+     "gf": 48,
+     "ga": 52,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "A.C. Monza",
+     "matchedVia": "Wikidata Q289482 (enwiki \"AC Monza\")"
+    },
+    {
+     "code": "UDI",
+     "position": 12,
+     "link": "Udinese Calcio",
+     "won": 11,
+     "drawn": 13,
+     "lost": 14,
+     "gf": 47,
+     "ga": 48,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "Udinese Calcio"
+    },
+    {
+     "code": "SAS",
+     "position": 13,
+     "link": "US Sassuolo Calcio",
+     "won": 12,
+     "drawn": 9,
+     "lost": 17,
+     "gf": 47,
+     "ga": 61,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "U.S. Sassuolo Calcio",
+     "matchedVia": "Wikidata Q8603 (enwiki \"US Sassuolo Calcio\")"
+    },
+    {
+     "code": "EMP",
+     "position": 14,
+     "link": "Empoli FC",
+     "won": 10,
+     "drawn": 13,
+     "lost": 15,
+     "gf": 37,
+     "ga": 49,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "Empoli F.C.",
+     "matchedVia": "Wikidata Q6703 (enwiki \"Empoli FC\")"
+    },
+    {
+     "code": "SAL",
+     "position": 15,
+     "link": "US Salernitana 1919",
+     "won": 9,
+     "drawn": 15,
+     "lost": 14,
+     "gf": 48,
+     "ga": 62,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "U.S. Salernitana 1919",
+     "matchedVia": "Wikidata Q847587 (enwiki \"US Salernitana 1919\")"
+    },
+    {
+     "code": "LEC",
+     "position": 16,
+     "link": "US Lecce",
+     "won": 8,
+     "drawn": 12,
+     "lost": 18,
+     "gf": 33,
+     "ga": 46,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "US Lecce"
+    },
+    {
+     "code": "VER",
+     "position": 17,
+     "link": "Hellas Verona FC",
+     "won": 7,
+     "drawn": 10,
+     "lost": 21,
+     "gf": 31,
+     "ga": 59,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "Hellas Verona F.C.",
+     "matchedVia": "Wikidata Q8639 (enwiki \"Hellas Verona FC\")"
+    },
+    {
+     "code": "SPE",
+     "position": 18,
+     "link": "Spezia Calcio",
+     "won": 6,
+     "drawn": 13,
+     "lost": 19,
+     "gf": 31,
+     "ga": 62,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "Spezia Calcio"
+    },
+    {
+     "code": "CRE",
+     "position": 19,
+     "link": "US Cremonese",
+     "won": 5,
+     "drawn": 12,
+     "lost": 21,
+     "gf": 36,
+     "ga": 69,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "U.S. Cremonese",
+     "matchedVia": "Wikidata Q759482 (enwiki \"US Cremonese\")"
+    },
+    {
+     "code": "SAM",
+     "position": 20,
+     "link": "UC Sampdoria",
+     "won": 3,
+     "drawn": 10,
+     "lost": 25,
+     "gf": 24,
+     "ga": 71,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "UC Sampdoria"
+    }
+   ],
+   "usable": true,
+   "problems": []
   },
   {
    "competition": "it-serie-a",
    "season": "2023/24",
-   "revid": 1377576935,
-   "document": "wikipedia:en:2023–24 Serie A@1377576935",
-   "file": "lanova/markets/data/sources/wikipedia/ita-sa-2023-1377576935.wikitext",
-   "sha256": "c9f25a465ba8fbbb1a2392f8ab7999ee70afb7654acc609ad060d754adcbfda9",
+   "revid": 1360229651,
+   "document": "wikipedia:en:Template:2023–24 Serie A table@1360229651",
+   "file": "lanova/markets/data/sources/wikipedia/ita-sa-2023-tpl-1360229651.wikitext",
+   "sha256": "665cdb602c6d12615a51ea717007967dd9bcefbf634348c08b6fe201b4e530ea",
    "adjustments": [],
-   "rows": [],
-   "usable": false,
-   "problems": [
-    "no sports table in the revision"
-   ]
+   "rows": [
+    {
+     "code": "INT",
+     "position": 1,
+     "link": "Inter Milan",
+     "won": 29,
+     "drawn": 7,
+     "lost": 2,
+     "gf": 89,
+     "ga": 22,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "Inter Milan"
+    },
+    {
+     "code": "MIL",
+     "position": 2,
+     "link": "AC Milan",
+     "won": 22,
+     "drawn": 9,
+     "lost": 7,
+     "gf": 76,
+     "ga": 49,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "AC Milan"
+    },
+    {
+     "code": "JUV",
+     "position": 3,
+     "link": "Juventus FC",
+     "won": 19,
+     "drawn": 14,
+     "lost": 5,
+     "gf": 54,
+     "ga": 31,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "Juventus FC"
+    },
+    {
+     "code": "ATA",
+     "position": 4,
+     "link": "Atalanta BC",
+     "won": 21,
+     "drawn": 6,
+     "lost": 11,
+     "gf": 72,
+     "ga": 42,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "Atalanta BC"
+    },
+    {
+     "code": "BOL",
+     "position": 5,
+     "link": "Bologna FC 1909",
+     "won": 18,
+     "drawn": 14,
+     "lost": 6,
+     "gf": 54,
+     "ga": 32,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "Bologna FC 1909"
+    },
+    {
+     "code": "ROM",
+     "position": 6,
+     "link": "AS Roma",
+     "won": 18,
+     "drawn": 9,
+     "lost": 11,
+     "gf": 65,
+     "ga": 46,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "AS Roma"
+    },
+    {
+     "code": "LAZ",
+     "position": 7,
+     "link": "SS Lazio",
+     "won": 18,
+     "drawn": 7,
+     "lost": 13,
+     "gf": 49,
+     "ga": 39,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "SS Lazio"
+    },
+    {
+     "code": "FIO",
+     "position": 8,
+     "link": "ACF Fiorentina",
+     "won": 17,
+     "drawn": 9,
+     "lost": 12,
+     "gf": 61,
+     "ga": 46,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "ACF Fiorentina"
+    },
+    {
+     "code": "TOR",
+     "position": 9,
+     "link": "Torino FC",
+     "won": 13,
+     "drawn": 14,
+     "lost": 11,
+     "gf": 36,
+     "ga": 36,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "Torino F.C.",
+     "matchedVia": "Wikidata Q2768 (enwiki \"Torino FC\")"
+    },
+    {
+     "code": "NAP",
+     "position": 10,
+     "link": "SSC Napoli",
+     "won": 13,
+     "drawn": 14,
+     "lost": 11,
+     "gf": 55,
+     "ga": 48,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "SSC Napoli"
+    },
+    {
+     "code": "GEN",
+     "position": 11,
+     "link": "Genoa CFC",
+     "won": 12,
+     "drawn": 13,
+     "lost": 13,
+     "gf": 45,
+     "ga": 45,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "Genoa CFC"
+    },
+    {
+     "code": "MON",
+     "position": 12,
+     "link": "AC Monza",
+     "won": 11,
+     "drawn": 12,
+     "lost": 15,
+     "gf": 39,
+     "ga": 51,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "A.C. Monza",
+     "matchedVia": "Wikidata Q289482 (enwiki \"AC Monza\")"
+    },
+    {
+     "code": "VER",
+     "position": 13,
+     "link": "Hellas Verona FC",
+     "won": 9,
+     "drawn": 11,
+     "lost": 18,
+     "gf": 38,
+     "ga": 51,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "Hellas Verona F.C.",
+     "matchedVia": "Wikidata Q8639 (enwiki \"Hellas Verona FC\")"
+    },
+    {
+     "code": "LEC",
+     "position": 14,
+     "link": "US Lecce",
+     "won": 8,
+     "drawn": 14,
+     "lost": 16,
+     "gf": 32,
+     "ga": 54,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "US Lecce"
+    },
+    {
+     "code": "UDI",
+     "position": 15,
+     "link": "Udinese Calcio",
+     "won": 6,
+     "drawn": 19,
+     "lost": 13,
+     "gf": 37,
+     "ga": 53,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "Udinese Calcio"
+    },
+    {
+     "code": "CAG",
+     "position": 16,
+     "link": "Cagliari Calcio",
+     "won": 8,
+     "drawn": 12,
+     "lost": 18,
+     "gf": 42,
+     "ga": 68,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "Cagliari Calcio"
+    },
+    {
+     "code": "EMP",
+     "position": 17,
+     "link": "Empoli FC",
+     "won": 9,
+     "drawn": 9,
+     "lost": 20,
+     "gf": 29,
+     "ga": 54,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "Empoli F.C.",
+     "matchedVia": "Wikidata Q6703 (enwiki \"Empoli FC\")"
+    },
+    {
+     "code": "FRO",
+     "position": 18,
+     "link": "Frosinone Calcio",
+     "won": 8,
+     "drawn": 11,
+     "lost": 19,
+     "gf": 44,
+     "ga": 69,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "Frosinone Calcio"
+    },
+    {
+     "code": "SAS",
+     "position": 19,
+     "link": "US Sassuolo Calcio",
+     "won": 7,
+     "drawn": 9,
+     "lost": 22,
+     "gf": 43,
+     "ga": 75,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "U.S. Sassuolo Calcio",
+     "matchedVia": "Wikidata Q8603 (enwiki \"US Sassuolo Calcio\")"
+    },
+    {
+     "code": "SAL",
+     "position": 20,
+     "link": "US Salernitana 1919",
+     "won": 2,
+     "drawn": 11,
+     "lost": 25,
+     "gf": 32,
+     "ga": 81,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "U.S. Salernitana 1919",
+     "matchedVia": "Wikidata Q847587 (enwiki \"US Salernitana 1919\")"
+    }
+   ],
+   "usable": true,
+   "problems": []
   },
   {
    "competition": "it-serie-a",
@@ -10334,16 +12398,280 @@
   {
    "competition": "it-serie-a",
    "season": "2025/26",
-   "revid": 1384111201,
-   "document": "wikipedia:en:2025–26 Serie A@1384111201",
-   "file": "lanova/markets/data/sources/wikipedia/ita-sa-2025-1384111201.wikitext",
-   "sha256": "0d9b940657123ffdb6a7253ab6971796abbf168268c8eca5c75d1f87f3efd4fe",
+   "revid": 1381888013,
+   "document": "wikipedia:en:Template:2025–26 Serie A table@1381888013",
+   "file": "lanova/markets/data/sources/wikipedia/ita-sa-2025-tpl-1381888013.wikitext",
+   "sha256": "d1ce4c2feacabb41a2fb8ae8f3cfe1e6d9a9d0814b664b40a88953abf54f5d3c",
    "adjustments": [],
-   "rows": [],
-   "usable": false,
-   "problems": [
-    "no sports table in the revision"
-   ]
+   "rows": [
+    {
+     "code": "INT",
+     "position": 1,
+     "link": "Inter Milan",
+     "won": 27,
+     "drawn": 6,
+     "lost": 5,
+     "gf": 89,
+     "ga": 35,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "Inter Milan"
+    },
+    {
+     "code": "NAP",
+     "position": 2,
+     "link": "SSC Napoli",
+     "won": 23,
+     "drawn": 7,
+     "lost": 8,
+     "gf": 58,
+     "ga": 36,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "SSC Napoli"
+    },
+    {
+     "code": "ROM",
+     "position": 3,
+     "link": "AS Roma",
+     "won": 23,
+     "drawn": 4,
+     "lost": 11,
+     "gf": 59,
+     "ga": 31,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "AS Roma"
+    },
+    {
+     "code": "COM",
+     "position": 4,
+     "link": "Como 1907",
+     "won": 20,
+     "drawn": 11,
+     "lost": 7,
+     "gf": 65,
+     "ga": 29,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "Como 1907"
+    },
+    {
+     "code": "MIL",
+     "position": 5,
+     "link": "AC Milan",
+     "won": 20,
+     "drawn": 10,
+     "lost": 8,
+     "gf": 53,
+     "ga": 35,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "AC Milan"
+    },
+    {
+     "code": "JUV",
+     "position": 6,
+     "link": "Juventus FC",
+     "won": 19,
+     "drawn": 12,
+     "lost": 7,
+     "gf": 61,
+     "ga": 34,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "Juventus FC"
+    },
+    {
+     "code": "ATA",
+     "position": 7,
+     "link": "Atalanta BC",
+     "won": 15,
+     "drawn": 14,
+     "lost": 9,
+     "gf": 51,
+     "ga": 36,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "Atalanta BC"
+    },
+    {
+     "code": "BOL",
+     "position": 8,
+     "link": "Bologna FC 1909",
+     "won": 16,
+     "drawn": 8,
+     "lost": 14,
+     "gf": 49,
+     "ga": 46,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "Bologna FC 1909"
+    },
+    {
+     "code": "LAZ",
+     "position": 9,
+     "link": "SS Lazio",
+     "won": 14,
+     "drawn": 12,
+     "lost": 12,
+     "gf": 41,
+     "ga": 40,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "SS Lazio"
+    },
+    {
+     "code": "UDI",
+     "position": 10,
+     "link": "Udinese Calcio",
+     "won": 14,
+     "drawn": 8,
+     "lost": 16,
+     "gf": 45,
+     "ga": 48,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "Udinese Calcio"
+    },
+    {
+     "code": "SAS",
+     "position": 11,
+     "link": "US Sassuolo Calcio",
+     "won": 14,
+     "drawn": 7,
+     "lost": 17,
+     "gf": 46,
+     "ga": 50,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "U.S. Sassuolo Calcio",
+     "matchedVia": "Wikidata Q8603 (enwiki \"US Sassuolo Calcio\")"
+    },
+    {
+     "code": "TOR",
+     "position": 12,
+     "link": "Torino FC",
+     "won": 12,
+     "drawn": 9,
+     "lost": 17,
+     "gf": 44,
+     "ga": 63,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "Torino F.C.",
+     "matchedVia": "Wikidata Q2768 (enwiki \"Torino FC\")"
+    },
+    {
+     "code": "PAR",
+     "position": 13,
+     "link": "Parma Calcio 1913",
+     "won": 11,
+     "drawn": 12,
+     "lost": 15,
+     "gf": 28,
+     "ga": 46,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "Parma FC",
+     "matchedVia": "Wikidata Q2693 (enwiki \"Parma Calcio 1913\")"
+    },
+    {
+     "code": "CAG",
+     "position": 14,
+     "link": "Cagliari Calcio",
+     "won": 11,
+     "drawn": 10,
+     "lost": 17,
+     "gf": 40,
+     "ga": 53,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "Cagliari Calcio"
+    },
+    {
+     "code": "FIO",
+     "position": 15,
+     "link": "ACF Fiorentina",
+     "won": 9,
+     "drawn": 15,
+     "lost": 14,
+     "gf": 41,
+     "ga": 50,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "ACF Fiorentina"
+    },
+    {
+     "code": "GEN",
+     "position": 16,
+     "link": "Genoa CFC",
+     "won": 10,
+     "drawn": 11,
+     "lost": 17,
+     "gf": 41,
+     "ga": 51,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "Genoa CFC"
+    },
+    {
+     "code": "LEC",
+     "position": 17,
+     "link": "US Lecce",
+     "won": 10,
+     "drawn": 8,
+     "lost": 20,
+     "gf": 28,
+     "ga": 50,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "US Lecce"
+    },
+    {
+     "code": "CRE",
+     "position": 18,
+     "link": "US Cremonese",
+     "won": 8,
+     "drawn": 10,
+     "lost": 20,
+     "gf": 32,
+     "ga": 57,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "U.S. Cremonese",
+     "matchedVia": "Wikidata Q759482 (enwiki \"US Cremonese\")"
+    },
+    {
+     "code": "VER",
+     "position": 19,
+     "link": "Hellas Verona FC",
+     "won": 3,
+     "drawn": 12,
+     "lost": 23,
+     "gf": 25,
+     "ga": 61,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "Hellas Verona F.C.",
+     "matchedVia": "Wikidata Q8639 (enwiki \"Hellas Verona FC\")"
+    },
+    {
+     "code": "PIS",
+     "position": 20,
+     "link": "Pisa SC",
+     "won": 2,
+     "drawn": 12,
+     "lost": 24,
+     "gf": 26,
+     "ga": 71,
+     "adjust": 0,
+     "adjustParam": null,
+     "club": "Pisa SC"
+    }
+   ],
+   "usable": true,
+   "problems": []
   },
   {
    "competition": "it-serie-a",

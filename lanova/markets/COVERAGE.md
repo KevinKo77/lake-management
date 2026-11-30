@@ -15,7 +15,7 @@ Data read 2026-11-30. Actual coverage is what is published; the target is what w
 | Bundesliga | 18 | 18 | 17/18 | 7/18 | not available | 0/18 (no rights-verified source) |
 | **Total** | **124** | **124** | | | | **0** |
 
-Historical identities (clubs of 2012/13–2026/27 not in a covered league in 2026/27): 49.
+Historical identities (clubs of 2012/13–2026/27 not in a covered league in 2026/27): 50.
 
 ## League tables by season (target: 2012/13–2026/27)
 
@@ -27,16 +27,16 @@ Legend: results played/expected · `adj n` points adjustments applied from a ver
 | 2013/14 | complete 380/380 | complete 380/380 | complete 462/462 | complete 380/380 · adj 0 · ✓ext | complete 552/552 · adj 0 · ✓ext | complete 306/306 · adj 0 · ✓ext |
 | 2014/15 | complete 380/380 | complete 380/380 | incomplete 420/462 | complete 380/380 · adj 1 · ✓ext | complete 552/552 · adj 1 · ✓ext | complete 306/306 · adj 0 · ✓ext |
 | 2015/16 | complete 380/380 | complete 380/380 | incomplete 420/462 | complete 380/380 · adj 0 · ✓ext | complete 552/552 · adj 0 · ✓ext | complete 306/306 · adj 0 · ✓ext |
-| 2016/17 | complete 380/380 | complete 380/380 | complete 462/462 | complete 380/380 · adj 0 · ✓ext | unavailable | complete 306/306 |
-| 2017/18 | complete 380/380 | complete 380/380 | complete 462/462 | complete 380/380 | unavailable | complete 306/306 · adj 0 · ✓ext |
-| 2018/19 | complete 380/380 | complete 380/380 | complete 462/462 | complete 380/380 | complete 552/552 · adj 1 · ✓ext | complete 306/306 · adj 0 · ✓ext |
-| 2019/20 | complete 380/380 | complete 380/380 | complete 462/462 | complete 380/380 | complete 552/552 · adj 1 · ✓ext | complete 306/306 · adj 0 · ✓ext |
-| 2020/21 | complete 380/380 | complete 380/380 | complete 462/462 | complete 380/380 | complete 552/552 · adj 1 · ✓ext | complete 306/306 · adj 0 · ✓ext |
-| 2021/22 | complete 380/380 | complete 380/380 | unavailable | complete 380/380 | complete 552/552 · adj 2 · ✓ext | complete 306/306 · adj 0 · ✓ext |
-| 2022/23 | complete 380/380 | complete 380/380 | unavailable | complete 380/380 | complete 552/552 · adj 2 · ✓ext | complete 306/306 · adj 0 · ✓ext |
-| 2023/24 | complete 380/380 | complete 380/380 | unavailable | complete 380/380 | complete 552/552 · adj 0 · ✓ext | complete 306/306 · adj 0 · ✓ext |
+| 2016/17 | complete 380/380 | complete 380/380 | complete 462/462 | complete 380/380 · adj 0 · ✓ext | complete 552/552 · adj 0 · wp-matrix · ✓ext | complete 306/306 · adj 0 · ✓ext |
+| 2017/18 | complete 380/380 | complete 380/380 | complete 462/462 | complete 380/380 · adj 0 · ✓ext | complete 552/552 · adj 0 · wp-matrix · ✓ext | complete 306/306 · adj 0 · ✓ext |
+| 2018/19 | complete 380/380 | complete 380/380 | complete 462/462 | complete 380/380 · adj 1 · ✓ext | complete 552/552 · adj 1 · ✓ext | complete 306/306 · adj 0 · ✓ext |
+| 2019/20 | complete 380/380 | complete 380/380 | complete 462/462 | complete 380/380 · adj 0 · ✓ext | complete 552/552 · adj 1 · ✓ext | complete 306/306 · adj 0 · ✓ext |
+| 2020/21 | complete 380/380 | complete 380/380 | complete 462/462 | complete 380/380 · adj 0 · ✓ext | complete 552/552 · adj 1 · ✓ext | complete 306/306 · adj 0 · ✓ext |
+| 2021/22 | complete 380/380 | complete 380/380 | unavailable | complete 380/380 · adj 0 · ✓ext | complete 552/552 · adj 2 · ✓ext | complete 306/306 · adj 0 · ✓ext |
+| 2022/23 | complete 380/380 | complete 380/380 | unavailable | complete 380/380 · adj 1 · ✓ext | complete 552/552 · adj 2 · ✓ext | complete 306/306 · adj 0 · ✓ext |
+| 2023/24 | complete 380/380 | complete 380/380 | unavailable | complete 380/380 · adj 0 · ✓ext | complete 552/552 · adj 0 · ✓ext | complete 306/306 · adj 0 · ✓ext |
 | 2024/25 | complete 380/380 | complete 380/380 | incomplete 453/462 | complete 380/380 · adj 0 · ✓ext | complete 552/552 · adj 1 · ✓ext | complete 306/306 · adj 0 · ✓ext |
-| 2025/26 | complete 380/380 | complete 380/380 | incomplete 131/462 | complete 380/380 | complete 552/552 · adj 3 · ✓ext | complete 306/306 · adj 0 · ✓ext |
+| 2025/26 | complete 380/380 | complete 380/380 | incomplete 131/462 | complete 380/380 · adj 0 · ✓ext | complete 552/552 · adj 3 · ✓ext | complete 306/306 · adj 0 · ✓ext |
 | 2026/27 | in progress 109/380 | in progress 129/380 | unavailable | in progress 119/380 · adj 0 | in progress 95/552 · adj 1 | in progress 79/306 · adj 0 |
 
 | Competition | Complete | Incomplete in the source | Unavailable | Deductions verified (seasons) | External check agrees |
@@ -44,29 +44,15 @@ Legend: results played/expected · `adj n` points adjustments applied from a ver
 | Premier League | 14/15 | — | — | not applied (not in the source) | — |
 | LaLiga (Primera División) | 14/15 | — | — | not applied (not in the source) | — |
 | LaLiga 2 (Segunda División) | 7/15 | 2014/15, 2015/16, 2024/25, 2025/26 | 2021/22, 2022/23, 2023/24, 2026/27 | not applied (not in the source) | — |
-| Serie A | 14/15 | — | — | 7 (2012/13, 2013/14, 2014/15, 2015/16, 2016/17, 2024/25, 2026/27) | 6 |
-| EFL Championship | 12/15 | — | 2016/17, 2017/18 | 13 (2012/13, 2013/14, 2014/15, 2015/16, 2018/19, 2019/20, 2020/21, 2021/22, 2022/23, 2023/24, 2024/25, 2025/26, 2026/27) | 12 |
-| Bundesliga | 14/15 | — | — | 14 (2012/13, 2013/14, 2014/15, 2015/16, 2017/18, 2018/19, 2019/20, 2020/21, 2021/22, 2022/23, 2023/24, 2024/25, 2025/26, 2026/27) | 13 |
+| Serie A | 14/15 | — | — | 15 (2012/13, 2013/14, 2014/15, 2015/16, 2016/17, 2017/18, 2018/19, 2019/20, 2020/21, 2021/22, 2022/23, 2023/24, 2024/25, 2025/26, 2026/27) | 14 |
+| EFL Championship | 14/15 | — | — | 15 (2012/13, 2013/14, 2014/15, 2015/16, 2016/17, 2017/18, 2018/19, 2019/20, 2020/21, 2021/22, 2022/23, 2023/24, 2024/25, 2025/26, 2026/27) | 14 |
+| Bundesliga | 14/15 | — | — | 15 (2012/13, 2013/14, 2014/15, 2015/16, 2016/17, 2017/18, 2018/19, 2019/20, 2020/21, 2021/22, 2022/23, 2023/24, 2024/25, 2025/26, 2026/27) | 14 |
 
 Wikipedia-sourced results: 571/571 confirmed cell by cell in a committed revision; the other 0 are excluded from the tables until their revision is verified.
 
 ## Remaining gaps in the verified Wikipedia revisions
 
-| Competition | Season | Use | Reason (fail closed) |
-|---|---|---|---|
-| de-bundesliga | 2016/17 | season table (deductions, external check) | no sports table in the revision |
-| en-championship | 2016/17 | season table (deductions, external check) | NEW: "Newcastle United F.C." does not match a club of the release for en-championship 2016/17 (+24) |
-| en-championship | 2017/18 | season table (deductions, external check) | WOL: "Wolverhampton Wanderers F.C." does not match a club of the release for en-championship 2017/18 (+24) |
-| it-serie-a | 2017/18 | season table (deductions, external check) | no sports table in the revision |
-| it-serie-a | 2018/19 | season table (deductions, external check) | no sports table in the revision |
-| it-serie-a | 2019/20 | season table (deductions, external check) | no sports table in the revision |
-| it-serie-a | 2020/21 | season table (deductions, external check) | no sports table in the revision |
-| it-serie-a | 2021/22 | season table (deductions, external check) | no sports table in the revision |
-| it-serie-a | 2022/23 | season table (deductions, external check) | no sports table in the revision |
-| it-serie-a | 2023/24 | season table (deductions, external check) | no sports table in the revision |
-| it-serie-a | 2025/26 | season table (deductions, external check) | no sports table in the revision |
-| en-championship | 2016/17 | results (season absent from the release) | BRT: "Burton Albion F.C." is not identified (no release title or Wikidata entity) |
-| en-championship | 2017/18 | results (season absent from the release) | BRT: "Burton Albion F.C." is not identified (no release title or Wikidata entity) |
+None.
 
 A season without a usable revision keeps its computed table, marked "points deductions not verified". A revision is committed only after two identical retrievals whose SHA-1 equals MediaWiki's.
 

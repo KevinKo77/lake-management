@@ -116,7 +116,8 @@ await t('8b · Serie A, Championship, Bundesliga: verified deductions and extern
   await go(page, 'tables/it-serie-a,2012/13'); assert.equal(await page.getAttribute('[data-table-status]', 'data-table-status'), 'complete');
   assert.equal(await page.locator('[data-table] sup').count(), 4); assert.match(await page.innerText('[data-crosscheck]'), /agrees \(20\/20/);
   const siena = await page.locator('[data-table] tbody tr', {hasText: 'Siena'}).innerText(); assert.match(siena, /30-6$/);
-  await go(page, 'tables/en-championship,2016/17'); assert.equal(await page.getAttribute('[data-table-status]', 'data-table-status'), 'unavailable');
+  await go(page, 'tables/en-championship,2016/17'); assert.equal(await page.getAttribute('[data-table-status]', 'data-table-status'), 'complete'); assert.match(await page.innerText('[data-table-status]'), /second source/);
+  assert.match(await page.innerText('[data-table] tbody tr:first-child'), /Newcastle United[\s\S]*94$/);
   await go(page, 'tables/en-championship,2013/14'); assert.match(await page.innerText('[data-movements]'), /Wigan Athletic F\.C\. \(en-premier-league \(relegated\)\)/);
   await go(page, 'club/de-bayern-munich'); const prof = await page.innerText('[data-profile]'); assert.match(prof, /Q15789/); assert.match(prof, /Squad/);
   assert.equal(/Official name/.test(prof), !!CL.clubs.find(c => c.id === 'de-bayern-munich').officialName, 'official name row only when Wikidata gives one');

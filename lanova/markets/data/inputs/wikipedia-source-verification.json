@@ -143,6 +143,26 @@
    }
   },
   {
+   "revid": 1287145786,
+   "page": "Template:2016–17 Bundesliga table",
+   "file": "lanova/markets/data/sources/wikipedia/deu-bl-2016-tpl-1287145786.wikitext",
+   "bytes": 4991,
+   "sha1": "b4502cb2837a83da1e29eb5d95bd322a4d8a36d2",
+   "sha256": "464e9aaad4457f39b94086eabe2679b93cb6379bce2e4e63fd3237c86a874a01",
+   "retrievals": 2,
+   "routes": [
+    "index.php raw (action=raw&oldid)",
+    "index.php raw (action=raw&oldid&ctype)"
+   ],
+   "checks": {
+    "sha1EqualsMediaWiki": true,
+    "sizeEqualsMediaWiki": true,
+    "selectionNamesThisRevision": true,
+    "retrievalsIdentical": true,
+    "evidenceHashesEqual": true
+   }
+  },
+  {
    "revid": 1381750961,
    "page": "2017–18 Bundesliga",
    "file": "lanova/markets/data/sources/wikipedia/deu-bl-2017-1381750961.wikitext",
@@ -963,12 +983,52 @@
    }
   },
   {
+   "revid": 1386553866,
+   "page": "Template:2017–18 Serie A table",
+   "file": "lanova/markets/data/sources/wikipedia/ita-sa-2017-tpl-1386553866.wikitext",
+   "bytes": 6466,
+   "sha1": "3d0488681f32365913a01c9681cfa818d3f935d7",
+   "sha256": "7b75f435c3b8c352b54dd06a07f52518d4f57cb47160c09f59a60043920dd671",
+   "retrievals": 2,
+   "routes": [
+    "index.php raw (action=raw&oldid)",
+    "index.php raw (action=raw&oldid&ctype)"
+   ],
+   "checks": {
+    "sha1EqualsMediaWiki": true,
+    "sizeEqualsMediaWiki": true,
+    "selectionNamesThisRevision": true,
+    "retrievalsIdentical": true,
+    "evidenceHashesEqual": true
+   }
+  },
+  {
    "revid": 1380540864,
    "page": "2018–19 Serie A",
    "file": "lanova/markets/data/sources/wikipedia/ita-sa-2018-1380540864.wikitext",
    "bytes": 52724,
    "sha1": "92d969e53476f43b70dd016de64fbced2c06167e",
    "sha256": "ea079f456f22d8b5e905d19b78883ee8d641edc6abdaa94a31058cb90d03b63a",
+   "retrievals": 2,
+   "routes": [
+    "index.php raw (action=raw&oldid)",
+    "index.php raw (action=raw&oldid&ctype)"
+   ],
+   "checks": {
+    "sha1EqualsMediaWiki": true,
+    "sizeEqualsMediaWiki": true,
+    "selectionNamesThisRevision": true,
+    "retrievalsIdentical": true,
+    "evidenceHashesEqual": true
+   }
+  },
+  {
+   "revid": 1386553953,
+   "page": "Template:2018–19 Serie A table",
+   "file": "lanova/markets/data/sources/wikipedia/ita-sa-2018-tpl-1386553953.wikitext",
+   "bytes": 5931,
+   "sha1": "c8c6e353f6dcf08fbb9fad97cc8be4dcc8442d6e",
+   "sha256": "2c78de75e3acb0eb93fc85f423aa1795dc78d1db3e793dfe54836f359827a088",
    "retrievals": 2,
    "routes": [
     "index.php raw (action=raw&oldid)",
@@ -1003,12 +1063,52 @@
    }
   },
   {
+   "revid": 1386554075,
+   "page": "Template:2019–20 Serie A table",
+   "file": "lanova/markets/data/sources/wikipedia/ita-sa-2019-tpl-1386554075.wikitext",
+   "bytes": 4842,
+   "sha1": "6c19a8696d6e1fdaa4b977b61fa57190ef981039",
+   "sha256": "8d0eec2652750b330c5503996ec41e0df459c70598fa32dbe20e581ac223adaf",
+   "retrievals": 2,
+   "routes": [
+    "index.php raw (action=raw&oldid)",
+    "index.php raw (action=raw&oldid&ctype)"
+   ],
+   "checks": {
+    "sha1EqualsMediaWiki": true,
+    "sizeEqualsMediaWiki": true,
+    "selectionNamesThisRevision": true,
+    "retrievalsIdentical": true,
+    "evidenceHashesEqual": true
+   }
+  },
+  {
    "revid": 1375819828,
    "page": "2020–21 Serie A",
    "file": "lanova/markets/data/sources/wikipedia/ita-sa-2020-1375819828.wikitext",
    "bytes": 53687,
    "sha1": "4247479ed4271749d1dee989ccea86fbf9f881ec",
    "sha256": "30cf23107ba44af1400bd1c72a2ba82494cd0224c99e4905dca730467ac6948d",
+   "retrievals": 2,
+   "routes": [
+    "index.php raw (action=raw&oldid)",
+    "index.php raw (action=raw&oldid&ctype)"
+   ],
+   "checks": {
+    "sha1EqualsMediaWiki": true,
+    "sizeEqualsMediaWiki": true,
+    "selectionNamesThisRevision": true,
+    "retrievalsIdentical": true,
+    "evidenceHashesEqual": true
+   }
+  },
+  {
+   "revid": 1386554163,
+   "page": "Template:2020–21 Serie A table",
+   "file": "lanova/markets/data/sources/wikipedia/ita-sa-2020-tpl-1386554163.wikitext",
+   "bytes": 5407,
+   "sha1": "fbd92d107156421024b8fdb0f00a2b32b1da564b",
+   "sha256": "3732ca2eaccecb4cca276cca317805761f73a43f029f3e693bfc08c195ed063f",
    "retrievals": 2,
    "routes": [
     "index.php raw (action=raw&oldid)",
@@ -1043,6 +1143,26 @@
    }
   },
   {
+   "revid": 1286346285,
+   "page": "Template:2021–22 Serie A table",
+   "file": "lanova/markets/data/sources/wikipedia/ita-sa-2021-tpl-1286346285.wikitext",
+   "bytes": 4660,
+   "sha1": "0199468fb7a3b2472d6a2c4545edc6521df7d432",
+   "sha256": "2c050ccd26fb9b74edb7670d47fbb73af7698e95af3a6df4ba906ed8ee2d2428",
+   "retrievals": 2,
+   "routes": [
+    "index.php raw (action=raw&oldid)",
+    "index.php raw (action=raw&oldid&ctype)"
+   ],
+   "checks": {
+    "sha1EqualsMediaWiki": true,
+    "sizeEqualsMediaWiki": true,
+    "selectionNamesThisRevision": true,
+    "retrievalsIdentical": true,
+    "evidenceHashesEqual": true
+   }
+  },
+  {
    "revid": 1372820637,
    "page": "2022–23 Serie A",
    "file": "lanova/markets/data/sources/wikipedia/ita-sa-2022-1372820637.wikitext",
@@ -1063,12 +1183,52 @@
    }
   },
   {
+   "revid": 1385085691,
+   "page": "Template:2022–23 Serie A table",
+   "file": "lanova/markets/data/sources/wikipedia/ita-sa-2022-tpl-1385085691.wikitext",
+   "bytes": 6689,
+   "sha1": "05c1be2af05363a04d993ccc066ff26e57a609bb",
+   "sha256": "de3a10b3382d20dbc64d137f0e9784dd8d3f02eb04929d66060b693be4b133c4",
+   "retrievals": 2,
+   "routes": [
+    "index.php raw (action=raw&oldid)",
+    "index.php raw (action=raw&oldid&ctype)"
+   ],
+   "checks": {
+    "sha1EqualsMediaWiki": true,
+    "sizeEqualsMediaWiki": true,
+    "selectionNamesThisRevision": true,
+    "retrievalsIdentical": true,
+    "evidenceHashesEqual": true
+   }
+  },
+  {
    "revid": 1377576935,
    "page": "2023–24 Serie A",
    "file": "lanova/markets/data/sources/wikipedia/ita-sa-2023-1377576935.wikitext",
    "bytes": 60279,
    "sha1": "9e09a6e3aa8178ab5fdb292823e8eb2ff64f73c1",
    "sha256": "c9f25a465ba8fbbb1a2392f8ab7999ee70afb7654acc609ad060d754adcbfda9",
+   "retrievals": 2,
+   "routes": [
+    "index.php raw (action=raw&oldid)",
+    "index.php raw (action=raw&oldid&ctype)"
+   ],
+   "checks": {
+    "sha1EqualsMediaWiki": true,
+    "sizeEqualsMediaWiki": true,
+    "selectionNamesThisRevision": true,
+    "retrievalsIdentical": true,
+    "evidenceHashesEqual": true
+   }
+  },
+  {
+   "revid": 1360229651,
+   "page": "Template:2023–24 Serie A table",
+   "file": "lanova/markets/data/sources/wikipedia/ita-sa-2023-tpl-1360229651.wikitext",
+   "bytes": 5454,
+   "sha1": "54db971179114dfde70509e1e50d7394ec7dae60",
+   "sha256": "665cdb602c6d12615a51ea717007967dd9bcefbf634348c08b6fe201b4e530ea",
    "retrievals": 2,
    "routes": [
     "index.php raw (action=raw&oldid)",
@@ -1129,6 +1289,26 @@
    "bytes": 67640,
    "sha1": "cec8616be68193f0df9ebd69de413a29290ae3e3",
    "sha256": "0d9b940657123ffdb6a7253ab6971796abbf168268c8eca5c75d1f87f3efd4fe",
+   "retrievals": 2,
+   "routes": [
+    "index.php raw (action=raw&oldid)",
+    "index.php raw (action=raw&oldid&ctype)"
+   ],
+   "checks": {
+    "sha1EqualsMediaWiki": true,
+    "sizeEqualsMediaWiki": true,
+    "selectionNamesThisRevision": true,
+    "retrievalsIdentical": true,
+    "evidenceHashesEqual": true
+   }
+  },
+  {
+   "revid": 1381888013,
+   "page": "Template:2025–26 Serie A table",
+   "file": "lanova/markets/data/sources/wikipedia/ita-sa-2025-tpl-1381888013.wikitext",
+   "bytes": 4946,
+   "sha1": "aa025f9cc17ce846c85d61986d71b331a637d0cd",
+   "sha256": "d1ce4c2feacabb41a2fb8ae8f3cfe1e6d9a9d0814b664b40a88953abf54f5d3c",
    "retrievals": 2,
    "routes": [
     "index.php raw (action=raw&oldid)",

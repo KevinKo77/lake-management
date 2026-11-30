@@ -349,6 +349,53 @@
    "attribution": "Wikipedia contributors, \"2016–17 Bundesliga\", revision 1385970138 (2026-11-16T05:01:23Z), https://en.wikipedia.org/w/index.php?oldid=1385970138 — CC BY-SA 4.0"
   },
   {
+   "key": "deu-bl-2016-tpl",
+   "lang": "en",
+   "page": "Template:2016–17 Bundesliga table",
+   "pageid": 49956006,
+   "revid": 1287145786,
+   "timestamp": "2025-04-24T08:43:10Z",
+   "size": 4991,
+   "mediawikiSha1": "b4502cb2837a83da1e29eb5d95bd322a4d8a36d2",
+   "file": "lanova/markets/data/sources/wikipedia/deu-bl-2016-tpl-1287145786.wikitext",
+   "selection": {
+    "rule": "latest revision at or before 2026-11-23T13:49:13Z (generation time of OpenFootballBase data-1.24.6)",
+    "query": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvlimit=1&rvstart=2026-11-23T13:49:13Z&rvdir=older&rvprop=ids%7Ctimestamp%7Csha1%7Csize&format=json&formatversion=2&titles=Template%3A2016%E2%80%9317%20Bundesliga%20table",
+    "answeredAt": "2026-11-30T22:01:24Z",
+    "answer": {
+     "revid": 1287145786,
+     "sha1": "b4502cb2837a83da1e29eb5d95bd322a4d8a36d2",
+     "size": 4991
+    }
+   },
+   "retrievals": [
+    {
+     "route": "index.php raw (action=raw&oldid)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1287145786&action=raw",
+     "retrievedAt": "2026-11-30T22:01:30Z",
+     "httpStatus": 200,
+     "sha1": "b4502cb2837a83da1e29eb5d95bd322a4d8a36d2",
+     "sha256": "464e9aaad4457f39b94086eabe2679b93cb6379bce2e4e63fd3237c86a874a01",
+     "bytes": 4991
+    },
+    {
+     "route": "index.php raw (action=raw&oldid&ctype), second retrieval",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1287145786&action=raw&ctype=text/x-wiki",
+     "retrievedAt": "2026-11-30T22:03:02Z",
+     "httpStatus": 200,
+     "lastModified": "Thu, 24 Apr 2025 08:43:10 GMT",
+     "sha1": "b4502cb2837a83da1e29eb5d95bd322a4d8a36d2",
+     "sha256": "464e9aaad4457f39b94086eabe2679b93cb6379bce2e4e63fd3237c86a874a01",
+     "bytes": 4991
+    }
+   ],
+   "competition": "de-bundesliga",
+   "season": "2016/17",
+   "role": "table template transcluded by deu-bl-2016",
+   "licence": "CC BY-SA 4.0",
+   "attribution": "Wikipedia contributors, \"Template:2016–17 Bundesliga table\", revision 1287145786 (2025-04-24T08:43:10Z), https://en.wikipedia.org/w/index.php?oldid=1287145786 — CC BY-SA 4.0"
+  },
+  {
    "key": "deu-bl-2017",
    "lang": "en",
    "page": "2017–18 Bundesliga",
@@ -2307,6 +2354,53 @@
    "attribution": "Wikipedia contributors, \"2017–18 Serie A\", revision 1383809025 (2026-11-05T00:16:15Z), https://en.wikipedia.org/w/index.php?oldid=1383809025 — CC BY-SA 4.0"
   },
   {
+   "key": "ita-sa-2017-tpl",
+   "lang": "en",
+   "page": "Template:2017–18 Serie A table",
+   "pageid": 53523675,
+   "revid": 1386553866,
+   "timestamp": "2026-11-19T03:51:37Z",
+   "size": 6466,
+   "mediawikiSha1": "3d0488681f32365913a01c9681cfa818d3f935d7",
+   "file": "lanova/markets/data/sources/wikipedia/ita-sa-2017-tpl-1386553866.wikitext",
+   "selection": {
+    "rule": "latest revision at or before 2026-11-23T13:49:13Z (generation time of OpenFootballBase data-1.24.6)",
+    "query": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvlimit=1&rvstart=2026-11-23T13:49:13Z&rvdir=older&rvprop=ids%7Ctimestamp%7Csha1%7Csize&format=json&formatversion=2&titles=Template%3A2017%E2%80%9318%20Serie%20A%20table",
+    "answeredAt": "2026-11-30T20:32:02Z",
+    "answer": {
+     "revid": 1386553866,
+     "sha1": "3d0488681f32365913a01c9681cfa818d3f935d7",
+     "size": 6466
+    }
+   },
+   "retrievals": [
+    {
+     "route": "index.php raw (action=raw&oldid)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1386553866&action=raw",
+     "retrievedAt": "2026-11-30T20:32:08Z",
+     "httpStatus": 200,
+     "sha1": "3d0488681f32365913a01c9681cfa818d3f935d7",
+     "sha256": "7b75f435c3b8c352b54dd06a07f52518d4f57cb47160c09f59a60043920dd671",
+     "bytes": 6466
+    },
+    {
+     "route": "index.php raw (action=raw&oldid&ctype), second retrieval",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1386553866&action=raw&ctype=text/x-wiki",
+     "retrievedAt": "2026-11-30T21:58:57Z",
+     "httpStatus": 200,
+     "lastModified": "Thu, 19 Nov 2026 03:51:37 GMT",
+     "sha1": "3d0488681f32365913a01c9681cfa818d3f935d7",
+     "sha256": "7b75f435c3b8c352b54dd06a07f52518d4f57cb47160c09f59a60043920dd671",
+     "bytes": 6466
+    }
+   ],
+   "competition": "it-serie-a",
+   "season": "2017/18",
+   "role": "table template transcluded by ita-sa-2017",
+   "licence": "CC BY-SA 4.0",
+   "attribution": "Wikipedia contributors, \"Template:2017–18 Serie A table\", revision 1386553866 (2026-11-19T03:51:37Z), https://en.wikipedia.org/w/index.php?oldid=1386553866 — CC BY-SA 4.0"
+  },
+  {
    "key": "ita-sa-2018",
    "lang": "en",
    "page": "2018–19 Serie A",
@@ -2353,6 +2447,53 @@
    "role": "season page",
    "licence": "CC BY-SA 4.0",
    "attribution": "Wikipedia contributors, \"2018–19 Serie A\", revision 1380540864 (2026-10-16T10:18:39Z), https://en.wikipedia.org/w/index.php?oldid=1380540864 — CC BY-SA 4.0"
+  },
+  {
+   "key": "ita-sa-2018-tpl",
+   "lang": "en",
+   "page": "Template:2018–19 Serie A table",
+   "pageid": 57006227,
+   "revid": 1386553953,
+   "timestamp": "2026-11-19T03:52:05Z",
+   "size": 5931,
+   "mediawikiSha1": "c8c6e353f6dcf08fbb9fad97cc8be4dcc8442d6e",
+   "file": "lanova/markets/data/sources/wikipedia/ita-sa-2018-tpl-1386553953.wikitext",
+   "selection": {
+    "rule": "latest revision at or before 2026-11-23T13:49:13Z (generation time of OpenFootballBase data-1.24.6)",
+    "query": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvlimit=1&rvstart=2026-11-23T13:49:13Z&rvdir=older&rvprop=ids%7Ctimestamp%7Csha1%7Csize&format=json&formatversion=2&titles=Template%3A2018%E2%80%9319%20Serie%20A%20table",
+    "answeredAt": "2026-11-30T20:32:14Z",
+    "answer": {
+     "revid": 1386553953,
+     "sha1": "c8c6e353f6dcf08fbb9fad97cc8be4dcc8442d6e",
+     "size": 5931
+    }
+   },
+   "retrievals": [
+    {
+     "route": "index.php raw (action=raw&oldid)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1386553953&action=raw",
+     "retrievedAt": "2026-11-30T20:32:20Z",
+     "httpStatus": 200,
+     "sha1": "c8c6e353f6dcf08fbb9fad97cc8be4dcc8442d6e",
+     "sha256": "2c78de75e3acb0eb93fc85f423aa1795dc78d1db3e793dfe54836f359827a088",
+     "bytes": 5931
+    },
+    {
+     "route": "index.php raw (action=raw&oldid&ctype), second retrieval",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1386553953&action=raw&ctype=text/x-wiki",
+     "retrievedAt": "2026-11-30T21:59:05Z",
+     "httpStatus": 200,
+     "lastModified": "Thu, 19 Nov 2026 03:52:05 GMT",
+     "sha1": "c8c6e353f6dcf08fbb9fad97cc8be4dcc8442d6e",
+     "sha256": "2c78de75e3acb0eb93fc85f423aa1795dc78d1db3e793dfe54836f359827a088",
+     "bytes": 5931
+    }
+   ],
+   "competition": "it-serie-a",
+   "season": "2018/19",
+   "role": "table template transcluded by ita-sa-2018",
+   "licence": "CC BY-SA 4.0",
+   "attribution": "Wikipedia contributors, \"Template:2018–19 Serie A table\", revision 1386553953 (2026-11-19T03:52:05Z), https://en.wikipedia.org/w/index.php?oldid=1386553953 — CC BY-SA 4.0"
   },
   {
    "key": "ita-sa-2019",
@@ -2403,6 +2544,53 @@
    "attribution": "Wikipedia contributors, \"2019–20 Serie A\", revision 1375932850 (2026-09-20T23:59:15Z), https://en.wikipedia.org/w/index.php?oldid=1375932850 — CC BY-SA 4.0"
   },
   {
+   "key": "ita-sa-2019-tpl",
+   "lang": "en",
+   "page": "Template:2019–20 Serie A table",
+   "pageid": 59906498,
+   "revid": 1386554075,
+   "timestamp": "2026-11-19T03:52:40Z",
+   "size": 4842,
+   "mediawikiSha1": "6c19a8696d6e1fdaa4b977b61fa57190ef981039",
+   "file": "lanova/markets/data/sources/wikipedia/ita-sa-2019-tpl-1386554075.wikitext",
+   "selection": {
+    "rule": "latest revision at or before 2026-11-23T13:49:13Z (generation time of OpenFootballBase data-1.24.6)",
+    "query": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvlimit=1&rvstart=2026-11-23T13:49:13Z&rvdir=older&rvprop=ids%7Ctimestamp%7Csha1%7Csize&format=json&formatversion=2&titles=Template%3A2019%E2%80%9320%20Serie%20A%20table",
+    "answeredAt": "2026-11-30T20:35:28Z",
+    "answer": {
+     "revid": 1386554075,
+     "sha1": "6c19a8696d6e1fdaa4b977b61fa57190ef981039",
+     "size": 4842
+    }
+   },
+   "retrievals": [
+    {
+     "route": "index.php raw (action=raw&oldid)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1386554075&action=raw",
+     "retrievedAt": "2026-11-30T20:35:34Z",
+     "httpStatus": 200,
+     "sha1": "6c19a8696d6e1fdaa4b977b61fa57190ef981039",
+     "sha256": "8d0eec2652750b330c5503996ec41e0df459c70598fa32dbe20e581ac223adaf",
+     "bytes": 4842
+    },
+    {
+     "route": "index.php raw (action=raw&oldid&ctype), second retrieval",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1386554075&action=raw&ctype=text/x-wiki",
+     "retrievedAt": "2026-11-30T21:59:14Z",
+     "httpStatus": 200,
+     "lastModified": "Thu, 19 Nov 2026 03:52:40 GMT",
+     "sha1": "6c19a8696d6e1fdaa4b977b61fa57190ef981039",
+     "sha256": "8d0eec2652750b330c5503996ec41e0df459c70598fa32dbe20e581ac223adaf",
+     "bytes": 4842
+    }
+   ],
+   "competition": "it-serie-a",
+   "season": "2019/20",
+   "role": "table template transcluded by ita-sa-2019",
+   "licence": "CC BY-SA 4.0",
+   "attribution": "Wikipedia contributors, \"Template:2019–20 Serie A table\", revision 1386554075 (2026-11-19T03:52:40Z), https://en.wikipedia.org/w/index.php?oldid=1386554075 — CC BY-SA 4.0"
+  },
+  {
    "key": "ita-sa-2020",
    "lang": "en",
    "page": "2020–21 Serie A",
@@ -2449,6 +2637,53 @@
    "role": "season page",
    "licence": "CC BY-SA 4.0",
    "attribution": "Wikipedia contributors, \"2020–21 Serie A\", revision 1375819828 (2026-09-20T07:15:08Z), https://en.wikipedia.org/w/index.php?oldid=1375819828 — CC BY-SA 4.0"
+  },
+  {
+   "key": "ita-sa-2020-tpl",
+   "lang": "en",
+   "page": "Template:2020–21 Serie A table",
+   "pageid": 63500317,
+   "revid": 1386554163,
+   "timestamp": "2026-11-19T03:53:11Z",
+   "size": 5407,
+   "mediawikiSha1": "fbd92d107156421024b8fdb0f00a2b32b1da564b",
+   "file": "lanova/markets/data/sources/wikipedia/ita-sa-2020-tpl-1386554163.wikitext",
+   "selection": {
+    "rule": "latest revision at or before 2026-11-23T13:49:13Z (generation time of OpenFootballBase data-1.24.6)",
+    "query": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvlimit=1&rvstart=2026-11-23T13:49:13Z&rvdir=older&rvprop=ids%7Ctimestamp%7Csha1%7Csize&format=json&formatversion=2&titles=Template%3A2020%E2%80%9321%20Serie%20A%20table",
+    "answeredAt": "2026-11-30T20:36:10Z",
+    "answer": {
+     "revid": 1386554163,
+     "sha1": "fbd92d107156421024b8fdb0f00a2b32b1da564b",
+     "size": 5407
+    }
+   },
+   "retrievals": [
+    {
+     "route": "index.php raw (action=raw&oldid)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1386554163&action=raw",
+     "retrievedAt": "2026-11-30T20:36:16Z",
+     "httpStatus": 200,
+     "sha1": "fbd92d107156421024b8fdb0f00a2b32b1da564b",
+     "sha256": "3732ca2eaccecb4cca276cca317805761f73a43f029f3e693bfc08c195ed063f",
+     "bytes": 5407
+    },
+    {
+     "route": "index.php raw (action=raw&oldid&ctype), second retrieval",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1386554163&action=raw&ctype=text/x-wiki",
+     "retrievedAt": "2026-11-30T21:59:22Z",
+     "httpStatus": 200,
+     "lastModified": "Thu, 19 Nov 2026 03:53:11 GMT",
+     "sha1": "fbd92d107156421024b8fdb0f00a2b32b1da564b",
+     "sha256": "3732ca2eaccecb4cca276cca317805761f73a43f029f3e693bfc08c195ed063f",
+     "bytes": 5407
+    }
+   ],
+   "competition": "it-serie-a",
+   "season": "2020/21",
+   "role": "table template transcluded by ita-sa-2020",
+   "licence": "CC BY-SA 4.0",
+   "attribution": "Wikipedia contributors, \"Template:2020–21 Serie A table\", revision 1386554163 (2026-11-19T03:53:11Z), https://en.wikipedia.org/w/index.php?oldid=1386554163 — CC BY-SA 4.0"
   },
   {
    "key": "ita-sa-2021",
@@ -2499,6 +2734,53 @@
    "attribution": "Wikipedia contributors, \"2021–22 Serie A\", revision 1376310118 (2026-09-23T10:43:01Z), https://en.wikipedia.org/w/index.php?oldid=1376310118 — CC BY-SA 4.0"
   },
   {
+   "key": "ita-sa-2021-tpl",
+   "lang": "en",
+   "page": "Template:2021–22 Serie A table",
+   "pageid": 67134708,
+   "revid": 1286346285,
+   "timestamp": "2025-04-19T09:03:18Z",
+   "size": 4660,
+   "mediawikiSha1": "0199468fb7a3b2472d6a2c4545edc6521df7d432",
+   "file": "lanova/markets/data/sources/wikipedia/ita-sa-2021-tpl-1286346285.wikitext",
+   "selection": {
+    "rule": "latest revision at or before 2026-11-23T13:49:13Z (generation time of OpenFootballBase data-1.24.6)",
+    "query": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvlimit=1&rvstart=2026-11-23T13:49:13Z&rvdir=older&rvprop=ids%7Ctimestamp%7Csha1%7Csize&format=json&formatversion=2&titles=Template%3A2021%E2%80%9322%20Serie%20A%20table",
+    "answeredAt": "2026-11-30T21:30:08Z",
+    "answer": {
+     "revid": 1286346285,
+     "sha1": "0199468fb7a3b2472d6a2c4545edc6521df7d432",
+     "size": 4660
+    }
+   },
+   "retrievals": [
+    {
+     "route": "index.php raw (action=raw&oldid)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1286346285&action=raw",
+     "retrievedAt": "2026-11-30T21:30:14Z",
+     "httpStatus": 200,
+     "sha1": "0199468fb7a3b2472d6a2c4545edc6521df7d432",
+     "sha256": "2c050ccd26fb9b74edb7670d47fbb73af7698e95af3a6df4ba906ed8ee2d2428",
+     "bytes": 4660
+    },
+    {
+     "route": "index.php raw (action=raw&oldid&ctype), second retrieval",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1286346285&action=raw&ctype=text/x-wiki",
+     "retrievedAt": "2026-11-30T21:59:30Z",
+     "httpStatus": 200,
+     "lastModified": "Sat, 19 Apr 2025 09:03:18 GMT",
+     "sha1": "0199468fb7a3b2472d6a2c4545edc6521df7d432",
+     "sha256": "2c050ccd26fb9b74edb7670d47fbb73af7698e95af3a6df4ba906ed8ee2d2428",
+     "bytes": 4660
+    }
+   ],
+   "competition": "it-serie-a",
+   "season": "2021/22",
+   "role": "table template transcluded by ita-sa-2021",
+   "licence": "CC BY-SA 4.0",
+   "attribution": "Wikipedia contributors, \"Template:2021–22 Serie A table\", revision 1286346285 (2025-04-19T09:03:18Z), https://en.wikipedia.org/w/index.php?oldid=1286346285 — CC BY-SA 4.0"
+  },
+  {
    "key": "ita-sa-2022",
    "lang": "en",
    "page": "2022–23 Serie A",
@@ -2547,6 +2829,53 @@
    "attribution": "Wikipedia contributors, \"2022–23 Serie A\", revision 1372820637 (2026-09-02T12:47:18Z), https://en.wikipedia.org/w/index.php?oldid=1372820637 — CC BY-SA 4.0"
   },
   {
+   "key": "ita-sa-2022-tpl",
+   "lang": "en",
+   "page": "Template:2022–23 Serie A table",
+   "pageid": 70882785,
+   "revid": 1385085691,
+   "timestamp": "2026-11-11T20:26:40Z",
+   "size": 6689,
+   "mediawikiSha1": "05c1be2af05363a04d993ccc066ff26e57a609bb",
+   "file": "lanova/markets/data/sources/wikipedia/ita-sa-2022-tpl-1385085691.wikitext",
+   "selection": {
+    "rule": "latest revision at or before 2026-11-23T13:49:13Z (generation time of OpenFootballBase data-1.24.6)",
+    "query": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvlimit=1&rvstart=2026-11-23T13:49:13Z&rvdir=older&rvprop=ids%7Ctimestamp%7Csha1%7Csize&format=json&formatversion=2&titles=Template%3A2022%E2%80%9323%20Serie%20A%20table",
+    "answeredAt": "2026-11-30T22:02:07Z",
+    "answer": {
+     "revid": 1385085691,
+     "sha1": "05c1be2af05363a04d993ccc066ff26e57a609bb",
+     "size": 6689
+    }
+   },
+   "retrievals": [
+    {
+     "route": "index.php raw (action=raw&oldid)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1385085691&action=raw",
+     "retrievedAt": "2026-11-30T22:02:13Z",
+     "httpStatus": 200,
+     "sha1": "05c1be2af05363a04d993ccc066ff26e57a609bb",
+     "sha256": "de3a10b3382d20dbc64d137f0e9784dd8d3f02eb04929d66060b693be4b133c4",
+     "bytes": 6689
+    },
+    {
+     "route": "index.php raw (action=raw&oldid&ctype), second retrieval",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1385085691&action=raw&ctype=text/x-wiki",
+     "retrievedAt": "2026-11-30T22:03:10Z",
+     "httpStatus": 200,
+     "lastModified": "Wed, 11 Nov 2026 20:26:40 GMT",
+     "sha1": "05c1be2af05363a04d993ccc066ff26e57a609bb",
+     "sha256": "de3a10b3382d20dbc64d137f0e9784dd8d3f02eb04929d66060b693be4b133c4",
+     "bytes": 6689
+    }
+   ],
+   "competition": "it-serie-a",
+   "season": "2022/23",
+   "role": "table template transcluded by ita-sa-2022",
+   "licence": "CC BY-SA 4.0",
+   "attribution": "Wikipedia contributors, \"Template:2022–23 Serie A table\", revision 1385085691 (2026-11-11T20:26:40Z), https://en.wikipedia.org/w/index.php?oldid=1385085691 — CC BY-SA 4.0"
+  },
+  {
    "key": "ita-sa-2023",
    "lang": "en",
    "page": "2023–24 Serie A",
@@ -2593,6 +2922,53 @@
    "role": "season page",
    "licence": "CC BY-SA 4.0",
    "attribution": "Wikipedia contributors, \"2023–24 Serie A\", revision 1377576935 (2026-09-30T01:49:39Z), https://en.wikipedia.org/w/index.php?oldid=1377576935 — CC BY-SA 4.0"
+  },
+  {
+   "key": "ita-sa-2023-tpl",
+   "lang": "en",
+   "page": "Template:2023–24 Serie A table",
+   "pageid": 75013547,
+   "revid": 1360229651,
+   "timestamp": "2026-06-20T02:13:06Z",
+   "size": 5454,
+   "mediawikiSha1": "54db971179114dfde70509e1e50d7394ec7dae60",
+   "file": "lanova/markets/data/sources/wikipedia/ita-sa-2023-tpl-1360229651.wikitext",
+   "selection": {
+    "rule": "latest revision at or before 2026-11-23T13:49:13Z (generation time of OpenFootballBase data-1.24.6)",
+    "query": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvlimit=1&rvstart=2026-11-23T13:49:13Z&rvdir=older&rvprop=ids%7Ctimestamp%7Csha1%7Csize&format=json&formatversion=2&titles=Template%3A2023%E2%80%9324%20Serie%20A%20table",
+    "answeredAt": "2026-11-30T21:31:03Z",
+    "answer": {
+     "revid": 1360229651,
+     "sha1": "54db971179114dfde70509e1e50d7394ec7dae60",
+     "size": 5454
+    }
+   },
+   "retrievals": [
+    {
+     "route": "index.php raw (action=raw&oldid)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1360229651&action=raw",
+     "retrievedAt": "2026-11-30T21:31:09Z",
+     "httpStatus": 200,
+     "sha1": "54db971179114dfde70509e1e50d7394ec7dae60",
+     "sha256": "665cdb602c6d12615a51ea717007967dd9bcefbf634348c08b6fe201b4e530ea",
+     "bytes": 5454
+    },
+    {
+     "route": "index.php raw (action=raw&oldid&ctype), second retrieval",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1360229651&action=raw&ctype=text/x-wiki",
+     "retrievedAt": "2026-11-30T21:59:46Z",
+     "httpStatus": 200,
+     "lastModified": "Sat, 20 Jun 2026 02:13:06 GMT",
+     "sha1": "54db971179114dfde70509e1e50d7394ec7dae60",
+     "sha256": "665cdb602c6d12615a51ea717007967dd9bcefbf634348c08b6fe201b4e530ea",
+     "bytes": 5454
+    }
+   ],
+   "competition": "it-serie-a",
+   "season": "2023/24",
+   "role": "table template transcluded by ita-sa-2023",
+   "licence": "CC BY-SA 4.0",
+   "attribution": "Wikipedia contributors, \"Template:2023–24 Serie A table\", revision 1360229651 (2026-06-20T02:13:06Z), https://en.wikipedia.org/w/index.php?oldid=1360229651 — CC BY-SA 4.0"
   },
   {
    "key": "ita-sa-2024",
@@ -2736,6 +3112,53 @@
    "role": "season page",
    "licence": "CC BY-SA 4.0",
    "attribution": "Wikipedia contributors, \"2025–26 Serie A\", revision 1384111201 (2026-11-06T17:22:27Z), https://en.wikipedia.org/w/index.php?oldid=1384111201 — CC BY-SA 4.0"
+  },
+  {
+   "key": "ita-sa-2025-tpl",
+   "lang": "en",
+   "page": "Template:2025–26 Serie A table",
+   "pageid": 79971482,
+   "revid": 1381888013,
+   "timestamp": "2026-10-25T12:27:09Z",
+   "size": 4946,
+   "mediawikiSha1": "aa025f9cc17ce846c85d61986d71b331a637d0cd",
+   "file": "lanova/markets/data/sources/wikipedia/ita-sa-2025-tpl-1381888013.wikitext",
+   "selection": {
+    "rule": "latest revision at or before 2026-11-23T13:49:13Z (generation time of OpenFootballBase data-1.24.6)",
+    "query": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvlimit=1&rvstart=2026-11-23T13:49:13Z&rvdir=older&rvprop=ids%7Ctimestamp%7Csha1%7Csize&format=json&formatversion=2&titles=Template%3A2025%E2%80%9326%20Serie%20A%20table",
+    "answeredAt": "2026-11-30T22:02:49Z",
+    "answer": {
+     "revid": 1381888013,
+     "sha1": "aa025f9cc17ce846c85d61986d71b331a637d0cd",
+     "size": 4946
+    }
+   },
+   "retrievals": [
+    {
+     "route": "index.php raw (action=raw&oldid)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1381888013&action=raw",
+     "retrievedAt": "2026-11-30T22:02:56Z",
+     "httpStatus": 200,
+     "sha1": "aa025f9cc17ce846c85d61986d71b331a637d0cd",
+     "sha256": "d1ce4c2feacabb41a2fb8ae8f3cfe1e6d9a9d0814b664b40a88953abf54f5d3c",
+     "bytes": 4946
+    },
+    {
+     "route": "index.php raw (action=raw&oldid&ctype), second retrieval",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1381888013&action=raw&ctype=text/x-wiki",
+     "retrievedAt": "2026-11-30T22:03:18Z",
+     "httpStatus": 200,
+     "lastModified": "Sun, 25 Oct 2026 12:27:09 GMT",
+     "sha1": "aa025f9cc17ce846c85d61986d71b331a637d0cd",
+     "sha256": "d1ce4c2feacabb41a2fb8ae8f3cfe1e6d9a9d0814b664b40a88953abf54f5d3c",
+     "bytes": 4946
+    }
+   ],
+   "competition": "it-serie-a",
+   "season": "2025/26",
+   "role": "table template transcluded by ita-sa-2025",
+   "licence": "CC BY-SA 4.0",
+   "attribution": "Wikipedia contributors, \"Template:2025–26 Serie A table\", revision 1381888013 (2026-10-25T12:27:09Z), https://en.wikipedia.org/w/index.php?oldid=1381888013 — CC BY-SA 4.0"
   },
   {
    "key": "ita-sa-2026",

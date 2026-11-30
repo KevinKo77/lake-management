@@ -140,7 +140,7 @@ export function checkMarkets({read = readPlain, list = null} = {}) {
       else adjust = Object.fromEntries(adj.items.map(a => [a.club, a.points]));
     } else if (comp.adjustments && page?.usable) problems.push(`${where}: a usable season revision exists but its adjustments were not applied`);
     if (!comp.adjustments && t.rows.some(r => r.pointsAdjustment)) problems.push(`${where}: adjustment in a competition that takes none`);
-    const re = computeTable(rule, teams, fixtures, adjust).rows.map(r => [idOf.get(r.team) ?? (clubs.clubs.some(c => c.id === r.team) ? r.team : null), r.position, r.played, r.points, r.gf, r.ga]);
+    const re = computeTable(rule, teams, fixtures, adjust, {season: t.season}).rows.map(r => [idOf.get(r.team) ?? (clubs.clubs.some(c => c.id === r.team) ? r.team : null), r.position, r.played, r.points, r.gf, r.ga]);
     const pub = t.rows.map(r => [r.club, r.position, r.played, r.points, r.goalsFor, r.goalsAgainst]);
     if (JSON.stringify(re) !== JSON.stringify(pub)) problems.push(`${where}: the published table does not match a recomputation from its evidence`);
     const played = fixtures.filter(f => f.hg !== null).length;

@@ -142,7 +142,7 @@ for (const comp of comps) for (const season of SEASONS) {
   const adjNote = !comp.adjustments ? null : !page ? 'points deductions not verified (season revision not retrieved): computed from results only'
     : !page.usable ? `points deductions not verified (${page.problems[0]}): computed from results only`
     : page.adjustments.length ? `points adjustments applied: ${page.adjustments.map(a => `${ofb.clubs[a.club]?.name ?? a.club} ${a.points > 0 ? '+' : ''}${a.points}`).join(', ')} (${page.document})` : `no points adjustment in ${page.document}`;
-  const t = computeTable(rule, teams, fixtures, adjust);
+  const t = computeTable(rule, teams, fixtures, adjust, {season});
   const provenance = check({metric: 'league table', value: `${played} results`, nature: 'DERIVED', quality: status === 'complete' && gapVerified ? 'VERIFIED' : status === 'complete' ? 'SINGLE_SOURCE' : 'UNVERIFIED',
     method: `${RULES[rule]}; computed by LANOVA from match results; ${comp.adjustments ? (page?.usable ? 'points adjustments as published in the season revision' : 'points deductions not verified for this season') : 'sanctions and points deductions are not in the source'}`, ...prov(sourceId, ref, {label: season, end: lastDate}, {sourceDate: lastDate}),
     evidence: {...evidence, ...(page?.usable ? {adjustments: {document: DOCS.seasonTables, page: page.document, items: page.adjustments.map(a => ({club: a.club, points: a.points, locator: a.locator}))}} : {}),

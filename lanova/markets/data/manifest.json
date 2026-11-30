@@ -12,10 +12,10 @@
   "lanova/cases/spain-data/results-laliga-2026-27.cc-by-sa.json": "a9013d1be2a5199801f7170b2afaa2dbfe2db489b507cd3c3bbbfae0c943adcb"
  },
  "outputs": {
-  "lanova/markets/data/clubs.cc-by-sa.json": "2f2f4a9f28b38b68b9bd99cc42ec495f2c0b75059d1f4111e329d02b97878509",
-  "lanova/markets/data/standings.cc-by-sa.json": "4829a58b51118b264c6833c3014d977409d368d11f7bec7f44175fa873b2f653",
+  "lanova/markets/data/clubs.cc-by-sa.json": "ebcd57cb55f9515a729f0d72c2b7cecad6db5ddf8579052a9addd1d4a3e6295d",
+  "lanova/markets/data/standings.cc-by-sa.json": "edc20d89172b489294fc7aa9667a0d37c242f82b6411d4a556d9d0aa808eb93f",
   "lanova/markets/data/financials.json": "8ed5c40c0be3bc91ef1e3c799b309d7d6430ddc71e3eaea4b3df171e44e89e18",
   "lanova/markets/data/feed.json": "ff9e1b249a85b1f4afbf59683459fb4caa12919f7cd6b34196fbb259e4d3089e",
-  "lanova/markets/data/coverage.json": "067abe0c37c7efbf215019325c3ca01fde8e1132585893757e7b51518651dcb1"
+  "lanova/markets/data/coverage.json": "29e3e03370e1c6aa9d1ba2099dbabfae989ca3720c632df67f66a2544a53fc77"
  }
 }

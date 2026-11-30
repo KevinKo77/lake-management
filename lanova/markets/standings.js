@@ -4,6 +4,8 @@
  * Italy (Serie A): the same engine — FIGC NOIF art. 51 uses the same steps as RFEF art. 201 (points, head-to-head
  *   points, head-to-head goal difference, goal difference, goals scored); its last step is a drawing of lots (and,
  *   from 2022/23, a play-off match for the title or relegation), not fair play. Neither is in the data.
+ *   From 2022/23 (FIGC CU 304/A and following), two clubs level on points for 1st or for the last relegation place play a
+ *   play-off match BEFORE head-to-head applies; the match is not a league result, so those two share the positions.
  * England (Premier League, Championship): points, goal difference, goals scored; clubs still level share positions.
  * Germany (Bundesliga): points, goal difference, goals scored, then head-to-head points, head-to-head away goals and
  *   overall away goals (only when the head-to-head is complete); clubs still level share positions.
@@ -23,11 +25,12 @@ export const RULES = Object.freeze({
  * fixtures: [{h, a, hg, ag}] with hg/ag null when not played. adjust: {team: points added or removed}.
  * Returns {rows, unresolved} like ranking.js; a row carries `adjustment` when its points were adjusted.
  */
-export function computeTable(rule, teams, fixtures, adjust = {}) {
+export function computeTable(rule, teams, fixtures, adjust = {}, {season = null, relegationPlace = null} = {}) {
   const hasAdj = Object.keys(adjust).length > 0;
   if (rule === 'rfef' || rule === 'figc') {
     const t = rfefStandings(teams, fixtures, hasAdj ? {adjust} : {});
     if (rule === 'figc') for (const r of t.rows) if (/^unresolved/.test(r.decidedBy ?? '')) r.decidedBy = 'unresolved: drawing of lots or play-off match needed (not in the data)';
+    if (rule === 'figc' && season && season >= '2022/23') playOffBoundaries(t, [1, relegationPlace ?? t.rows.length - 3]);
     return t;
   }
   if (rule !== 'points-gd-gf' && rule !== 'dfl') throw new Error(`unknown ranking rule ${rule}`);
@@ -71,4 +74,16 @@ function dflTie(group, fixtures) {
     return [{teams: [...grp].sort(), decidedBy: null}];
   };
   return split([...group].sort(), 0);
+}
+
+/** FIGC from 2022/23: exactly two clubs level on points across the title (1–2) or the last safe/relegation boundary
+ * (p–p+1, p = 17 in a 20-club league) are separated by a play-off match, not by head-to-head; without that match in
+ * the data they share the two positions. */
+function playOffBoundaries(t, boundaries) {
+  for (const p of boundaries) {
+    const a = t.rows.find(r => r.position === p && !r.sharedPositions), b = t.rows.find(r => r.position === p + 1 && !r.sharedPositions);
+    if (!a || !b || a.points !== b.points || t.rows.filter(r => r.points === a.points).length !== 2) continue;
+    for (const r of [a, b]) Object.assign(r, {position: p, sharedPositions: [p, p + 1], decidedBy: 'unresolved: play-off match required (FIGC, from 2022/23); not a league result, not in the data'});
+    t.unresolved.push({teams: [a.team, b.team], positions: [p, p + 1]});
+  }
 }

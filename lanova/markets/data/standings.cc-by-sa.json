@@ -30482,7 +30482,7 @@
       "document": {
        "id": "markets-input:wikipedia-season-tables",
        "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
-       "sha256": "969f27cf33064d9b63cf805aa2f97373cdef61ead3be4148bb2e73e60dd35cd4"
+       "sha256": "60a7d7ee33230a69ce63e19e37a95c135ff0a5cd4fd1f6b5125deee27b8296a2"
       },
       "page": "wikipedia:en:2012–13 Serie A@1385103416",
       "items": [
@@ -31245,7 +31245,7 @@
       "document": {
        "id": "markets-input:wikipedia-season-tables",
        "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
-       "sha256": "969f27cf33064d9b63cf805aa2f97373cdef61ead3be4148bb2e73e60dd35cd4"
+       "sha256": "60a7d7ee33230a69ce63e19e37a95c135ff0a5cd4fd1f6b5125deee27b8296a2"
       },
       "page": "wikipedia:en:2013–14 Serie A@1385154650",
       "items": []
@@ -32027,7 +32027,7 @@
       "document": {
        "id": "markets-input:wikipedia-season-tables",
        "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
-       "sha256": "969f27cf33064d9b63cf805aa2f97373cdef61ead3be4148bb2e73e60dd35cd4"
+       "sha256": "60a7d7ee33230a69ce63e19e37a95c135ff0a5cd4fd1f6b5125deee27b8296a2"
       },
       "page": "wikipedia:en:2014–15 Serie A@1386682194",
       "items": [
@@ -32816,7 +32816,7 @@
       "document": {
        "id": "markets-input:wikipedia-season-tables",
        "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
-       "sha256": "969f27cf33064d9b63cf805aa2f97373cdef61ead3be4148bb2e73e60dd35cd4"
+       "sha256": "60a7d7ee33230a69ce63e19e37a95c135ff0a5cd4fd1f6b5125deee27b8296a2"
       },
       "page": "wikipedia:en:2015–16 Serie A@1386693705",
       "items": []
@@ -33598,7 +33598,7 @@
       "document": {
        "id": "markets-input:wikipedia-season-tables",
        "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
-       "sha256": "969f27cf33064d9b63cf805aa2f97373cdef61ead3be4148bb2e73e60dd35cd4"
+       "sha256": "60a7d7ee33230a69ce63e19e37a95c135ff0a5cd4fd1f6b5125deee27b8296a2"
       },
       "page": "wikipedia:en:2016–17 Serie A@1385004598",
       "items": []
@@ -33956,13 +33956,13 @@
     "wikipedia": 0
    },
    "licence": "CC0 1.0",
-   "note": "points deductions not verified (no sports table in the revision): computed from results only",
+   "note": "no points adjustment in wikipedia:en:Template:2017–18 Serie A table@1386553866",
    "provenance": {
     "metric": "league table",
     "value": "380 results",
     "nature": "DERIVED",
     "quality": "SINGLE_SOURCE",
-    "method": "FIGC NOIF art. 51 (lanova/cases/ranking.js): points, head-to-head points and goal difference when complete, goal difference, goals scored; drawing of lots / play-off not in the data → shared positions; computed by LANOVA from match results; points deductions not verified for this season",
+    "method": "FIGC NOIF art. 51 (lanova/cases/ranking.js): points, head-to-head points and goal difference when complete, goal difference, goals scored; drawing of lots / play-off not in the data → shared positions; computed by LANOVA from match results; points adjustments as published in the season revision",
     "source": {
      "id": "ofb-data-1.24.6",
      "ref": "data-1.24.6 (99fcbb6), match table match/match.215661ea.parquet"
@@ -34376,6 +34376,15 @@
        3142575
       ]
      },
+     "adjustments": {
+      "document": {
+       "id": "markets-input:wikipedia-season-tables",
+       "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
+       "sha256": "60a7d7ee33230a69ce63e19e37a95c135ff0a5cd4fd1f6b5125deee27b8296a2"
+      },
+      "page": "wikipedia:en:Template:2017–18 Serie A table@1386553866",
+      "items": []
+     },
      "transformation": "league table: FIGC NOIF art. 51 (lanova/cases/ranking.js): points, head-to-head points and goal difference when complete, goal difference, goals scored; drawing of lots / play-off not in the data → shared positions (lanova/markets/standings.js, rule \"figc\") over the listed results"
     }
    },
@@ -34663,9 +34672,11 @@
     }
    ],
    "crossCheck": {
-    "status": "not compared",
-    "reason": "no sports table in the revision",
-    "document": "wikipedia:en:2017–18 Serie A@1383809025"
+    "status": "agrees",
+    "document": "wikipedia:en:Template:2017–18 Serie A table@1386553866",
+    "rowsCompared": 20,
+    "rowsAgree": 20,
+    "mismatches": []
    },
    "movements": {
     "status": "derived",
@@ -34727,13 +34738,13 @@
     "wikipedia": 0
    },
    "licence": "CC0 1.0",
-   "note": "points deductions not verified (no sports table in the revision): computed from results only",
+   "note": "points adjustments applied: AC ChievoVerona -3 (wikipedia:en:Template:2018–19 Serie A table@1386553953)",
    "provenance": {
     "metric": "league table",
     "value": "380 results",
     "nature": "DERIVED",
     "quality": "SINGLE_SOURCE",
-    "method": "FIGC NOIF art. 51 (lanova/cases/ranking.js): points, head-to-head points and goal difference when complete, goal difference, goals scored; drawing of lots / play-off not in the data → shared positions; computed by LANOVA from match results; points deductions not verified for this season",
+    "method": "FIGC NOIF art. 51 (lanova/cases/ranking.js): points, head-to-head points and goal difference when complete, goal difference, goals scored; drawing of lots / play-off not in the data → shared positions; computed by LANOVA from match results; points adjustments as published in the season revision",
     "source": {
      "id": "ofb-data-1.24.6",
      "ref": "data-1.24.6 (99fcbb6), match table match/match.215661ea.parquet"
@@ -35147,7 +35158,22 @@
        3147057
       ]
      },
-     "transformation": "league table: FIGC NOIF art. 51 (lanova/cases/ranking.js): points, head-to-head points and goal difference when complete, goal difference, goals scored; drawing of lots / play-off not in the data → shared positions (lanova/markets/standings.js, rule \"figc\") over the listed results"
+     "adjustments": {
+      "document": {
+       "id": "markets-input:wikipedia-season-tables",
+       "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
+       "sha256": "60a7d7ee33230a69ce63e19e37a95c135ff0a5cd4fd1f6b5125deee27b8296a2"
+      },
+      "page": "wikipedia:en:Template:2018–19 Serie A table@1386553953",
+      "items": [
+       {
+        "club": "AC ChievoVerona",
+        "points": -3,
+        "locator": "adjust_points_CHI"
+       }
+      ]
+     },
+     "transformation": "league table: FIGC NOIF art. 51 (lanova/cases/ranking.js): points, head-to-head points and goal difference when complete, goal difference, goals scored; drawing of lots / play-off not in the data → shared positions (lanova/markets/standings.js, rule \"figc\") over the listed results, with the listed points adjustments"
     }
    },
    "unresolved": [],
@@ -35430,13 +35456,16 @@
      "goalsFor": 25,
      "goalsAgainst": 75,
      "goalDifference": -50,
-     "points": 20
+     "points": 17,
+     "pointsAdjustment": -3
     }
    ],
    "crossCheck": {
-    "status": "not compared",
-    "reason": "no sports table in the revision",
-    "document": "wikipedia:en:2018–19 Serie A@1380540864"
+    "status": "agrees",
+    "document": "wikipedia:en:Template:2018–19 Serie A table@1386553953",
+    "rowsCompared": 20,
+    "rowsAgree": 20,
+    "mismatches": []
    },
    "movements": {
     "status": "derived",
@@ -35498,13 +35527,13 @@
     "wikipedia": 0
    },
    "licence": "CC0 1.0",
-   "note": "points deductions not verified (no sports table in the revision): computed from results only",
+   "note": "no points adjustment in wikipedia:en:Template:2019–20 Serie A table@1386554075",
    "provenance": {
     "metric": "league table",
     "value": "380 results",
     "nature": "DERIVED",
     "quality": "SINGLE_SOURCE",
-    "method": "FIGC NOIF art. 51 (lanova/cases/ranking.js): points, head-to-head points and goal difference when complete, goal difference, goals scored; drawing of lots / play-off not in the data → shared positions; computed by LANOVA from match results; points deductions not verified for this season",
+    "method": "FIGC NOIF art. 51 (lanova/cases/ranking.js): points, head-to-head points and goal difference when complete, goal difference, goals scored; drawing of lots / play-off not in the data → shared positions; computed by LANOVA from match results; points adjustments as published in the season revision",
     "source": {
      "id": "ofb-data-1.24.6",
      "ref": "data-1.24.6 (99fcbb6), match table match/match.215661ea.parquet"
@@ -35918,6 +35947,15 @@
        3154703
       ]
      },
+     "adjustments": {
+      "document": {
+       "id": "markets-input:wikipedia-season-tables",
+       "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
+       "sha256": "60a7d7ee33230a69ce63e19e37a95c135ff0a5cd4fd1f6b5125deee27b8296a2"
+      },
+      "page": "wikipedia:en:Template:2019–20 Serie A table@1386554075",
+      "items": []
+     },
      "transformation": "league table: FIGC NOIF art. 51 (lanova/cases/ranking.js): points, head-to-head points and goal difference when complete, goal difference, goals scored; drawing of lots / play-off not in the data → shared positions (lanova/markets/standings.js, rule \"figc\") over the listed results"
     }
    },
@@ -36205,9 +36243,11 @@
     }
    ],
    "crossCheck": {
-    "status": "not compared",
-    "reason": "no sports table in the revision",
-    "document": "wikipedia:en:2019–20 Serie A@1375932850"
+    "status": "agrees",
+    "document": "wikipedia:en:Template:2019–20 Serie A table@1386554075",
+    "rowsCompared": 20,
+    "rowsAgree": 20,
+    "mismatches": []
    },
    "movements": {
     "status": "derived",
@@ -36269,13 +36309,13 @@
     "wikipedia": 0
    },
    "licence": "CC0 1.0",
-   "note": "points deductions not verified (no sports table in the revision): computed from results only",
+   "note": "no points adjustment in wikipedia:en:Template:2020–21 Serie A table@1386554163",
    "provenance": {
     "metric": "league table",
     "value": "380 results",
     "nature": "DERIVED",
     "quality": "SINGLE_SOURCE",
-    "method": "FIGC NOIF art. 51 (lanova/cases/ranking.js): points, head-to-head points and goal difference when complete, goal difference, goals scored; drawing of lots / play-off not in the data → shared positions; computed by LANOVA from match results; points deductions not verified for this season",
+    "method": "FIGC NOIF art. 51 (lanova/cases/ranking.js): points, head-to-head points and goal difference when complete, goal difference, goals scored; drawing of lots / play-off not in the data → shared positions; computed by LANOVA from match results; points adjustments as published in the season revision",
     "source": {
      "id": "ofb-data-1.24.6",
      "ref": "data-1.24.6 (99fcbb6), match table match/match.215661ea.parquet"
@@ -36689,6 +36729,15 @@
        3162167
       ]
      },
+     "adjustments": {
+      "document": {
+       "id": "markets-input:wikipedia-season-tables",
+       "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
+       "sha256": "60a7d7ee33230a69ce63e19e37a95c135ff0a5cd4fd1f6b5125deee27b8296a2"
+      },
+      "page": "wikipedia:en:Template:2020–21 Serie A table@1386554163",
+      "items": []
+     },
      "transformation": "league table: FIGC NOIF art. 51 (lanova/cases/ranking.js): points, head-to-head points and goal difference when complete, goal difference, goals scored; drawing of lots / play-off not in the data → shared positions (lanova/markets/standings.js, rule \"figc\") over the listed results"
     }
    },
@@ -36976,9 +37025,11 @@
     }
    ],
    "crossCheck": {
-    "status": "not compared",
-    "reason": "no sports table in the revision",
-    "document": "wikipedia:en:2020–21 Serie A@1375819828"
+    "status": "agrees",
+    "document": "wikipedia:en:Template:2020–21 Serie A table@1386554163",
+    "rowsCompared": 20,
+    "rowsAgree": 20,
+    "mismatches": []
    },
    "movements": {
     "status": "derived",
@@ -37040,13 +37091,13 @@
     "wikipedia": 0
    },
    "licence": "CC0 1.0",
-   "note": "points deductions not verified (no sports table in the revision): computed from results only",
+   "note": "no points adjustment in wikipedia:en:Template:2021–22 Serie A table@1286346285",
    "provenance": {
     "metric": "league table",
     "value": "380 results",
     "nature": "DERIVED",
     "quality": "SINGLE_SOURCE",
-    "method": "FIGC NOIF art. 51 (lanova/cases/ranking.js): points, head-to-head points and goal difference when complete, goal difference, goals scored; drawing of lots / play-off not in the data → shared positions; computed by LANOVA from match results; points deductions not verified for this season",
+    "method": "FIGC NOIF art. 51 (lanova/cases/ranking.js): points, head-to-head points and goal difference when complete, goal difference, goals scored; drawing of lots / play-off not in the data → shared positions; computed by LANOVA from match results; points adjustments as published in the season revision",
     "source": {
      "id": "ofb-data-1.24.6",
      "ref": "data-1.24.6 (99fcbb6), match table match/match.215661ea.parquet"
@@ -37460,6 +37511,15 @@
        3168924
       ]
      },
+     "adjustments": {
+      "document": {
+       "id": "markets-input:wikipedia-season-tables",
+       "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
+       "sha256": "60a7d7ee33230a69ce63e19e37a95c135ff0a5cd4fd1f6b5125deee27b8296a2"
+      },
+      "page": "wikipedia:en:Template:2021–22 Serie A table@1286346285",
+      "items": []
+     },
      "transformation": "league table: FIGC NOIF art. 51 (lanova/cases/ranking.js): points, head-to-head points and goal difference when complete, goal difference, goals scored; drawing of lots / play-off not in the data → shared positions (lanova/markets/standings.js, rule \"figc\") over the listed results"
     }
    },
@@ -37747,9 +37807,11 @@
     }
    ],
    "crossCheck": {
-    "status": "not compared",
-    "reason": "no sports table in the revision",
-    "document": "wikipedia:en:2021–22 Serie A@1376310118"
+    "status": "agrees",
+    "document": "wikipedia:en:Template:2021–22 Serie A table@1286346285",
+    "rowsCompared": 20,
+    "rowsAgree": 20,
+    "mismatches": []
    },
    "movements": {
     "status": "derived",
@@ -37811,13 +37873,13 @@
     "wikipedia": 0
    },
    "licence": "CC0 1.0",
-   "note": "points deductions not verified (no sports table in the revision): computed from results only",
+   "note": "points adjustments applied: Juventus FC -10 (wikipedia:en:Template:2022–23 Serie A table@1385085691)",
    "provenance": {
     "metric": "league table",
     "value": "380 results",
     "nature": "DERIVED",
     "quality": "SINGLE_SOURCE",
-    "method": "FIGC NOIF art. 51 (lanova/cases/ranking.js): points, head-to-head points and goal difference when complete, goal difference, goals scored; drawing of lots / play-off not in the data → shared positions; computed by LANOVA from match results; points deductions not verified for this season",
+    "method": "FIGC NOIF art. 51 (lanova/cases/ranking.js): points, head-to-head points and goal difference when complete, goal difference, goals scored; drawing of lots / play-off not in the data → shared positions; computed by LANOVA from match results; points adjustments as published in the season revision",
     "source": {
      "id": "ofb-data-1.24.6",
      "ref": "data-1.24.6 (99fcbb6), match table match/match.215661ea.parquet"
@@ -38231,10 +38293,36 @@
        3172417
       ]
      },
-     "transformation": "league table: FIGC NOIF art. 51 (lanova/cases/ranking.js): points, head-to-head points and goal difference when complete, goal difference, goals scored; drawing of lots / play-off not in the data → shared positions (lanova/markets/standings.js, rule \"figc\") over the listed results"
+     "adjustments": {
+      "document": {
+       "id": "markets-input:wikipedia-season-tables",
+       "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
+       "sha256": "60a7d7ee33230a69ce63e19e37a95c135ff0a5cd4fd1f6b5125deee27b8296a2"
+      },
+      "page": "wikipedia:en:Template:2022–23 Serie A table@1385085691",
+      "items": [
+       {
+        "club": "Juventus FC",
+        "points": -10,
+        "locator": "adjust_points_JUV"
+       }
+      ]
+     },
+     "transformation": "league table: FIGC NOIF art. 51 (lanova/cases/ranking.js): points, head-to-head points and goal difference when complete, goal difference, goals scored; drawing of lots / play-off not in the data → shared positions (lanova/markets/standings.js, rule \"figc\") over the listed results, with the listed points adjustments"
     }
    },
-   "unresolved": [],
+   "unresolved": [
+    {
+     "clubs": [
+      "Spezia Calcio",
+      "Hellas Verona F.C."
+     ],
+     "positions": [
+      17,
+      18
+     ]
+    }
+   ],
    "rows": [
     {
      "club": "it-ssc-napoli",
@@ -38265,23 +38353,9 @@
      "points": 74
     },
     {
-     "club": "it-juventus",
-     "name": "Juventus FC",
-     "position": 3,
-     "sharedPositions": null,
-     "played": 38,
-     "won": 22,
-     "drawn": 6,
-     "lost": 10,
-     "goalsFor": 56,
-     "goalsAgainst": 33,
-     "goalDifference": 23,
-     "points": 72
-    },
-    {
      "club": "it-inter-milan",
      "name": "Inter Milan",
-     "position": 4,
+     "position": 3,
      "sharedPositions": null,
      "played": 38,
      "won": 23,
@@ -38295,7 +38369,7 @@
     {
      "club": "it-ac-milan",
      "name": "AC Milan",
-     "position": 5,
+     "position": 4,
      "sharedPositions": null,
      "played": 38,
      "won": 20,
@@ -38309,7 +38383,7 @@
     {
      "club": "it-atalanta-bc",
      "name": "Atalanta BC",
-     "position": 6,
+     "position": 5,
      "sharedPositions": null,
      "played": 38,
      "won": 19,
@@ -38323,7 +38397,7 @@
     {
      "club": "it-as-roma",
      "name": "AS Roma",
-     "position": 7,
+     "position": 6,
      "sharedPositions": null,
      "played": 38,
      "won": 18,
@@ -38333,6 +38407,21 @@
      "goalsAgainst": 38,
      "goalDifference": 12,
      "points": 63
+    },
+    {
+     "club": "it-juventus",
+     "name": "Juventus FC",
+     "position": 7,
+     "sharedPositions": null,
+     "played": 38,
+     "won": 22,
+     "drawn": 6,
+     "lost": 10,
+     "goalsFor": 56,
+     "goalsAgainst": 33,
+     "goalDifference": 23,
+     "points": 62,
+     "pointsAdjustment": -10
     },
     {
      "club": "it-acf-fiorentina",
@@ -38464,7 +38553,10 @@
      "club": null,
      "name": "Spezia Calcio",
      "position": 17,
-     "sharedPositions": null,
+     "sharedPositions": [
+      17,
+      18
+     ],
      "played": 38,
      "won": 6,
      "drawn": 13,
@@ -38477,8 +38569,11 @@
     {
      "club": null,
      "name": "Hellas Verona F.C.",
-     "position": 18,
-     "sharedPositions": null,
+     "position": 17,
+     "sharedPositions": [
+      17,
+      18
+     ],
      "played": 38,
      "won": 7,
      "drawn": 10,
@@ -38518,9 +38613,11 @@
     }
    ],
    "crossCheck": {
-    "status": "not compared",
-    "reason": "no sports table in the revision",
-    "document": "wikipedia:en:2022–23 Serie A@1372820637"
+    "status": "agrees",
+    "document": "wikipedia:en:Template:2022–23 Serie A table@1385085691",
+    "rowsCompared": 20,
+    "rowsAgree": 20,
+    "mismatches": []
    },
    "movements": {
     "status": "derived",
@@ -38582,13 +38679,13 @@
     "wikipedia": 0
    },
    "licence": "CC0 1.0",
-   "note": "points deductions not verified (no sports table in the revision): computed from results only",
+   "note": "no points adjustment in wikipedia:en:Template:2023–24 Serie A table@1360229651",
    "provenance": {
     "metric": "league table",
     "value": "380 results",
     "nature": "DERIVED",
     "quality": "SINGLE_SOURCE",
-    "method": "FIGC NOIF art. 51 (lanova/cases/ranking.js): points, head-to-head points and goal difference when complete, goal difference, goals scored; drawing of lots / play-off not in the data → shared positions; computed by LANOVA from match results; points deductions not verified for this season",
+    "method": "FIGC NOIF art. 51 (lanova/cases/ranking.js): points, head-to-head points and goal difference when complete, goal difference, goals scored; drawing of lots / play-off not in the data → shared positions; computed by LANOVA from match results; points adjustments as published in the season revision",
     "source": {
      "id": "ofb-data-1.24.6",
      "ref": "data-1.24.6 (99fcbb6), match table match/match.215661ea.parquet"
@@ -39002,6 +39099,15 @@
        3175843
       ]
      },
+     "adjustments": {
+      "document": {
+       "id": "markets-input:wikipedia-season-tables",
+       "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
+       "sha256": "60a7d7ee33230a69ce63e19e37a95c135ff0a5cd4fd1f6b5125deee27b8296a2"
+      },
+      "page": "wikipedia:en:Template:2023–24 Serie A table@1360229651",
+      "items": []
+     },
      "transformation": "league table: FIGC NOIF art. 51 (lanova/cases/ranking.js): points, head-to-head points and goal difference when complete, goal difference, goals scored; drawing of lots / play-off not in the data → shared positions (lanova/markets/standings.js, rule \"figc\") over the listed results"
     }
    },
@@ -39289,9 +39395,11 @@
     }
    ],
    "crossCheck": {
-    "status": "not compared",
-    "reason": "no sports table in the revision",
-    "document": "wikipedia:en:2023–24 Serie A@1377576935"
+    "status": "agrees",
+    "document": "wikipedia:en:Template:2023–24 Serie A table@1360229651",
+    "rowsCompared": 20,
+    "rowsAgree": 20,
+    "mismatches": []
    },
    "movements": {
     "status": "derived",
@@ -39814,7 +39922,7 @@
       "document": {
        "id": "markets-input:wikipedia-season-tables",
        "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
-       "sha256": "969f27cf33064d9b63cf805aa2f97373cdef61ead3be4148bb2e73e60dd35cd4"
+       "sha256": "60a7d7ee33230a69ce63e19e37a95c135ff0a5cd4fd1f6b5125deee27b8296a2"
       },
       "page": "wikipedia:en:Template:2024–25 Serie A table@1385843231",
       "items": []
@@ -40172,13 +40280,13 @@
     "wikipedia": 0
    },
    "licence": "CC0 1.0",
-   "note": "points deductions not verified (no sports table in the revision): computed from results only",
+   "note": "no points adjustment in wikipedia:en:Template:2025–26 Serie A table@1381888013",
    "provenance": {
     "metric": "league table",
     "value": "380 results",
     "nature": "DERIVED",
     "quality": "SINGLE_SOURCE",
-    "method": "FIGC NOIF art. 51 (lanova/cases/ranking.js): points, head-to-head points and goal difference when complete, goal difference, goals scored; drawing of lots / play-off not in the data → shared positions; computed by LANOVA from match results; points deductions not verified for this season",
+    "method": "FIGC NOIF art. 51 (lanova/cases/ranking.js): points, head-to-head points and goal difference when complete, goal difference, goals scored; drawing of lots / play-off not in the data → shared positions; computed by LANOVA from match results; points adjustments as published in the season revision",
     "source": {
      "id": "ofb-data-1.24.6",
      "ref": "data-1.24.6 (99fcbb6), match table match/match.215661ea.parquet"
@@ -40592,6 +40700,15 @@
        3188445
       ]
      },
+     "adjustments": {
+      "document": {
+       "id": "markets-input:wikipedia-season-tables",
+       "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
+       "sha256": "60a7d7ee33230a69ce63e19e37a95c135ff0a5cd4fd1f6b5125deee27b8296a2"
+      },
+      "page": "wikipedia:en:Template:2025–26 Serie A table@1381888013",
+      "items": []
+     },
      "transformation": "league table: FIGC NOIF art. 51 (lanova/cases/ranking.js): points, head-to-head points and goal difference when complete, goal difference, goals scored; drawing of lots / play-off not in the data → shared positions (lanova/markets/standings.js, rule \"figc\") over the listed results"
     }
    },
@@ -40879,9 +40996,11 @@
     }
    ],
    "crossCheck": {
-    "status": "not compared",
-    "reason": "no sports table in the revision",
-    "document": "wikipedia:en:2025–26 Serie A@1384111201"
+    "status": "agrees",
+    "document": "wikipedia:en:Template:2025–26 Serie A table@1381888013",
+    "rowsCompared": 20,
+    "rowsAgree": 20,
+    "mismatches": []
    },
    "movements": {
     "status": "derived",
@@ -41143,7 +41262,7 @@
       "document": {
        "id": "markets-input:wikipedia-season-tables",
        "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
-       "sha256": "969f27cf33064d9b63cf805aa2f97373cdef61ead3be4148bb2e73e60dd35cd4"
+       "sha256": "60a7d7ee33230a69ce63e19e37a95c135ff0a5cd4fd1f6b5125deee27b8296a2"
       },
       "page": "wikipedia:en:2026–27 Serie A@1387224122",
       "items": []
@@ -42095,7 +42214,7 @@
       "document": {
        "id": "markets-input:wikipedia-season-tables",
        "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
-       "sha256": "969f27cf33064d9b63cf805aa2f97373cdef61ead3be4148bb2e73e60dd35cd4"
+       "sha256": "60a7d7ee33230a69ce63e19e37a95c135ff0a5cd4fd1f6b5125deee27b8296a2"
       },
       "page": "wikipedia:en:2012–13 Football League Championship@1374527595",
       "items": []
@@ -43061,7 +43180,7 @@
       "document": {
        "id": "markets-input:wikipedia-season-tables",
        "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
-       "sha256": "969f27cf33064d9b63cf805aa2f97373cdef61ead3be4148bb2e73e60dd35cd4"
+       "sha256": "60a7d7ee33230a69ce63e19e37a95c135ff0a5cd4fd1f6b5125deee27b8296a2"
       },
       "page": "wikipedia:en:2013–14 Football League Championship@1386679670",
       "items": []
@@ -44107,7 +44226,7 @@
       "document": {
        "id": "markets-input:wikipedia-season-tables",
        "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
-       "sha256": "969f27cf33064d9b63cf805aa2f97373cdef61ead3be4148bb2e73e60dd35cd4"
+       "sha256": "60a7d7ee33230a69ce63e19e37a95c135ff0a5cd4fd1f6b5125deee27b8296a2"
       },
       "page": "wikipedia:en:2014–15 Football League Championship@1386681694",
       "items": [
@@ -45160,7 +45279,7 @@
       "document": {
        "id": "markets-input:wikipedia-season-tables",
        "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
-       "sha256": "969f27cf33064d9b63cf805aa2f97373cdef61ead3be4148bb2e73e60dd35cd4"
+       "sha256": "60a7d7ee33230a69ce63e19e37a95c135ff0a5cd4fd1f6b5125deee27b8296a2"
       },
       "page": "wikipedia:en:2015–16 Football League Championship@1383808343",
       "items": []
@@ -45598,53 +45717,2103 @@
   {
    "competition": "en-championship",
    "season": "2016/17",
-   "status": "unavailable",
-   "rows": [],
+   "status": "complete",
+   "rule": "points-gd-gf",
+   "matchesExpected": 552,
+   "matchesPlayed": 552,
+   "matchesExcluded": 0,
+   "clubsInSource": 24,
+   "lastResult": null,
+   "origin": {
+    "wikipedia": 552
+   },
+   "licence": "CC BY-SA 4.0",
+   "note": "season absent from the OpenFootballBase release: results read cell by cell from wikipedia:en:2016–17 EFL Championship@1385004420; all 552 equal in a second source (openfootball, CC0, cross-check only); no points adjustment in wikipedia:en:2016–17 EFL Championship@1385004420",
    "provenance": {
     "metric": "league table",
-    "value": null,
-    "unit": null,
-    "currency": null,
-    "nature": "UNAVAILABLE",
-    "quality": "UNAVAILABLE",
+    "value": "552 results",
+    "nature": "DERIVED",
+    "quality": "VERIFIED",
+    "method": "points, goal difference, goals scored; clubs still level share positions (head-to-head and play-off not applied); computed by LANOVA from match results; points adjustments as published in the season revision",
+    "source": {
+     "id": "wikipedia-en-season-pages",
+     "ref": "wikipedia:en:2016–17 EFL Championship@1385004420, results matrix (https://en.wikipedia.org/w/index.php?oldid=1385004420)"
+    },
     "period": {
-     "label": "2016/17"
+     "label": "2016/17",
+     "end": null
     },
     "updated": {
-     "read": "2026-11-30"
+     "read": "2026-11-30",
+     "source": null
     },
-    "reason": "season not in the source release",
-    "pendingSources": []
+    "rights": {
+     "status": "verified",
+     "licence": "CC BY-SA 4.0"
+    },
+    "evidence": {
+     "document": {
+      "id": "markets-input:wikipedia-season-results",
+      "path": "lanova/markets/data/inputs/wikipedia-season-results.json",
+      "sha256": "64f664caa3218a314388dbebef6d97fbc26cae182ec79c45222b7163961ae092"
+     },
+     "locator": {
+      "competition": "en-championship",
+      "season": "2016/17",
+      "page": "wikipedia:en:2016–17 EFL Championship@1385004420",
+      "matchIds": [
+       "wikipedia:en-championship:2016/17:AST-BAR",
+       "wikipedia:en-championship:2016/17:AST-BIR",
+       "wikipedia:en-championship:2016/17:AST-BLB",
+       "wikipedia:en-championship:2016/17:AST-BRE",
+       "wikipedia:en-championship:2016/17:AST-B&HA",
+       "wikipedia:en-championship:2016/17:AST-BRI",
+       "wikipedia:en-championship:2016/17:AST-BRT",
+       "wikipedia:en-championship:2016/17:AST-CAR",
+       "wikipedia:en-championship:2016/17:AST-DER",
+       "wikipedia:en-championship:2016/17:AST-FUL",
+       "wikipedia:en-championship:2016/17:AST-HUD",
+       "wikipedia:en-championship:2016/17:AST-IPS",
+       "wikipedia:en-championship:2016/17:AST-LEE",
+       "wikipedia:en-championship:2016/17:AST-NEW",
+       "wikipedia:en-championship:2016/17:AST-NWC",
+       "wikipedia:en-championship:2016/17:AST-NOT",
+       "wikipedia:en-championship:2016/17:AST-PNE",
+       "wikipedia:en-championship:2016/17:AST-QPR",
+       "wikipedia:en-championship:2016/17:AST-REA",
+       "wikipedia:en-championship:2016/17:AST-ROT",
+       "wikipedia:en-championship:2016/17:AST-SHW",
+       "wikipedia:en-championship:2016/17:AST-WIG",
+       "wikipedia:en-championship:2016/17:AST-WOL",
+       "wikipedia:en-championship:2016/17:BAR-AST",
+       "wikipedia:en-championship:2016/17:BAR-BIR",
+       "wikipedia:en-championship:2016/17:BAR-BLB",
+       "wikipedia:en-championship:2016/17:BAR-BRE",
+       "wikipedia:en-championship:2016/17:BAR-B&HA",
+       "wikipedia:en-championship:2016/17:BAR-BRI",
+       "wikipedia:en-championship:2016/17:BAR-BRT",
+       "wikipedia:en-championship:2016/17:BAR-CAR",
+       "wikipedia:en-championship:2016/17:BAR-DER",
+       "wikipedia:en-championship:2016/17:BAR-FUL",
+       "wikipedia:en-championship:2016/17:BAR-HUD",
+       "wikipedia:en-championship:2016/17:BAR-IPS",
+       "wikipedia:en-championship:2016/17:BAR-LEE",
+       "wikipedia:en-championship:2016/17:BAR-NEW",
+       "wikipedia:en-championship:2016/17:BAR-NWC",
+       "wikipedia:en-championship:2016/17:BAR-NOT",
+       "wikipedia:en-championship:2016/17:BAR-PNE",
+       "wikipedia:en-championship:2016/17:BAR-QPR",
+       "wikipedia:en-championship:2016/17:BAR-REA",
+       "wikipedia:en-championship:2016/17:BAR-ROT",
+       "wikipedia:en-championship:2016/17:BAR-SHW",
+       "wikipedia:en-championship:2016/17:BAR-WIG",
+       "wikipedia:en-championship:2016/17:BAR-WOL",
+       "wikipedia:en-championship:2016/17:BIR-AST",
+       "wikipedia:en-championship:2016/17:BIR-BAR",
+       "wikipedia:en-championship:2016/17:BIR-BLB",
+       "wikipedia:en-championship:2016/17:BIR-BRE",
+       "wikipedia:en-championship:2016/17:BIR-B&HA",
+       "wikipedia:en-championship:2016/17:BIR-BRI",
+       "wikipedia:en-championship:2016/17:BIR-BRT",
+       "wikipedia:en-championship:2016/17:BIR-CAR",
+       "wikipedia:en-championship:2016/17:BIR-DER",
+       "wikipedia:en-championship:2016/17:BIR-FUL",
+       "wikipedia:en-championship:2016/17:BIR-HUD",
+       "wikipedia:en-championship:2016/17:BIR-IPS",
+       "wikipedia:en-championship:2016/17:BIR-LEE",
+       "wikipedia:en-championship:2016/17:BIR-NEW",
+       "wikipedia:en-championship:2016/17:BIR-NWC",
+       "wikipedia:en-championship:2016/17:BIR-NOT",
+       "wikipedia:en-championship:2016/17:BIR-PNE",
+       "wikipedia:en-championship:2016/17:BIR-QPR",
+       "wikipedia:en-championship:2016/17:BIR-REA",
+       "wikipedia:en-championship:2016/17:BIR-ROT",
+       "wikipedia:en-championship:2016/17:BIR-SHW",
+       "wikipedia:en-championship:2016/17:BIR-WIG",
+       "wikipedia:en-championship:2016/17:BIR-WOL",
+       "wikipedia:en-championship:2016/17:BLB-AST",
+       "wikipedia:en-championship:2016/17:BLB-BAR",
+       "wikipedia:en-championship:2016/17:BLB-BIR",
+       "wikipedia:en-championship:2016/17:BLB-BRE",
+       "wikipedia:en-championship:2016/17:BLB-B&HA",
+       "wikipedia:en-championship:2016/17:BLB-BRI",
+       "wikipedia:en-championship:2016/17:BLB-BRT",
+       "wikipedia:en-championship:2016/17:BLB-CAR",
+       "wikipedia:en-championship:2016/17:BLB-DER",
+       "wikipedia:en-championship:2016/17:BLB-FUL",
+       "wikipedia:en-championship:2016/17:BLB-HUD",
+       "wikipedia:en-championship:2016/17:BLB-IPS",
+       "wikipedia:en-championship:2016/17:BLB-LEE",
+       "wikipedia:en-championship:2016/17:BLB-NEW",
+       "wikipedia:en-championship:2016/17:BLB-NWC",
+       "wikipedia:en-championship:2016/17:BLB-NOT",
+       "wikipedia:en-championship:2016/17:BLB-PNE",
+       "wikipedia:en-championship:2016/17:BLB-QPR",
+       "wikipedia:en-championship:2016/17:BLB-REA",
+       "wikipedia:en-championship:2016/17:BLB-ROT",
+       "wikipedia:en-championship:2016/17:BLB-SHW",
+       "wikipedia:en-championship:2016/17:BLB-WIG",
+       "wikipedia:en-championship:2016/17:BLB-WOL",
+       "wikipedia:en-championship:2016/17:BRE-AST",
+       "wikipedia:en-championship:2016/17:BRE-BAR",
+       "wikipedia:en-championship:2016/17:BRE-BIR",
+       "wikipedia:en-championship:2016/17:BRE-BLB",
+       "wikipedia:en-championship:2016/17:BRE-B&HA",
+       "wikipedia:en-championship:2016/17:BRE-BRI",
+       "wikipedia:en-championship:2016/17:BRE-BRT",
+       "wikipedia:en-championship:2016/17:BRE-CAR",
+       "wikipedia:en-championship:2016/17:BRE-DER",
+       "wikipedia:en-championship:2016/17:BRE-FUL",
+       "wikipedia:en-championship:2016/17:BRE-HUD",
+       "wikipedia:en-championship:2016/17:BRE-IPS",
+       "wikipedia:en-championship:2016/17:BRE-LEE",
+       "wikipedia:en-championship:2016/17:BRE-NEW",
+       "wikipedia:en-championship:2016/17:BRE-NWC",
+       "wikipedia:en-championship:2016/17:BRE-NOT",
+       "wikipedia:en-championship:2016/17:BRE-PNE",
+       "wikipedia:en-championship:2016/17:BRE-QPR",
+       "wikipedia:en-championship:2016/17:BRE-REA",
+       "wikipedia:en-championship:2016/17:BRE-ROT",
+       "wikipedia:en-championship:2016/17:BRE-SHW",
+       "wikipedia:en-championship:2016/17:BRE-WIG",
+       "wikipedia:en-championship:2016/17:BRE-WOL",
+       "wikipedia:en-championship:2016/17:B&HA-AST",
+       "wikipedia:en-championship:2016/17:B&HA-BAR",
+       "wikipedia:en-championship:2016/17:B&HA-BIR",
+       "wikipedia:en-championship:2016/17:B&HA-BLB",
+       "wikipedia:en-championship:2016/17:B&HA-BRE",
+       "wikipedia:en-championship:2016/17:B&HA-BRI",
+       "wikipedia:en-championship:2016/17:B&HA-BRT",
+       "wikipedia:en-championship:2016/17:B&HA-CAR",
+       "wikipedia:en-championship:2016/17:B&HA-DER",
+       "wikipedia:en-championship:2016/17:B&HA-FUL",
+       "wikipedia:en-championship:2016/17:B&HA-HUD",
+       "wikipedia:en-championship:2016/17:B&HA-IPS",
+       "wikipedia:en-championship:2016/17:B&HA-LEE",
+       "wikipedia:en-championship:2016/17:B&HA-NEW",
+       "wikipedia:en-championship:2016/17:B&HA-NWC",
+       "wikipedia:en-championship:2016/17:B&HA-NOT",
+       "wikipedia:en-championship:2016/17:B&HA-PNE",
+       "wikipedia:en-championship:2016/17:B&HA-QPR",
+       "wikipedia:en-championship:2016/17:B&HA-REA",
+       "wikipedia:en-championship:2016/17:B&HA-ROT",
+       "wikipedia:en-championship:2016/17:B&HA-SHW",
+       "wikipedia:en-championship:2016/17:B&HA-WIG",
+       "wikipedia:en-championship:2016/17:B&HA-WOL",
+       "wikipedia:en-championship:2016/17:BRI-AST",
+       "wikipedia:en-championship:2016/17:BRI-BAR",
+       "wikipedia:en-championship:2016/17:BRI-BIR",
+       "wikipedia:en-championship:2016/17:BRI-BLB",
+       "wikipedia:en-championship:2016/17:BRI-BRE",
+       "wikipedia:en-championship:2016/17:BRI-B&HA",
+       "wikipedia:en-championship:2016/17:BRI-BRT",
+       "wikipedia:en-championship:2016/17:BRI-CAR",
+       "wikipedia:en-championship:2016/17:BRI-DER",
+       "wikipedia:en-championship:2016/17:BRI-FUL",
+       "wikipedia:en-championship:2016/17:BRI-HUD",
+       "wikipedia:en-championship:2016/17:BRI-IPS",
+       "wikipedia:en-championship:2016/17:BRI-LEE",
+       "wikipedia:en-championship:2016/17:BRI-NEW",
+       "wikipedia:en-championship:2016/17:BRI-NWC",
+       "wikipedia:en-championship:2016/17:BRI-NOT",
+       "wikipedia:en-championship:2016/17:BRI-PNE",
+       "wikipedia:en-championship:2016/17:BRI-QPR",
+       "wikipedia:en-championship:2016/17:BRI-REA",
+       "wikipedia:en-championship:2016/17:BRI-ROT",
+       "wikipedia:en-championship:2016/17:BRI-SHW",
+       "wikipedia:en-championship:2016/17:BRI-WIG",
+       "wikipedia:en-championship:2016/17:BRI-WOL",
+       "wikipedia:en-championship:2016/17:BRT-AST",
+       "wikipedia:en-championship:2016/17:BRT-BAR",
+       "wikipedia:en-championship:2016/17:BRT-BIR",
+       "wikipedia:en-championship:2016/17:BRT-BLB",
+       "wikipedia:en-championship:2016/17:BRT-BRE",
+       "wikipedia:en-championship:2016/17:BRT-B&HA",
+       "wikipedia:en-championship:2016/17:BRT-BRI",
+       "wikipedia:en-championship:2016/17:BRT-CAR",
+       "wikipedia:en-championship:2016/17:BRT-DER",
+       "wikipedia:en-championship:2016/17:BRT-FUL",
+       "wikipedia:en-championship:2016/17:BRT-HUD",
+       "wikipedia:en-championship:2016/17:BRT-IPS",
+       "wikipedia:en-championship:2016/17:BRT-LEE",
+       "wikipedia:en-championship:2016/17:BRT-NEW",
+       "wikipedia:en-championship:2016/17:BRT-NWC",
+       "wikipedia:en-championship:2016/17:BRT-NOT",
+       "wikipedia:en-championship:2016/17:BRT-PNE",
+       "wikipedia:en-championship:2016/17:BRT-QPR",
+       "wikipedia:en-championship:2016/17:BRT-REA",
+       "wikipedia:en-championship:2016/17:BRT-ROT",
+       "wikipedia:en-championship:2016/17:BRT-SHW",
+       "wikipedia:en-championship:2016/17:BRT-WIG",
+       "wikipedia:en-championship:2016/17:BRT-WOL",
+       "wikipedia:en-championship:2016/17:CAR-AST",
+       "wikipedia:en-championship:2016/17:CAR-BAR",
+       "wikipedia:en-championship:2016/17:CAR-BIR",
+       "wikipedia:en-championship:2016/17:CAR-BLB",
+       "wikipedia:en-championship:2016/17:CAR-BRE",
+       "wikipedia:en-championship:2016/17:CAR-B&HA",
+       "wikipedia:en-championship:2016/17:CAR-BRI",
+       "wikipedia:en-championship:2016/17:CAR-BRT",
+       "wikipedia:en-championship:2016/17:CAR-DER",
+       "wikipedia:en-championship:2016/17:CAR-FUL",
+       "wikipedia:en-championship:2016/17:CAR-HUD",
+       "wikipedia:en-championship:2016/17:CAR-IPS",
+       "wikipedia:en-championship:2016/17:CAR-LEE",
+       "wikipedia:en-championship:2016/17:CAR-NEW",
+       "wikipedia:en-championship:2016/17:CAR-NWC",
+       "wikipedia:en-championship:2016/17:CAR-NOT",
+       "wikipedia:en-championship:2016/17:CAR-PNE",
+       "wikipedia:en-championship:2016/17:CAR-QPR",
+       "wikipedia:en-championship:2016/17:CAR-REA",
+       "wikipedia:en-championship:2016/17:CAR-ROT",
+       "wikipedia:en-championship:2016/17:CAR-SHW",
+       "wikipedia:en-championship:2016/17:CAR-WIG",
+       "wikipedia:en-championship:2016/17:CAR-WOL",
+       "wikipedia:en-championship:2016/17:DER-AST",
+       "wikipedia:en-championship:2016/17:DER-BAR",
+       "wikipedia:en-championship:2016/17:DER-BIR",
+       "wikipedia:en-championship:2016/17:DER-BLB",
+       "wikipedia:en-championship:2016/17:DER-BRE",
+       "wikipedia:en-championship:2016/17:DER-B&HA",
+       "wikipedia:en-championship:2016/17:DER-BRI",
+       "wikipedia:en-championship:2016/17:DER-BRT",
+       "wikipedia:en-championship:2016/17:DER-CAR",
+       "wikipedia:en-championship:2016/17:DER-FUL",
+       "wikipedia:en-championship:2016/17:DER-HUD",
+       "wikipedia:en-championship:2016/17:DER-IPS",
+       "wikipedia:en-championship:2016/17:DER-LEE",
+       "wikipedia:en-championship:2016/17:DER-NEW",
+       "wikipedia:en-championship:2016/17:DER-NWC",
+       "wikipedia:en-championship:2016/17:DER-NOT",
+       "wikipedia:en-championship:2016/17:DER-PNE",
+       "wikipedia:en-championship:2016/17:DER-QPR",
+       "wikipedia:en-championship:2016/17:DER-REA",
+       "wikipedia:en-championship:2016/17:DER-ROT",
+       "wikipedia:en-championship:2016/17:DER-SHW",
+       "wikipedia:en-championship:2016/17:DER-WIG",
+       "wikipedia:en-championship:2016/17:DER-WOL",
+       "wikipedia:en-championship:2016/17:FUL-AST",
+       "wikipedia:en-championship:2016/17:FUL-BAR",
+       "wikipedia:en-championship:2016/17:FUL-BIR",
+       "wikipedia:en-championship:2016/17:FUL-BLB",
+       "wikipedia:en-championship:2016/17:FUL-BRE",
+       "wikipedia:en-championship:2016/17:FUL-B&HA",
+       "wikipedia:en-championship:2016/17:FUL-BRI",
+       "wikipedia:en-championship:2016/17:FUL-BRT",
+       "wikipedia:en-championship:2016/17:FUL-CAR",
+       "wikipedia:en-championship:2016/17:FUL-DER",
+       "wikipedia:en-championship:2016/17:FUL-HUD",
+       "wikipedia:en-championship:2016/17:FUL-IPS",
+       "wikipedia:en-championship:2016/17:FUL-LEE",
+       "wikipedia:en-championship:2016/17:FUL-NEW",
+       "wikipedia:en-championship:2016/17:FUL-NWC",
+       "wikipedia:en-championship:2016/17:FUL-NOT",
+       "wikipedia:en-championship:2016/17:FUL-PNE",
+       "wikipedia:en-championship:2016/17:FUL-QPR",
+       "wikipedia:en-championship:2016/17:FUL-REA",
+       "wikipedia:en-championship:2016/17:FUL-ROT",
+       "wikipedia:en-championship:2016/17:FUL-SHW",
+       "wikipedia:en-championship:2016/17:FUL-WIG",
+       "wikipedia:en-championship:2016/17:FUL-WOL",
+       "wikipedia:en-championship:2016/17:HUD-AST",
+       "wikipedia:en-championship:2016/17:HUD-BAR",
+       "wikipedia:en-championship:2016/17:HUD-BIR",
+       "wikipedia:en-championship:2016/17:HUD-BLB",
+       "wikipedia:en-championship:2016/17:HUD-BRE",
+       "wikipedia:en-championship:2016/17:HUD-B&HA",
+       "wikipedia:en-championship:2016/17:HUD-BRI",
+       "wikipedia:en-championship:2016/17:HUD-BRT",
+       "wikipedia:en-championship:2016/17:HUD-CAR",
+       "wikipedia:en-championship:2016/17:HUD-DER",
+       "wikipedia:en-championship:2016/17:HUD-FUL",
+       "wikipedia:en-championship:2016/17:HUD-IPS",
+       "wikipedia:en-championship:2016/17:HUD-LEE",
+       "wikipedia:en-championship:2016/17:HUD-NEW",
+       "wikipedia:en-championship:2016/17:HUD-NWC",
+       "wikipedia:en-championship:2016/17:HUD-NOT",
+       "wikipedia:en-championship:2016/17:HUD-PNE",
+       "wikipedia:en-championship:2016/17:HUD-QPR",
+       "wikipedia:en-championship:2016/17:HUD-REA",
+       "wikipedia:en-championship:2016/17:HUD-ROT",
+       "wikipedia:en-championship:2016/17:HUD-SHW",
+       "wikipedia:en-championship:2016/17:HUD-WIG",
+       "wikipedia:en-championship:2016/17:HUD-WOL",
+       "wikipedia:en-championship:2016/17:IPS-AST",
+       "wikipedia:en-championship:2016/17:IPS-BAR",
+       "wikipedia:en-championship:2016/17:IPS-BIR",
+       "wikipedia:en-championship:2016/17:IPS-BLB",
+       "wikipedia:en-championship:2016/17:IPS-BRE",
+       "wikipedia:en-championship:2016/17:IPS-B&HA",
+       "wikipedia:en-championship:2016/17:IPS-BRI",
+       "wikipedia:en-championship:2016/17:IPS-BRT",
+       "wikipedia:en-championship:2016/17:IPS-CAR",
+       "wikipedia:en-championship:2016/17:IPS-DER",
+       "wikipedia:en-championship:2016/17:IPS-FUL",
+       "wikipedia:en-championship:2016/17:IPS-HUD",
+       "wikipedia:en-championship:2016/17:IPS-LEE",
+       "wikipedia:en-championship:2016/17:IPS-NEW",
+       "wikipedia:en-championship:2016/17:IPS-NWC",
+       "wikipedia:en-championship:2016/17:IPS-NOT",
+       "wikipedia:en-championship:2016/17:IPS-PNE",
+       "wikipedia:en-championship:2016/17:IPS-QPR",
+       "wikipedia:en-championship:2016/17:IPS-REA",
+       "wikipedia:en-championship:2016/17:IPS-ROT",
+       "wikipedia:en-championship:2016/17:IPS-SHW",
+       "wikipedia:en-championship:2016/17:IPS-WIG",
+       "wikipedia:en-championship:2016/17:IPS-WOL",
+       "wikipedia:en-championship:2016/17:LEE-AST",
+       "wikipedia:en-championship:2016/17:LEE-BAR",
+       "wikipedia:en-championship:2016/17:LEE-BIR",
+       "wikipedia:en-championship:2016/17:LEE-BLB",
+       "wikipedia:en-championship:2016/17:LEE-BRE",
+       "wikipedia:en-championship:2016/17:LEE-B&HA",
+       "wikipedia:en-championship:2016/17:LEE-BRI",
+       "wikipedia:en-championship:2016/17:LEE-BRT",
+       "wikipedia:en-championship:2016/17:LEE-CAR",
+       "wikipedia:en-championship:2016/17:LEE-DER",
+       "wikipedia:en-championship:2016/17:LEE-FUL",
+       "wikipedia:en-championship:2016/17:LEE-HUD",
+       "wikipedia:en-championship:2016/17:LEE-IPS",
+       "wikipedia:en-championship:2016/17:LEE-NEW",
+       "wikipedia:en-championship:2016/17:LEE-NWC",
+       "wikipedia:en-championship:2016/17:LEE-NOT",
+       "wikipedia:en-championship:2016/17:LEE-PNE",
+       "wikipedia:en-championship:2016/17:LEE-QPR",
+       "wikipedia:en-championship:2016/17:LEE-REA",
+       "wikipedia:en-championship:2016/17:LEE-ROT",
+       "wikipedia:en-championship:2016/17:LEE-SHW",
+       "wikipedia:en-championship:2016/17:LEE-WIG",
+       "wikipedia:en-championship:2016/17:LEE-WOL",
+       "wikipedia:en-championship:2016/17:NEW-AST",
+       "wikipedia:en-championship:2016/17:NEW-BAR",
+       "wikipedia:en-championship:2016/17:NEW-BIR",
+       "wikipedia:en-championship:2016/17:NEW-BLB",
+       "wikipedia:en-championship:2016/17:NEW-BRE",
+       "wikipedia:en-championship:2016/17:NEW-B&HA",
+       "wikipedia:en-championship:2016/17:NEW-BRI",
+       "wikipedia:en-championship:2016/17:NEW-BRT",
+       "wikipedia:en-championship:2016/17:NEW-CAR",
+       "wikipedia:en-championship:2016/17:NEW-DER",
+       "wikipedia:en-championship:2016/17:NEW-FUL",
+       "wikipedia:en-championship:2016/17:NEW-HUD",
+       "wikipedia:en-championship:2016/17:NEW-IPS",
+       "wikipedia:en-championship:2016/17:NEW-LEE",
+       "wikipedia:en-championship:2016/17:NEW-NWC",
+       "wikipedia:en-championship:2016/17:NEW-NOT",
+       "wikipedia:en-championship:2016/17:NEW-PNE",
+       "wikipedia:en-championship:2016/17:NEW-QPR",
+       "wikipedia:en-championship:2016/17:NEW-REA",
+       "wikipedia:en-championship:2016/17:NEW-ROT",
+       "wikipedia:en-championship:2016/17:NEW-SHW",
+       "wikipedia:en-championship:2016/17:NEW-WIG",
+       "wikipedia:en-championship:2016/17:NEW-WOL",
+       "wikipedia:en-championship:2016/17:NWC-AST",
+       "wikipedia:en-championship:2016/17:NWC-BAR",
+       "wikipedia:en-championship:2016/17:NWC-BIR",
+       "wikipedia:en-championship:2016/17:NWC-BLB",
+       "wikipedia:en-championship:2016/17:NWC-BRE",
+       "wikipedia:en-championship:2016/17:NWC-B&HA",
+       "wikipedia:en-championship:2016/17:NWC-BRI",
+       "wikipedia:en-championship:2016/17:NWC-BRT",
+       "wikipedia:en-championship:2016/17:NWC-CAR",
+       "wikipedia:en-championship:2016/17:NWC-DER",
+       "wikipedia:en-championship:2016/17:NWC-FUL",
+       "wikipedia:en-championship:2016/17:NWC-HUD",
+       "wikipedia:en-championship:2016/17:NWC-IPS",
+       "wikipedia:en-championship:2016/17:NWC-LEE",
+       "wikipedia:en-championship:2016/17:NWC-NEW",
+       "wikipedia:en-championship:2016/17:NWC-NOT",
+       "wikipedia:en-championship:2016/17:NWC-PNE",
+       "wikipedia:en-championship:2016/17:NWC-QPR",
+       "wikipedia:en-championship:2016/17:NWC-REA",
+       "wikipedia:en-championship:2016/17:NWC-ROT",
+       "wikipedia:en-championship:2016/17:NWC-SHW",
+       "wikipedia:en-championship:2016/17:NWC-WIG",
+       "wikipedia:en-championship:2016/17:NWC-WOL",
+       "wikipedia:en-championship:2016/17:NOT-AST",
+       "wikipedia:en-championship:2016/17:NOT-BAR",
+       "wikipedia:en-championship:2016/17:NOT-BIR",
+       "wikipedia:en-championship:2016/17:NOT-BLB",
+       "wikipedia:en-championship:2016/17:NOT-BRE",
+       "wikipedia:en-championship:2016/17:NOT-B&HA",
+       "wikipedia:en-championship:2016/17:NOT-BRI",
+       "wikipedia:en-championship:2016/17:NOT-BRT",
+       "wikipedia:en-championship:2016/17:NOT-CAR",
+       "wikipedia:en-championship:2016/17:NOT-DER",
+       "wikipedia:en-championship:2016/17:NOT-FUL",
+       "wikipedia:en-championship:2016/17:NOT-HUD",
+       "wikipedia:en-championship:2016/17:NOT-IPS",
+       "wikipedia:en-championship:2016/17:NOT-LEE",
+       "wikipedia:en-championship:2016/17:NOT-NEW",
+       "wikipedia:en-championship:2016/17:NOT-NWC",
+       "wikipedia:en-championship:2016/17:NOT-PNE",
+       "wikipedia:en-championship:2016/17:NOT-QPR",
+       "wikipedia:en-championship:2016/17:NOT-REA",
+       "wikipedia:en-championship:2016/17:NOT-ROT",
+       "wikipedia:en-championship:2016/17:NOT-SHW",
+       "wikipedia:en-championship:2016/17:NOT-WIG",
+       "wikipedia:en-championship:2016/17:NOT-WOL",
+       "wikipedia:en-championship:2016/17:PNE-AST",
+       "wikipedia:en-championship:2016/17:PNE-BAR",
+       "wikipedia:en-championship:2016/17:PNE-BIR",
+       "wikipedia:en-championship:2016/17:PNE-BLB",
+       "wikipedia:en-championship:2016/17:PNE-BRE",
+       "wikipedia:en-championship:2016/17:PNE-B&HA",
+       "wikipedia:en-championship:2016/17:PNE-BRI",
+       "wikipedia:en-championship:2016/17:PNE-BRT",
+       "wikipedia:en-championship:2016/17:PNE-CAR",
+       "wikipedia:en-championship:2016/17:PNE-DER",
+       "wikipedia:en-championship:2016/17:PNE-FUL",
+       "wikipedia:en-championship:2016/17:PNE-HUD",
+       "wikipedia:en-championship:2016/17:PNE-IPS",
+       "wikipedia:en-championship:2016/17:PNE-LEE",
+       "wikipedia:en-championship:2016/17:PNE-NEW",
+       "wikipedia:en-championship:2016/17:PNE-NWC",
+       "wikipedia:en-championship:2016/17:PNE-NOT",
+       "wikipedia:en-championship:2016/17:PNE-QPR",
+       "wikipedia:en-championship:2016/17:PNE-REA",
+       "wikipedia:en-championship:2016/17:PNE-ROT",
+       "wikipedia:en-championship:2016/17:PNE-SHW",
+       "wikipedia:en-championship:2016/17:PNE-WIG",
+       "wikipedia:en-championship:2016/17:PNE-WOL",
+       "wikipedia:en-championship:2016/17:QPR-AST",
+       "wikipedia:en-championship:2016/17:QPR-BAR",
+       "wikipedia:en-championship:2016/17:QPR-BIR",
+       "wikipedia:en-championship:2016/17:QPR-BLB",
+       "wikipedia:en-championship:2016/17:QPR-BRE",
+       "wikipedia:en-championship:2016/17:QPR-B&HA",
+       "wikipedia:en-championship:2016/17:QPR-BRI",
+       "wikipedia:en-championship:2016/17:QPR-BRT",
+       "wikipedia:en-championship:2016/17:QPR-CAR",
+       "wikipedia:en-championship:2016/17:QPR-DER",
+       "wikipedia:en-championship:2016/17:QPR-FUL",
+       "wikipedia:en-championship:2016/17:QPR-HUD",
+       "wikipedia:en-championship:2016/17:QPR-IPS",
+       "wikipedia:en-championship:2016/17:QPR-LEE",
+       "wikipedia:en-championship:2016/17:QPR-NEW",
+       "wikipedia:en-championship:2016/17:QPR-NWC",
+       "wikipedia:en-championship:2016/17:QPR-NOT",
+       "wikipedia:en-championship:2016/17:QPR-PNE",
+       "wikipedia:en-championship:2016/17:QPR-REA",
+       "wikipedia:en-championship:2016/17:QPR-ROT",
+       "wikipedia:en-championship:2016/17:QPR-SHW",
+       "wikipedia:en-championship:2016/17:QPR-WIG",
+       "wikipedia:en-championship:2016/17:QPR-WOL",
+       "wikipedia:en-championship:2016/17:REA-AST",
+       "wikipedia:en-championship:2016/17:REA-BAR",
+       "wikipedia:en-championship:2016/17:REA-BIR",
+       "wikipedia:en-championship:2016/17:REA-BLB",
+       "wikipedia:en-championship:2016/17:REA-BRE",
+       "wikipedia:en-championship:2016/17:REA-B&HA",
+       "wikipedia:en-championship:2016/17:REA-BRI",
+       "wikipedia:en-championship:2016/17:REA-BRT",
+       "wikipedia:en-championship:2016/17:REA-CAR",
+       "wikipedia:en-championship:2016/17:REA-DER",
+       "wikipedia:en-championship:2016/17:REA-FUL",
+       "wikipedia:en-championship:2016/17:REA-HUD",
+       "wikipedia:en-championship:2016/17:REA-IPS",
+       "wikipedia:en-championship:2016/17:REA-LEE",
+       "wikipedia:en-championship:2016/17:REA-NEW",
+       "wikipedia:en-championship:2016/17:REA-NWC",
+       "wikipedia:en-championship:2016/17:REA-NOT",
+       "wikipedia:en-championship:2016/17:REA-PNE",
+       "wikipedia:en-championship:2016/17:REA-QPR",
+       "wikipedia:en-championship:2016/17:REA-ROT",
+       "wikipedia:en-championship:2016/17:REA-SHW",
+       "wikipedia:en-championship:2016/17:REA-WIG",
+       "wikipedia:en-championship:2016/17:REA-WOL",
+       "wikipedia:en-championship:2016/17:ROT-AST",
+       "wikipedia:en-championship:2016/17:ROT-BAR",
+       "wikipedia:en-championship:2016/17:ROT-BIR",
+       "wikipedia:en-championship:2016/17:ROT-BLB",
+       "wikipedia:en-championship:2016/17:ROT-BRE",
+       "wikipedia:en-championship:2016/17:ROT-B&HA",
+       "wikipedia:en-championship:2016/17:ROT-BRI",
+       "wikipedia:en-championship:2016/17:ROT-BRT",
+       "wikipedia:en-championship:2016/17:ROT-CAR",
+       "wikipedia:en-championship:2016/17:ROT-DER",
+       "wikipedia:en-championship:2016/17:ROT-FUL",
+       "wikipedia:en-championship:2016/17:ROT-HUD",
+       "wikipedia:en-championship:2016/17:ROT-IPS",
+       "wikipedia:en-championship:2016/17:ROT-LEE",
+       "wikipedia:en-championship:2016/17:ROT-NEW",
+       "wikipedia:en-championship:2016/17:ROT-NWC",
+       "wikipedia:en-championship:2016/17:ROT-NOT",
+       "wikipedia:en-championship:2016/17:ROT-PNE",
+       "wikipedia:en-championship:2016/17:ROT-QPR",
+       "wikipedia:en-championship:2016/17:ROT-REA",
+       "wikipedia:en-championship:2016/17:ROT-SHW",
+       "wikipedia:en-championship:2016/17:ROT-WIG",
+       "wikipedia:en-championship:2016/17:ROT-WOL",
+       "wikipedia:en-championship:2016/17:SHW-AST",
+       "wikipedia:en-championship:2016/17:SHW-BAR",
+       "wikipedia:en-championship:2016/17:SHW-BIR",
+       "wikipedia:en-championship:2016/17:SHW-BLB",
+       "wikipedia:en-championship:2016/17:SHW-BRE",
+       "wikipedia:en-championship:2016/17:SHW-B&HA",
+       "wikipedia:en-championship:2016/17:SHW-BRI",
+       "wikipedia:en-championship:2016/17:SHW-BRT",
+       "wikipedia:en-championship:2016/17:SHW-CAR",
+       "wikipedia:en-championship:2016/17:SHW-DER",
+       "wikipedia:en-championship:2016/17:SHW-FUL",
+       "wikipedia:en-championship:2016/17:SHW-HUD",
+       "wikipedia:en-championship:2016/17:SHW-IPS",
+       "wikipedia:en-championship:2016/17:SHW-LEE",
+       "wikipedia:en-championship:2016/17:SHW-NEW",
+       "wikipedia:en-championship:2016/17:SHW-NWC",
+       "wikipedia:en-championship:2016/17:SHW-NOT",
+       "wikipedia:en-championship:2016/17:SHW-PNE",
+       "wikipedia:en-championship:2016/17:SHW-QPR",
+       "wikipedia:en-championship:2016/17:SHW-REA",
+       "wikipedia:en-championship:2016/17:SHW-ROT",
+       "wikipedia:en-championship:2016/17:SHW-WIG",
+       "wikipedia:en-championship:2016/17:SHW-WOL",
+       "wikipedia:en-championship:2016/17:WIG-AST",
+       "wikipedia:en-championship:2016/17:WIG-BAR",
+       "wikipedia:en-championship:2016/17:WIG-BIR",
+       "wikipedia:en-championship:2016/17:WIG-BLB",
+       "wikipedia:en-championship:2016/17:WIG-BRE",
+       "wikipedia:en-championship:2016/17:WIG-B&HA",
+       "wikipedia:en-championship:2016/17:WIG-BRI",
+       "wikipedia:en-championship:2016/17:WIG-BRT",
+       "wikipedia:en-championship:2016/17:WIG-CAR",
+       "wikipedia:en-championship:2016/17:WIG-DER",
+       "wikipedia:en-championship:2016/17:WIG-FUL",
+       "wikipedia:en-championship:2016/17:WIG-HUD",
+       "wikipedia:en-championship:2016/17:WIG-IPS",
+       "wikipedia:en-championship:2016/17:WIG-LEE",
+       "wikipedia:en-championship:2016/17:WIG-NEW",
+       "wikipedia:en-championship:2016/17:WIG-NWC",
+       "wikipedia:en-championship:2016/17:WIG-NOT",
+       "wikipedia:en-championship:2016/17:WIG-PNE",
+       "wikipedia:en-championship:2016/17:WIG-QPR",
+       "wikipedia:en-championship:2016/17:WIG-REA",
+       "wikipedia:en-championship:2016/17:WIG-ROT",
+       "wikipedia:en-championship:2016/17:WIG-SHW",
+       "wikipedia:en-championship:2016/17:WIG-WOL",
+       "wikipedia:en-championship:2016/17:WOL-AST",
+       "wikipedia:en-championship:2016/17:WOL-BAR",
+       "wikipedia:en-championship:2016/17:WOL-BIR",
+       "wikipedia:en-championship:2016/17:WOL-BLB",
+       "wikipedia:en-championship:2016/17:WOL-BRE",
+       "wikipedia:en-championship:2016/17:WOL-B&HA",
+       "wikipedia:en-championship:2016/17:WOL-BRI",
+       "wikipedia:en-championship:2016/17:WOL-BRT",
+       "wikipedia:en-championship:2016/17:WOL-CAR",
+       "wikipedia:en-championship:2016/17:WOL-DER",
+       "wikipedia:en-championship:2016/17:WOL-FUL",
+       "wikipedia:en-championship:2016/17:WOL-HUD",
+       "wikipedia:en-championship:2016/17:WOL-IPS",
+       "wikipedia:en-championship:2016/17:WOL-LEE",
+       "wikipedia:en-championship:2016/17:WOL-NEW",
+       "wikipedia:en-championship:2016/17:WOL-NWC",
+       "wikipedia:en-championship:2016/17:WOL-NOT",
+       "wikipedia:en-championship:2016/17:WOL-PNE",
+       "wikipedia:en-championship:2016/17:WOL-QPR",
+       "wikipedia:en-championship:2016/17:WOL-REA",
+       "wikipedia:en-championship:2016/17:WOL-ROT",
+       "wikipedia:en-championship:2016/17:WOL-SHW",
+       "wikipedia:en-championship:2016/17:WOL-WIG"
+      ]
+     },
+     "supporting": {
+      "path": "lanova/markets/data/sources/wikipedia/eng-ch-2016-1385004420.wikitext",
+      "sha256": "b1ab21d79243e8f46159f6cc8da9c83c39a9c2c0119936456afa72fbfcc383bc"
+     },
+     "secondSource": {
+      "path": "lanova/markets/data/sources/openfootball/england/2016-17/2-championship.txt",
+      "sha256": "df1a66a86c08e0cb84edd05bf7d7bbcdde62a2fefaefa8c0db80e08245b83d48",
+      "url": "https://raw.githubusercontent.com/openfootball/england/master/2016-17/2-championship.txt",
+      "agree": 552
+     },
+     "adjustments": {
+      "document": {
+       "id": "markets-input:wikipedia-season-tables",
+       "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
+       "sha256": "60a7d7ee33230a69ce63e19e37a95c135ff0a5cd4fd1f6b5125deee27b8296a2"
+      },
+      "page": "wikipedia:en:2016–17 EFL Championship@1385004420",
+      "items": []
+     },
+     "transformation": "league table: points, goal difference, goals scored; clubs still level share positions (head-to-head and play-off not applied) (lanova/markets/standings.js, rule \"points-gd-gf\") over the listed results"
+    }
+   },
+   "unresolved": [],
+   "rows": [
+    {
+     "club": "en-newcastle-united",
+     "name": "Newcastle United",
+     "position": 1,
+     "sharedPositions": null,
+     "played": 46,
+     "won": 29,
+     "drawn": 7,
+     "lost": 10,
+     "goalsFor": 85,
+     "goalsAgainst": 40,
+     "goalDifference": 45,
+     "points": 94
+    },
+    {
+     "club": "en-brighton-hove-albion",
+     "name": "Brighton & Hove Albion",
+     "position": 2,
+     "sharedPositions": null,
+     "played": 46,
+     "won": 28,
+     "drawn": 9,
+     "lost": 9,
+     "goalsFor": 74,
+     "goalsAgainst": 40,
+     "goalDifference": 34,
+     "points": 93
+    },
+    {
+     "club": null,
+     "name": "Reading F.C.",
+     "position": 3,
+     "sharedPositions": null,
+     "played": 46,
+     "won": 26,
+     "drawn": 7,
+     "lost": 13,
+     "goalsFor": 68,
+     "goalsAgainst": 64,
+     "goalDifference": 4,
+     "points": 85
+    },
+    {
+     "club": null,
+     "name": "Sheffield Wednesday F.C.",
+     "position": 4,
+     "sharedPositions": null,
+     "played": 46,
+     "won": 24,
+     "drawn": 9,
+     "lost": 13,
+     "goalsFor": 60,
+     "goalsAgainst": 45,
+     "goalDifference": 15,
+     "points": 81
+    },
+    {
+     "club": null,
+     "name": "Huddersfield Town A.F.C.",
+     "position": 5,
+     "sharedPositions": null,
+     "played": 46,
+     "won": 25,
+     "drawn": 6,
+     "lost": 15,
+     "goalsFor": 56,
+     "goalsAgainst": 58,
+     "goalDifference": -2,
+     "points": 81
+    },
+    {
+     "club": "en-fulham",
+     "name": "Fulham",
+     "position": 6,
+     "sharedPositions": null,
+     "played": 46,
+     "won": 22,
+     "drawn": 14,
+     "lost": 10,
+     "goalsFor": 85,
+     "goalsAgainst": 57,
+     "goalDifference": 28,
+     "points": 80
+    },
+    {
+     "club": "en-leeds-united",
+     "name": "Leeds United",
+     "position": 7,
+     "sharedPositions": null,
+     "played": 46,
+     "won": 22,
+     "drawn": 9,
+     "lost": 15,
+     "goalsFor": 61,
+     "goalsAgainst": 47,
+     "goalDifference": 14,
+     "points": 75
+    },
+    {
+     "club": "en-norwich-city",
+     "name": "Norwich City F.C.",
+     "position": 8,
+     "sharedPositions": null,
+     "played": 46,
+     "won": 20,
+     "drawn": 10,
+     "lost": 16,
+     "goalsFor": 85,
+     "goalsAgainst": 69,
+     "goalDifference": 16,
+     "points": 70
+    },
+    {
+     "club": "en-derby-county",
+     "name": "Derby County F.C.",
+     "position": 9,
+     "sharedPositions": null,
+     "played": 46,
+     "won": 18,
+     "drawn": 13,
+     "lost": 15,
+     "goalsFor": 54,
+     "goalsAgainst": 50,
+     "goalDifference": 4,
+     "points": 67
+    },
+    {
+     "club": "en-brentford",
+     "name": "Brentford",
+     "position": 10,
+     "sharedPositions": null,
+     "played": 46,
+     "won": 18,
+     "drawn": 10,
+     "lost": 18,
+     "goalsFor": 75,
+     "goalsAgainst": 65,
+     "goalDifference": 10,
+     "points": 64
+    },
+    {
+     "club": "en-preston-north-end",
+     "name": "Preston North End F.C.",
+     "position": 11,
+     "sharedPositions": null,
+     "played": 46,
+     "won": 16,
+     "drawn": 14,
+     "lost": 16,
+     "goalsFor": 64,
+     "goalsAgainst": 63,
+     "goalDifference": 1,
+     "points": 62
+    },
+    {
+     "club": "en-cardiff-city",
+     "name": "Cardiff City F.C.",
+     "position": 12,
+     "sharedPositions": null,
+     "played": 46,
+     "won": 17,
+     "drawn": 11,
+     "lost": 18,
+     "goalsFor": 60,
+     "goalsAgainst": 61,
+     "goalDifference": -1,
+     "points": 62
+    },
+    {
+     "club": "en-aston-villa",
+     "name": "Aston Villa",
+     "position": 13,
+     "sharedPositions": null,
+     "played": 46,
+     "won": 16,
+     "drawn": 14,
+     "lost": 16,
+     "goalsFor": 47,
+     "goalsAgainst": 48,
+     "goalDifference": -1,
+     "points": 62
+    },
+    {
+     "club": null,
+     "name": "Barnsley F.C.",
+     "position": 14,
+     "sharedPositions": null,
+     "played": 46,
+     "won": 15,
+     "drawn": 13,
+     "lost": 18,
+     "goalsFor": 64,
+     "goalsAgainst": 67,
+     "goalDifference": -3,
+     "points": 58
+    },
+    {
+     "club": "en-wolverhampton-wanderers",
+     "name": "Wolverhampton Wanderers F.C.",
+     "position": 15,
+     "sharedPositions": null,
+     "played": 46,
+     "won": 16,
+     "drawn": 10,
+     "lost": 20,
+     "goalsFor": 54,
+     "goalsAgainst": 58,
+     "goalDifference": -4,
+     "points": 58
+    },
+    {
+     "club": "en-ipswich-town",
+     "name": "Ipswich Town",
+     "position": 16,
+     "sharedPositions": null,
+     "played": 46,
+     "won": 13,
+     "drawn": 16,
+     "lost": 17,
+     "goalsFor": 48,
+     "goalsAgainst": 58,
+     "goalDifference": -10,
+     "points": 55
+    },
+    {
+     "club": "en-bristol-city",
+     "name": "Bristol City F.C.",
+     "position": 17,
+     "sharedPositions": null,
+     "played": 46,
+     "won": 15,
+     "drawn": 9,
+     "lost": 22,
+     "goalsFor": 60,
+     "goalsAgainst": 66,
+     "goalDifference": -6,
+     "points": 54
+    },
+    {
+     "club": "en-queens-park-rangers",
+     "name": "Queens Park Rangers F.C.",
+     "position": 18,
+     "sharedPositions": null,
+     "played": 46,
+     "won": 15,
+     "drawn": 8,
+     "lost": 23,
+     "goalsFor": 52,
+     "goalsAgainst": 66,
+     "goalDifference": -14,
+     "points": 53
+    },
+    {
+     "club": "en-birmingham-city",
+     "name": "Birmingham City F.C.",
+     "position": 19,
+     "sharedPositions": null,
+     "played": 46,
+     "won": 13,
+     "drawn": 14,
+     "lost": 19,
+     "goalsFor": 45,
+     "goalsAgainst": 64,
+     "goalDifference": -19,
+     "points": 53
+    },
+    {
+     "club": null,
+     "name": "Burton Albion F.C.",
+     "position": 20,
+     "sharedPositions": null,
+     "played": 46,
+     "won": 13,
+     "drawn": 13,
+     "lost": 20,
+     "goalsFor": 49,
+     "goalsAgainst": 63,
+     "goalDifference": -14,
+     "points": 52
+    },
+    {
+     "club": "en-nottingham-forest",
+     "name": "Nottingham Forest",
+     "position": 21,
+     "sharedPositions": null,
+     "played": 46,
+     "won": 14,
+     "drawn": 9,
+     "lost": 23,
+     "goalsFor": 62,
+     "goalsAgainst": 72,
+     "goalDifference": -10,
+     "points": 51
+    },
+    {
+     "club": "en-blackburn-rovers",
+     "name": "Blackburn Rovers F.C.",
+     "position": 22,
+     "sharedPositions": null,
+     "played": 46,
+     "won": 12,
+     "drawn": 15,
+     "lost": 19,
+     "goalsFor": 53,
+     "goalsAgainst": 65,
+     "goalDifference": -12,
+     "points": 51
+    },
+    {
+     "club": null,
+     "name": "Wigan Athletic F.C.",
+     "position": 23,
+     "sharedPositions": null,
+     "played": 46,
+     "won": 10,
+     "drawn": 12,
+     "lost": 24,
+     "goalsFor": 40,
+     "goalsAgainst": 57,
+     "goalDifference": -17,
+     "points": 42
+    },
+    {
+     "club": null,
+     "name": "Rotherham United F.C.",
+     "position": 24,
+     "sharedPositions": null,
+     "played": 46,
+     "won": 5,
+     "drawn": 8,
+     "lost": 33,
+     "goalsFor": 40,
+     "goalsAgainst": 98,
+     "goalDifference": -58,
+     "points": 23
+    }
+   ],
+   "crossCheck": {
+    "status": "agrees",
+    "document": "wikipedia:en:2016–17 EFL Championship@1385004420",
+    "rowsCompared": 24,
+    "rowsAgree": 24,
+    "mismatches": []
    },
    "movements": {
-    "status": "not available",
-    "reason": "2016/17 not in the data"
+    "status": "derived",
+    "method": "clubs of 2016/17 not in 2015/16 (entered) and the reverse (left), from the season results; en-premier-league checked for the direction",
+    "entered": [
+     {
+      "club": "en-aston-villa",
+      "name": "Aston Villa F.C.",
+      "wikidataQid": "Q18711",
+      "from": "en-premier-league (relegated)"
+     },
+     {
+      "club": null,
+      "name": "Barnsley F.C.",
+      "wikidataQid": "Q19442",
+      "from": "lower division, not covered (promoted)"
+     },
+     {
+      "club": null,
+      "name": "Burton Albion F.C.",
+      "wikidataQid": "Q48929",
+      "from": "lower division, not covered (promoted)"
+     },
+     {
+      "club": "en-newcastle-united",
+      "name": "Newcastle United F.C.",
+      "wikidataQid": "Q18716",
+      "from": "en-premier-league (relegated)"
+     },
+     {
+      "club": "en-norwich-city",
+      "name": "Norwich City F.C.",
+      "wikidataQid": "Q18721",
+      "from": "en-premier-league (relegated)"
+     },
+     {
+      "club": null,
+      "name": "Wigan Athletic F.C.",
+      "wikidataQid": "Q18750",
+      "from": "lower division, not covered (promoted)"
+     }
+    ],
+    "left": [
+     {
+      "club": "en-bolton-wanderers",
+      "name": "Bolton Wanderers F.C.",
+      "wikidataQid": "Q19451",
+      "to": "lower division, not covered (relegated)"
+     },
+     {
+      "club": "en-burnley",
+      "name": "Burnley F.C.",
+      "wikidataQid": "Q19458",
+      "to": "en-premier-league (promoted)"
+     },
+     {
+      "club": "en-charlton-athletic",
+      "name": "Charlton Athletic F.C.",
+      "wikidataQid": "Q19462",
+      "to": "lower division, not covered (relegated)"
+     },
+     {
+      "club": "en-hull-city",
+      "name": "Hull City A.F.C.",
+      "wikidataQid": "Q19477",
+      "to": "en-premier-league (promoted)"
+     },
+     {
+      "club": "en-middlesbrough",
+      "name": "Middlesbrough F.C.",
+      "wikidataQid": "Q18661",
+      "to": "en-premier-league (promoted)"
+     },
+     {
+      "club": null,
+      "name": "Milton Keynes Dons F.C.",
+      "wikidataQid": "Q248188",
+      "to": "lower division, not covered (relegated)"
+     }
+    ]
    }
   },
   {
    "competition": "en-championship",
    "season": "2017/18",
-   "status": "unavailable",
-   "rows": [],
+   "status": "complete",
+   "rule": "points-gd-gf",
+   "matchesExpected": 552,
+   "matchesPlayed": 552,
+   "matchesExcluded": 0,
+   "clubsInSource": 24,
+   "lastResult": null,
+   "origin": {
+    "wikipedia": 552
+   },
+   "licence": "CC BY-SA 4.0",
+   "note": "season absent from the OpenFootballBase release: results read cell by cell from wikipedia:en:2017–18 EFL Championship@1358361606; all 552 equal in a second source (openfootball, CC0, cross-check only); no points adjustment in wikipedia:en:2017–18 EFL Championship@1358361606",
    "provenance": {
     "metric": "league table",
-    "value": null,
-    "unit": null,
-    "currency": null,
-    "nature": "UNAVAILABLE",
-    "quality": "UNAVAILABLE",
+    "value": "552 results",
+    "nature": "DERIVED",
+    "quality": "VERIFIED",
+    "method": "points, goal difference, goals scored; clubs still level share positions (head-to-head and play-off not applied); computed by LANOVA from match results; points adjustments as published in the season revision",
+    "source": {
+     "id": "wikipedia-en-season-pages",
+     "ref": "wikipedia:en:2017–18 EFL Championship@1358361606, results matrix (https://en.wikipedia.org/w/index.php?oldid=1358361606)"
+    },
     "period": {
-     "label": "2017/18"
+     "label": "2017/18",
+     "end": null
     },
     "updated": {
-     "read": "2026-11-30"
+     "read": "2026-11-30",
+     "source": null
     },
-    "reason": "season not in the source release",
-    "pendingSources": []
+    "rights": {
+     "status": "verified",
+     "licence": "CC BY-SA 4.0"
+    },
+    "evidence": {
+     "document": {
+      "id": "markets-input:wikipedia-season-results",
+      "path": "lanova/markets/data/inputs/wikipedia-season-results.json",
+      "sha256": "64f664caa3218a314388dbebef6d97fbc26cae182ec79c45222b7163961ae092"
+     },
+     "locator": {
+      "competition": "en-championship",
+      "season": "2017/18",
+      "page": "wikipedia:en:2017–18 EFL Championship@1358361606",
+      "matchIds": [
+       "wikipedia:en-championship:2017/18:AST-BAR",
+       "wikipedia:en-championship:2017/18:AST-BIR",
+       "wikipedia:en-championship:2017/18:AST-BOL",
+       "wikipedia:en-championship:2017/18:AST-BRE",
+       "wikipedia:en-championship:2017/18:AST-BRI",
+       "wikipedia:en-championship:2017/18:AST-BRT",
+       "wikipedia:en-championship:2017/18:AST-CAR",
+       "wikipedia:en-championship:2017/18:AST-DER",
+       "wikipedia:en-championship:2017/18:AST-FUL",
+       "wikipedia:en-championship:2017/18:AST-HUL",
+       "wikipedia:en-championship:2017/18:AST-IPS",
+       "wikipedia:en-championship:2017/18:AST-LEE",
+       "wikipedia:en-championship:2017/18:AST-MID",
+       "wikipedia:en-championship:2017/18:AST-MIL",
+       "wikipedia:en-championship:2017/18:AST-NOR",
+       "wikipedia:en-championship:2017/18:AST-NOT",
+       "wikipedia:en-championship:2017/18:AST-PNE",
+       "wikipedia:en-championship:2017/18:AST-QPR",
+       "wikipedia:en-championship:2017/18:AST-REA",
+       "wikipedia:en-championship:2017/18:AST-SHU",
+       "wikipedia:en-championship:2017/18:AST-SHW",
+       "wikipedia:en-championship:2017/18:AST-SUN",
+       "wikipedia:en-championship:2017/18:AST-WOL",
+       "wikipedia:en-championship:2017/18:BAR-AST",
+       "wikipedia:en-championship:2017/18:BAR-BIR",
+       "wikipedia:en-championship:2017/18:BAR-BOL",
+       "wikipedia:en-championship:2017/18:BAR-BRE",
+       "wikipedia:en-championship:2017/18:BAR-BRI",
+       "wikipedia:en-championship:2017/18:BAR-BRT",
+       "wikipedia:en-championship:2017/18:BAR-CAR",
+       "wikipedia:en-championship:2017/18:BAR-DER",
+       "wikipedia:en-championship:2017/18:BAR-FUL",
+       "wikipedia:en-championship:2017/18:BAR-HUL",
+       "wikipedia:en-championship:2017/18:BAR-IPS",
+       "wikipedia:en-championship:2017/18:BAR-LEE",
+       "wikipedia:en-championship:2017/18:BAR-MID",
+       "wikipedia:en-championship:2017/18:BAR-MIL",
+       "wikipedia:en-championship:2017/18:BAR-NOR",
+       "wikipedia:en-championship:2017/18:BAR-NOT",
+       "wikipedia:en-championship:2017/18:BAR-PNE",
+       "wikipedia:en-championship:2017/18:BAR-QPR",
+       "wikipedia:en-championship:2017/18:BAR-REA",
+       "wikipedia:en-championship:2017/18:BAR-SHU",
+       "wikipedia:en-championship:2017/18:BAR-SHW",
+       "wikipedia:en-championship:2017/18:BAR-SUN",
+       "wikipedia:en-championship:2017/18:BAR-WOL",
+       "wikipedia:en-championship:2017/18:BIR-AST",
+       "wikipedia:en-championship:2017/18:BIR-BAR",
+       "wikipedia:en-championship:2017/18:BIR-BOL",
+       "wikipedia:en-championship:2017/18:BIR-BRE",
+       "wikipedia:en-championship:2017/18:BIR-BRI",
+       "wikipedia:en-championship:2017/18:BIR-BRT",
+       "wikipedia:en-championship:2017/18:BIR-CAR",
+       "wikipedia:en-championship:2017/18:BIR-DER",
+       "wikipedia:en-championship:2017/18:BIR-FUL",
+       "wikipedia:en-championship:2017/18:BIR-HUL",
+       "wikipedia:en-championship:2017/18:BIR-IPS",
+       "wikipedia:en-championship:2017/18:BIR-LEE",
+       "wikipedia:en-championship:2017/18:BIR-MID",
+       "wikipedia:en-championship:2017/18:BIR-MIL",
+       "wikipedia:en-championship:2017/18:BIR-NOR",
+       "wikipedia:en-championship:2017/18:BIR-NOT",
+       "wikipedia:en-championship:2017/18:BIR-PNE",
+       "wikipedia:en-championship:2017/18:BIR-QPR",
+       "wikipedia:en-championship:2017/18:BIR-REA",
+       "wikipedia:en-championship:2017/18:BIR-SHU",
+       "wikipedia:en-championship:2017/18:BIR-SHW",
+       "wikipedia:en-championship:2017/18:BIR-SUN",
+       "wikipedia:en-championship:2017/18:BIR-WOL",
+       "wikipedia:en-championship:2017/18:BOL-AST",
+       "wikipedia:en-championship:2017/18:BOL-BAR",
+       "wikipedia:en-championship:2017/18:BOL-BIR",
+       "wikipedia:en-championship:2017/18:BOL-BRE",
+       "wikipedia:en-championship:2017/18:BOL-BRI",
+       "wikipedia:en-championship:2017/18:BOL-BRT",
+       "wikipedia:en-championship:2017/18:BOL-CAR",
+       "wikipedia:en-championship:2017/18:BOL-DER",
+       "wikipedia:en-championship:2017/18:BOL-FUL",
+       "wikipedia:en-championship:2017/18:BOL-HUL",
+       "wikipedia:en-championship:2017/18:BOL-IPS",
+       "wikipedia:en-championship:2017/18:BOL-LEE",
+       "wikipedia:en-championship:2017/18:BOL-MID",
+       "wikipedia:en-championship:2017/18:BOL-MIL",
+       "wikipedia:en-championship:2017/18:BOL-NOR",
+       "wikipedia:en-championship:2017/18:BOL-NOT",
+       "wikipedia:en-championship:2017/18:BOL-PNE",
+       "wikipedia:en-championship:2017/18:BOL-QPR",
+       "wikipedia:en-championship:2017/18:BOL-REA",
+       "wikipedia:en-championship:2017/18:BOL-SHU",
+       "wikipedia:en-championship:2017/18:BOL-SHW",
+       "wikipedia:en-championship:2017/18:BOL-SUN",
+       "wikipedia:en-championship:2017/18:BOL-WOL",
+       "wikipedia:en-championship:2017/18:BRE-AST",
+       "wikipedia:en-championship:2017/18:BRE-BAR",
+       "wikipedia:en-championship:2017/18:BRE-BIR",
+       "wikipedia:en-championship:2017/18:BRE-BOL",
+       "wikipedia:en-championship:2017/18:BRE-BRI",
+       "wikipedia:en-championship:2017/18:BRE-BRT",
+       "wikipedia:en-championship:2017/18:BRE-CAR",
+       "wikipedia:en-championship:2017/18:BRE-DER",
+       "wikipedia:en-championship:2017/18:BRE-FUL",
+       "wikipedia:en-championship:2017/18:BRE-HUL",
+       "wikipedia:en-championship:2017/18:BRE-IPS",
+       "wikipedia:en-championship:2017/18:BRE-LEE",
+       "wikipedia:en-championship:2017/18:BRE-MID",
+       "wikipedia:en-championship:2017/18:BRE-MIL",
+       "wikipedia:en-championship:2017/18:BRE-NOR",
+       "wikipedia:en-championship:2017/18:BRE-NOT",
+       "wikipedia:en-championship:2017/18:BRE-PNE",
+       "wikipedia:en-championship:2017/18:BRE-QPR",
+       "wikipedia:en-championship:2017/18:BRE-REA",
+       "wikipedia:en-championship:2017/18:BRE-SHU",
+       "wikipedia:en-championship:2017/18:BRE-SHW",
+       "wikipedia:en-championship:2017/18:BRE-SUN",
+       "wikipedia:en-championship:2017/18:BRE-WOL",
+       "wikipedia:en-championship:2017/18:BRI-AST",
+       "wikipedia:en-championship:2017/18:BRI-BAR",
+       "wikipedia:en-championship:2017/18:BRI-BIR",
+       "wikipedia:en-championship:2017/18:BRI-BOL",
+       "wikipedia:en-championship:2017/18:BRI-BRE",
+       "wikipedia:en-championship:2017/18:BRI-BRT",
+       "wikipedia:en-championship:2017/18:BRI-CAR",
+       "wikipedia:en-championship:2017/18:BRI-DER",
+       "wikipedia:en-championship:2017/18:BRI-FUL",
+       "wikipedia:en-championship:2017/18:BRI-HUL",
+       "wikipedia:en-championship:2017/18:BRI-IPS",
+       "wikipedia:en-championship:2017/18:BRI-LEE",
+       "wikipedia:en-championship:2017/18:BRI-MID",
+       "wikipedia:en-championship:2017/18:BRI-MIL",
+       "wikipedia:en-championship:2017/18:BRI-NOR",
+       "wikipedia:en-championship:2017/18:BRI-NOT",
+       "wikipedia:en-championship:2017/18:BRI-PNE",
+       "wikipedia:en-championship:2017/18:BRI-QPR",
+       "wikipedia:en-championship:2017/18:BRI-REA",
+       "wikipedia:en-championship:2017/18:BRI-SHU",
+       "wikipedia:en-championship:2017/18:BRI-SHW",
+       "wikipedia:en-championship:2017/18:BRI-SUN",
+       "wikipedia:en-championship:2017/18:BRI-WOL",
+       "wikipedia:en-championship:2017/18:BRT-AST",
+       "wikipedia:en-championship:2017/18:BRT-BAR",
+       "wikipedia:en-championship:2017/18:BRT-BIR",
+       "wikipedia:en-championship:2017/18:BRT-BOL",
+       "wikipedia:en-championship:2017/18:BRT-BRE",
+       "wikipedia:en-championship:2017/18:BRT-BRI",
+       "wikipedia:en-championship:2017/18:BRT-CAR",
+       "wikipedia:en-championship:2017/18:BRT-DER",
+       "wikipedia:en-championship:2017/18:BRT-FUL",
+       "wikipedia:en-championship:2017/18:BRT-HUL",
+       "wikipedia:en-championship:2017/18:BRT-IPS",
+       "wikipedia:en-championship:2017/18:BRT-LEE",
+       "wikipedia:en-championship:2017/18:BRT-MID",
+       "wikipedia:en-championship:2017/18:BRT-MIL",
+       "wikipedia:en-championship:2017/18:BRT-NOR",
+       "wikipedia:en-championship:2017/18:BRT-NOT",
+       "wikipedia:en-championship:2017/18:BRT-PNE",
+       "wikipedia:en-championship:2017/18:BRT-QPR",
+       "wikipedia:en-championship:2017/18:BRT-REA",
+       "wikipedia:en-championship:2017/18:BRT-SHU",
+       "wikipedia:en-championship:2017/18:BRT-SHW",
+       "wikipedia:en-championship:2017/18:BRT-SUN",
+       "wikipedia:en-championship:2017/18:BRT-WOL",
+       "wikipedia:en-championship:2017/18:CAR-AST",
+       "wikipedia:en-championship:2017/18:CAR-BAR",
+       "wikipedia:en-championship:2017/18:CAR-BIR",
+       "wikipedia:en-championship:2017/18:CAR-BOL",
+       "wikipedia:en-championship:2017/18:CAR-BRE",
+       "wikipedia:en-championship:2017/18:CAR-BRI",
+       "wikipedia:en-championship:2017/18:CAR-BRT",
+       "wikipedia:en-championship:2017/18:CAR-DER",
+       "wikipedia:en-championship:2017/18:CAR-FUL",
+       "wikipedia:en-championship:2017/18:CAR-HUL",
+       "wikipedia:en-championship:2017/18:CAR-IPS",
+       "wikipedia:en-championship:2017/18:CAR-LEE",
+       "wikipedia:en-championship:2017/18:CAR-MID",
+       "wikipedia:en-championship:2017/18:CAR-MIL",
+       "wikipedia:en-championship:2017/18:CAR-NOR",
+       "wikipedia:en-championship:2017/18:CAR-NOT",
+       "wikipedia:en-championship:2017/18:CAR-PNE",
+       "wikipedia:en-championship:2017/18:CAR-QPR",
+       "wikipedia:en-championship:2017/18:CAR-REA",
+       "wikipedia:en-championship:2017/18:CAR-SHU",
+       "wikipedia:en-championship:2017/18:CAR-SHW",
+       "wikipedia:en-championship:2017/18:CAR-SUN",
+       "wikipedia:en-championship:2017/18:CAR-WOL",
+       "wikipedia:en-championship:2017/18:DER-AST",
+       "wikipedia:en-championship:2017/18:DER-BAR",
+       "wikipedia:en-championship:2017/18:DER-BIR",
+       "wikipedia:en-championship:2017/18:DER-BOL",
+       "wikipedia:en-championship:2017/18:DER-BRE",
+       "wikipedia:en-championship:2017/18:DER-BRI",
+       "wikipedia:en-championship:2017/18:DER-BRT",
+       "wikipedia:en-championship:2017/18:DER-CAR",
+       "wikipedia:en-championship:2017/18:DER-FUL",
+       "wikipedia:en-championship:2017/18:DER-HUL",
+       "wikipedia:en-championship:2017/18:DER-IPS",
+       "wikipedia:en-championship:2017/18:DER-LEE",
+       "wikipedia:en-championship:2017/18:DER-MID",
+       "wikipedia:en-championship:2017/18:DER-MIL",
+       "wikipedia:en-championship:2017/18:DER-NOR",
+       "wikipedia:en-championship:2017/18:DER-NOT",
+       "wikipedia:en-championship:2017/18:DER-PNE",
+       "wikipedia:en-championship:2017/18:DER-QPR",
+       "wikipedia:en-championship:2017/18:DER-REA",
+       "wikipedia:en-championship:2017/18:DER-SHU",
+       "wikipedia:en-championship:2017/18:DER-SHW",
+       "wikipedia:en-championship:2017/18:DER-SUN",
+       "wikipedia:en-championship:2017/18:DER-WOL",
+       "wikipedia:en-championship:2017/18:FUL-AST",
+       "wikipedia:en-championship:2017/18:FUL-BAR",
+       "wikipedia:en-championship:2017/18:FUL-BIR",
+       "wikipedia:en-championship:2017/18:FUL-BOL",
+       "wikipedia:en-championship:2017/18:FUL-BRE",
+       "wikipedia:en-championship:2017/18:FUL-BRI",
+       "wikipedia:en-championship:2017/18:FUL-BRT",
+       "wikipedia:en-championship:2017/18:FUL-CAR",
+       "wikipedia:en-championship:2017/18:FUL-DER",
+       "wikipedia:en-championship:2017/18:FUL-HUL",
+       "wikipedia:en-championship:2017/18:FUL-IPS",
+       "wikipedia:en-championship:2017/18:FUL-LEE",
+       "wikipedia:en-championship:2017/18:FUL-MID",
+       "wikipedia:en-championship:2017/18:FUL-MIL",
+       "wikipedia:en-championship:2017/18:FUL-NOR",
+       "wikipedia:en-championship:2017/18:FUL-NOT",
+       "wikipedia:en-championship:2017/18:FUL-PNE",
+       "wikipedia:en-championship:2017/18:FUL-QPR",
+       "wikipedia:en-championship:2017/18:FUL-REA",
+       "wikipedia:en-championship:2017/18:FUL-SHU",
+       "wikipedia:en-championship:2017/18:FUL-SHW",
+       "wikipedia:en-championship:2017/18:FUL-SUN",
+       "wikipedia:en-championship:2017/18:FUL-WOL",
+       "wikipedia:en-championship:2017/18:HUL-AST",
+       "wikipedia:en-championship:2017/18:HUL-BAR",
+       "wikipedia:en-championship:2017/18:HUL-BIR",
+       "wikipedia:en-championship:2017/18:HUL-BOL",
+       "wikipedia:en-championship:2017/18:HUL-BRE",
+       "wikipedia:en-championship:2017/18:HUL-BRI",
+       "wikipedia:en-championship:2017/18:HUL-BRT",
+       "wikipedia:en-championship:2017/18:HUL-CAR",
+       "wikipedia:en-championship:2017/18:HUL-DER",
+       "wikipedia:en-championship:2017/18:HUL-FUL",
+       "wikipedia:en-championship:2017/18:HUL-IPS",
+       "wikipedia:en-championship:2017/18:HUL-LEE",
+       "wikipedia:en-championship:2017/18:HUL-MID",
+       "wikipedia:en-championship:2017/18:HUL-MIL",
+       "wikipedia:en-championship:2017/18:HUL-NOR",
+       "wikipedia:en-championship:2017/18:HUL-NOT",
+       "wikipedia:en-championship:2017/18:HUL-PNE",
+       "wikipedia:en-championship:2017/18:HUL-QPR",
+       "wikipedia:en-championship:2017/18:HUL-REA",
+       "wikipedia:en-championship:2017/18:HUL-SHU",
+       "wikipedia:en-championship:2017/18:HUL-SHW",
+       "wikipedia:en-championship:2017/18:HUL-SUN",
+       "wikipedia:en-championship:2017/18:HUL-WOL",
+       "wikipedia:en-championship:2017/18:IPS-AST",
+       "wikipedia:en-championship:2017/18:IPS-BAR",
+       "wikipedia:en-championship:2017/18:IPS-BIR",
+       "wikipedia:en-championship:2017/18:IPS-BOL",
+       "wikipedia:en-championship:2017/18:IPS-BRE",
+       "wikipedia:en-championship:2017/18:IPS-BRI",
+       "wikipedia:en-championship:2017/18:IPS-BRT",
+       "wikipedia:en-championship:2017/18:IPS-CAR",
+       "wikipedia:en-championship:2017/18:IPS-DER",
+       "wikipedia:en-championship:2017/18:IPS-FUL",
+       "wikipedia:en-championship:2017/18:IPS-HUL",
+       "wikipedia:en-championship:2017/18:IPS-LEE",
+       "wikipedia:en-championship:2017/18:IPS-MID",
+       "wikipedia:en-championship:2017/18:IPS-MIL",
+       "wikipedia:en-championship:2017/18:IPS-NOR",
+       "wikipedia:en-championship:2017/18:IPS-NOT",
+       "wikipedia:en-championship:2017/18:IPS-PNE",
+       "wikipedia:en-championship:2017/18:IPS-QPR",
+       "wikipedia:en-championship:2017/18:IPS-REA",
+       "wikipedia:en-championship:2017/18:IPS-SHU",
+       "wikipedia:en-championship:2017/18:IPS-SHW",
+       "wikipedia:en-championship:2017/18:IPS-SUN",
+       "wikipedia:en-championship:2017/18:IPS-WOL",
+       "wikipedia:en-championship:2017/18:LEE-AST",
+       "wikipedia:en-championship:2017/18:LEE-BAR",
+       "wikipedia:en-championship:2017/18:LEE-BIR",
+       "wikipedia:en-championship:2017/18:LEE-BOL",
+       "wikipedia:en-championship:2017/18:LEE-BRE",
+       "wikipedia:en-championship:2017/18:LEE-BRI",
+       "wikipedia:en-championship:2017/18:LEE-BRT",
+       "wikipedia:en-championship:2017/18:LEE-CAR",
+       "wikipedia:en-championship:2017/18:LEE-DER",
+       "wikipedia:en-championship:2017/18:LEE-FUL",
+       "wikipedia:en-championship:2017/18:LEE-HUL",
+       "wikipedia:en-championship:2017/18:LEE-IPS",
+       "wikipedia:en-championship:2017/18:LEE-MID",
+       "wikipedia:en-championship:2017/18:LEE-MIL",
+       "wikipedia:en-championship:2017/18:LEE-NOR",
+       "wikipedia:en-championship:2017/18:LEE-NOT",
+       "wikipedia:en-championship:2017/18:LEE-PNE",
+       "wikipedia:en-championship:2017/18:LEE-QPR",
+       "wikipedia:en-championship:2017/18:LEE-REA",
+       "wikipedia:en-championship:2017/18:LEE-SHU",
+       "wikipedia:en-championship:2017/18:LEE-SHW",
+       "wikipedia:en-championship:2017/18:LEE-SUN",
+       "wikipedia:en-championship:2017/18:LEE-WOL",
+       "wikipedia:en-championship:2017/18:MID-AST",
+       "wikipedia:en-championship:2017/18:MID-BAR",
+       "wikipedia:en-championship:2017/18:MID-BIR",
+       "wikipedia:en-championship:2017/18:MID-BOL",
+       "wikipedia:en-championship:2017/18:MID-BRE",
+       "wikipedia:en-championship:2017/18:MID-BRI",
+       "wikipedia:en-championship:2017/18:MID-BRT",
+       "wikipedia:en-championship:2017/18:MID-CAR",
+       "wikipedia:en-championship:2017/18:MID-DER",
+       "wikipedia:en-championship:2017/18:MID-FUL",
+       "wikipedia:en-championship:2017/18:MID-HUL",
+       "wikipedia:en-championship:2017/18:MID-IPS",
+       "wikipedia:en-championship:2017/18:MID-LEE",
+       "wikipedia:en-championship:2017/18:MID-MIL",
+       "wikipedia:en-championship:2017/18:MID-NOR",
+       "wikipedia:en-championship:2017/18:MID-NOT",
+       "wikipedia:en-championship:2017/18:MID-PNE",
+       "wikipedia:en-championship:2017/18:MID-QPR",
+       "wikipedia:en-championship:2017/18:MID-REA",
+       "wikipedia:en-championship:2017/18:MID-SHU",
+       "wikipedia:en-championship:2017/18:MID-SHW",
+       "wikipedia:en-championship:2017/18:MID-SUN",
+       "wikipedia:en-championship:2017/18:MID-WOL",
+       "wikipedia:en-championship:2017/18:MIL-AST",
+       "wikipedia:en-championship:2017/18:MIL-BAR",
+       "wikipedia:en-championship:2017/18:MIL-BIR",
+       "wikipedia:en-championship:2017/18:MIL-BOL",
+       "wikipedia:en-championship:2017/18:MIL-BRE",
+       "wikipedia:en-championship:2017/18:MIL-BRI",
+       "wikipedia:en-championship:2017/18:MIL-BRT",
+       "wikipedia:en-championship:2017/18:MIL-CAR",
+       "wikipedia:en-championship:2017/18:MIL-DER",
+       "wikipedia:en-championship:2017/18:MIL-FUL",
+       "wikipedia:en-championship:2017/18:MIL-HUL",
+       "wikipedia:en-championship:2017/18:MIL-IPS",
+       "wikipedia:en-championship:2017/18:MIL-LEE",
+       "wikipedia:en-championship:2017/18:MIL-MID",
+       "wikipedia:en-championship:2017/18:MIL-NOR",
+       "wikipedia:en-championship:2017/18:MIL-NOT",
+       "wikipedia:en-championship:2017/18:MIL-PNE",
+       "wikipedia:en-championship:2017/18:MIL-QPR",
+       "wikipedia:en-championship:2017/18:MIL-REA",
+       "wikipedia:en-championship:2017/18:MIL-SHU",
+       "wikipedia:en-championship:2017/18:MIL-SHW",
+       "wikipedia:en-championship:2017/18:MIL-SUN",
+       "wikipedia:en-championship:2017/18:MIL-WOL",
+       "wikipedia:en-championship:2017/18:NOR-AST",
+       "wikipedia:en-championship:2017/18:NOR-BAR",
+       "wikipedia:en-championship:2017/18:NOR-BIR",
+       "wikipedia:en-championship:2017/18:NOR-BOL",
+       "wikipedia:en-championship:2017/18:NOR-BRE",
+       "wikipedia:en-championship:2017/18:NOR-BRI",
+       "wikipedia:en-championship:2017/18:NOR-BRT",
+       "wikipedia:en-championship:2017/18:NOR-CAR",
+       "wikipedia:en-championship:2017/18:NOR-DER",
+       "wikipedia:en-championship:2017/18:NOR-FUL",
+       "wikipedia:en-championship:2017/18:NOR-HUL",
+       "wikipedia:en-championship:2017/18:NOR-IPS",
+       "wikipedia:en-championship:2017/18:NOR-LEE",
+       "wikipedia:en-championship:2017/18:NOR-MID",
+       "wikipedia:en-championship:2017/18:NOR-MIL",
+       "wikipedia:en-championship:2017/18:NOR-NOT",
+       "wikipedia:en-championship:2017/18:NOR-PNE",
+       "wikipedia:en-championship:2017/18:NOR-QPR",
+       "wikipedia:en-championship:2017/18:NOR-REA",
+       "wikipedia:en-championship:2017/18:NOR-SHU",
+       "wikipedia:en-championship:2017/18:NOR-SHW",
+       "wikipedia:en-championship:2017/18:NOR-SUN",
+       "wikipedia:en-championship:2017/18:NOR-WOL",
+       "wikipedia:en-championship:2017/18:NOT-AST",
+       "wikipedia:en-championship:2017/18:NOT-BAR",
+       "wikipedia:en-championship:2017/18:NOT-BIR",
+       "wikipedia:en-championship:2017/18:NOT-BOL",
+       "wikipedia:en-championship:2017/18:NOT-BRE",
+       "wikipedia:en-championship:2017/18:NOT-BRI",
+       "wikipedia:en-championship:2017/18:NOT-BRT",
+       "wikipedia:en-championship:2017/18:NOT-CAR",
+       "wikipedia:en-championship:2017/18:NOT-DER",
+       "wikipedia:en-championship:2017/18:NOT-FUL",
+       "wikipedia:en-championship:2017/18:NOT-HUL",
+       "wikipedia:en-championship:2017/18:NOT-IPS",
+       "wikipedia:en-championship:2017/18:NOT-LEE",
+       "wikipedia:en-championship:2017/18:NOT-MID",
+       "wikipedia:en-championship:2017/18:NOT-MIL",
+       "wikipedia:en-championship:2017/18:NOT-NOR",
+       "wikipedia:en-championship:2017/18:NOT-PNE",
+       "wikipedia:en-championship:2017/18:NOT-QPR",
+       "wikipedia:en-championship:2017/18:NOT-REA",
+       "wikipedia:en-championship:2017/18:NOT-SHU",
+       "wikipedia:en-championship:2017/18:NOT-SHW",
+       "wikipedia:en-championship:2017/18:NOT-SUN",
+       "wikipedia:en-championship:2017/18:NOT-WOL",
+       "wikipedia:en-championship:2017/18:PNE-AST",
+       "wikipedia:en-championship:2017/18:PNE-BAR",
+       "wikipedia:en-championship:2017/18:PNE-BIR",
+       "wikipedia:en-championship:2017/18:PNE-BOL",
+       "wikipedia:en-championship:2017/18:PNE-BRE",
+       "wikipedia:en-championship:2017/18:PNE-BRI",
+       "wikipedia:en-championship:2017/18:PNE-BRT",
+       "wikipedia:en-championship:2017/18:PNE-CAR",
+       "wikipedia:en-championship:2017/18:PNE-DER",
+       "wikipedia:en-championship:2017/18:PNE-FUL",
+       "wikipedia:en-championship:2017/18:PNE-HUL",
+       "wikipedia:en-championship:2017/18:PNE-IPS",
+       "wikipedia:en-championship:2017/18:PNE-LEE",
+       "wikipedia:en-championship:2017/18:PNE-MID",
+       "wikipedia:en-championship:2017/18:PNE-MIL",
+       "wikipedia:en-championship:2017/18:PNE-NOR",
+       "wikipedia:en-championship:2017/18:PNE-NOT",
+       "wikipedia:en-championship:2017/18:PNE-QPR",
+       "wikipedia:en-championship:2017/18:PNE-REA",
+       "wikipedia:en-championship:2017/18:PNE-SHU",
+       "wikipedia:en-championship:2017/18:PNE-SHW",
+       "wikipedia:en-championship:2017/18:PNE-SUN",
+       "wikipedia:en-championship:2017/18:PNE-WOL",
+       "wikipedia:en-championship:2017/18:QPR-AST",
+       "wikipedia:en-championship:2017/18:QPR-BAR",
+       "wikipedia:en-championship:2017/18:QPR-BIR",
+       "wikipedia:en-championship:2017/18:QPR-BOL",
+       "wikipedia:en-championship:2017/18:QPR-BRE",
+       "wikipedia:en-championship:2017/18:QPR-BRI",
+       "wikipedia:en-championship:2017/18:QPR-BRT",
+       "wikipedia:en-championship:2017/18:QPR-CAR",
+       "wikipedia:en-championship:2017/18:QPR-DER",
+       "wikipedia:en-championship:2017/18:QPR-FUL",
+       "wikipedia:en-championship:2017/18:QPR-HUL",
+       "wikipedia:en-championship:2017/18:QPR-IPS",
+       "wikipedia:en-championship:2017/18:QPR-LEE",
+       "wikipedia:en-championship:2017/18:QPR-MID",
+       "wikipedia:en-championship:2017/18:QPR-MIL",
+       "wikipedia:en-championship:2017/18:QPR-NOR",
+       "wikipedia:en-championship:2017/18:QPR-NOT",
+       "wikipedia:en-championship:2017/18:QPR-PNE",
+       "wikipedia:en-championship:2017/18:QPR-REA",
+       "wikipedia:en-championship:2017/18:QPR-SHU",
+       "wikipedia:en-championship:2017/18:QPR-SHW",
+       "wikipedia:en-championship:2017/18:QPR-SUN",
+       "wikipedia:en-championship:2017/18:QPR-WOL",
+       "wikipedia:en-championship:2017/18:REA-AST",
+       "wikipedia:en-championship:2017/18:REA-BAR",
+       "wikipedia:en-championship:2017/18:REA-BIR",
+       "wikipedia:en-championship:2017/18:REA-BOL",
+       "wikipedia:en-championship:2017/18:REA-BRE",
+       "wikipedia:en-championship:2017/18:REA-BRI",
+       "wikipedia:en-championship:2017/18:REA-BRT",
+       "wikipedia:en-championship:2017/18:REA-CAR",
+       "wikipedia:en-championship:2017/18:REA-DER",
+       "wikipedia:en-championship:2017/18:REA-FUL",
+       "wikipedia:en-championship:2017/18:REA-HUL",
+       "wikipedia:en-championship:2017/18:REA-IPS",
+       "wikipedia:en-championship:2017/18:REA-LEE",
+       "wikipedia:en-championship:2017/18:REA-MID",
+       "wikipedia:en-championship:2017/18:REA-MIL",
+       "wikipedia:en-championship:2017/18:REA-NOR",
+       "wikipedia:en-championship:2017/18:REA-NOT",
+       "wikipedia:en-championship:2017/18:REA-PNE",
+       "wikipedia:en-championship:2017/18:REA-QPR",
+       "wikipedia:en-championship:2017/18:REA-SHU",
+       "wikipedia:en-championship:2017/18:REA-SHW",
+       "wikipedia:en-championship:2017/18:REA-SUN",
+       "wikipedia:en-championship:2017/18:REA-WOL",
+       "wikipedia:en-championship:2017/18:SHU-AST",
+       "wikipedia:en-championship:2017/18:SHU-BAR",
+       "wikipedia:en-championship:2017/18:SHU-BIR",
+       "wikipedia:en-championship:2017/18:SHU-BOL",
+       "wikipedia:en-championship:2017/18:SHU-BRE",
+       "wikipedia:en-championship:2017/18:SHU-BRI",
+       "wikipedia:en-championship:2017/18:SHU-BRT",
+       "wikipedia:en-championship:2017/18:SHU-CAR",
+       "wikipedia:en-championship:2017/18:SHU-DER",
+       "wikipedia:en-championship:2017/18:SHU-FUL",
+       "wikipedia:en-championship:2017/18:SHU-HUL",
+       "wikipedia:en-championship:2017/18:SHU-IPS",
+       "wikipedia:en-championship:2017/18:SHU-LEE",
+       "wikipedia:en-championship:2017/18:SHU-MID",
+       "wikipedia:en-championship:2017/18:SHU-MIL",
+       "wikipedia:en-championship:2017/18:SHU-NOR",
+       "wikipedia:en-championship:2017/18:SHU-NOT",
+       "wikipedia:en-championship:2017/18:SHU-PNE",
+       "wikipedia:en-championship:2017/18:SHU-QPR",
+       "wikipedia:en-championship:2017/18:SHU-REA",
+       "wikipedia:en-championship:2017/18:SHU-SHW",
+       "wikipedia:en-championship:2017/18:SHU-SUN",
+       "wikipedia:en-championship:2017/18:SHU-WOL",
+       "wikipedia:en-championship:2017/18:SHW-AST",
+       "wikipedia:en-championship:2017/18:SHW-BAR",
+       "wikipedia:en-championship:2017/18:SHW-BIR",
+       "wikipedia:en-championship:2017/18:SHW-BOL",
+       "wikipedia:en-championship:2017/18:SHW-BRE",
+       "wikipedia:en-championship:2017/18:SHW-BRI",
+       "wikipedia:en-championship:2017/18:SHW-BRT",
+       "wikipedia:en-championship:2017/18:SHW-CAR",
+       "wikipedia:en-championship:2017/18:SHW-DER",
+       "wikipedia:en-championship:2017/18:SHW-FUL",
+       "wikipedia:en-championship:2017/18:SHW-HUL",
+       "wikipedia:en-championship:2017/18:SHW-IPS",
+       "wikipedia:en-championship:2017/18:SHW-LEE",
+       "wikipedia:en-championship:2017/18:SHW-MID",
+       "wikipedia:en-championship:2017/18:SHW-MIL",
+       "wikipedia:en-championship:2017/18:SHW-NOR",
+       "wikipedia:en-championship:2017/18:SHW-NOT",
+       "wikipedia:en-championship:2017/18:SHW-PNE",
+       "wikipedia:en-championship:2017/18:SHW-QPR",
+       "wikipedia:en-championship:2017/18:SHW-REA",
+       "wikipedia:en-championship:2017/18:SHW-SHU",
+       "wikipedia:en-championship:2017/18:SHW-SUN",
+       "wikipedia:en-championship:2017/18:SHW-WOL",
+       "wikipedia:en-championship:2017/18:SUN-AST",
+       "wikipedia:en-championship:2017/18:SUN-BAR",
+       "wikipedia:en-championship:2017/18:SUN-BIR",
+       "wikipedia:en-championship:2017/18:SUN-BOL",
+       "wikipedia:en-championship:2017/18:SUN-BRE",
+       "wikipedia:en-championship:2017/18:SUN-BRI",
+       "wikipedia:en-championship:2017/18:SUN-BRT",
+       "wikipedia:en-championship:2017/18:SUN-CAR",
+       "wikipedia:en-championship:2017/18:SUN-DER",
+       "wikipedia:en-championship:2017/18:SUN-FUL",
+       "wikipedia:en-championship:2017/18:SUN-HUL",
+       "wikipedia:en-championship:2017/18:SUN-IPS",
+       "wikipedia:en-championship:2017/18:SUN-LEE",
+       "wikipedia:en-championship:2017/18:SUN-MID",
+       "wikipedia:en-championship:2017/18:SUN-MIL",
+       "wikipedia:en-championship:2017/18:SUN-NOR",
+       "wikipedia:en-championship:2017/18:SUN-NOT",
+       "wikipedia:en-championship:2017/18:SUN-PNE",
+       "wikipedia:en-championship:2017/18:SUN-QPR",
+       "wikipedia:en-championship:2017/18:SUN-REA",
+       "wikipedia:en-championship:2017/18:SUN-SHU",
+       "wikipedia:en-championship:2017/18:SUN-SHW",
+       "wikipedia:en-championship:2017/18:SUN-WOL",
+       "wikipedia:en-championship:2017/18:WOL-AST",
+       "wikipedia:en-championship:2017/18:WOL-BAR",
+       "wikipedia:en-championship:2017/18:WOL-BIR",
+       "wikipedia:en-championship:2017/18:WOL-BOL",
+       "wikipedia:en-championship:2017/18:WOL-BRE",
+       "wikipedia:en-championship:2017/18:WOL-BRI",
+       "wikipedia:en-championship:2017/18:WOL-BRT",
+       "wikipedia:en-championship:2017/18:WOL-CAR",
+       "wikipedia:en-championship:2017/18:WOL-DER",
+       "wikipedia:en-championship:2017/18:WOL-FUL",
+       "wikipedia:en-championship:2017/18:WOL-HUL",
+       "wikipedia:en-championship:2017/18:WOL-IPS",
+       "wikipedia:en-championship:2017/18:WOL-LEE",
+       "wikipedia:en-championship:2017/18:WOL-MID",
+       "wikipedia:en-championship:2017/18:WOL-MIL",
+       "wikipedia:en-championship:2017/18:WOL-NOR",
+       "wikipedia:en-championship:2017/18:WOL-NOT",
+       "wikipedia:en-championship:2017/18:WOL-PNE",
+       "wikipedia:en-championship:2017/18:WOL-QPR",
+       "wikipedia:en-championship:2017/18:WOL-REA",
+       "wikipedia:en-championship:2017/18:WOL-SHU",
+       "wikipedia:en-championship:2017/18:WOL-SHW",
+       "wikipedia:en-championship:2017/18:WOL-SUN"
+      ]
+     },
+     "supporting": {
+      "path": "lanova/markets/data/sources/wikipedia/eng-ch-2017-1358361606.wikitext",
+      "sha256": "b4227b8f6774c859dfc304913a52440895be816ba71accdd92e822d9d7da2bd8"
+     },
+     "secondSource": {
+      "path": "lanova/markets/data/sources/openfootball/england/2017-18/2-championship.txt",
+      "sha256": "fb7fcdfa4cbb49d765f78dd533614f316a73d0832318576919faa5bbc219f91b",
+      "url": "https://raw.githubusercontent.com/openfootball/england/master/2017-18/2-championship.txt",
+      "agree": 552
+     },
+     "adjustments": {
+      "document": {
+       "id": "markets-input:wikipedia-season-tables",
+       "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
+       "sha256": "60a7d7ee33230a69ce63e19e37a95c135ff0a5cd4fd1f6b5125deee27b8296a2"
+      },
+      "page": "wikipedia:en:2017–18 EFL Championship@1358361606",
+      "items": []
+     },
+     "transformation": "league table: points, goal difference, goals scored; clubs still level share positions (head-to-head and play-off not applied) (lanova/markets/standings.js, rule \"points-gd-gf\") over the listed results"
+    }
+   },
+   "unresolved": [],
+   "rows": [
+    {
+     "club": "en-wolverhampton-wanderers",
+     "name": "Wolverhampton Wanderers F.C.",
+     "position": 1,
+     "sharedPositions": null,
+     "played": 46,
+     "won": 30,
+     "drawn": 9,
+     "lost": 7,
+     "goalsFor": 82,
+     "goalsAgainst": 39,
+     "goalDifference": 43,
+     "points": 99
+    },
+    {
+     "club": "en-cardiff-city",
+     "name": "Cardiff City F.C.",
+     "position": 2,
+     "sharedPositions": null,
+     "played": 46,
+     "won": 27,
+     "drawn": 9,
+     "lost": 10,
+     "goalsFor": 69,
+     "goalsAgainst": 39,
+     "goalDifference": 30,
+     "points": 90
+    },
+    {
+     "club": "en-fulham",
+     "name": "Fulham",
+     "position": 3,
+     "sharedPositions": null,
+     "played": 46,
+     "won": 25,
+     "drawn": 13,
+     "lost": 8,
+     "goalsFor": 79,
+     "goalsAgainst": 46,
+     "goalDifference": 33,
+     "points": 88
+    },
+    {
+     "club": "en-aston-villa",
+     "name": "Aston Villa",
+     "position": 4,
+     "sharedPositions": null,
+     "played": 46,
+     "won": 24,
+     "drawn": 11,
+     "lost": 11,
+     "goalsFor": 72,
+     "goalsAgainst": 42,
+     "goalDifference": 30,
+     "points": 83
+    },
+    {
+     "club": "en-middlesbrough",
+     "name": "Middlesbrough F.C.",
+     "position": 5,
+     "sharedPositions": null,
+     "played": 46,
+     "won": 22,
+     "drawn": 10,
+     "lost": 14,
+     "goalsFor": 67,
+     "goalsAgainst": 45,
+     "goalDifference": 22,
+     "points": 76
+    },
+    {
+     "club": "en-derby-county",
+     "name": "Derby County F.C.",
+     "position": 6,
+     "sharedPositions": null,
+     "played": 46,
+     "won": 20,
+     "drawn": 15,
+     "lost": 11,
+     "goalsFor": 70,
+     "goalsAgainst": 48,
+     "goalDifference": 22,
+     "points": 75
+    },
+    {
+     "club": "en-preston-north-end",
+     "name": "Preston North End F.C.",
+     "position": 7,
+     "sharedPositions": null,
+     "played": 46,
+     "won": 19,
+     "drawn": 16,
+     "lost": 11,
+     "goalsFor": 57,
+     "goalsAgainst": 46,
+     "goalDifference": 11,
+     "points": 73
+    },
+    {
+     "club": "en-millwall",
+     "name": "Millwall F.C.",
+     "position": 8,
+     "sharedPositions": null,
+     "played": 46,
+     "won": 19,
+     "drawn": 15,
+     "lost": 12,
+     "goalsFor": 56,
+     "goalsAgainst": 45,
+     "goalDifference": 11,
+     "points": 72
+    },
+    {
+     "club": "en-brentford",
+     "name": "Brentford",
+     "position": 9,
+     "sharedPositions": null,
+     "played": 46,
+     "won": 18,
+     "drawn": 15,
+     "lost": 13,
+     "goalsFor": 62,
+     "goalsAgainst": 52,
+     "goalDifference": 10,
+     "points": 69
+    },
+    {
+     "club": "en-sheffield-united",
+     "name": "Sheffield United F.C.",
+     "position": 10,
+     "sharedPositions": null,
+     "played": 46,
+     "won": 20,
+     "drawn": 9,
+     "lost": 17,
+     "goalsFor": 62,
+     "goalsAgainst": 55,
+     "goalDifference": 7,
+     "points": 69
+    },
+    {
+     "club": "en-bristol-city",
+     "name": "Bristol City F.C.",
+     "position": 11,
+     "sharedPositions": null,
+     "played": 46,
+     "won": 17,
+     "drawn": 16,
+     "lost": 13,
+     "goalsFor": 67,
+     "goalsAgainst": 58,
+     "goalDifference": 9,
+     "points": 67
+    },
+    {
+     "club": "en-ipswich-town",
+     "name": "Ipswich Town",
+     "position": 12,
+     "sharedPositions": null,
+     "played": 46,
+     "won": 17,
+     "drawn": 9,
+     "lost": 20,
+     "goalsFor": 57,
+     "goalsAgainst": 60,
+     "goalDifference": -3,
+     "points": 60
+    },
+    {
+     "club": "en-leeds-united",
+     "name": "Leeds United",
+     "position": 13,
+     "sharedPositions": null,
+     "played": 46,
+     "won": 17,
+     "drawn": 9,
+     "lost": 20,
+     "goalsFor": 59,
+     "goalsAgainst": 64,
+     "goalDifference": -5,
+     "points": 60
+    },
+    {
+     "club": "en-norwich-city",
+     "name": "Norwich City F.C.",
+     "position": 14,
+     "sharedPositions": null,
+     "played": 46,
+     "won": 15,
+     "drawn": 15,
+     "lost": 16,
+     "goalsFor": 49,
+     "goalsAgainst": 60,
+     "goalDifference": -11,
+     "points": 60
+    },
+    {
+     "club": null,
+     "name": "Sheffield Wednesday F.C.",
+     "position": 15,
+     "sharedPositions": null,
+     "played": 46,
+     "won": 14,
+     "drawn": 15,
+     "lost": 17,
+     "goalsFor": 59,
+     "goalsAgainst": 60,
+     "goalDifference": -1,
+     "points": 57
+    },
+    {
+     "club": "en-queens-park-rangers",
+     "name": "Queens Park Rangers F.C.",
+     "position": 16,
+     "sharedPositions": null,
+     "played": 46,
+     "won": 15,
+     "drawn": 11,
+     "lost": 20,
+     "goalsFor": 58,
+     "goalsAgainst": 70,
+     "goalDifference": -12,
+     "points": 56
+    },
+    {
+     "club": "en-nottingham-forest",
+     "name": "Nottingham Forest",
+     "position": 17,
+     "sharedPositions": null,
+     "played": 46,
+     "won": 15,
+     "drawn": 8,
+     "lost": 23,
+     "goalsFor": 51,
+     "goalsAgainst": 65,
+     "goalDifference": -14,
+     "points": 53
+    },
+    {
+     "club": "en-hull-city",
+     "name": "Hull City A.F.C.",
+     "position": 18,
+     "sharedPositions": null,
+     "played": 46,
+     "won": 11,
+     "drawn": 16,
+     "lost": 19,
+     "goalsFor": 70,
+     "goalsAgainst": 70,
+     "goalDifference": 0,
+     "points": 49
+    },
+    {
+     "club": "en-birmingham-city",
+     "name": "Birmingham City F.C.",
+     "position": 19,
+     "sharedPositions": null,
+     "played": 46,
+     "won": 13,
+     "drawn": 7,
+     "lost": 26,
+     "goalsFor": 38,
+     "goalsAgainst": 68,
+     "goalDifference": -30,
+     "points": 46
+    },
+    {
+     "club": null,
+     "name": "Reading F.C.",
+     "position": 20,
+     "sharedPositions": null,
+     "played": 46,
+     "won": 10,
+     "drawn": 14,
+     "lost": 22,
+     "goalsFor": 48,
+     "goalsAgainst": 70,
+     "goalDifference": -22,
+     "points": 44
+    },
+    {
+     "club": "en-bolton-wanderers",
+     "name": "Bolton Wanderers F.C.",
+     "position": 21,
+     "sharedPositions": null,
+     "played": 46,
+     "won": 10,
+     "drawn": 13,
+     "lost": 23,
+     "goalsFor": 39,
+     "goalsAgainst": 74,
+     "goalDifference": -35,
+     "points": 43
+    },
+    {
+     "club": null,
+     "name": "Barnsley F.C.",
+     "position": 22,
+     "sharedPositions": null,
+     "played": 46,
+     "won": 9,
+     "drawn": 14,
+     "lost": 23,
+     "goalsFor": 48,
+     "goalsAgainst": 72,
+     "goalDifference": -24,
+     "points": 41
+    },
+    {
+     "club": null,
+     "name": "Burton Albion F.C.",
+     "position": 23,
+     "sharedPositions": null,
+     "played": 46,
+     "won": 10,
+     "drawn": 11,
+     "lost": 25,
+     "goalsFor": 38,
+     "goalsAgainst": 81,
+     "goalDifference": -43,
+     "points": 41
+    },
+    {
+     "club": "en-sunderland",
+     "name": "Sunderland A.F.C.",
+     "position": 24,
+     "sharedPositions": null,
+     "played": 46,
+     "won": 7,
+     "drawn": 16,
+     "lost": 23,
+     "goalsFor": 52,
+     "goalsAgainst": 80,
+     "goalDifference": -28,
+     "points": 37
+    }
+   ],
+   "crossCheck": {
+    "status": "agrees",
+    "document": "wikipedia:en:2017–18 EFL Championship@1358361606",
+    "rowsCompared": 24,
+    "rowsAgree": 24,
+    "mismatches": []
    },
    "movements": {
-    "status": "not available",
-    "reason": "2016/17 not in the data"
+    "status": "derived",
+    "method": "clubs of 2017/18 not in 2016/17 (entered) and the reverse (left), from the season results; en-premier-league checked for the direction",
+    "entered": [
+     {
+      "club": "en-bolton-wanderers",
+      "name": "Bolton Wanderers F.C.",
+      "wikidataQid": "Q19451",
+      "from": "lower division, not covered (promoted)"
+     },
+     {
+      "club": "en-hull-city",
+      "name": "Hull City A.F.C.",
+      "wikidataQid": "Q19477",
+      "from": "en-premier-league (relegated)"
+     },
+     {
+      "club": "en-middlesbrough",
+      "name": "Middlesbrough F.C.",
+      "wikidataQid": "Q18661",
+      "from": "en-premier-league (relegated)"
+     },
+     {
+      "club": "en-millwall",
+      "name": "Millwall F.C.",
+      "wikidataQid": "Q19487",
+      "from": "lower division, not covered (promoted)"
+     },
+     {
+      "club": "en-sheffield-united",
+      "name": "Sheffield United F.C.",
+      "wikidataQid": "Q19607",
+      "from": "lower division, not covered (promoted)"
+     },
+     {
+      "club": "en-sunderland",
+      "name": "Sunderland A.F.C.",
+      "wikidataQid": "Q18739",
+      "from": "en-premier-league (relegated)"
+     }
+    ],
+    "left": [
+     {
+      "club": "en-blackburn-rovers",
+      "name": "Blackburn Rovers F.C.",
+      "wikidataQid": "Q19446",
+      "to": "lower division, not covered (relegated)"
+     },
+     {
+      "club": "en-brighton-hove-albion",
+      "name": "Brighton & Hove Albion F.C.",
+      "wikidataQid": "Q19453",
+      "to": "en-premier-league (promoted)"
+     },
+     {
+      "club": null,
+      "name": "Huddersfield Town A.F.C.",
+      "wikidataQid": "Q19473",
+      "to": "en-premier-league (promoted)"
+     },
+     {
+      "club": "en-newcastle-united",
+      "name": "Newcastle United F.C.",
+      "wikidataQid": "Q18716",
+      "to": "en-premier-league (promoted)"
+     },
+     {
+      "club": null,
+      "name": "Rotherham United F.C.",
+      "wikidataQid": "Q48950",
+      "to": "lower division, not covered (relegated)"
+     },
+     {
+      "club": null,
+      "name": "Wigan Athletic F.C.",
+      "wikidataQid": "Q18750",
+      "to": "lower division, not covered (relegated)"
+     }
+    ]
    }
   },
   {
@@ -46258,7 +48427,7 @@
       "document": {
        "id": "markets-input:wikipedia-season-tables",
        "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
-       "sha256": "969f27cf33064d9b63cf805aa2f97373cdef61ead3be4148bb2e73e60dd35cd4"
+       "sha256": "60a7d7ee33230a69ce63e19e37a95c135ff0a5cd4fd1f6b5125deee27b8296a2"
       },
       "page": "wikipedia:en:2018–19 EFL Championship@1372863678",
       "items": [
@@ -46620,8 +48789,84 @@
     "mismatches": []
    },
    "movements": {
-    "status": "not available",
-    "reason": "2017/18 not in the data"
+    "status": "derived",
+    "method": "clubs of 2018/19 not in 2017/18 (entered) and the reverse (left), from the season results; en-premier-league checked for the direction",
+    "entered": [
+     {
+      "club": "en-blackburn-rovers",
+      "name": "Blackburn Rovers F.C.",
+      "wikidataQid": "Q19446",
+      "from": "lower division, not covered (promoted)"
+     },
+     {
+      "club": null,
+      "name": "Rotherham United F.C.",
+      "wikidataQid": "Q48950",
+      "from": "lower division, not covered (promoted)"
+     },
+     {
+      "club": "en-stoke-city",
+      "name": "Stoke City F.C.",
+      "wikidataQid": "Q18736",
+      "from": "en-premier-league (relegated)"
+     },
+     {
+      "club": "en-swansea-city",
+      "name": "Swansea City A.F.C.",
+      "wikidataQid": "Q18659",
+      "from": "en-premier-league (relegated)"
+     },
+     {
+      "club": "en-west-bromwich-albion",
+      "name": "West Bromwich Albion F.C.",
+      "wikidataQid": "Q18744",
+      "from": "en-premier-league (relegated)"
+     },
+     {
+      "club": null,
+      "name": "Wigan Athletic F.C.",
+      "wikidataQid": "Q18750",
+      "from": "lower division, not covered (promoted)"
+     }
+    ],
+    "left": [
+     {
+      "club": null,
+      "name": "Barnsley F.C.",
+      "wikidataQid": "Q19442",
+      "to": "lower division, not covered (relegated)"
+     },
+     {
+      "club": null,
+      "name": "Burton Albion F.C.",
+      "wikidataQid": "Q48929",
+      "to": "lower division, not covered (relegated)"
+     },
+     {
+      "club": "en-cardiff-city",
+      "name": "Cardiff City F.C.",
+      "wikidataQid": "Q18662",
+      "to": "en-premier-league (promoted)"
+     },
+     {
+      "club": "en-fulham",
+      "name": "Fulham F.C.",
+      "wikidataQid": "Q18708",
+      "to": "en-premier-league (promoted)"
+     },
+     {
+      "club": "en-sunderland",
+      "name": "Sunderland A.F.C.",
+      "wikidataQid": "Q18739",
+      "to": "lower division, not covered (relegated)"
+     },
+     {
+      "club": "en-wolverhampton-wanderers",
+      "name": "Wolverhampton Wanderers F.C.",
+      "wikidataQid": "Q19500",
+      "to": "en-premier-league (promoted)"
+     }
+    ]
    }
   },
   {
@@ -47235,7 +49480,7 @@
       "document": {
        "id": "markets-input:wikipedia-season-tables",
        "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
-       "sha256": "969f27cf33064d9b63cf805aa2f97373cdef61ead3be4148bb2e73e60dd35cd4"
+       "sha256": "60a7d7ee33230a69ce63e19e37a95c135ff0a5cd4fd1f6b5125deee27b8296a2"
       },
       "page": "wikipedia:en:2019–20 EFL Championship@1383879356",
       "items": [
@@ -48288,7 +50533,7 @@
       "document": {
        "id": "markets-input:wikipedia-season-tables",
        "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
-       "sha256": "969f27cf33064d9b63cf805aa2f97373cdef61ead3be4148bb2e73e60dd35cd4"
+       "sha256": "60a7d7ee33230a69ce63e19e37a95c135ff0a5cd4fd1f6b5125deee27b8296a2"
       },
       "page": "wikipedia:en:2020–21 EFL Championship@1358361717",
       "items": [
@@ -49341,7 +51586,7 @@
       "document": {
        "id": "markets-input:wikipedia-season-tables",
        "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
-       "sha256": "969f27cf33064d9b63cf805aa2f97373cdef61ead3be4148bb2e73e60dd35cd4"
+       "sha256": "60a7d7ee33230a69ce63e19e37a95c135ff0a5cd4fd1f6b5125deee27b8296a2"
       },
       "page": "wikipedia:en:2021–22 EFL Championship@1358361756",
       "items": [
@@ -50400,7 +52645,7 @@
       "document": {
        "id": "markets-input:wikipedia-season-tables",
        "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
-       "sha256": "969f27cf33064d9b63cf805aa2f97373cdef61ead3be4148bb2e73e60dd35cd4"
+       "sha256": "60a7d7ee33230a69ce63e19e37a95c135ff0a5cd4fd1f6b5125deee27b8296a2"
       },
       "page": "wikipedia:en:2022–23 EFL Championship@1385429981",
       "items": [
@@ -51459,7 +53704,7 @@
       "document": {
        "id": "markets-input:wikipedia-season-tables",
        "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
-       "sha256": "969f27cf33064d9b63cf805aa2f97373cdef61ead3be4148bb2e73e60dd35cd4"
+       "sha256": "60a7d7ee33230a69ce63e19e37a95c135ff0a5cd4fd1f6b5125deee27b8296a2"
       },
       "page": "wikipedia:en:2023–24 EFL Championship@1374030992",
       "items": []
@@ -52505,7 +54750,7 @@
       "document": {
        "id": "markets-input:wikipedia-season-tables",
        "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
-       "sha256": "969f27cf33064d9b63cf805aa2f97373cdef61ead3be4148bb2e73e60dd35cd4"
+       "sha256": "60a7d7ee33230a69ce63e19e37a95c135ff0a5cd4fd1f6b5125deee27b8296a2"
       },
       "page": "wikipedia:en:2024–25 EFL Championship@1373970605",
       "items": [
@@ -53558,7 +55803,7 @@
       "document": {
        "id": "markets-input:wikipedia-season-tables",
        "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
-       "sha256": "969f27cf33064d9b63cf805aa2f97373cdef61ead3be4148bb2e73e60dd35cd4"
+       "sha256": "60a7d7ee33230a69ce63e19e37a95c135ff0a5cd4fd1f6b5125deee27b8296a2"
       },
       "page": "wikipedia:en:2025–26 EFL Championship@1386365119",
       "items": [
@@ -54166,7 +56411,7 @@
       "document": {
        "id": "markets-input:wikipedia-season-tables",
        "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
-       "sha256": "969f27cf33064d9b63cf805aa2f97373cdef61ead3be4148bb2e73e60dd35cd4"
+       "sha256": "60a7d7ee33230a69ce63e19e37a95c135ff0a5cd4fd1f6b5125deee27b8296a2"
       },
       "page": "wikipedia:en:2026–27 EFL Championship@1387321595",
       "items": [
@@ -54971,7 +57216,7 @@
       "document": {
        "id": "markets-input:wikipedia-season-tables",
        "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
-       "sha256": "969f27cf33064d9b63cf805aa2f97373cdef61ead3be4148bb2e73e60dd35cd4"
+       "sha256": "60a7d7ee33230a69ce63e19e37a95c135ff0a5cd4fd1f6b5125deee27b8296a2"
       },
       "page": "wikipedia:en:2012–13 Bundesliga@1381749588",
       "items": []
@@ -55607,7 +57852,7 @@
       "document": {
        "id": "markets-input:wikipedia-season-tables",
        "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
-       "sha256": "969f27cf33064d9b63cf805aa2f97373cdef61ead3be4148bb2e73e60dd35cd4"
+       "sha256": "60a7d7ee33230a69ce63e19e37a95c135ff0a5cd4fd1f6b5125deee27b8296a2"
       },
       "page": "wikipedia:en:2013–14 Bundesliga@1381749602",
       "items": []
@@ -56275,7 +58520,7 @@
       "document": {
        "id": "markets-input:wikipedia-season-tables",
        "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
-       "sha256": "969f27cf33064d9b63cf805aa2f97373cdef61ead3be4148bb2e73e60dd35cd4"
+       "sha256": "60a7d7ee33230a69ce63e19e37a95c135ff0a5cd4fd1f6b5125deee27b8296a2"
       },
       "page": "wikipedia:en:2014–15 Bundesliga@1381750089",
       "items": []
@@ -56943,7 +59188,7 @@
       "document": {
        "id": "markets-input:wikipedia-season-tables",
        "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
-       "sha256": "969f27cf33064d9b63cf805aa2f97373cdef61ead3be4148bb2e73e60dd35cd4"
+       "sha256": "60a7d7ee33230a69ce63e19e37a95c135ff0a5cd4fd1f6b5125deee27b8296a2"
       },
       "page": "wikipedia:en:2015–16 Bundesliga@1381750120",
       "items": []
@@ -57261,13 +59506,13 @@
     "wikipedia": 0
    },
    "licence": "CC0 1.0",
-   "note": "points deductions not verified (no sports table in the revision): computed from results only",
+   "note": "no points adjustment in wikipedia:en:Template:2016–17 Bundesliga table@1287145786",
    "provenance": {
     "metric": "league table",
     "value": "306 results",
     "nature": "DERIVED",
     "quality": "SINGLE_SOURCE",
-    "method": "DFL: points, goal difference, goals scored, head-to-head points, head-to-head away goals, away goals (head-to-head only when complete); play-off not in the data → shared positions; computed by LANOVA from match results; points deductions not verified for this season",
+    "method": "DFL: points, goal difference, goals scored, head-to-head points, head-to-head away goals, away goals (head-to-head only when complete); play-off not in the data → shared positions; computed by LANOVA from match results; points adjustments as published in the season revision",
     "source": {
      "id": "ofb-data-1.24.6",
      "ref": "data-1.24.6 (99fcbb6), match table match/match.215661ea.parquet"
@@ -57607,6 +59852,15 @@
        3136359
       ]
      },
+     "adjustments": {
+      "document": {
+       "id": "markets-input:wikipedia-season-tables",
+       "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
+       "sha256": "60a7d7ee33230a69ce63e19e37a95c135ff0a5cd4fd1f6b5125deee27b8296a2"
+      },
+      "page": "wikipedia:en:Template:2016–17 Bundesliga table@1287145786",
+      "items": []
+     },
      "transformation": "league table: DFL: points, goal difference, goals scored, head-to-head points, head-to-head away goals, away goals (head-to-head only when complete); play-off not in the data → shared positions (lanova/markets/standings.js, rule \"dfl\") over the listed results"
     }
    },
@@ -57866,9 +60120,11 @@
     }
    ],
    "crossCheck": {
-    "status": "not compared",
-    "reason": "no sports table in the revision",
-    "document": "wikipedia:en:2016–17 Bundesliga@1385970138"
+    "status": "agrees",
+    "document": "wikipedia:en:Template:2016–17 Bundesliga table@1287145786",
+    "rowsCompared": 18,
+    "rowsAgree": 18,
+    "mismatches": []
    },
    "movements": {
     "status": "derived",
@@ -58268,7 +60524,7 @@
       "document": {
        "id": "markets-input:wikipedia-season-tables",
        "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
-       "sha256": "969f27cf33064d9b63cf805aa2f97373cdef61ead3be4148bb2e73e60dd35cd4"
+       "sha256": "60a7d7ee33230a69ce63e19e37a95c135ff0a5cd4fd1f6b5125deee27b8296a2"
       },
       "page": "wikipedia:en:Template:2017–18 Bundesliga table@1206881439",
       "items": []
@@ -58936,7 +61192,7 @@
       "document": {
        "id": "markets-input:wikipedia-season-tables",
        "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
-       "sha256": "969f27cf33064d9b63cf805aa2f97373cdef61ead3be4148bb2e73e60dd35cd4"
+       "sha256": "60a7d7ee33230a69ce63e19e37a95c135ff0a5cd4fd1f6b5125deee27b8296a2"
       },
       "page": "wikipedia:en:Template:2018–19 Bundesliga table@1206975941",
       "items": []
@@ -59604,7 +61860,7 @@
       "document": {
        "id": "markets-input:wikipedia-season-tables",
        "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
-       "sha256": "969f27cf33064d9b63cf805aa2f97373cdef61ead3be4148bb2e73e60dd35cd4"
+       "sha256": "60a7d7ee33230a69ce63e19e37a95c135ff0a5cd4fd1f6b5125deee27b8296a2"
       },
       "page": "wikipedia:en:Template:2019–20 Bundesliga table@1206986608",
       "items": []
@@ -60284,7 +62540,7 @@
       "document": {
        "id": "markets-input:wikipedia-season-tables",
        "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
-       "sha256": "969f27cf33064d9b63cf805aa2f97373cdef61ead3be4148bb2e73e60dd35cd4"
+       "sha256": "60a7d7ee33230a69ce63e19e37a95c135ff0a5cd4fd1f6b5125deee27b8296a2"
       },
       "page": "wikipedia:en:Template:2020–21 Bundesliga table@1206648331",
       "items": []
@@ -60952,7 +63208,7 @@
       "document": {
        "id": "markets-input:wikipedia-season-tables",
        "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
-       "sha256": "969f27cf33064d9b63cf805aa2f97373cdef61ead3be4148bb2e73e60dd35cd4"
+       "sha256": "60a7d7ee33230a69ce63e19e37a95c135ff0a5cd4fd1f6b5125deee27b8296a2"
       },
       "page": "wikipedia:en:Template:2021–22 Bundesliga table@1268562825",
       "items": []
@@ -61620,7 +63876,7 @@
       "document": {
        "id": "markets-input:wikipedia-season-tables",
        "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
-       "sha256": "969f27cf33064d9b63cf805aa2f97373cdef61ead3be4148bb2e73e60dd35cd4"
+       "sha256": "60a7d7ee33230a69ce63e19e37a95c135ff0a5cd4fd1f6b5125deee27b8296a2"
       },
       "page": "wikipedia:en:Template:2022–23 Bundesliga table@1268563662",
       "items": []
@@ -62288,7 +64544,7 @@
       "document": {
        "id": "markets-input:wikipedia-season-tables",
        "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
-       "sha256": "969f27cf33064d9b63cf805aa2f97373cdef61ead3be4148bb2e73e60dd35cd4"
+       "sha256": "60a7d7ee33230a69ce63e19e37a95c135ff0a5cd4fd1f6b5125deee27b8296a2"
       },
       "page": "wikipedia:en:Template:2023–24 Bundesliga table@1251954388",
       "items": []
@@ -62956,7 +65212,7 @@
       "document": {
        "id": "markets-input:wikipedia-season-tables",
        "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
-       "sha256": "969f27cf33064d9b63cf805aa2f97373cdef61ead3be4148bb2e73e60dd35cd4"
+       "sha256": "60a7d7ee33230a69ce63e19e37a95c135ff0a5cd4fd1f6b5125deee27b8296a2"
       },
       "page": "wikipedia:en:Template:2024–25 Bundesliga table@1367274159",
       "items": []
@@ -63624,7 +65880,7 @@
       "document": {
        "id": "markets-input:wikipedia-season-tables",
        "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
-       "sha256": "969f27cf33064d9b63cf805aa2f97373cdef61ead3be4148bb2e73e60dd35cd4"
+       "sha256": "60a7d7ee33230a69ce63e19e37a95c135ff0a5cd4fd1f6b5125deee27b8296a2"
       },
       "page": "wikipedia:en:Template:2025–26 Bundesliga table@1356116444",
       "items": []
@@ -64102,7 +66358,7 @@
       "document": {
        "id": "markets-input:wikipedia-season-tables",
        "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
-       "sha256": "969f27cf33064d9b63cf805aa2f97373cdef61ead3be4148bb2e73e60dd35cd4"
+       "sha256": "60a7d7ee33230a69ce63e19e37a95c135ff0a5cd4fd1f6b5125deee27b8296a2"
       },
       "page": "wikipedia:en:Template:2026–27 Bundesliga table@1387131906",
       "items": []
