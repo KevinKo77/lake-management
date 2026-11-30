@@ -24,6 +24,7 @@ import {loadDictionary} from '../../lanova/markets/financial-schema.js';
 import {computeTable} from '../../lanova/markets/standings.js';
 import {verifySources, RECORD as WP_RECORD} from './verify_wikipedia_sources.mjs';
 import {seasonTables, OUT as ST_OUT} from './wikipedia_season_tables.mjs';
+import {seasonResults, OUT as SR_OUT} from './wikipedia_season_results.mjs';
 
 export const POLICY = 'lanova/markets/publication-policy.json';
 const DATA = 'lanova/markets/data';
@@ -61,6 +62,10 @@ export function checkMarkets({read = readPlain, list = null} = {}) {
   let st; try { st = seasonTables(read); } catch (e) { st = null; problems.push(`season tables: ${e.message}`); }
   if (st && txt(ST_OUT) !== st.text) problems.push(`${ST_OUT}: does not reproduce from the committed revisions`);
   const seasonPages = st?.out.pages ?? [];
+  // seasons absent from the release: re-extracted from the committed revision bytes, must equal the committed file
+  let sr; try { sr = seasonResults(read); } catch (e) { sr = null; problems.push(`season results: ${e.message}`); }
+  if (sr && txt(SR_OUT) !== sr.text) problems.push(`${SR_OUT}: does not reproduce from the committed revisions`);
+  const gapPages = (sr?.out.pages ?? []).filter(p => p.usable);
   const verifiedRows = new Set((ws.record?.rows ?? []).filter(r => r.confirmed && r.evidenceAgrees).map(r => r.matchId));
   const confirmed = new Set(wpev.rows.filter(r => verifiedRows.has(r.matchId)).filter(r => {
     const m = rowsById.get(r.matchId);
@@ -110,6 +115,12 @@ export function checkMarkets({read = readPlain, list = null} = {}) {
       const res = P(t.provenance.evidence.document.path), ok = new Set(loc.ids);
       fixtures = res.matches.map(m => ({h: m.home, a: m.away, hg: ok.has(m.id) && m.status === 'completed' ? m.score[0] : null, ag: ok.has(m.id) && m.status === 'completed' ? m.score[1] : null}));
       teams = [...new Set(res.matches.flatMap(m => [m.home, m.away]))].sort();
+    } else if (t.provenance.evidence?.document?.path === SR_OUT) {
+      const gp = gapPages.find(p => p.competition === t.competition && p.season === t.season), ids = new Set(loc.matchIds ?? []);
+      if (!gp || loc.page !== gp.document || t.provenance.evidence.supporting?.path !== gp.file || t.provenance.evidence.supporting?.sha256 !== gp.sha256 || fileSha(gp.file) !== gp.sha256) { problems.push(`${where}: results matrix evidence is not a usable, committed season revision`); continue; }
+      if (input.matches.some(m => m[ix.competition] === t.competition && m[ix.season] === t.season)) { problems.push(`${where}: a release season may not be replaced by a Wikipedia matrix`); continue; }
+      if (ids.size !== gp.matches.length || gp.matches.some(m => !ids.has(m.matchId))) { problems.push(`${where}: evidence does not list exactly the results of the matrix`); continue; }
+      teams = [...new Set(gp.clubs.map(c => c.club))].sort(); fixtures = gp.matches.map(m => ({h: m.home, a: m.away, hg: m.homeGoals, ag: m.awayGoals}));
     } else {
       if (t.provenance.evidence?.document?.path !== INPUT) { problems.push(`${where}: table evidence is not the pinned results input`); continue; }
       const ids = loc.matchIds ?? [], ms = ids.map(id => rowsById.get(id));

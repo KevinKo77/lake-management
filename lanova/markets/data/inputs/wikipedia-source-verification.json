@@ -83,6 +83,426 @@
    }
   },
   {
+   "revid": 1381750089,
+   "page": "2014–15 Bundesliga",
+   "file": "lanova/markets/data/sources/wikipedia/deu-bl-2014-1381750089.wikitext",
+   "bytes": 54202,
+   "sha1": "2644c0f3b36170d3ebf37727eb8857be44136536",
+   "sha256": "749953f3354a7a61cc90a84d8d7239ce251f1b42369ecbd831f8794587b816fe",
+   "retrievals": 2,
+   "routes": [
+    "index.php raw (action=raw&oldid)",
+    "index.php raw (action=raw&oldid&ctype)"
+   ],
+   "checks": {
+    "sha1EqualsMediaWiki": true,
+    "sizeEqualsMediaWiki": true,
+    "selectionNamesThisRevision": true,
+    "retrievalsIdentical": true,
+    "evidenceHashesEqual": true
+   }
+  },
+  {
+   "revid": 1381750120,
+   "page": "2015–16 Bundesliga",
+   "file": "lanova/markets/data/sources/wikipedia/deu-bl-2015-1381750120.wikitext",
+   "bytes": 61737,
+   "sha1": "2f986925c34108840007045bfe3a0241a9141344",
+   "sha256": "b4ea4c7af05511468a8cb0d19ae59bdfce754e5f07808b23e35a4662448e6c54",
+   "retrievals": 2,
+   "routes": [
+    "index.php raw (action=raw&oldid)",
+    "index.php raw (action=raw&oldid&ctype)"
+   ],
+   "checks": {
+    "sha1EqualsMediaWiki": true,
+    "sizeEqualsMediaWiki": true,
+    "selectionNamesThisRevision": true,
+    "retrievalsIdentical": true,
+    "evidenceHashesEqual": true
+   }
+  },
+  {
+   "revid": 1385970138,
+   "page": "2016–17 Bundesliga",
+   "file": "lanova/markets/data/sources/wikipedia/deu-bl-2016-1385970138.wikitext",
+   "bytes": 51814,
+   "sha1": "4e713f6c45020c80a45463ade7571fa150d37a80",
+   "sha256": "6edcf280c5f86c0b7c00f76abb5e00d6b0cafb3ae1331addb119b26e4bc38469",
+   "retrievals": 2,
+   "routes": [
+    "index.php raw (action=raw&oldid)",
+    "index.php raw (action=raw&oldid&ctype)"
+   ],
+   "checks": {
+    "sha1EqualsMediaWiki": true,
+    "sizeEqualsMediaWiki": true,
+    "selectionNamesThisRevision": true,
+    "retrievalsIdentical": true,
+    "evidenceHashesEqual": true
+   }
+  },
+  {
+   "revid": 1381750961,
+   "page": "2017–18 Bundesliga",
+   "file": "lanova/markets/data/sources/wikipedia/deu-bl-2017-1381750961.wikitext",
+   "bytes": 60803,
+   "sha1": "8278e8e696b220cc3bc7331a2eb062c0327918ed",
+   "sha256": "64a1e6a3e91c96de3c960a007731cc19ee2c28aa09e8eb35ff1a7608481fb6de",
+   "retrievals": 2,
+   "routes": [
+    "index.php raw (action=raw&oldid)",
+    "index.php raw (action=raw&oldid&ctype)"
+   ],
+   "checks": {
+    "sha1EqualsMediaWiki": true,
+    "sizeEqualsMediaWiki": true,
+    "selectionNamesThisRevision": true,
+    "retrievalsIdentical": true,
+    "evidenceHashesEqual": true
+   }
+  },
+  {
+   "revid": 1206881439,
+   "page": "Template:2017–18 Bundesliga table",
+   "file": "lanova/markets/data/sources/wikipedia/deu-bl-2017-tpl-1206881439.wikitext",
+   "bytes": 4845,
+   "sha1": "374fa762f1fc4053bf4c28e72dc1d18d7d740411",
+   "sha256": "65d4f57fb0e6f961f3c7ebbd45d97fda3e5fd79c8ba0c9e5dc5db0746ceba464",
+   "retrievals": 2,
+   "routes": [
+    "index.php raw (action=raw&oldid)",
+    "index.php raw (action=raw&oldid&ctype)"
+   ],
+   "checks": {
+    "sha1EqualsMediaWiki": true,
+    "sizeEqualsMediaWiki": true,
+    "selectionNamesThisRevision": true,
+    "retrievalsIdentical": true,
+    "evidenceHashesEqual": true
+   }
+  },
+  {
+   "revid": 1383917620,
+   "page": "2018–19 Bundesliga",
+   "file": "lanova/markets/data/sources/wikipedia/deu-bl-2018-1383917620.wikitext",
+   "bytes": 54694,
+   "sha1": "e46f0aa156c925d03aa900959e5b0916a86935e4",
+   "sha256": "390d5a86726a241ed9d1cd48993e0bca1160a78e6a0449924094d4c8c8b11247",
+   "retrievals": 2,
+   "routes": [
+    "index.php raw (action=raw&oldid)",
+    "index.php raw (action=raw&oldid&ctype)"
+   ],
+   "checks": {
+    "sha1EqualsMediaWiki": true,
+    "sizeEqualsMediaWiki": true,
+    "selectionNamesThisRevision": true,
+    "retrievalsIdentical": true,
+    "evidenceHashesEqual": true
+   }
+  },
+  {
+   "revid": 1206975941,
+   "page": "Template:2018–19 Bundesliga table",
+   "file": "lanova/markets/data/sources/wikipedia/deu-bl-2018-tpl-1206975941.wikitext",
+   "bytes": 4987,
+   "sha1": "47269cb6a9db8eee6f88ad201e8062ce0de2f736",
+   "sha256": "596ef379a59ce90ca5a2a2027598ef9447b6a0d381735fc8d1ff7e66622e6200",
+   "retrievals": 2,
+   "routes": [
+    "index.php raw (action=raw&oldid)",
+    "index.php raw (action=raw&oldid&ctype)"
+   ],
+   "checks": {
+    "sha1EqualsMediaWiki": true,
+    "sizeEqualsMediaWiki": true,
+    "selectionNamesThisRevision": true,
+    "retrievalsIdentical": true,
+    "evidenceHashesEqual": true
+   }
+  },
+  {
+   "revid": 1381750837,
+   "page": "2019–20 Bundesliga",
+   "file": "lanova/markets/data/sources/wikipedia/deu-bl-2019-1381750837.wikitext",
+   "bytes": 83227,
+   "sha1": "d5b6b055d765a6a749735842338ae63e9e5a7598",
+   "sha256": "4bc9496e12e300f382fa19f18e5f6e7bcda2135325c29d101e37ad3dcc324ef3",
+   "retrievals": 2,
+   "routes": [
+    "index.php raw (action=raw&oldid)",
+    "index.php raw (action=raw&oldid&ctype)"
+   ],
+   "checks": {
+    "sha1EqualsMediaWiki": true,
+    "sizeEqualsMediaWiki": true,
+    "selectionNamesThisRevision": true,
+    "retrievalsIdentical": true,
+    "evidenceHashesEqual": true
+   }
+  },
+  {
+   "revid": 1206986608,
+   "page": "Template:2019–20 Bundesliga table",
+   "file": "lanova/markets/data/sources/wikipedia/deu-bl-2019-tpl-1206986608.wikitext",
+   "bytes": 5018,
+   "sha1": "10e430502077acdb7e5003522f01254b2c173ead",
+   "sha256": "6bde01cec9b270c6cb50e8841aeca0557cd6c0a18d730d37e41f15ef41a8f7bb",
+   "retrievals": 2,
+   "routes": [
+    "index.php raw (action=raw&oldid)",
+    "index.php raw (action=raw&oldid&ctype)"
+   ],
+   "checks": {
+    "sha1EqualsMediaWiki": true,
+    "sizeEqualsMediaWiki": true,
+    "selectionNamesThisRevision": true,
+    "retrievalsIdentical": true,
+    "evidenceHashesEqual": true
+   }
+  },
+  {
+   "revid": 1381750230,
+   "page": "2020–21 Bundesliga",
+   "file": "lanova/markets/data/sources/wikipedia/deu-bl-2020-1381750230.wikitext",
+   "bytes": 67860,
+   "sha1": "b03203a39584f1d8c603de18583244ddf5835e8a",
+   "sha256": "983d3bc93d70bc9293184e780056e5f9136bfe327acb84417c9d939d4ef36ec6",
+   "retrievals": 2,
+   "routes": [
+    "index.php raw (action=raw&oldid)",
+    "index.php raw (action=raw&oldid&ctype)"
+   ],
+   "checks": {
+    "sha1EqualsMediaWiki": true,
+    "sizeEqualsMediaWiki": true,
+    "selectionNamesThisRevision": true,
+    "retrievalsIdentical": true,
+    "evidenceHashesEqual": true
+   }
+  },
+  {
+   "revid": 1206648331,
+   "page": "Template:2020–21 Bundesliga table",
+   "file": "lanova/markets/data/sources/wikipedia/deu-bl-2020-tpl-1206648331.wikitext",
+   "bytes": 4961,
+   "sha1": "7f1c56efedfa7379ae5eeb45d76d38e147bb6447",
+   "sha256": "1617e05cc0fba1d531b10747e176ba4d186b8364a3c09c00e057cf616f896fd8",
+   "retrievals": 2,
+   "routes": [
+    "index.php raw (action=raw&oldid)",
+    "index.php raw (action=raw&oldid&ctype)"
+   ],
+   "checks": {
+    "sha1EqualsMediaWiki": true,
+    "sizeEqualsMediaWiki": true,
+    "selectionNamesThisRevision": true,
+    "retrievalsIdentical": true,
+    "evidenceHashesEqual": true
+   }
+  },
+  {
+   "revid": 1381750327,
+   "page": "2021–22 Bundesliga",
+   "file": "lanova/markets/data/sources/wikipedia/deu-bl-2021-1381750327.wikitext",
+   "bytes": 54140,
+   "sha1": "4b0c713634ef821022bfb265cf1bdddd3f5934e9",
+   "sha256": "8bbac7a837f17d55774f779f4a4e07e04c8a126ebfdac3f66ddd2357e5e23737",
+   "retrievals": 2,
+   "routes": [
+    "index.php raw (action=raw&oldid)",
+    "index.php raw (action=raw&oldid&ctype)"
+   ],
+   "checks": {
+    "sha1EqualsMediaWiki": true,
+    "sizeEqualsMediaWiki": true,
+    "selectionNamesThisRevision": true,
+    "retrievalsIdentical": true,
+    "evidenceHashesEqual": true
+   }
+  },
+  {
+   "revid": 1268562825,
+   "page": "Template:2021–22 Bundesliga table",
+   "file": "lanova/markets/data/sources/wikipedia/deu-bl-2021-tpl-1268562825.wikitext",
+   "bytes": 5333,
+   "sha1": "f3a16723e2e96e58f9726b793cbae6034e2dc6b1",
+   "sha256": "da72472b57e30b92b667cec62e67f13211cd2580291d1a58da9b10d9c96d7ece",
+   "retrievals": 2,
+   "routes": [
+    "index.php raw (action=raw&oldid)",
+    "index.php raw (action=raw&oldid&ctype)"
+   ],
+   "checks": {
+    "sha1EqualsMediaWiki": true,
+    "sizeEqualsMediaWiki": true,
+    "selectionNamesThisRevision": true,
+    "retrievalsIdentical": true,
+    "evidenceHashesEqual": true
+   }
+  },
+  {
+   "revid": 1381750393,
+   "page": "2022–23 Bundesliga",
+   "file": "lanova/markets/data/sources/wikipedia/deu-bl-2022-1381750393.wikitext",
+   "bytes": 75552,
+   "sha1": "34fa3f1738d8ee55d862373ec355f5d86fd496d5",
+   "sha256": "e739fd5ed3a2fcbe96d8228e8410cfae281fa82b52371cbffd61210a5d7ee839",
+   "retrievals": 2,
+   "routes": [
+    "index.php raw (action=raw&oldid)",
+    "index.php raw (action=raw&oldid&ctype)"
+   ],
+   "checks": {
+    "sha1EqualsMediaWiki": true,
+    "sizeEqualsMediaWiki": true,
+    "selectionNamesThisRevision": true,
+    "retrievalsIdentical": true,
+    "evidenceHashesEqual": true
+   }
+  },
+  {
+   "revid": 1268563662,
+   "page": "Template:2022–23 Bundesliga table",
+   "file": "lanova/markets/data/sources/wikipedia/deu-bl-2022-tpl-1268563662.wikitext",
+   "bytes": 4777,
+   "sha1": "8a05712c60c292113e124fca34a5bdc040138266",
+   "sha256": "bd053beecf785f8ed93c42f4149de681b42a7d3e4502bd686b98ccaea82443df",
+   "retrievals": 2,
+   "routes": [
+    "index.php raw (action=raw&oldid)",
+    "index.php raw (action=raw&oldid&ctype)"
+   ],
+   "checks": {
+    "sha1EqualsMediaWiki": true,
+    "sizeEqualsMediaWiki": true,
+    "selectionNamesThisRevision": true,
+    "retrievalsIdentical": true,
+    "evidenceHashesEqual": true
+   }
+  },
+  {
+   "revid": 1381750415,
+   "page": "2023–24 Bundesliga",
+   "file": "lanova/markets/data/sources/wikipedia/deu-bl-2023-1381750415.wikitext",
+   "bytes": 65337,
+   "sha1": "c8fae1e7ae91a72568d909420e6a8a116c073f8c",
+   "sha256": "6394ad3f362e3bc4a40d02219a4a69080d12b0b7e9a51b346618b2d2eb3c5c7a",
+   "retrievals": 2,
+   "routes": [
+    "index.php raw (action=raw&oldid)",
+    "index.php raw (action=raw&oldid&ctype)"
+   ],
+   "checks": {
+    "sha1EqualsMediaWiki": true,
+    "sizeEqualsMediaWiki": true,
+    "selectionNamesThisRevision": true,
+    "retrievalsIdentical": true,
+    "evidenceHashesEqual": true
+   }
+  },
+  {
+   "revid": 1251954388,
+   "page": "Template:2023–24 Bundesliga table",
+   "file": "lanova/markets/data/sources/wikipedia/deu-bl-2023-tpl-1251954388.wikitext",
+   "bytes": 5113,
+   "sha1": "ee53c78eda5cddaa72ac54760df877339ac318e4",
+   "sha256": "06b07cedfc3108894b441ec3e69f9e3e743ed35c1654300a1e2dba1069927db3",
+   "retrievals": 2,
+   "routes": [
+    "index.php raw (action=raw&oldid)",
+    "index.php raw (action=raw&oldid&ctype)"
+   ],
+   "checks": {
+    "sha1EqualsMediaWiki": true,
+    "sizeEqualsMediaWiki": true,
+    "selectionNamesThisRevision": true,
+    "retrievalsIdentical": true,
+    "evidenceHashesEqual": true
+   }
+  },
+  {
+   "revid": 1381750710,
+   "page": "2024–25 Bundesliga",
+   "file": "lanova/markets/data/sources/wikipedia/deu-bl-2024-1381750710.wikitext",
+   "bytes": 56845,
+   "sha1": "c03c13ffce252bb59892fe4ae0ae57b86d68a26c",
+   "sha256": "e1cf3a63d2464ec850e34f6bfacc6c87918901f0be0235a9ae5a27fe71067cbe",
+   "retrievals": 2,
+   "routes": [
+    "index.php raw (action=raw&oldid)",
+    "index.php raw (action=raw&oldid&ctype)"
+   ],
+   "checks": {
+    "sha1EqualsMediaWiki": true,
+    "sizeEqualsMediaWiki": true,
+    "selectionNamesThisRevision": true,
+    "retrievalsIdentical": true,
+    "evidenceHashesEqual": true
+   }
+  },
+  {
+   "revid": 1367274159,
+   "page": "Template:2024–25 Bundesliga table",
+   "file": "lanova/markets/data/sources/wikipedia/deu-bl-2024-tpl-1367274159.wikitext",
+   "bytes": 4696,
+   "sha1": "46b0e540e7d1c7f59792edc21064e219852dfaf8",
+   "sha256": "8db93aa41e076232c78488687f70dd27c2935b66de75ddaa35b42ac80b69494b",
+   "retrievals": 2,
+   "routes": [
+    "index.php raw (action=raw&oldid)",
+    "index.php raw (action=raw&oldid&ctype)"
+   ],
+   "checks": {
+    "sha1EqualsMediaWiki": true,
+    "sizeEqualsMediaWiki": true,
+    "selectionNamesThisRevision": true,
+    "retrievalsIdentical": true,
+    "evidenceHashesEqual": true
+   }
+  },
+  {
+   "revid": 1381750517,
+   "page": "2025–26 Bundesliga",
+   "file": "lanova/markets/data/sources/wikipedia/deu-bl-2025-1381750517.wikitext",
+   "bytes": 65957,
+   "sha1": "f5489c1a87da2ed5e8d6c073567751dae56c6246",
+   "sha256": "88535ede0b4410f791cbefa9a913a48f8ef1236959f0952cece5a02d1867bb92",
+   "retrievals": 2,
+   "routes": [
+    "index.php raw (action=raw&oldid)",
+    "index.php raw (action=raw&oldid&ctype)"
+   ],
+   "checks": {
+    "sha1EqualsMediaWiki": true,
+    "sizeEqualsMediaWiki": true,
+    "selectionNamesThisRevision": true,
+    "retrievalsIdentical": true,
+    "evidenceHashesEqual": true
+   }
+  },
+  {
+   "revid": 1356116444,
+   "page": "Template:2025–26 Bundesliga table",
+   "file": "lanova/markets/data/sources/wikipedia/deu-bl-2025-tpl-1356116444.wikitext",
+   "bytes": 5317,
+   "sha1": "cac25c4eb417116b8ec0b3b688a440cf542ed20b",
+   "sha256": "a44a0582e28e57f01568bad13c15192d6d4dba0d02313966905653bbd17799a7",
+   "retrievals": 2,
+   "routes": [
+    "index.php raw (action=raw&oldid)",
+    "index.php raw (action=raw&oldid&ctype)"
+   ],
+   "checks": {
+    "sha1EqualsMediaWiki": true,
+    "sizeEqualsMediaWiki": true,
+    "selectionNamesThisRevision": true,
+    "retrievalsIdentical": true,
+    "evidenceHashesEqual": true
+   }
+  },
+  {
    "revid": 1387133088,
    "page": "2026–27 Bundesliga",
    "file": "lanova/markets/data/sources/wikipedia/deu-bl-2026-1387133088.wikitext",
@@ -103,12 +523,312 @@
    }
   },
   {
+   "revid": 1387131906,
+   "page": "Template:2026–27 Bundesliga table",
+   "file": "lanova/markets/data/sources/wikipedia/deu-bl-2026-tpl-1387131906.wikitext",
+   "bytes": 9280,
+   "sha1": "12e34c05329ecbe542bd8a81e278f741707d066d",
+   "sha256": "49b6e8d2a0bfa7eff5f06fdf1d80b5a1744fb0cc4540b445e1f364a6bd2a3f7a",
+   "retrievals": 2,
+   "routes": [
+    "index.php raw (action=raw&oldid)",
+    "index.php raw (action=raw&oldid&ctype)"
+   ],
+   "checks": {
+    "sha1EqualsMediaWiki": true,
+    "sizeEqualsMediaWiki": true,
+    "selectionNamesThisRevision": true,
+    "retrievalsIdentical": true,
+    "evidenceHashesEqual": true
+   }
+  },
+  {
    "revid": 1374527595,
    "page": "2012–13 Football League Championship",
    "file": "lanova/markets/data/sources/wikipedia/eng-ch-2012-1374527595.wikitext",
    "bytes": 80698,
    "sha1": "956098e0daba0eecec8b55496d94609c0c400e13",
    "sha256": "5124c6f094605a643b5b16184f74182f8ee2ca1e78fa2c02fb401653042e5bd2",
+   "retrievals": 2,
+   "routes": [
+    "index.php raw (action=raw&oldid)",
+    "index.php raw (action=raw&oldid&ctype)"
+   ],
+   "checks": {
+    "sha1EqualsMediaWiki": true,
+    "sizeEqualsMediaWiki": true,
+    "selectionNamesThisRevision": true,
+    "retrievalsIdentical": true,
+    "evidenceHashesEqual": true
+   }
+  },
+  {
+   "revid": 1386679670,
+   "page": "2013–14 Football League Championship",
+   "file": "lanova/markets/data/sources/wikipedia/eng-ch-2013-1386679670.wikitext",
+   "bytes": 74624,
+   "sha1": "e2dced91327c89ba9a326935c42bbc93eb8c2814",
+   "sha256": "93d00984b34d21bd1f6c19ce93c8123f2c4898e27f984c04f843000034f904bb",
+   "retrievals": 2,
+   "routes": [
+    "index.php raw (action=raw&oldid)",
+    "index.php raw (action=raw&oldid&ctype)"
+   ],
+   "checks": {
+    "sha1EqualsMediaWiki": true,
+    "sizeEqualsMediaWiki": true,
+    "selectionNamesThisRevision": true,
+    "retrievalsIdentical": true,
+    "evidenceHashesEqual": true
+   }
+  },
+  {
+   "revid": 1386681694,
+   "page": "2014–15 Football League Championship",
+   "file": "lanova/markets/data/sources/wikipedia/eng-ch-2014-1386681694.wikitext",
+   "bytes": 72374,
+   "sha1": "44fa7b11049ee1fcfb46da52801ee835f9dba367",
+   "sha256": "c2f7df04eefc70222a82b94baa48d14ebbca5f3498f0efff0783f8a6ccdd4e4f",
+   "retrievals": 2,
+   "routes": [
+    "index.php raw (action=raw&oldid)",
+    "index.php raw (action=raw&oldid&ctype)"
+   ],
+   "checks": {
+    "sha1EqualsMediaWiki": true,
+    "sizeEqualsMediaWiki": true,
+    "selectionNamesThisRevision": true,
+    "retrievalsIdentical": true,
+    "evidenceHashesEqual": true
+   }
+  },
+  {
+   "revid": 1383808343,
+   "page": "2015–16 Football League Championship",
+   "file": "lanova/markets/data/sources/wikipedia/eng-ch-2015-1383808343.wikitext",
+   "bytes": 75990,
+   "sha1": "1ea092aa719cff24094762ae86d72593b71c0b46",
+   "sha256": "819b9614b4d913eef23d409830d87db87ebaec17af61fa72e5443fe200867a45",
+   "retrievals": 2,
+   "routes": [
+    "index.php raw (action=raw&oldid)",
+    "index.php raw (action=raw&oldid&ctype)"
+   ],
+   "checks": {
+    "sha1EqualsMediaWiki": true,
+    "sizeEqualsMediaWiki": true,
+    "selectionNamesThisRevision": true,
+    "retrievalsIdentical": true,
+    "evidenceHashesEqual": true
+   }
+  },
+  {
+   "revid": 1385004420,
+   "page": "2016–17 EFL Championship",
+   "file": "lanova/markets/data/sources/wikipedia/eng-ch-2016-1385004420.wikitext",
+   "bytes": 76829,
+   "sha1": "1644b954f5f6c919c73c131f092c24bc4837ebfc",
+   "sha256": "b1ab21d79243e8f46159f6cc8da9c83c39a9c2c0119936456afa72fbfcc383bc",
+   "retrievals": 2,
+   "routes": [
+    "index.php raw (action=raw&oldid)",
+    "index.php raw (action=raw&oldid&ctype)"
+   ],
+   "checks": {
+    "sha1EqualsMediaWiki": true,
+    "sizeEqualsMediaWiki": true,
+    "selectionNamesThisRevision": true,
+    "retrievalsIdentical": true,
+    "evidenceHashesEqual": true
+   }
+  },
+  {
+   "revid": 1358361606,
+   "page": "2017–18 EFL Championship",
+   "file": "lanova/markets/data/sources/wikipedia/eng-ch-2017-1358361606.wikitext",
+   "bytes": 73284,
+   "sha1": "23983edbc6cf45d2a39ae3220e5e7f0eb47c6e9b",
+   "sha256": "b4227b8f6774c859dfc304913a52440895be816ba71accdd92e822d9d7da2bd8",
+   "retrievals": 2,
+   "routes": [
+    "index.php raw (action=raw&oldid)",
+    "index.php raw (action=raw&oldid&ctype)"
+   ],
+   "checks": {
+    "sha1EqualsMediaWiki": true,
+    "sizeEqualsMediaWiki": true,
+    "selectionNamesThisRevision": true,
+    "retrievalsIdentical": true,
+    "evidenceHashesEqual": true
+   }
+  },
+  {
+   "revid": 1372863678,
+   "page": "2018–19 EFL Championship",
+   "file": "lanova/markets/data/sources/wikipedia/eng-ch-2018-1372863678.wikitext",
+   "bytes": 69729,
+   "sha1": "046f08cd148381a568941f51ed77048cd6fbae4c",
+   "sha256": "1330547498c78f2c3e13a653d52d08a5fb82da0df34d01c1260c5a25bb95bbbc",
+   "retrievals": 2,
+   "routes": [
+    "index.php raw (action=raw&oldid)",
+    "index.php raw (action=raw&oldid&ctype)"
+   ],
+   "checks": {
+    "sha1EqualsMediaWiki": true,
+    "sizeEqualsMediaWiki": true,
+    "selectionNamesThisRevision": true,
+    "retrievalsIdentical": true,
+    "evidenceHashesEqual": true
+   }
+  },
+  {
+   "revid": 1383879356,
+   "page": "2019–20 EFL Championship",
+   "file": "lanova/markets/data/sources/wikipedia/eng-ch-2019-1383879356.wikitext",
+   "bytes": 76340,
+   "sha1": "c6d6dab44dd7f489ab7908e2a6f96d504946b358",
+   "sha256": "90ef828b718667c3a09a969fb9fa542a356e6c32e44438f42204e99e39ddabd4",
+   "retrievals": 2,
+   "routes": [
+    "index.php raw (action=raw&oldid)",
+    "index.php raw (action=raw&oldid&ctype)"
+   ],
+   "checks": {
+    "sha1EqualsMediaWiki": true,
+    "sizeEqualsMediaWiki": true,
+    "selectionNamesThisRevision": true,
+    "retrievalsIdentical": true,
+    "evidenceHashesEqual": true
+   }
+  },
+  {
+   "revid": 1358361717,
+   "page": "2020–21 EFL Championship",
+   "file": "lanova/markets/data/sources/wikipedia/eng-ch-2020-1358361717.wikitext",
+   "bytes": 81974,
+   "sha1": "713922f935918f3d7b0ce529dd9731427f602ed8",
+   "sha256": "812f601b6d02606b5196baae9820034879fcba1921a8ce75ecf4820d93f36c23",
+   "retrievals": 2,
+   "routes": [
+    "index.php raw (action=raw&oldid)",
+    "index.php raw (action=raw&oldid&ctype)"
+   ],
+   "checks": {
+    "sha1EqualsMediaWiki": true,
+    "sizeEqualsMediaWiki": true,
+    "selectionNamesThisRevision": true,
+    "retrievalsIdentical": true,
+    "evidenceHashesEqual": true
+   }
+  },
+  {
+   "revid": 1358361756,
+   "page": "2021–22 EFL Championship",
+   "file": "lanova/markets/data/sources/wikipedia/eng-ch-2021-1358361756.wikitext",
+   "bytes": 72181,
+   "sha1": "02ef07b87df40160107740505b4e826a380fdf6e",
+   "sha256": "f179f06eadba8b2a62fb29084a6087d97198a3fb0b98e29b1e46f4669f4f27de",
+   "retrievals": 2,
+   "routes": [
+    "index.php raw (action=raw&oldid)",
+    "index.php raw (action=raw&oldid&ctype)"
+   ],
+   "checks": {
+    "sha1EqualsMediaWiki": true,
+    "sizeEqualsMediaWiki": true,
+    "selectionNamesThisRevision": true,
+    "retrievalsIdentical": true,
+    "evidenceHashesEqual": true
+   }
+  },
+  {
+   "revid": 1385429981,
+   "page": "2022–23 EFL Championship",
+   "file": "lanova/markets/data/sources/wikipedia/eng-ch-2022-1385429981.wikitext",
+   "bytes": 85815,
+   "sha1": "5788f7a653818a4f7c69a9245952d021d7495e90",
+   "sha256": "7584e5abc958c0a03bab3a53efc82cdab968b10fc04f120b9a0e0a88ef8b5272",
+   "retrievals": 2,
+   "routes": [
+    "index.php raw (action=raw&oldid)",
+    "index.php raw (action=raw&oldid&ctype)"
+   ],
+   "checks": {
+    "sha1EqualsMediaWiki": true,
+    "sizeEqualsMediaWiki": true,
+    "selectionNamesThisRevision": true,
+    "retrievalsIdentical": true,
+    "evidenceHashesEqual": true
+   }
+  },
+  {
+   "revid": 1374030992,
+   "page": "2023–24 EFL Championship",
+   "file": "lanova/markets/data/sources/wikipedia/eng-ch-2023-1374030992.wikitext",
+   "bytes": 85956,
+   "sha1": "ab57222c470abdf1e9dd0a8650990631d0d12240",
+   "sha256": "a9a594e88daac974d210b7796f4e08764253184f26085bf0713fc54cd76fbf0c",
+   "retrievals": 2,
+   "routes": [
+    "index.php raw (action=raw&oldid)",
+    "index.php raw (action=raw&oldid&ctype)"
+   ],
+   "checks": {
+    "sha1EqualsMediaWiki": true,
+    "sizeEqualsMediaWiki": true,
+    "selectionNamesThisRevision": true,
+    "retrievalsIdentical": true,
+    "evidenceHashesEqual": true
+   }
+  },
+  {
+   "revid": 1373970605,
+   "page": "2024–25 EFL Championship",
+   "file": "lanova/markets/data/sources/wikipedia/eng-ch-2024-1373970605.wikitext",
+   "bytes": 103852,
+   "sha1": "6a80c54071dea08f8ff8689938cf9e9eda67b91c",
+   "sha256": "5cda7955c54ad5ce2b4055d89e85abc2446d132ec0d249798bc2e766ec948b3c",
+   "retrievals": 2,
+   "routes": [
+    "index.php raw (action=raw&oldid)",
+    "index.php raw (action=raw&oldid&ctype)"
+   ],
+   "checks": {
+    "sha1EqualsMediaWiki": true,
+    "sizeEqualsMediaWiki": true,
+    "selectionNamesThisRevision": true,
+    "retrievalsIdentical": true,
+    "evidenceHashesEqual": true
+   }
+  },
+  {
+   "revid": 1386365119,
+   "page": "2025–26 EFL Championship",
+   "file": "lanova/markets/data/sources/wikipedia/eng-ch-2025-1386365119.wikitext",
+   "bytes": 103726,
+   "sha1": "b14543aa1114dff35185a92165b35ae805219259",
+   "sha256": "dd831747ed04a5fcf713b4148716f955140ac7a1fca8a0e6b7060fde8b3deb8b",
+   "retrievals": 2,
+   "routes": [
+    "index.php raw (action=raw&oldid)",
+    "index.php raw (action=raw&oldid&ctype)"
+   ],
+   "checks": {
+    "sha1EqualsMediaWiki": true,
+    "sizeEqualsMediaWiki": true,
+    "selectionNamesThisRevision": true,
+    "retrievalsIdentical": true,
+    "evidenceHashesEqual": true
+   }
+  },
+  {
+   "revid": 1387321595,
+   "page": "2026–27 EFL Championship",
+   "file": "lanova/markets/data/sources/wikipedia/eng-ch-2026-1387321595.wikitext",
+   "bytes": 60531,
+   "sha1": "fe10750facb9c0d832ea6556150b308959e0e670",
+   "sha256": "a27d8b2b5be35d87570e940ef4eecde122664aadb5348449d06e31a400a6f442",
    "retrievals": 2,
    "routes": [
     "index.php raw (action=raw&oldid)",
@@ -163,12 +883,252 @@
    }
   },
   {
+   "revid": 1386682194,
+   "page": "2014–15 Serie A",
+   "file": "lanova/markets/data/sources/wikipedia/ita-sa-2014-1386682194.wikitext",
+   "bytes": 56069,
+   "sha1": "3f114983280d7691150d44524e9548459db7312e",
+   "sha256": "45d7840fac1ae8581bba0f6bca6c4f77da61af073737e37054d0df1cd7b6bfe9",
+   "retrievals": 2,
+   "routes": [
+    "index.php raw (action=raw&oldid)",
+    "index.php raw (action=raw&oldid&ctype)"
+   ],
+   "checks": {
+    "sha1EqualsMediaWiki": true,
+    "sizeEqualsMediaWiki": true,
+    "selectionNamesThisRevision": true,
+    "retrievalsIdentical": true,
+    "evidenceHashesEqual": true
+   }
+  },
+  {
+   "revid": 1386693705,
+   "page": "2015–16 Serie A",
+   "file": "lanova/markets/data/sources/wikipedia/ita-sa-2015-1386693705.wikitext",
+   "bytes": 52689,
+   "sha1": "885deddd7d2997a02d8a3f50ff9569b26753d7e7",
+   "sha256": "a65640da0a660bf273a6fe0074417abf3b7293643d418ed18d9a9b5fcb393ffe",
+   "retrievals": 2,
+   "routes": [
+    "index.php raw (action=raw&oldid)",
+    "index.php raw (action=raw&oldid&ctype)"
+   ],
+   "checks": {
+    "sha1EqualsMediaWiki": true,
+    "sizeEqualsMediaWiki": true,
+    "selectionNamesThisRevision": true,
+    "retrievalsIdentical": true,
+    "evidenceHashesEqual": true
+   }
+  },
+  {
+   "revid": 1385004598,
+   "page": "2016–17 Serie A",
+   "file": "lanova/markets/data/sources/wikipedia/ita-sa-2016-1385004598.wikitext",
+   "bytes": 58495,
+   "sha1": "e86c0b1547817a2f673c2d5b3fc60a428354034d",
+   "sha256": "d98a10fa12d5aa756acfaf2dac761481009df64a4cec3415ed7dfc241c728f0a",
+   "retrievals": 2,
+   "routes": [
+    "index.php raw (action=raw&oldid)",
+    "index.php raw (action=raw&oldid&ctype)"
+   ],
+   "checks": {
+    "sha1EqualsMediaWiki": true,
+    "sizeEqualsMediaWiki": true,
+    "selectionNamesThisRevision": true,
+    "retrievalsIdentical": true,
+    "evidenceHashesEqual": true
+   }
+  },
+  {
+   "revid": 1383809025,
+   "page": "2017–18 Serie A",
+   "file": "lanova/markets/data/sources/wikipedia/ita-sa-2017-1383809025.wikitext",
+   "bytes": 52500,
+   "sha1": "b51f12533c58869478b6c7b88844c5052418a4fe",
+   "sha256": "4e5fa71fb0adecc71d37c53c9e4f23ada51aa3a5c009ac9c072528392d5da3bd",
+   "retrievals": 2,
+   "routes": [
+    "index.php raw (action=raw&oldid)",
+    "index.php raw (action=raw&oldid&ctype)"
+   ],
+   "checks": {
+    "sha1EqualsMediaWiki": true,
+    "sizeEqualsMediaWiki": true,
+    "selectionNamesThisRevision": true,
+    "retrievalsIdentical": true,
+    "evidenceHashesEqual": true
+   }
+  },
+  {
+   "revid": 1380540864,
+   "page": "2018–19 Serie A",
+   "file": "lanova/markets/data/sources/wikipedia/ita-sa-2018-1380540864.wikitext",
+   "bytes": 52724,
+   "sha1": "92d969e53476f43b70dd016de64fbced2c06167e",
+   "sha256": "ea079f456f22d8b5e905d19b78883ee8d641edc6abdaa94a31058cb90d03b63a",
+   "retrievals": 2,
+   "routes": [
+    "index.php raw (action=raw&oldid)",
+    "index.php raw (action=raw&oldid&ctype)"
+   ],
+   "checks": {
+    "sha1EqualsMediaWiki": true,
+    "sizeEqualsMediaWiki": true,
+    "selectionNamesThisRevision": true,
+    "retrievalsIdentical": true,
+    "evidenceHashesEqual": true
+   }
+  },
+  {
+   "revid": 1375932850,
+   "page": "2019–20 Serie A",
+   "file": "lanova/markets/data/sources/wikipedia/ita-sa-2019-1375932850.wikitext",
+   "bytes": 61089,
+   "sha1": "5acd67dda56f54d1a93fef34dbaf8e33bb0bda52",
+   "sha256": "c1747da3663d2ccb4a9a9ee7b69eaa0b96dac9118d0b1db5e98bd9136900b15c",
+   "retrievals": 2,
+   "routes": [
+    "index.php raw (action=raw&oldid)",
+    "index.php raw (action=raw&oldid&ctype)"
+   ],
+   "checks": {
+    "sha1EqualsMediaWiki": true,
+    "sizeEqualsMediaWiki": true,
+    "selectionNamesThisRevision": true,
+    "retrievalsIdentical": true,
+    "evidenceHashesEqual": true
+   }
+  },
+  {
+   "revid": 1375819828,
+   "page": "2020–21 Serie A",
+   "file": "lanova/markets/data/sources/wikipedia/ita-sa-2020-1375819828.wikitext",
+   "bytes": 53687,
+   "sha1": "4247479ed4271749d1dee989ccea86fbf9f881ec",
+   "sha256": "30cf23107ba44af1400bd1c72a2ba82494cd0224c99e4905dca730467ac6948d",
+   "retrievals": 2,
+   "routes": [
+    "index.php raw (action=raw&oldid)",
+    "index.php raw (action=raw&oldid&ctype)"
+   ],
+   "checks": {
+    "sha1EqualsMediaWiki": true,
+    "sizeEqualsMediaWiki": true,
+    "selectionNamesThisRevision": true,
+    "retrievalsIdentical": true,
+    "evidenceHashesEqual": true
+   }
+  },
+  {
+   "revid": 1376310118,
+   "page": "2021–22 Serie A",
+   "file": "lanova/markets/data/sources/wikipedia/ita-sa-2021-1376310118.wikitext",
+   "bytes": 69124,
+   "sha1": "cebbb85f2478a13f9831040cbadaa67ccb762397",
+   "sha256": "62887a020d80a4af0bee0df2f4ccc5c9bba1a5ca6a49855e3c424babccdc18aa",
+   "retrievals": 2,
+   "routes": [
+    "index.php raw (action=raw&oldid)",
+    "index.php raw (action=raw&oldid&ctype)"
+   ],
+   "checks": {
+    "sha1EqualsMediaWiki": true,
+    "sizeEqualsMediaWiki": true,
+    "selectionNamesThisRevision": true,
+    "retrievalsIdentical": true,
+    "evidenceHashesEqual": true
+   }
+  },
+  {
+   "revid": 1372820637,
+   "page": "2022–23 Serie A",
+   "file": "lanova/markets/data/sources/wikipedia/ita-sa-2022-1372820637.wikitext",
+   "bytes": 67621,
+   "sha1": "84aafc80f628f2a375d01f025870f5134bb2e43d",
+   "sha256": "07fec532c80df00f900fa55bdff197dd5ab91459a3066efd47bff947b31fb8b5",
+   "retrievals": 2,
+   "routes": [
+    "index.php raw (action=raw&oldid)",
+    "index.php raw (action=raw&oldid&ctype)"
+   ],
+   "checks": {
+    "sha1EqualsMediaWiki": true,
+    "sizeEqualsMediaWiki": true,
+    "selectionNamesThisRevision": true,
+    "retrievalsIdentical": true,
+    "evidenceHashesEqual": true
+   }
+  },
+  {
+   "revid": 1377576935,
+   "page": "2023–24 Serie A",
+   "file": "lanova/markets/data/sources/wikipedia/ita-sa-2023-1377576935.wikitext",
+   "bytes": 60279,
+   "sha1": "9e09a6e3aa8178ab5fdb292823e8eb2ff64f73c1",
+   "sha256": "c9f25a465ba8fbbb1a2392f8ab7999ee70afb7654acc609ad060d754adcbfda9",
+   "retrievals": 2,
+   "routes": [
+    "index.php raw (action=raw&oldid)",
+    "index.php raw (action=raw&oldid&ctype)"
+   ],
+   "checks": {
+    "sha1EqualsMediaWiki": true,
+    "sizeEqualsMediaWiki": true,
+    "selectionNamesThisRevision": true,
+    "retrievalsIdentical": true,
+    "evidenceHashesEqual": true
+   }
+  },
+  {
    "revid": 1386880712,
    "page": "2024–25 Serie A",
    "file": "lanova/markets/data/sources/wikipedia/ita-sa-2024-1386880712.wikitext",
    "bytes": 64093,
    "sha1": "9eca16f1f9df1451fa498f07b0c1de79fa0f8e2d",
    "sha256": "09a3c8afcd4f92edca6011ed029023b49f0482bf9d40b694d552eae6ff674141",
+   "retrievals": 2,
+   "routes": [
+    "index.php raw (action=raw&oldid)",
+    "index.php raw (action=raw&oldid&ctype)"
+   ],
+   "checks": {
+    "sha1EqualsMediaWiki": true,
+    "sizeEqualsMediaWiki": true,
+    "selectionNamesThisRevision": true,
+    "retrievalsIdentical": true,
+    "evidenceHashesEqual": true
+   }
+  },
+  {
+   "revid": 1385843231,
+   "page": "Template:2024–25 Serie A table",
+   "file": "lanova/markets/data/sources/wikipedia/ita-sa-2024-tpl-1385843231.wikitext",
+   "bytes": 5225,
+   "sha1": "edb69611b347baa7c8af30e485cd04ee2c2527a5",
+   "sha256": "ae9e18f4c6a3e004d7786d226396add797b3fad977e1eba8532fda6e1b75dfa2",
+   "retrievals": 2,
+   "routes": [
+    "index.php raw (action=raw&oldid)",
+    "index.php raw (action=raw&oldid&ctype)"
+   ],
+   "checks": {
+    "sha1EqualsMediaWiki": true,
+    "sizeEqualsMediaWiki": true,
+    "selectionNamesThisRevision": true,
+    "retrievalsIdentical": true,
+    "evidenceHashesEqual": true
+   }
+  },
+  {
+   "revid": 1384111201,
+   "page": "2025–26 Serie A",
+   "file": "lanova/markets/data/sources/wikipedia/ita-sa-2025-1384111201.wikitext",
+   "bytes": 67640,
+   "sha1": "cec8616be68193f0df9ebd69de413a29290ae3e3",
+   "sha256": "0d9b940657123ffdb6a7253ab6971796abbf168268c8eca5c75d1f87f3efd4fe",
    "retrievals": 2,
    "routes": [
     "index.php raw (action=raw&oldid)",
@@ -205,7 +1165,7 @@
  ],
  "summary": {
   "records": 571,
-  "confirmed": 528,
+  "confirmed": 571,
   "evidenceAgrees": 571,
   "problems": []
  },
@@ -8609,561 +9569,708 @@
   },
   {
    "matchId": 3192821,
-   "revid": null,
-   "cell": null,
-   "line": null,
-   "scoreInRevision": null,
+   "revid": 1387131906,
+   "cell": "match_DOR_BRE",
+   "line": 113,
+   "scoreInRevision": [
+    2,
+    2
+   ],
    "scoreInRecord": [
     2,
     2
    ],
-   "confirmed": false,
+   "confirmed": true,
    "evidenceAgrees": true
   },
   {
    "matchId": 3192822,
-   "revid": null,
-   "cell": null,
-   "line": null,
-   "scoreInRevision": null,
+   "revid": 1387131906,
+   "cell": "match_MAI_LEV",
+   "line": 284,
+   "scoreInRevision": [
+    3,
+    4
+   ],
    "scoreInRecord": [
     3,
     4
    ],
-   "confirmed": false,
-   "evidenceAgrees": true
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "1. FSV Mainz 05 = FSV Mainz 05 (Q105254, Wikidata sitelink)"
+   ]
   },
   {
    "matchId": 3192823,
-   "revid": null,
-   "cell": null,
-   "line": null,
-   "scoreInRevision": null,
+   "revid": 1387131906,
+   "cell": "match_PAD_STU",
+   "line": 343,
+   "scoreInRevision": [
+    0,
+    2
+   ],
    "scoreInRecord": [
     0,
     2
    ],
-   "confirmed": false,
+   "confirmed": true,
    "evidenceAgrees": true
   },
   {
    "matchId": 3192824,
-   "revid": null,
-   "cell": null,
-   "line": null,
-   "scoreInRevision": null,
+   "revid": 1387131906,
+   "cell": "match_UNB_ELV",
+   "line": 78,
+   "scoreInRevision": [
+    1,
+    0
+   ],
    "scoreInRecord": [
     1,
     0
    ],
-   "confirmed": false,
+   "confirmed": true,
    "evidenceAgrees": true
   },
   {
    "matchId": 3192825,
-   "revid": null,
-   "cell": null,
-   "line": null,
-   "scoreInRevision": null,
+   "revid": 1387131906,
+   "cell": "match_HOF_HAM",
+   "line": 208,
+   "scoreInRevision": [
+    2,
+    3
+   ],
    "scoreInRecord": [
     2,
     3
    ],
-   "confirmed": false,
+   "confirmed": true,
    "evidenceAgrees": true
   },
   {
    "matchId": 3192826,
-   "revid": null,
-   "cell": null,
-   "line": null,
-   "scoreInRevision": null,
+   "revid": 1387131906,
+   "cell": "match_AUG_MUN",
+   "line": 70,
+   "scoreInRevision": [
+    2,
+    2
+   ],
    "scoreInRecord": [
     2,
     2
    ],
-   "confirmed": false,
+   "confirmed": true,
    "evidenceAgrees": true
   },
   {
    "matchId": 3192827,
-   "revid": null,
-   "cell": null,
-   "line": null,
-   "scoreInRevision": null,
+   "revid": 1387131906,
+   "cell": "match_LEI_FRA",
+   "line": 242,
+   "scoreInRevision": [
+    6,
+    0
+   ],
    "scoreInRecord": [
     6,
     0
    ],
-   "confirmed": false,
+   "confirmed": true,
    "evidenceAgrees": true
   },
   {
    "matchId": 3192829,
-   "revid": null,
-   "cell": null,
-   "line": null,
-   "scoreInRevision": null,
+   "revid": 1387131906,
+   "cell": "match_FRE_SCH",
+   "line": 180,
+   "scoreInRevision": [
+    2,
+    1
+   ],
    "scoreInRecord": [
     2,
     1
    ],
-   "confirmed": false,
+   "confirmed": true,
    "evidenceAgrees": true
   },
   {
    "matchId": 3192831,
-   "revid": null,
-   "cell": null,
-   "line": null,
-   "scoreInRevision": null,
+   "revid": 1387131906,
+   "cell": "match_UNB_DOR",
+   "line": 77,
+   "scoreInRevision": [
+    0,
+    0
+   ],
    "scoreInRecord": [
     0,
     0
    ],
-   "confirmed": false,
+   "confirmed": true,
    "evidenceAgrees": true
   },
   {
    "matchId": 3192832,
-   "revid": null,
-   "cell": null,
-   "line": null,
-   "scoreInRevision": null,
+   "revid": 1387131906,
+   "cell": "match_HAM_STU",
+   "line": 199,
+   "scoreInRevision": [
+    1,
+    0
+   ],
    "scoreInRecord": [
     1,
     0
    ],
-   "confirmed": false,
+   "confirmed": true,
    "evidenceAgrees": true
   },
   {
    "matchId": 3192833,
-   "revid": null,
-   "cell": null,
-   "line": null,
-   "scoreInRevision": null,
+   "revid": 1387131906,
+   "cell": "match_BRE_PAD",
+   "line": 107,
+   "scoreInRevision": [
+    2,
+    2
+   ],
    "scoreInRecord": [
     2,
     2
    ],
-   "confirmed": false,
+   "confirmed": true,
    "evidenceAgrees": true
   },
   {
    "matchId": 3192834,
-   "revid": null,
-   "cell": null,
-   "line": null,
-   "scoreInRevision": null,
+   "revid": 1387131906,
+   "cell": "match_ELV_AUG",
+   "line": 129,
+   "scoreInRevision": [
+    4,
+    3
+   ],
    "scoreInRecord": [
     4,
     3
    ],
-   "confirmed": false,
+   "confirmed": true,
    "evidenceAgrees": true
   },
   {
    "matchId": 3192835,
-   "revid": null,
-   "cell": null,
-   "line": null,
-   "scoreInRevision": null,
+   "revid": 1387131906,
+   "cell": "match_SCH_MAI",
+   "line": 357,
+   "scoreInRevision": [
+    0,
+    1
+   ],
    "scoreInRecord": [
     0,
     1
    ],
-   "confirmed": false,
-   "evidenceAgrees": true
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "1. FSV Mainz 05 = FSV Mainz 05 (Q105254, Wikidata sitelink)"
+   ]
   },
   {
    "matchId": 3192836,
-   "revid": null,
-   "cell": null,
-   "line": null,
-   "scoreInRevision": null,
+   "revid": 1387131906,
+   "cell": "match_MUN_LEI",
+   "line": 319,
+   "scoreInRevision": [
+    6,
+    1
+   ],
    "scoreInRecord": [
     6,
     1
    ],
-   "confirmed": false,
+   "confirmed": true,
    "evidenceAgrees": true
   },
   {
    "matchId": 3192837,
-   "revid": null,
-   "cell": null,
-   "line": null,
-   "scoreInRevision": null,
+   "revid": 1387131906,
+   "cell": "match_LEV_FRE",
+   "line": 261,
+   "scoreInRevision": [
+    2,
+    1
+   ],
    "scoreInRecord": [
     2,
     1
    ],
-   "confirmed": false,
+   "confirmed": true,
    "evidenceAgrees": true
   },
   {
    "matchId": 3192840,
-   "revid": null,
-   "cell": null,
-   "line": null,
-   "scoreInRevision": null,
+   "revid": 1387131906,
+   "cell": "match_MAI_BRE",
+   "line": 275,
+   "scoreInRevision": [
+    2,
+    3
+   ],
    "scoreInRecord": [
     2,
     3
    ],
-   "confirmed": false,
-   "evidenceAgrees": true
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "1. FSV Mainz 05 = FSV Mainz 05 (Q105254, Wikidata sitelink)"
+   ]
   },
   {
    "matchId": 3192842,
-   "revid": null,
-   "cell": null,
-   "line": null,
-   "scoreInRevision": null,
+   "revid": 1387131906,
+   "cell": "match_LEI_ELV",
+   "line": 241,
+   "scoreInRevision": [
+    4,
+    0
+   ],
    "scoreInRecord": [
     4,
     0
    ],
-   "confirmed": false,
+   "confirmed": true,
    "evidenceAgrees": true
   },
   {
    "matchId": 3192843,
-   "revid": null,
-   "cell": null,
-   "line": null,
-   "scoreInRevision": null,
+   "revid": 1387131906,
+   "cell": "match_PAD_HAM",
+   "line": 334,
+   "scoreInRevision": [
+    1,
+    0
+   ],
    "scoreInRecord": [
     1,
     0
    ],
-   "confirmed": false,
+   "confirmed": true,
    "evidenceAgrees": true
   },
   {
    "matchId": 3192844,
-   "revid": null,
-   "cell": null,
-   "line": null,
-   "scoreInRevision": null,
+   "revid": 1387131906,
+   "cell": "match_AUG_UNB",
+   "line": 57,
+   "scoreInRevision": [
+    1,
+    1
+   ],
    "scoreInRecord": [
     1,
     1
    ],
-   "confirmed": false,
+   "confirmed": true,
    "evidenceAgrees": true
   },
   {
    "matchId": 3192845,
-   "revid": null,
-   "cell": null,
-   "line": null,
-   "scoreInRevision": null,
+   "revid": 1387131906,
+   "cell": "match_DOR_FRA",
+   "line": 115,
+   "scoreInRevision": [
+    1,
+    0
+   ],
    "scoreInRecord": [
     1,
     0
    ],
-   "confirmed": false,
+   "confirmed": true,
    "evidenceAgrees": true
   },
   {
    "matchId": 3192846,
-   "revid": null,
-   "cell": null,
-   "line": null,
-   "scoreInRevision": null,
+   "revid": 1387131906,
+   "cell": "match_HOF_LEV",
+   "line": 211,
+   "scoreInRevision": [
+    3,
+    0
+   ],
    "scoreInRecord": [
     3,
     0
    ],
-   "confirmed": false,
+   "confirmed": true,
    "evidenceAgrees": true
   },
   {
    "matchId": 3192847,
-   "revid": null,
-   "cell": null,
-   "line": null,
-   "scoreInRevision": null,
+   "revid": 1387131906,
+   "cell": "match_FRE_MUN",
+   "line": 178,
+   "scoreInRevision": [
+    1,
+    3
+   ],
    "scoreInRecord": [
     1,
     3
    ],
-   "confirmed": false,
+   "confirmed": true,
    "evidenceAgrees": true
   },
   {
    "matchId": 3192848,
-   "revid": null,
-   "cell": null,
-   "line": null,
-   "scoreInRevision": null,
+   "revid": 1387131906,
+   "cell": "match_ELV_MAI",
+   "line": 140,
+   "scoreInRevision": [
+    4,
+    1
+   ],
    "scoreInRecord": [
     4,
     1
    ],
-   "confirmed": false,
-   "evidenceAgrees": true
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "1. FSV Mainz 05 = FSV Mainz 05 (Q105254, Wikidata sitelink)"
+   ]
   },
   {
    "matchId": 3192850,
-   "revid": null,
-   "cell": null,
-   "line": null,
-   "scoreInRevision": null,
+   "revid": 1387131906,
+   "cell": "match_SCH_LEI",
+   "line": 355,
+   "scoreInRevision": [
+    0,
+    2
+   ],
    "scoreInRecord": [
     0,
     2
    ],
-   "confirmed": false,
+   "confirmed": true,
    "evidenceAgrees": true
   },
   {
    "matchId": 3192851,
-   "revid": null,
-   "cell": null,
-   "line": null,
-   "scoreInRevision": null,
+   "revid": 1387131906,
+   "cell": "match_AUG_FRE",
+   "line": 62,
+   "scoreInRevision": [
+    1,
+    2
+   ],
    "scoreInRecord": [
     1,
     2
    ],
-   "confirmed": false,
+   "confirmed": true,
    "evidenceAgrees": true
   },
   {
    "matchId": 3192852,
-   "revid": null,
-   "cell": null,
-   "line": null,
-   "scoreInRevision": null,
+   "revid": 1387131906,
+   "cell": "match_BRE_HOF",
+   "line": 100,
+   "scoreInRevision": [
+    2,
+    0
+   ],
    "scoreInRecord": [
     2,
     0
    ],
-   "confirmed": false,
+   "confirmed": true,
    "evidenceAgrees": true
   },
   {
    "matchId": 3192853,
-   "revid": null,
-   "cell": null,
-   "line": null,
-   "scoreInRevision": null,
+   "revid": 1387131906,
+   "cell": "match_LEV_STU",
+   "line": 271,
+   "scoreInRevision": [
+    2,
+    4
+   ],
    "scoreInRecord": [
     2,
     4
    ],
-   "confirmed": false,
+   "confirmed": true,
    "evidenceAgrees": true
   },
   {
    "matchId": 3192854,
-   "revid": null,
-   "cell": null,
-   "line": null,
-   "scoreInRevision": null,
+   "revid": 1387131906,
+   "cell": "match_MUN_DOR",
+   "line": 312,
+   "scoreInRevision": [
+    2,
+    2
+   ],
    "scoreInRecord": [
     2,
     2
    ],
-   "confirmed": false,
+   "confirmed": true,
    "evidenceAgrees": true
   },
   {
    "matchId": 3192856,
-   "revid": null,
-   "cell": null,
-   "line": null,
-   "scoreInRevision": null,
+   "revid": 1387131906,
+   "cell": "match_FRA_HAM",
+   "line": 153,
+   "scoreInRevision": [
+    3,
+    1
+   ],
    "scoreInRecord": [
     3,
     1
    ],
-   "confirmed": false,
+   "confirmed": true,
    "evidenceAgrees": true
   },
   {
    "matchId": 3192858,
-   "revid": null,
-   "cell": null,
-   "line": null,
-   "scoreInRevision": null,
+   "revid": 1387131906,
+   "cell": "match_LEI_AUG",
+   "line": 237,
+   "scoreInRevision": [
+    5,
+    2
+   ],
    "scoreInRecord": [
     5,
     2
    ],
-   "confirmed": false,
+   "confirmed": true,
    "evidenceAgrees": true
   },
   {
    "matchId": 3192859,
-   "revid": null,
-   "cell": null,
-   "line": null,
-   "scoreInRevision": null,
+   "revid": 1387131906,
+   "cell": "match_DOR_ELV",
+   "line": 114,
+   "scoreInRevision": [
+    2,
+    1
+   ],
    "scoreInRecord": [
     2,
     1
    ],
-   "confirmed": false,
+   "confirmed": true,
    "evidenceAgrees": true
   },
   {
    "matchId": 3192860,
-   "revid": null,
-   "cell": null,
-   "line": null,
-   "scoreInRevision": null,
+   "revid": 1387131906,
+   "cell": "match_MAI_MUN",
+   "line": 286,
+   "scoreInRevision": [
+    1,
+    2
+   ],
    "scoreInRecord": [
     1,
     2
    ],
-   "confirmed": false,
-   "evidenceAgrees": true
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "1. FSV Mainz 05 = FSV Mainz 05 (Q105254, Wikidata sitelink)"
+   ]
   },
   {
    "matchId": 3192861,
-   "revid": null,
-   "cell": null,
-   "line": null,
-   "scoreInRevision": null,
+   "revid": 1387131906,
+   "cell": "match_PAD_FRA",
+   "line": 332,
+   "scoreInRevision": [
+    2,
+    2
+   ],
    "scoreInRecord": [
     2,
     2
    ],
-   "confirmed": false,
+   "confirmed": true,
    "evidenceAgrees": true
   },
   {
    "matchId": 3192862,
-   "revid": null,
-   "cell": null,
-   "line": null,
-   "scoreInRevision": null,
+   "revid": 1387131906,
+   "cell": "match_STU_BRE",
+   "line": 365,
+   "scoreInRevision": [
+    1,
+    0
+   ],
    "scoreInRecord": [
     1,
     0
    ],
-   "confirmed": false,
+   "confirmed": true,
    "evidenceAgrees": true
   },
   {
    "matchId": 3192864,
-   "revid": null,
-   "cell": null,
-   "line": null,
-   "scoreInRevision": null,
+   "revid": 1387131906,
+   "cell": "match_FRE_UNB",
+   "line": 166,
+   "scoreInRevision": [
+    2,
+    0
+   ],
    "scoreInRecord": [
     2,
     0
    ],
-   "confirmed": false,
+   "confirmed": true,
    "evidenceAgrees": true
   },
   {
    "matchId": 3192865,
-   "revid": null,
-   "cell": null,
-   "line": null,
-   "scoreInRevision": null,
+   "revid": 1387131906,
+   "cell": "match_HOF_SCH",
+   "line": 216,
+   "scoreInRevision": [
+    2,
+    1
+   ],
    "scoreInRecord": [
     2,
     1
    ],
-   "confirmed": false,
+   "confirmed": true,
    "evidenceAgrees": true
   },
   {
    "matchId": 3192867,
-   "revid": null,
-   "cell": null,
-   "line": null,
-   "scoreInRevision": null,
+   "revid": 1387131906,
+   "cell": "match_LEV_PAD",
+   "line": 269,
+   "scoreInRevision": [
+    4,
+    0
+   ],
    "scoreInRecord": [
     4,
     0
    ],
-   "confirmed": false,
+   "confirmed": true,
    "evidenceAgrees": true
   },
   {
    "matchId": 3192868,
-   "revid": null,
-   "cell": null,
-   "line": null,
-   "scoreInRevision": null,
+   "revid": 1387131906,
+   "cell": "match_UNB_LEI",
+   "line": 84,
+   "scoreInRevision": [
+    1,
+    5
+   ],
    "scoreInRecord": [
     1,
     5
    ],
-   "confirmed": false,
+   "confirmed": true,
    "evidenceAgrees": true
   },
   {
    "matchId": 3192869,
-   "revid": null,
-   "cell": null,
-   "line": null,
-   "scoreInRevision": null,
+   "revid": 1387131906,
+   "cell": "match_ELV_FRE",
+   "line": 134,
+   "scoreInRevision": [
+    0,
+    1
+   ],
    "scoreInRecord": [
     0,
     1
    ],
-   "confirmed": false,
+   "confirmed": true,
    "evidenceAgrees": true
   },
   {
    "matchId": 3192871,
-   "revid": null,
-   "cell": null,
-   "line": null,
-   "scoreInRevision": null,
+   "revid": 1387131906,
+   "cell": "match_FRA_HOF",
+   "line": 154,
+   "scoreInRevision": [
+    1,
+    0
+   ],
    "scoreInRecord": [
     1,
     0
    ],
-   "confirmed": false,
+   "confirmed": true,
    "evidenceAgrees": true
   },
   {
    "matchId": 3192872,
-   "revid": null,
-   "cell": null,
-   "line": null,
-   "scoreInRevision": null,
+   "revid": 1387131906,
+   "cell": "match_SCH_STU",
+   "line": 361,
+   "scoreInRevision": [
+    0,
+    0
+   ],
    "scoreInRecord": [
     0,
     0
    ],
-   "confirmed": false,
+   "confirmed": true,
    "evidenceAgrees": true
   },
   {
    "matchId": 3192873,
-   "revid": null,
-   "cell": null,
-   "line": null,
-   "scoreInRevision": null,
+   "revid": 1387131906,
+   "cell": "match_AUG_MAI",
+   "line": 68,
+   "scoreInRevision": [
+    3,
+    1
+   ],
    "scoreInRecord": [
     3,
     1
    ],
-   "confirmed": false,
-   "evidenceAgrees": true
+   "confirmed": true,
+   "evidenceAgrees": true,
+   "nameMatch": [
+    "1. FSV Mainz 05 = FSV Mainz 05 (Q105254, Wikidata sitelink)"
+   ]
   },
   {
    "matchId": 3192874,
-   "revid": null,
-   "cell": null,
-   "line": null,
-   "scoreInRevision": null,
+   "revid": 1387131906,
+   "cell": "match_BRE_HAM",
+   "line": 99,
+   "scoreInRevision": [
+    4,
+    0
+   ],
    "scoreInRecord": [
     4,
     0
    ],
-   "confirmed": false,
+   "confirmed": true,
    "evidenceAgrees": true
   },
   {

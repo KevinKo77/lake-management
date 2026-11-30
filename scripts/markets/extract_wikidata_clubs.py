@@ -9,7 +9,10 @@ retrieved once (not committed; its SHA-256 is recorded). Output (committed, CC0)
 Per entity: English Wikipedia sitelink title, labels and aliases (en/it/de), official names (P1448) with language,
 instance-of (P31), country (P17), home venue ids (P115), inception (P571). Nothing else.
 
-Usage: python3 scripts/markets/extract_wikidata_clubs.py --raw FILE [--check]
+A second raw file (--extra, same props) may add clubs the release does not list but a committed Wikipedia results
+matrix links (e.g. a season absent from the release); its entities are added as retrieved and its SHA-256 recorded.
+
+Usage: python3 scripts/markets/extract_wikidata_clubs.py --raw FILE [--extra FILE] [--check]
 """
 import argparse, hashlib, json, os, sys
 
@@ -23,12 +26,14 @@ def ids(e, p): return sorted({c['mainsnak']['datavalue']['value']['id'] for c in
 
 
 def main():
-    ap = argparse.ArgumentParser(); ap.add_argument('--raw', required=True); ap.add_argument('--check', action='store_true'); a = ap.parse_args()
+    ap = argparse.ArgumentParser(); ap.add_argument('--raw', required=True); ap.add_argument('--extra'); ap.add_argument('--check', action='store_true'); a = ap.parse_args()
     rawb = open(a.raw, 'rb').read(); raw = json.loads(rawb)
     data = json.load(open(IN, encoding='utf-8'))
     ix = {c: i for i, c in enumerate(data['columns'])}
     titles = {t for m in data['matches'] if m[ix['competition']] in COMPS for t in (m[ix['home']], m[ix['away']])}
     wanted = sorted({data['clubs'][t]['wikidataQid'] for t in titles if data['clubs'][t].get('wikidataQid')})
+    extrab = open(a.extra, 'rb').read() if a.extra else None
+    if extrab: extra = json.loads(extrab)['entities']; wanted = sorted(set(wanted) | {q for q, e in extra.items() if 'missing' not in e}); raw['entities'] = {**extra, **raw['entities']}
     ents, missing = {}, []
     for q in wanted:
         e = raw['entities'].get(q)
@@ -41,7 +46,8 @@ def main():
             'inception': sorted({c['mainsnak']['datavalue']['value']['time'] for c in e.get('claims', {}).get('P571', []) if c['mainsnak'].get('datavalue')})}
         ents[q]['officialNames'] = [{'text': t, 'lang': l} for t, l in ents[q]['officialNames']]
     out = {'schema': 'lanova-market-wikidata-clubs-v1', 'licence': 'CC0 1.0 (Wikidata)', 'source': {'api': 'https://www.wikidata.org/w/api.php?action=wbgetentities (props labels|aliases|claims|sitelinks; languages en|it|de; sitefilter enwiki)',
-        'retrievedAt': raw.get('retrievedAt'), 'rawSha256': hashlib.sha256(rawb).hexdigest()}, 'entities': ents, 'missing': missing}
+        'retrievedAt': raw.get('retrievedAt'), 'rawSha256': hashlib.sha256(rawb).hexdigest(),
+        **({'extraRetrievedAt': json.loads(extrab).get('retrievedAt'), 'extraSha256': hashlib.sha256(extrab).hexdigest(), 'extraNote': 'clubs linked by a committed Wikipedia results matrix that the release does not list'} if extrab else {})}, 'entities': ents, 'missing': missing}
     text = json.dumps(out, ensure_ascii=False, indent=1, sort_keys=False) + '\n'
     if a.check:
         same = os.path.exists(OUT) and open(OUT, encoding='utf-8').read() == text; print('reproduced exactly' if same else 'differs'); sys.exit(0 if same else 1)

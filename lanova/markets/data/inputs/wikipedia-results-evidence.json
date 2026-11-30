@@ -4,16 +4,16 @@
  "licence": "facts and hashes only; the documents are CC BY-SA 4.0 (attribution below)",
  "documents": [
   {
-   "id": "wikipedia:en:2026–27 Bundesliga@1387133088",
+   "id": "wikipedia:en:Template:2026–27 Bundesliga table@1387131906",
    "lang": "en",
-   "page": "2026–27 Bundesliga",
-   "revid": 1387133088,
-   "timestamp": "2026-11-22T18:37:30Z",
-   "mediawikiSha1": "52b85cb08f9d1e6fbc3d80caefa9e5423d80992e",
-   "wikitextSha256": "d136de93a4ceb3242235b882cc6629bcf98c93d7831e777b6c17fdac52edb2d3",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1387133088",
+   "page": "Template:2026–27 Bundesliga table",
+   "revid": 1387131906,
+   "timestamp": "2026-11-22T18:30:53Z",
+   "mediawikiSha1": "12e34c05329ecbe542bd8a81e278f741707d066d",
+   "wikitextSha256": "49b6e8d2a0bfa7eff5f06fdf1d80b5a1744fb0cc4540b445e1f364a6bd2a3f7a",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387131906",
    "licence": "CC BY-SA 4.0",
-   "attribution": "Wikipedia contributors, \"2026–27 Bundesliga\", revision 1387133088 (2026-11-22T18:37:30Z)",
+   "attribution": "Wikipedia contributors, \"Template:2026–27 Bundesliga table\", revision 1387131906 (2026-11-22T18:30:53Z)",
    "textCheck": "SHA-1 of the wikitext equals the SHA-1 published by MediaWiki for this revision",
    "selection": "revision current at 2026-11-23T13:49:13Z (OpenFootballBase data-1.24.6 generated)"
   },
@@ -7570,476 +7570,623 @@
   },
   {
    "matchId": 3192821,
-   "document": "wikipedia:en:2026–27 Bundesliga@1387133088",
-   "locator": null,
-   "scoreInRevision": null,
+   "document": "wikipedia:en:Template:2026–27 Bundesliga table@1387131906",
+   "locator": "match_DOR_BRE",
+   "scoreInRevision": [
+    2,
+    2
+   ],
    "scoreInRecord": [
     2,
     2
    ],
-   "agrees": false
+   "agrees": true
   },
   {
    "matchId": 3192822,
-   "document": "wikipedia:en:2026–27 Bundesliga@1387133088",
-   "locator": null,
-   "scoreInRevision": null,
+   "document": "wikipedia:en:Template:2026–27 Bundesliga table@1387131906",
+   "locator": "match_MAI_LEV",
+   "scoreInRevision": [
+    3,
+    4
+   ],
    "scoreInRecord": [
     3,
     4
    ],
-   "agrees": false
+   "agrees": true,
+   "nameMatch": [
+    "\"1. FSV Mainz 05\" = \"FSV Mainz 05\" (Q105254, Wikidata enwiki sitelink, inputs/wikidata-clubs.cc0.json)"
+   ]
   },
   {
    "matchId": 3192823,
-   "document": "wikipedia:en:2026–27 Bundesliga@1387133088",
-   "locator": null,
-   "scoreInRevision": null,
+   "document": "wikipedia:en:Template:2026–27 Bundesliga table@1387131906",
+   "locator": "match_PAD_STU",
+   "scoreInRevision": [
+    0,
+    2
+   ],
    "scoreInRecord": [
     0,
     2
    ],
-   "agrees": false
+   "agrees": true
   },
   {
    "matchId": 3192824,
-   "document": "wikipedia:en:2026–27 Bundesliga@1387133088",
-   "locator": null,
-   "scoreInRevision": null,
+   "document": "wikipedia:en:Template:2026–27 Bundesliga table@1387131906",
+   "locator": "match_UNB_ELV",
+   "scoreInRevision": [
+    1,
+    0
+   ],
    "scoreInRecord": [
     1,
     0
    ],
-   "agrees": false
+   "agrees": true
   },
   {
    "matchId": 3192825,
-   "document": "wikipedia:en:2026–27 Bundesliga@1387133088",
-   "locator": null,
-   "scoreInRevision": null,
+   "document": "wikipedia:en:Template:2026–27 Bundesliga table@1387131906",
+   "locator": "match_HOF_HAM",
+   "scoreInRevision": [
+    2,
+    3
+   ],
    "scoreInRecord": [
     2,
     3
    ],
-   "agrees": false
+   "agrees": true
   },
   {
    "matchId": 3192826,
-   "document": "wikipedia:en:2026–27 Bundesliga@1387133088",
-   "locator": null,
-   "scoreInRevision": null,
+   "document": "wikipedia:en:Template:2026–27 Bundesliga table@1387131906",
+   "locator": "match_AUG_MUN",
+   "scoreInRevision": [
+    2,
+    2
+   ],
    "scoreInRecord": [
     2,
     2
    ],
-   "agrees": false
+   "agrees": true
   },
   {
    "matchId": 3192827,
-   "document": "wikipedia:en:2026–27 Bundesliga@1387133088",
-   "locator": null,
-   "scoreInRevision": null,
+   "document": "wikipedia:en:Template:2026–27 Bundesliga table@1387131906",
+   "locator": "match_LEI_FRA",
+   "scoreInRevision": [
+    6,
+    0
+   ],
    "scoreInRecord": [
     6,
     0
    ],
-   "agrees": false
+   "agrees": true
   },
   {
    "matchId": 3192829,
-   "document": "wikipedia:en:2026–27 Bundesliga@1387133088",
-   "locator": null,
-   "scoreInRevision": null,
+   "document": "wikipedia:en:Template:2026–27 Bundesliga table@1387131906",
+   "locator": "match_FRE_SCH",
+   "scoreInRevision": [
+    2,
+    1
+   ],
    "scoreInRecord": [
     2,
     1
    ],
-   "agrees": false
+   "agrees": true
   },
   {
    "matchId": 3192831,
-   "document": "wikipedia:en:2026–27 Bundesliga@1387133088",
-   "locator": null,
-   "scoreInRevision": null,
+   "document": "wikipedia:en:Template:2026–27 Bundesliga table@1387131906",
+   "locator": "match_UNB_DOR",
+   "scoreInRevision": [
+    0,
+    0
+   ],
    "scoreInRecord": [
     0,
     0
    ],
-   "agrees": false
+   "agrees": true
   },
   {
    "matchId": 3192832,
-   "document": "wikipedia:en:2026–27 Bundesliga@1387133088",
-   "locator": null,
-   "scoreInRevision": null,
+   "document": "wikipedia:en:Template:2026–27 Bundesliga table@1387131906",
+   "locator": "match_HAM_STU",
+   "scoreInRevision": [
+    1,
+    0
+   ],
    "scoreInRecord": [
     1,
     0
    ],
-   "agrees": false
+   "agrees": true
   },
   {
    "matchId": 3192833,
-   "document": "wikipedia:en:2026–27 Bundesliga@1387133088",
-   "locator": null,
-   "scoreInRevision": null,
+   "document": "wikipedia:en:Template:2026–27 Bundesliga table@1387131906",
+   "locator": "match_BRE_PAD",
+   "scoreInRevision": [
+    2,
+    2
+   ],
    "scoreInRecord": [
     2,
     2
    ],
-   "agrees": false
+   "agrees": true
   },
   {
    "matchId": 3192834,
-   "document": "wikipedia:en:2026–27 Bundesliga@1387133088",
-   "locator": null,
-   "scoreInRevision": null,
+   "document": "wikipedia:en:Template:2026–27 Bundesliga table@1387131906",
+   "locator": "match_ELV_AUG",
+   "scoreInRevision": [
+    4,
+    3
+   ],
    "scoreInRecord": [
     4,
     3
    ],
-   "agrees": false
+   "agrees": true
   },
   {
    "matchId": 3192835,
-   "document": "wikipedia:en:2026–27 Bundesliga@1387133088",
-   "locator": null,
-   "scoreInRevision": null,
+   "document": "wikipedia:en:Template:2026–27 Bundesliga table@1387131906",
+   "locator": "match_SCH_MAI",
+   "scoreInRevision": [
+    0,
+    1
+   ],
    "scoreInRecord": [
     0,
     1
    ],
-   "agrees": false
+   "agrees": true,
+   "nameMatch": [
+    "\"1. FSV Mainz 05\" = \"FSV Mainz 05\" (Q105254, Wikidata enwiki sitelink, inputs/wikidata-clubs.cc0.json)"
+   ]
   },
   {
    "matchId": 3192836,
-   "document": "wikipedia:en:2026–27 Bundesliga@1387133088",
-   "locator": null,
-   "scoreInRevision": null,
+   "document": "wikipedia:en:Template:2026–27 Bundesliga table@1387131906",
+   "locator": "match_MUN_LEI",
+   "scoreInRevision": [
+    6,
+    1
+   ],
    "scoreInRecord": [
     6,
     1
    ],
-   "agrees": false
+   "agrees": true
   },
   {
    "matchId": 3192837,
-   "document": "wikipedia:en:2026–27 Bundesliga@1387133088",
-   "locator": null,
-   "scoreInRevision": null,
+   "document": "wikipedia:en:Template:2026–27 Bundesliga table@1387131906",
+   "locator": "match_LEV_FRE",
+   "scoreInRevision": [
+    2,
+    1
+   ],
    "scoreInRecord": [
     2,
     1
    ],
-   "agrees": false
+   "agrees": true
   },
   {
    "matchId": 3192840,
-   "document": "wikipedia:en:2026–27 Bundesliga@1387133088",
-   "locator": null,
-   "scoreInRevision": null,
+   "document": "wikipedia:en:Template:2026–27 Bundesliga table@1387131906",
+   "locator": "match_MAI_BRE",
+   "scoreInRevision": [
+    2,
+    3
+   ],
    "scoreInRecord": [
     2,
     3
    ],
-   "agrees": false
+   "agrees": true,
+   "nameMatch": [
+    "\"1. FSV Mainz 05\" = \"FSV Mainz 05\" (Q105254, Wikidata enwiki sitelink, inputs/wikidata-clubs.cc0.json)"
+   ]
   },
   {
    "matchId": 3192842,
-   "document": "wikipedia:en:2026–27 Bundesliga@1387133088",
-   "locator": null,
-   "scoreInRevision": null,
+   "document": "wikipedia:en:Template:2026–27 Bundesliga table@1387131906",
+   "locator": "match_LEI_ELV",
+   "scoreInRevision": [
+    4,
+    0
+   ],
    "scoreInRecord": [
     4,
     0
    ],
-   "agrees": false
+   "agrees": true
   },
   {
    "matchId": 3192843,
-   "document": "wikipedia:en:2026–27 Bundesliga@1387133088",
-   "locator": null,
-   "scoreInRevision": null,
+   "document": "wikipedia:en:Template:2026–27 Bundesliga table@1387131906",
+   "locator": "match_PAD_HAM",
+   "scoreInRevision": [
+    1,
+    0
+   ],
    "scoreInRecord": [
     1,
     0
    ],
-   "agrees": false
+   "agrees": true
   },
   {
    "matchId": 3192844,
-   "document": "wikipedia:en:2026–27 Bundesliga@1387133088",
-   "locator": null,
-   "scoreInRevision": null,
+   "document": "wikipedia:en:Template:2026–27 Bundesliga table@1387131906",
+   "locator": "match_AUG_UNB",
+   "scoreInRevision": [
+    1,
+    1
+   ],
    "scoreInRecord": [
     1,
     1
    ],
-   "agrees": false
+   "agrees": true
   },
   {
    "matchId": 3192845,
-   "document": "wikipedia:en:2026–27 Bundesliga@1387133088",
-   "locator": null,
-   "scoreInRevision": null,
+   "document": "wikipedia:en:Template:2026–27 Bundesliga table@1387131906",
+   "locator": "match_DOR_FRA",
+   "scoreInRevision": [
+    1,
+    0
+   ],
    "scoreInRecord": [
     1,
     0
    ],
-   "agrees": false
+   "agrees": true
   },
   {
    "matchId": 3192846,
-   "document": "wikipedia:en:2026–27 Bundesliga@1387133088",
-   "locator": null,
-   "scoreInRevision": null,
+   "document": "wikipedia:en:Template:2026–27 Bundesliga table@1387131906",
+   "locator": "match_HOF_LEV",
+   "scoreInRevision": [
+    3,
+    0
+   ],
    "scoreInRecord": [
     3,
     0
    ],
-   "agrees": false
+   "agrees": true
   },
   {
    "matchId": 3192847,
-   "document": "wikipedia:en:2026–27 Bundesliga@1387133088",
-   "locator": null,
-   "scoreInRevision": null,
+   "document": "wikipedia:en:Template:2026–27 Bundesliga table@1387131906",
+   "locator": "match_FRE_MUN",
+   "scoreInRevision": [
+    1,
+    3
+   ],
    "scoreInRecord": [
     1,
     3
    ],
-   "agrees": false
+   "agrees": true
   },
   {
    "matchId": 3192848,
-   "document": "wikipedia:en:2026–27 Bundesliga@1387133088",
-   "locator": null,
-   "scoreInRevision": null,
+   "document": "wikipedia:en:Template:2026–27 Bundesliga table@1387131906",
+   "locator": "match_ELV_MAI",
+   "scoreInRevision": [
+    4,
+    1
+   ],
    "scoreInRecord": [
     4,
     1
    ],
-   "agrees": false
+   "agrees": true,
+   "nameMatch": [
+    "\"1. FSV Mainz 05\" = \"FSV Mainz 05\" (Q105254, Wikidata enwiki sitelink, inputs/wikidata-clubs.cc0.json)"
+   ]
   },
   {
    "matchId": 3192850,
-   "document": "wikipedia:en:2026–27 Bundesliga@1387133088",
-   "locator": null,
-   "scoreInRevision": null,
+   "document": "wikipedia:en:Template:2026–27 Bundesliga table@1387131906",
+   "locator": "match_SCH_LEI",
+   "scoreInRevision": [
+    0,
+    2
+   ],
    "scoreInRecord": [
     0,
     2
    ],
-   "agrees": false
+   "agrees": true
   },
   {
    "matchId": 3192851,
-   "document": "wikipedia:en:2026–27 Bundesliga@1387133088",
-   "locator": null,
-   "scoreInRevision": null,
+   "document": "wikipedia:en:Template:2026–27 Bundesliga table@1387131906",
+   "locator": "match_AUG_FRE",
+   "scoreInRevision": [
+    1,
+    2
+   ],
    "scoreInRecord": [
     1,
     2
    ],
-   "agrees": false
+   "agrees": true
   },
   {
    "matchId": 3192852,
-   "document": "wikipedia:en:2026–27 Bundesliga@1387133088",
-   "locator": null,
-   "scoreInRevision": null,
+   "document": "wikipedia:en:Template:2026–27 Bundesliga table@1387131906",
+   "locator": "match_BRE_HOF",
+   "scoreInRevision": [
+    2,
+    0
+   ],
    "scoreInRecord": [
     2,
     0
    ],
-   "agrees": false
+   "agrees": true
   },
   {
    "matchId": 3192853,
-   "document": "wikipedia:en:2026–27 Bundesliga@1387133088",
-   "locator": null,
-   "scoreInRevision": null,
+   "document": "wikipedia:en:Template:2026–27 Bundesliga table@1387131906",
+   "locator": "match_LEV_STU",
+   "scoreInRevision": [
+    2,
+    4
+   ],
    "scoreInRecord": [
     2,
     4
    ],
-   "agrees": false
+   "agrees": true
   },
   {
    "matchId": 3192854,
-   "document": "wikipedia:en:2026–27 Bundesliga@1387133088",
-   "locator": null,
-   "scoreInRevision": null,
+   "document": "wikipedia:en:Template:2026–27 Bundesliga table@1387131906",
+   "locator": "match_MUN_DOR",
+   "scoreInRevision": [
+    2,
+    2
+   ],
    "scoreInRecord": [
     2,
     2
    ],
-   "agrees": false
+   "agrees": true
   },
   {
    "matchId": 3192856,
-   "document": "wikipedia:en:2026–27 Bundesliga@1387133088",
-   "locator": null,
-   "scoreInRevision": null,
+   "document": "wikipedia:en:Template:2026–27 Bundesliga table@1387131906",
+   "locator": "match_FRA_HAM",
+   "scoreInRevision": [
+    3,
+    1
+   ],
    "scoreInRecord": [
     3,
     1
    ],
-   "agrees": false
+   "agrees": true
   },
   {
    "matchId": 3192858,
-   "document": "wikipedia:en:2026–27 Bundesliga@1387133088",
-   "locator": null,
-   "scoreInRevision": null,
+   "document": "wikipedia:en:Template:2026–27 Bundesliga table@1387131906",
+   "locator": "match_LEI_AUG",
+   "scoreInRevision": [
+    5,
+    2
+   ],
    "scoreInRecord": [
     5,
     2
    ],
-   "agrees": false
+   "agrees": true
   },
   {
    "matchId": 3192859,
-   "document": "wikipedia:en:2026–27 Bundesliga@1387133088",
-   "locator": null,
-   "scoreInRevision": null,
+   "document": "wikipedia:en:Template:2026–27 Bundesliga table@1387131906",
+   "locator": "match_DOR_ELV",
+   "scoreInRevision": [
+    2,
+    1
+   ],
    "scoreInRecord": [
     2,
     1
    ],
-   "agrees": false
+   "agrees": true
   },
   {
    "matchId": 3192860,
-   "document": "wikipedia:en:2026–27 Bundesliga@1387133088",
-   "locator": null,
-   "scoreInRevision": null,
+   "document": "wikipedia:en:Template:2026–27 Bundesliga table@1387131906",
+   "locator": "match_MAI_MUN",
+   "scoreInRevision": [
+    1,
+    2
+   ],
    "scoreInRecord": [
     1,
     2
    ],
-   "agrees": false
+   "agrees": true,
+   "nameMatch": [
+    "\"1. FSV Mainz 05\" = \"FSV Mainz 05\" (Q105254, Wikidata enwiki sitelink, inputs/wikidata-clubs.cc0.json)"
+   ]
   },
   {
    "matchId": 3192861,
-   "document": "wikipedia:en:2026–27 Bundesliga@1387133088",
-   "locator": null,
-   "scoreInRevision": null,
+   "document": "wikipedia:en:Template:2026–27 Bundesliga table@1387131906",
+   "locator": "match_PAD_FRA",
+   "scoreInRevision": [
+    2,
+    2
+   ],
    "scoreInRecord": [
     2,
     2
    ],
-   "agrees": false
+   "agrees": true
   },
   {
    "matchId": 3192862,
-   "document": "wikipedia:en:2026–27 Bundesliga@1387133088",
-   "locator": null,
-   "scoreInRevision": null,
+   "document": "wikipedia:en:Template:2026–27 Bundesliga table@1387131906",
+   "locator": "match_STU_BRE",
+   "scoreInRevision": [
+    1,
+    0
+   ],
    "scoreInRecord": [
     1,
     0
    ],
-   "agrees": false
+   "agrees": true
   },
   {
    "matchId": 3192864,
-   "document": "wikipedia:en:2026–27 Bundesliga@1387133088",
-   "locator": null,
-   "scoreInRevision": null,
+   "document": "wikipedia:en:Template:2026–27 Bundesliga table@1387131906",
+   "locator": "match_FRE_UNB",
+   "scoreInRevision": [
+    2,
+    0
+   ],
    "scoreInRecord": [
     2,
     0
    ],
-   "agrees": false
+   "agrees": true
   },
   {
    "matchId": 3192865,
-   "document": "wikipedia:en:2026–27 Bundesliga@1387133088",
-   "locator": null,
-   "scoreInRevision": null,
+   "document": "wikipedia:en:Template:2026–27 Bundesliga table@1387131906",
+   "locator": "match_HOF_SCH",
+   "scoreInRevision": [
+    2,
+    1
+   ],
    "scoreInRecord": [
     2,
     1
    ],
-   "agrees": false
+   "agrees": true
   },
   {
    "matchId": 3192867,
-   "document": "wikipedia:en:2026–27 Bundesliga@1387133088",
-   "locator": null,
-   "scoreInRevision": null,
+   "document": "wikipedia:en:Template:2026–27 Bundesliga table@1387131906",
+   "locator": "match_LEV_PAD",
+   "scoreInRevision": [
+    4,
+    0
+   ],
    "scoreInRecord": [
     4,
     0
    ],
-   "agrees": false
+   "agrees": true
   },
   {
    "matchId": 3192868,
-   "document": "wikipedia:en:2026–27 Bundesliga@1387133088",
-   "locator": null,
-   "scoreInRevision": null,
+   "document": "wikipedia:en:Template:2026–27 Bundesliga table@1387131906",
+   "locator": "match_UNB_LEI",
+   "scoreInRevision": [
+    1,
+    5
+   ],
    "scoreInRecord": [
     1,
     5
    ],
-   "agrees": false
+   "agrees": true
   },
   {
    "matchId": 3192869,
-   "document": "wikipedia:en:2026–27 Bundesliga@1387133088",
-   "locator": null,
-   "scoreInRevision": null,
+   "document": "wikipedia:en:Template:2026–27 Bundesliga table@1387131906",
+   "locator": "match_ELV_FRE",
+   "scoreInRevision": [
+    0,
+    1
+   ],
    "scoreInRecord": [
     0,
     1
    ],
-   "agrees": false
+   "agrees": true
   },
   {
    "matchId": 3192871,
-   "document": "wikipedia:en:2026–27 Bundesliga@1387133088",
-   "locator": null,
-   "scoreInRevision": null,
+   "document": "wikipedia:en:Template:2026–27 Bundesliga table@1387131906",
+   "locator": "match_FRA_HOF",
+   "scoreInRevision": [
+    1,
+    0
+   ],
    "scoreInRecord": [
     1,
     0
    ],
-   "agrees": false
+   "agrees": true
   },
   {
    "matchId": 3192872,
-   "document": "wikipedia:en:2026–27 Bundesliga@1387133088",
-   "locator": null,
-   "scoreInRevision": null,
+   "document": "wikipedia:en:Template:2026–27 Bundesliga table@1387131906",
+   "locator": "match_SCH_STU",
+   "scoreInRevision": [
+    0,
+    0
+   ],
    "scoreInRecord": [
     0,
     0
    ],
-   "agrees": false
+   "agrees": true
   },
   {
    "matchId": 3192873,
-   "document": "wikipedia:en:2026–27 Bundesliga@1387133088",
-   "locator": null,
-   "scoreInRevision": null,
+   "document": "wikipedia:en:Template:2026–27 Bundesliga table@1387131906",
+   "locator": "match_AUG_MAI",
+   "scoreInRevision": [
+    3,
+    1
+   ],
    "scoreInRecord": [
     3,
     1
    ],
-   "agrees": false
+   "agrees": true,
+   "nameMatch": [
+    "\"1. FSV Mainz 05\" = \"FSV Mainz 05\" (Q105254, Wikidata enwiki sitelink, inputs/wikidata-clubs.cc0.json)"
+   ]
   },
   {
    "matchId": 3192874,
-   "document": "wikipedia:en:2026–27 Bundesliga@1387133088",
-   "locator": null,
-   "scoreInRevision": null,
+   "document": "wikipedia:en:Template:2026–27 Bundesliga table@1387131906",
+   "locator": "match_BRE_HAM",
+   "scoreInRevision": [
+    4,
+    0
+   ],
    "scoreInRecord": [
     4,
     0
    ],
-   "agrees": false
+   "agrees": true
   },
   {
    "matchId": 3193827,
@@ -9108,51 +9255,7 @@
  ],
  "summary": {
   "rows": 571,
-  "agree": 528,
-  "problems": [
-   "de-bundesliga 2026/27 match 3192821: Borussia Dortmund v SV Werder Bremen [2, 2] — revision cell None: None",
-   "de-bundesliga 2026/27 match 3192824: 1. FC Union Berlin v SV Elversberg [1, 0] — revision cell None: None",
-   "de-bundesliga 2026/27 match 3192826: FC Augsburg v FC Bayern Munich [2, 2] — revision cell None: None",
-   "de-bundesliga 2026/27 match 3192822: FSV Mainz 05 v Bayer 04 Leverkusen [3, 4] — revision cell None: None",
-   "de-bundesliga 2026/27 match 3192827: RB Leipzig v Eintracht Frankfurt [6, 0] — revision cell None: None",
-   "de-bundesliga 2026/27 match 3192823: SC Paderborn 07 v VfB Stuttgart [0, 2] — revision cell None: None",
-   "de-bundesliga 2026/27 match 3192825: TSG 1899 Hoffenheim v Hamburger SV [2, 3] — revision cell None: None",
-   "de-bundesliga 2026/27 match 3192829: SC Freiburg v FC Schalke 04 [2, 1] — revision cell None: None",
-   "de-bundesliga 2026/27 match 3192831: 1. FC Union Berlin v Borussia Dortmund [0, 0] — revision cell None: None",
-   "de-bundesliga 2026/27 match 3192836: FC Bayern Munich v RB Leipzig [6, 1] — revision cell None: None",
-   "de-bundesliga 2026/27 match 3192835: FC Schalke 04 v FSV Mainz 05 [0, 1] — revision cell None: None",
-   "de-bundesliga 2026/27 match 3192832: Hamburger SV v VfB Stuttgart [1, 0] — revision cell None: None",
-   "de-bundesliga 2026/27 match 3192834: SV Elversberg v FC Augsburg [4, 3] — revision cell None: None",
-   "de-bundesliga 2026/27 match 3192833: SV Werder Bremen v SC Paderborn 07 [2, 2] — revision cell None: None",
-   "de-bundesliga 2026/27 match 3192837: Bayer 04 Leverkusen v SC Freiburg [2, 1] — revision cell None: None",
-   "de-bundesliga 2026/27 match 3192845: Borussia Dortmund v Eintracht Frankfurt [1, 0] — revision cell None: None",
-   "de-bundesliga 2026/27 match 3192844: FC Augsburg v 1. FC Union Berlin [1, 1] — revision cell None: None",
-   "de-bundesliga 2026/27 match 3192840: FSV Mainz 05 v SV Werder Bremen [2, 3] — revision cell None: None",
-   "de-bundesliga 2026/27 match 3192842: RB Leipzig v SV Elversberg [4, 0] — revision cell None: None",
-   "de-bundesliga 2026/27 match 3192843: SC Paderborn 07 v Hamburger SV [1, 0] — revision cell None: None",
-   "de-bundesliga 2026/27 match 3192847: SC Freiburg v FC Bayern Munich [1, 3] — revision cell None: None",
-   "de-bundesliga 2026/27 match 3192846: TSG 1899 Hoffenheim v Bayer 04 Leverkusen [3, 0] — revision cell None: None",
-   "de-bundesliga 2026/27 match 3192848: SV Elversberg v FSV Mainz 05 [4, 1] — revision cell None: None",
-   "de-bundesliga 2026/27 match 3192853: Bayer 04 Leverkusen v VfB Stuttgart [2, 4] — revision cell None: None",
-   "de-bundesliga 2026/27 match 3192851: FC Augsburg v SC Freiburg [1, 2] — revision cell None: None",
-   "de-bundesliga 2026/27 match 3192854: FC Bayern Munich v Borussia Dortmund [2, 2] — revision cell None: None",
-   "de-bundesliga 2026/27 match 3192850: FC Schalke 04 v RB Leipzig [0, 2] — revision cell None: None",
-   "de-bundesliga 2026/27 match 3192852: SV Werder Bremen v TSG 1899 Hoffenheim [2, 0] — revision cell None: None",
-   "de-bundesliga 2026/27 match 3192856: Eintracht Frankfurt v Hamburger SV [3, 1] — revision cell None: None",
-   "de-bundesliga 2026/27 match 3192859: Borussia Dortmund v SV Elversberg [2, 1] — revision cell None: None",
-   "de-bundesliga 2026/27 match 3192860: FSV Mainz 05 v FC Bayern Munich [1, 2] — revision cell None: None",
-   "de-bundesliga 2026/27 match 3192858: RB Leipzig v FC Augsburg [5, 2] — revision cell None: None",
-   "de-bundesliga 2026/27 match 3192861: SC Paderborn 07 v Eintracht Frankfurt [2, 2] — revision cell None: None",
-   "de-bundesliga 2026/27 match 3192862: VfB Stuttgart v SV Werder Bremen [1, 0] — revision cell None: None",
-   "de-bundesliga 2026/27 match 3192864: SC Freiburg v 1. FC Union Berlin [2, 0] — revision cell None: None",
-   "de-bundesliga 2026/27 match 3192865: TSG 1899 Hoffenheim v FC Schalke 04 [2, 1] — revision cell None: None",
-   "de-bundesliga 2026/27 match 3192868: 1. FC Union Berlin v RB Leipzig [1, 5] — revision cell None: None",
-   "de-bundesliga 2026/27 match 3192867: Bayer 04 Leverkusen v SC Paderborn 07 [4, 0] — revision cell None: None",
-   "de-bundesliga 2026/27 match 3192871: Eintracht Frankfurt v TSG 1899 Hoffenheim [1, 0] — revision cell None: None",
-   "de-bundesliga 2026/27 match 3192872: FC Schalke 04 v VfB Stuttgart [0, 0] — revision cell None: None",
-   "de-bundesliga 2026/27 match 3192869: SV Elversberg v SC Freiburg [0, 1] — revision cell None: None",
-   "de-bundesliga 2026/27 match 3192873: FC Augsburg v FSV Mainz 05 [3, 1] — revision cell None: None",
-   "de-bundesliga 2026/27 match 3192874: SV Werder Bremen v Hamburger SV [4, 0] — revision cell None: None"
-  ]
+  "agree": 571,
+  "problems": []
  }
 }

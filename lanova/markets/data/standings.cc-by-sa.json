@@ -10285,12 +10285,12 @@
      },
      "supporting": {
       "path": "lanova/markets/data/inputs/wikipedia-results-evidence.json",
-      "sha256": "c58e15e25197a26393654207f2fb9dda7d17febb7bae35b38ee4a4ff0722ab40",
+      "sha256": "fcc23e95b22ce891c9d74cc3370f74fc44a282c24349f909f31497b13985dbec",
       "documents": [
        {
-        "id": "wikipedia:en:2026–27 Bundesliga@1387133088",
-        "url": "https://en.wikipedia.org/w/index.php?oldid=1387133088",
-        "wikitextSha256": "d136de93a4ceb3242235b882cc6629bcf98c93d7831e777b6c17fdac52edb2d3"
+        "id": "wikipedia:en:Template:2026–27 Bundesliga table@1387131906",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1387131906",
+        "wikitextSha256": "49b6e8d2a0bfa7eff5f06fdf1d80b5a1744fb0cc4540b445e1f364a6bd2a3f7a"
        },
        {
         "id": "wikipedia:en:2026–27 Premier League@1387135459",
@@ -19708,12 +19708,12 @@
      },
      "supporting": {
       "path": "lanova/markets/data/inputs/wikipedia-results-evidence.json",
-      "sha256": "c58e15e25197a26393654207f2fb9dda7d17febb7bae35b38ee4a4ff0722ab40",
+      "sha256": "fcc23e95b22ce891c9d74cc3370f74fc44a282c24349f909f31497b13985dbec",
       "documents": [
        {
-        "id": "wikipedia:en:2026–27 Bundesliga@1387133088",
-        "url": "https://en.wikipedia.org/w/index.php?oldid=1387133088",
-        "wikitextSha256": "d136de93a4ceb3242235b882cc6629bcf98c93d7831e777b6c17fdac52edb2d3"
+        "id": "wikipedia:en:Template:2026–27 Bundesliga table@1387131906",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1387131906",
+        "wikitextSha256": "49b6e8d2a0bfa7eff5f06fdf1d80b5a1744fb0cc4540b445e1f364a6bd2a3f7a"
        },
        {
         "id": "wikipedia:en:2026–27 Premier League@1387135459",
@@ -30443,12 +30443,12 @@
      },
      "supporting": {
       "path": "lanova/markets/data/inputs/wikipedia-results-evidence.json",
-      "sha256": "c58e15e25197a26393654207f2fb9dda7d17febb7bae35b38ee4a4ff0722ab40",
+      "sha256": "fcc23e95b22ce891c9d74cc3370f74fc44a282c24349f909f31497b13985dbec",
       "documents": [
        {
-        "id": "wikipedia:en:2026–27 Bundesliga@1387133088",
-        "url": "https://en.wikipedia.org/w/index.php?oldid=1387133088",
-        "wikitextSha256": "d136de93a4ceb3242235b882cc6629bcf98c93d7831e777b6c17fdac52edb2d3"
+        "id": "wikipedia:en:Template:2026–27 Bundesliga table@1387131906",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1387131906",
+        "wikitextSha256": "49b6e8d2a0bfa7eff5f06fdf1d80b5a1744fb0cc4540b445e1f364a6bd2a3f7a"
        },
        {
         "id": "wikipedia:en:2026–27 Premier League@1387135459",
@@ -30482,7 +30482,7 @@
       "document": {
        "id": "markets-input:wikipedia-season-tables",
        "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
-       "sha256": "09af77b2dcafc5f9920415a245c3bcb1f0fce9b259d8a84b3509b86875fe5de6"
+       "sha256": "9ba0bffa94ddd2f69b536efa6ad6afc87c3e611e3c5325e40e7782d621d622ea"
       },
       "page": "wikipedia:en:2012–13 Serie A@1385103416",
       "items": [
@@ -31245,7 +31245,7 @@
       "document": {
        "id": "markets-input:wikipedia-season-tables",
        "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
-       "sha256": "09af77b2dcafc5f9920415a245c3bcb1f0fce9b259d8a84b3509b86875fe5de6"
+       "sha256": "9ba0bffa94ddd2f69b536efa6ad6afc87c3e611e3c5325e40e7782d621d622ea"
       },
       "page": "wikipedia:en:2013–14 Serie A@1385154650",
       "items": []
@@ -31545,7 +31545,7 @@
    },
    "movements": {
     "status": "derived",
-    "method": "clubs of 2013/14 not in 2012/13 (entered) and the reverse (left), from the release's results",
+    "method": "clubs of 2013/14 not in 2012/13 (entered) and the reverse (left), from the season results",
     "entered": [
      {
       "club": null,
@@ -31603,13 +31603,13 @@
     "wikipedia": 0
    },
    "licence": "CC0 1.0",
-   "note": "points deductions not verified (season revision not retrieved): computed from results only",
+   "note": "points adjustments applied: Parma FC -7 (wikipedia:en:2014–15 Serie A@1386682194)",
    "provenance": {
     "metric": "league table",
     "value": "380 results",
     "nature": "DERIVED",
     "quality": "SINGLE_SOURCE",
-    "method": "FIGC NOIF art. 51 (lanova/cases/ranking.js): points, head-to-head points and goal difference when complete, goal difference, goals scored; drawing of lots / play-off not in the data → shared positions; computed by LANOVA from match results; points deductions not verified for this season",
+    "method": "FIGC NOIF art. 51 (lanova/cases/ranking.js): points, head-to-head points and goal difference when complete, goal difference, goals scored; drawing of lots / play-off not in the data → shared positions; computed by LANOVA from match results; points adjustments as published in the season revision",
     "source": {
      "id": "ofb-data-1.24.6",
      "ref": "data-1.24.6 (99fcbb6), match table match/match.215661ea.parquet"
@@ -32023,7 +32023,22 @@
        3128029
       ]
      },
-     "transformation": "league table: FIGC NOIF art. 51 (lanova/cases/ranking.js): points, head-to-head points and goal difference when complete, goal difference, goals scored; drawing of lots / play-off not in the data → shared positions (lanova/markets/standings.js, rule \"figc\") over the listed results"
+     "adjustments": {
+      "document": {
+       "id": "markets-input:wikipedia-season-tables",
+       "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
+       "sha256": "9ba0bffa94ddd2f69b536efa6ad6afc87c3e611e3c5325e40e7782d621d622ea"
+      },
+      "page": "wikipedia:en:2014–15 Serie A@1386682194",
+      "items": [
+       {
+        "club": "Parma FC",
+        "points": -7,
+        "locator": "adjust_points_PAR"
+       }
+      ]
+     },
+     "transformation": "league table: FIGC NOIF art. 51 (lanova/cases/ranking.js): points, head-to-head points and goal difference when complete, goal difference, goals scored; drawing of lots / play-off not in the data → shared positions (lanova/markets/standings.js, rule \"figc\") over the listed results, with the listed points adjustments"
     }
    },
    "unresolved": [],
@@ -32281,23 +32296,9 @@
      "points": 34
     },
     {
-     "club": "it-parma",
-     "name": "Parma Calcio 1913",
-     "position": 19,
-     "sharedPositions": null,
-     "played": 38,
-     "won": 6,
-     "drawn": 8,
-     "lost": 24,
-     "goalsFor": 33,
-     "goalsAgainst": 75,
-     "goalDifference": -42,
-     "points": 26
-    },
-    {
      "club": null,
      "name": "AC Cesena",
-     "position": 20,
+     "position": 19,
      "sharedPositions": null,
      "played": 38,
      "won": 4,
@@ -32307,15 +32308,33 @@
      "goalsAgainst": 73,
      "goalDifference": -37,
      "points": 24
+    },
+    {
+     "club": "it-parma",
+     "name": "Parma Calcio 1913",
+     "position": 20,
+     "sharedPositions": null,
+     "played": 38,
+     "won": 6,
+     "drawn": 8,
+     "lost": 24,
+     "goalsFor": 33,
+     "goalsAgainst": 75,
+     "goalDifference": -42,
+     "points": 19,
+     "pointsAdjustment": -7
     }
    ],
    "crossCheck": {
-    "status": "not available",
-    "reason": "season revision not retrieved"
+    "status": "agrees",
+    "document": "wikipedia:en:2014–15 Serie A@1386682194",
+    "rowsCompared": 20,
+    "rowsAgree": 20,
+    "mismatches": []
    },
    "movements": {
     "status": "derived",
-    "method": "clubs of 2014/15 not in 2013/14 (entered) and the reverse (left), from the release's results",
+    "method": "clubs of 2014/15 not in 2013/14 (entered) and the reverse (left), from the season results",
     "entered": [
      {
       "club": null,
@@ -32373,13 +32392,13 @@
     "wikipedia": 0
    },
    "licence": "CC0 1.0",
-   "note": "points deductions not verified (season revision not retrieved): computed from results only",
+   "note": "no points adjustment in wikipedia:en:2015–16 Serie A@1386693705",
    "provenance": {
     "metric": "league table",
     "value": "380 results",
     "nature": "DERIVED",
     "quality": "SINGLE_SOURCE",
-    "method": "FIGC NOIF art. 51 (lanova/cases/ranking.js): points, head-to-head points and goal difference when complete, goal difference, goals scored; drawing of lots / play-off not in the data → shared positions; computed by LANOVA from match results; points deductions not verified for this season",
+    "method": "FIGC NOIF art. 51 (lanova/cases/ranking.js): points, head-to-head points and goal difference when complete, goal difference, goals scored; drawing of lots / play-off not in the data → shared positions; computed by LANOVA from match results; points adjustments as published in the season revision",
     "source": {
      "id": "ofb-data-1.24.6",
      "ref": "data-1.24.6 (99fcbb6), match table match/match.215661ea.parquet"
@@ -32793,6 +32812,15 @@
        3133614
       ]
      },
+     "adjustments": {
+      "document": {
+       "id": "markets-input:wikipedia-season-tables",
+       "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
+       "sha256": "9ba0bffa94ddd2f69b536efa6ad6afc87c3e611e3c5325e40e7782d621d622ea"
+      },
+      "page": "wikipedia:en:2015–16 Serie A@1386693705",
+      "items": []
+     },
      "transformation": "league table: FIGC NOIF art. 51 (lanova/cases/ranking.js): points, head-to-head points and goal difference when complete, goal difference, goals scored; drawing of lots / play-off not in the data → shared positions (lanova/markets/standings.js, rule \"figc\") over the listed results"
     }
    },
@@ -33080,12 +33108,15 @@
     }
    ],
    "crossCheck": {
-    "status": "not available",
-    "reason": "season revision not retrieved"
+    "status": "agrees",
+    "document": "wikipedia:en:2015–16 Serie A@1386693705",
+    "rowsCompared": 20,
+    "rowsAgree": 20,
+    "mismatches": []
    },
    "movements": {
     "status": "derived",
-    "method": "clubs of 2015/16 not in 2014/15 (entered) and the reverse (left), from the release's results",
+    "method": "clubs of 2015/16 not in 2014/15 (entered) and the reverse (left), from the season results",
     "entered": [
      {
       "club": "it-bologna-1909",
@@ -33143,13 +33174,13 @@
     "wikipedia": 0
    },
    "licence": "CC0 1.0",
-   "note": "points deductions not verified (season revision not retrieved): computed from results only",
+   "note": "no points adjustment in wikipedia:en:2016–17 Serie A@1385004598",
    "provenance": {
     "metric": "league table",
     "value": "380 results",
     "nature": "DERIVED",
     "quality": "SINGLE_SOURCE",
-    "method": "FIGC NOIF art. 51 (lanova/cases/ranking.js): points, head-to-head points and goal difference when complete, goal difference, goals scored; drawing of lots / play-off not in the data → shared positions; computed by LANOVA from match results; points deductions not verified for this season",
+    "method": "FIGC NOIF art. 51 (lanova/cases/ranking.js): points, head-to-head points and goal difference when complete, goal difference, goals scored; drawing of lots / play-off not in the data → shared positions; computed by LANOVA from match results; points adjustments as published in the season revision",
     "source": {
      "id": "ofb-data-1.24.6",
      "ref": "data-1.24.6 (99fcbb6), match table match/match.215661ea.parquet"
@@ -33563,6 +33594,15 @@
        3138647
       ]
      },
+     "adjustments": {
+      "document": {
+       "id": "markets-input:wikipedia-season-tables",
+       "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
+       "sha256": "9ba0bffa94ddd2f69b536efa6ad6afc87c3e611e3c5325e40e7782d621d622ea"
+      },
+      "page": "wikipedia:en:2016–17 Serie A@1385004598",
+      "items": []
+     },
      "transformation": "league table: FIGC NOIF art. 51 (lanova/cases/ranking.js): points, head-to-head points and goal difference when complete, goal difference, goals scored; drawing of lots / play-off not in the data → shared positions (lanova/markets/standings.js, rule \"figc\") over the listed results"
     }
    },
@@ -33850,12 +33890,15 @@
     }
    ],
    "crossCheck": {
-    "status": "not available",
-    "reason": "season revision not retrieved"
+    "status": "agrees",
+    "document": "wikipedia:en:2016–17 Serie A@1385004598",
+    "rowsCompared": 20,
+    "rowsAgree": 20,
+    "mismatches": []
    },
    "movements": {
     "status": "derived",
-    "method": "clubs of 2016/17 not in 2015/16 (entered) and the reverse (left), from the release's results",
+    "method": "clubs of 2016/17 not in 2015/16 (entered) and the reverse (left), from the season results",
     "entered": [
      {
       "club": "it-cagliari-calcio",
@@ -33913,7 +33956,7 @@
     "wikipedia": 0
    },
    "licence": "CC0 1.0",
-   "note": "points deductions not verified (season revision not retrieved): computed from results only",
+   "note": "points deductions not verified (no sports table in the revision): computed from results only",
    "provenance": {
     "metric": "league table",
     "value": "380 results",
@@ -34620,12 +34663,13 @@
     }
    ],
    "crossCheck": {
-    "status": "not available",
-    "reason": "season revision not retrieved"
+    "status": "not compared",
+    "reason": "no sports table in the revision",
+    "document": "wikipedia:en:2017–18 Serie A@1383809025"
    },
    "movements": {
     "status": "derived",
-    "method": "clubs of 2017/18 not in 2016/17 (entered) and the reverse (left), from the release's results",
+    "method": "clubs of 2017/18 not in 2016/17 (entered) and the reverse (left), from the season results",
     "entered": [
      {
       "club": null,
@@ -34683,7 +34727,7 @@
     "wikipedia": 0
    },
    "licence": "CC0 1.0",
-   "note": "points deductions not verified (season revision not retrieved): computed from results only",
+   "note": "points deductions not verified (no sports table in the revision): computed from results only",
    "provenance": {
     "metric": "league table",
     "value": "380 results",
@@ -35390,12 +35434,13 @@
     }
    ],
    "crossCheck": {
-    "status": "not available",
-    "reason": "season revision not retrieved"
+    "status": "not compared",
+    "reason": "no sports table in the revision",
+    "document": "wikipedia:en:2018–19 Serie A@1380540864"
    },
    "movements": {
     "status": "derived",
-    "method": "clubs of 2018/19 not in 2017/18 (entered) and the reverse (left), from the release's results",
+    "method": "clubs of 2018/19 not in 2017/18 (entered) and the reverse (left), from the season results",
     "entered": [
      {
       "club": null,
@@ -35453,7 +35498,7 @@
     "wikipedia": 0
    },
    "licence": "CC0 1.0",
-   "note": "points deductions not verified (season revision not retrieved): computed from results only",
+   "note": "points deductions not verified (no sports table in the revision): computed from results only",
    "provenance": {
     "metric": "league table",
     "value": "380 results",
@@ -36160,12 +36205,13 @@
     }
    ],
    "crossCheck": {
-    "status": "not available",
-    "reason": "season revision not retrieved"
+    "status": "not compared",
+    "reason": "no sports table in the revision",
+    "document": "wikipedia:en:2019–20 Serie A@1375932850"
    },
    "movements": {
     "status": "derived",
-    "method": "clubs of 2019/20 not in 2018/19 (entered) and the reverse (left), from the release's results",
+    "method": "clubs of 2019/20 not in 2018/19 (entered) and the reverse (left), from the season results",
     "entered": [
      {
       "club": null,
@@ -36223,7 +36269,7 @@
     "wikipedia": 0
    },
    "licence": "CC0 1.0",
-   "note": "points deductions not verified (season revision not retrieved): computed from results only",
+   "note": "points deductions not verified (no sports table in the revision): computed from results only",
    "provenance": {
     "metric": "league table",
     "value": "380 results",
@@ -36930,12 +36976,13 @@
     }
    ],
    "crossCheck": {
-    "status": "not available",
-    "reason": "season revision not retrieved"
+    "status": "not compared",
+    "reason": "no sports table in the revision",
+    "document": "wikipedia:en:2020–21 Serie A@1375819828"
    },
    "movements": {
     "status": "derived",
-    "method": "clubs of 2020/21 not in 2019/20 (entered) and the reverse (left), from the release's results",
+    "method": "clubs of 2020/21 not in 2019/20 (entered) and the reverse (left), from the season results",
     "entered": [
      {
       "club": null,
@@ -36993,7 +37040,7 @@
     "wikipedia": 0
    },
    "licence": "CC0 1.0",
-   "note": "points deductions not verified (season revision not retrieved): computed from results only",
+   "note": "points deductions not verified (no sports table in the revision): computed from results only",
    "provenance": {
     "metric": "league table",
     "value": "380 results",
@@ -37700,12 +37747,13 @@
     }
    ],
    "crossCheck": {
-    "status": "not available",
-    "reason": "season revision not retrieved"
+    "status": "not compared",
+    "reason": "no sports table in the revision",
+    "document": "wikipedia:en:2021–22 Serie A@1376310118"
    },
    "movements": {
     "status": "derived",
-    "method": "clubs of 2021/22 not in 2020/21 (entered) and the reverse (left), from the release's results",
+    "method": "clubs of 2021/22 not in 2020/21 (entered) and the reverse (left), from the season results",
     "entered": [
      {
       "club": null,
@@ -37763,7 +37811,7 @@
     "wikipedia": 0
    },
    "licence": "CC0 1.0",
-   "note": "points deductions not verified (season revision not retrieved): computed from results only",
+   "note": "points deductions not verified (no sports table in the revision): computed from results only",
    "provenance": {
     "metric": "league table",
     "value": "380 results",
@@ -38470,12 +38518,13 @@
     }
    ],
    "crossCheck": {
-    "status": "not available",
-    "reason": "season revision not retrieved"
+    "status": "not compared",
+    "reason": "no sports table in the revision",
+    "document": "wikipedia:en:2022–23 Serie A@1372820637"
    },
    "movements": {
     "status": "derived",
-    "method": "clubs of 2022/23 not in 2021/22 (entered) and the reverse (left), from the release's results",
+    "method": "clubs of 2022/23 not in 2021/22 (entered) and the reverse (left), from the season results",
     "entered": [
      {
       "club": "it-a-c-monza",
@@ -38533,7 +38582,7 @@
     "wikipedia": 0
    },
    "licence": "CC0 1.0",
-   "note": "points deductions not verified (season revision not retrieved): computed from results only",
+   "note": "points deductions not verified (no sports table in the revision): computed from results only",
    "provenance": {
     "metric": "league table",
     "value": "380 results",
@@ -39240,12 +39289,13 @@
     }
    ],
    "crossCheck": {
-    "status": "not available",
-    "reason": "season revision not retrieved"
+    "status": "not compared",
+    "reason": "no sports table in the revision",
+    "document": "wikipedia:en:2023–24 Serie A@1377576935"
    },
    "movements": {
     "status": "derived",
-    "method": "clubs of 2023/24 not in 2022/23 (entered) and the reverse (left), from the release's results",
+    "method": "clubs of 2023/24 not in 2022/23 (entered) and the reverse (left), from the season results",
     "entered": [
      {
       "club": "it-cagliari-calcio",
@@ -39303,13 +39353,13 @@
     "wikipedia": 10
    },
    "licence": "CC BY-SA 4.0",
-   "note": "points deductions not verified (no sports table in the revision): computed from results only",
+   "note": "no points adjustment in wikipedia:en:Template:2024–25 Serie A table@1385843231",
    "provenance": {
     "metric": "league table",
     "value": "380 results",
     "nature": "DERIVED",
     "quality": "SINGLE_SOURCE",
-    "method": "FIGC NOIF art. 51 (lanova/cases/ranking.js): points, head-to-head points and goal difference when complete, goal difference, goals scored; drawing of lots / play-off not in the data → shared positions; computed by LANOVA from match results; points deductions not verified for this season",
+    "method": "FIGC NOIF art. 51 (lanova/cases/ranking.js): points, head-to-head points and goal difference when complete, goal difference, goals scored; drawing of lots / play-off not in the data → shared positions; computed by LANOVA from match results; points adjustments as published in the season revision",
     "source": {
      "id": "ofb-data-1.24.6",
      "ref": "data-1.24.6 (99fcbb6), match table match/match.215661ea.parquet"
@@ -39725,12 +39775,12 @@
      },
      "supporting": {
       "path": "lanova/markets/data/inputs/wikipedia-results-evidence.json",
-      "sha256": "c58e15e25197a26393654207f2fb9dda7d17febb7bae35b38ee4a4ff0722ab40",
+      "sha256": "fcc23e95b22ce891c9d74cc3370f74fc44a282c24349f909f31497b13985dbec",
       "documents": [
        {
-        "id": "wikipedia:en:2026–27 Bundesliga@1387133088",
-        "url": "https://en.wikipedia.org/w/index.php?oldid=1387133088",
-        "wikitextSha256": "d136de93a4ceb3242235b882cc6629bcf98c93d7831e777b6c17fdac52edb2d3"
+        "id": "wikipedia:en:Template:2026–27 Bundesliga table@1387131906",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1387131906",
+        "wikitextSha256": "49b6e8d2a0bfa7eff5f06fdf1d80b5a1744fb0cc4540b445e1f364a6bd2a3f7a"
        },
        {
         "id": "wikipedia:en:2026–27 Premier League@1387135459",
@@ -39759,6 +39809,15 @@
        }
       ],
       "rows": 10
+     },
+     "adjustments": {
+      "document": {
+       "id": "markets-input:wikipedia-season-tables",
+       "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
+       "sha256": "9ba0bffa94ddd2f69b536efa6ad6afc87c3e611e3c5325e40e7782d621d622ea"
+      },
+      "page": "wikipedia:en:Template:2024–25 Serie A table@1385843231",
+      "items": []
      },
      "transformation": "league table: FIGC NOIF art. 51 (lanova/cases/ranking.js): points, head-to-head points and goal difference when complete, goal difference, goals scored; drawing of lots / play-off not in the data → shared positions (lanova/markets/standings.js, rule \"figc\") over the listed results"
     }
@@ -40047,13 +40106,15 @@
     }
    ],
    "crossCheck": {
-    "status": "not compared",
-    "reason": "no sports table in the revision",
-    "document": "wikipedia:en:2024–25 Serie A@1386880712"
+    "status": "agrees",
+    "document": "wikipedia:en:Template:2024–25 Serie A table@1385843231",
+    "rowsCompared": 20,
+    "rowsAgree": 20,
+    "mismatches": []
    },
    "movements": {
     "status": "derived",
-    "method": "clubs of 2024/25 not in 2023/24 (entered) and the reverse (left), from the release's results",
+    "method": "clubs of 2024/25 not in 2023/24 (entered) and the reverse (left), from the season results",
     "entered": [
      {
       "club": "it-como-1907",
@@ -40111,7 +40172,7 @@
     "wikipedia": 0
    },
    "licence": "CC0 1.0",
-   "note": "points deductions not verified (season revision not retrieved): computed from results only",
+   "note": "points deductions not verified (no sports table in the revision): computed from results only",
    "provenance": {
     "metric": "league table",
     "value": "380 results",
@@ -40818,12 +40879,13 @@
     }
    ],
    "crossCheck": {
-    "status": "not available",
-    "reason": "season revision not retrieved"
+    "status": "not compared",
+    "reason": "no sports table in the revision",
+    "document": "wikipedia:en:2025–26 Serie A@1384111201"
    },
    "movements": {
     "status": "derived",
-    "method": "clubs of 2025/26 not in 2024/25 (entered) and the reverse (left), from the release's results",
+    "method": "clubs of 2025/26 not in 2024/25 (entered) and the reverse (left), from the season results",
     "entered": [
      {
       "club": null,
@@ -41042,12 +41104,12 @@
      },
      "supporting": {
       "path": "lanova/markets/data/inputs/wikipedia-results-evidence.json",
-      "sha256": "c58e15e25197a26393654207f2fb9dda7d17febb7bae35b38ee4a4ff0722ab40",
+      "sha256": "fcc23e95b22ce891c9d74cc3370f74fc44a282c24349f909f31497b13985dbec",
       "documents": [
        {
-        "id": "wikipedia:en:2026–27 Bundesliga@1387133088",
-        "url": "https://en.wikipedia.org/w/index.php?oldid=1387133088",
-        "wikitextSha256": "d136de93a4ceb3242235b882cc6629bcf98c93d7831e777b6c17fdac52edb2d3"
+        "id": "wikipedia:en:Template:2026–27 Bundesliga table@1387131906",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1387131906",
+        "wikitextSha256": "49b6e8d2a0bfa7eff5f06fdf1d80b5a1744fb0cc4540b445e1f364a6bd2a3f7a"
        },
        {
         "id": "wikipedia:en:2026–27 Premier League@1387135459",
@@ -41081,7 +41143,7 @@
       "document": {
        "id": "markets-input:wikipedia-season-tables",
        "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
-       "sha256": "09af77b2dcafc5f9920415a245c3bcb1f0fce9b259d8a84b3509b86875fe5de6"
+       "sha256": "9ba0bffa94ddd2f69b536efa6ad6afc87c3e611e3c5325e40e7782d621d622ea"
       },
       "page": "wikipedia:en:2026–27 Serie A@1387224122",
       "items": []
@@ -41379,7 +41441,7 @@
    },
    "movements": {
     "status": "derived",
-    "method": "clubs of 2026/27 not in 2025/26 (entered) and the reverse (left), from the release's results",
+    "method": "clubs of 2026/27 not in 2025/26 (entered) and the reverse (left), from the season results",
     "entered": [
      {
       "club": "it-a-c-monza",
@@ -42033,7 +42095,7 @@
       "document": {
        "id": "markets-input:wikipedia-season-tables",
        "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
-       "sha256": "09af77b2dcafc5f9920415a245c3bcb1f0fce9b259d8a84b3509b86875fe5de6"
+       "sha256": "9ba0bffa94ddd2f69b536efa6ad6afc87c3e611e3c5325e40e7782d621d622ea"
       },
       "page": "wikipedia:en:2012–13 Football League Championship@1374527595",
       "items": []
@@ -42403,13 +42465,13 @@
     "wikipedia": 0
    },
    "licence": "CC0 1.0",
-   "note": "points deductions not verified (season revision not retrieved): computed from results only",
+   "note": "no points adjustment in wikipedia:en:2013–14 Football League Championship@1386679670",
    "provenance": {
     "metric": "league table",
     "value": "552 results",
     "nature": "DERIVED",
     "quality": "SINGLE_SOURCE",
-    "method": "points, goal difference, goals scored; clubs still level share positions (head-to-head and play-off not applied); computed by LANOVA from match results; points deductions not verified for this season",
+    "method": "points, goal difference, goals scored; clubs still level share positions (head-to-head and play-off not applied); computed by LANOVA from match results; points adjustments as published in the season revision",
     "source": {
      "id": "ofb-data-1.24.6",
      "ref": "data-1.24.6 (99fcbb6), match table match/match.215661ea.parquet"
@@ -42995,6 +43057,15 @@
        3120606
       ]
      },
+     "adjustments": {
+      "document": {
+       "id": "markets-input:wikipedia-season-tables",
+       "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
+       "sha256": "9ba0bffa94ddd2f69b536efa6ad6afc87c3e611e3c5325e40e7782d621d622ea"
+      },
+      "page": "wikipedia:en:2013–14 Football League Championship@1386679670",
+      "items": []
+     },
      "transformation": "league table: points, goal difference, goals scored; clubs still level share positions (head-to-head and play-off not applied) (lanova/markets/standings.js, rule \"points-gd-gf\") over the listed results"
     }
    },
@@ -43338,12 +43409,15 @@
     }
    ],
    "crossCheck": {
-    "status": "not available",
-    "reason": "season revision not retrieved"
+    "status": "agrees",
+    "document": "wikipedia:en:2013–14 Football League Championship@1386679670",
+    "rowsCompared": 24,
+    "rowsAgree": 24,
+    "mismatches": []
    },
    "movements": {
     "status": "derived",
-    "method": "clubs of 2013/14 not in 2012/13 (entered) and the reverse (left), from the release's results; en-premier-league checked for the direction",
+    "method": "clubs of 2013/14 not in 2012/13 (entered) and the reverse (left), from the season results; en-premier-league checked for the direction",
     "entered": [
      {
       "club": "en-bournemouth",
@@ -43437,13 +43511,13 @@
     "wikipedia": 0
    },
    "licence": "CC0 1.0",
-   "note": "points deductions not verified (season revision not retrieved): computed from results only",
+   "note": "no points adjustment in wikipedia:en:2014–15 Football League Championship@1386681694",
    "provenance": {
     "metric": "league table",
     "value": "552 results",
     "nature": "DERIVED",
     "quality": "SINGLE_SOURCE",
-    "method": "points, goal difference, goals scored; clubs still level share positions (head-to-head and play-off not applied); computed by LANOVA from match results; points deductions not verified for this season",
+    "method": "points, goal difference, goals scored; clubs still level share positions (head-to-head and play-off not applied); computed by LANOVA from match results; points adjustments as published in the season revision",
     "source": {
      "id": "ofb-data-1.24.6",
      "ref": "data-1.24.6 (99fcbb6), match table match/match.215661ea.parquet"
@@ -44029,6 +44103,15 @@
        3125431
       ]
      },
+     "adjustments": {
+      "document": {
+       "id": "markets-input:wikipedia-season-tables",
+       "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
+       "sha256": "9ba0bffa94ddd2f69b536efa6ad6afc87c3e611e3c5325e40e7782d621d622ea"
+      },
+      "page": "wikipedia:en:2014–15 Football League Championship@1386681694",
+      "items": []
+     },
      "transformation": "league table: points, goal difference, goals scored; clubs still level share positions (head-to-head and play-off not applied) (lanova/markets/standings.js, rule \"points-gd-gf\") over the listed results"
     }
    },
@@ -44372,12 +44455,28 @@
     }
    ],
    "crossCheck": {
-    "status": "not available",
-    "reason": "season revision not retrieved"
+    "status": "differences",
+    "document": "wikipedia:en:2014–15 Football League Championship@1386681694",
+    "rowsCompared": 24,
+    "rowsAgree": 22,
+    "mismatches": [
+     {
+      "club": "Brighton & Hove Albion F.C.",
+      "field": "position",
+      "published": 20,
+      "computed": 21
+     },
+     {
+      "club": "Rotherham United F.C.",
+      "field": "position",
+      "published": 21,
+      "computed": 20
+     }
+    ]
    },
    "movements": {
     "status": "derived",
-    "method": "clubs of 2014/15 not in 2013/14 (entered) and the reverse (left), from the release's results; en-premier-league checked for the direction",
+    "method": "clubs of 2014/15 not in 2013/14 (entered) and the reverse (left), from the season results; en-premier-league checked for the direction",
     "entered": [
      {
       "club": "en-brentford",
@@ -44471,13 +44570,13 @@
     "wikipedia": 0
    },
    "licence": "CC0 1.0",
-   "note": "points deductions not verified (season revision not retrieved): computed from results only",
+   "note": "no points adjustment in wikipedia:en:2015–16 Football League Championship@1383808343",
    "provenance": {
     "metric": "league table",
     "value": "552 results",
     "nature": "DERIVED",
     "quality": "SINGLE_SOURCE",
-    "method": "points, goal difference, goals scored; clubs still level share positions (head-to-head and play-off not applied); computed by LANOVA from match results; points deductions not verified for this season",
+    "method": "points, goal difference, goals scored; clubs still level share positions (head-to-head and play-off not applied); computed by LANOVA from match results; points adjustments as published in the season revision",
     "source": {
      "id": "ofb-data-1.24.6",
      "ref": "data-1.24.6 (99fcbb6), match table match/match.215661ea.parquet"
@@ -45063,6 +45162,15 @@
        3131022
       ]
      },
+     "adjustments": {
+      "document": {
+       "id": "markets-input:wikipedia-season-tables",
+       "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
+       "sha256": "9ba0bffa94ddd2f69b536efa6ad6afc87c3e611e3c5325e40e7782d621d622ea"
+      },
+      "page": "wikipedia:en:2015–16 Football League Championship@1383808343",
+      "items": []
+     },
      "transformation": "league table: points, goal difference, goals scored; clubs still level share positions (head-to-head and play-off not applied) (lanova/markets/standings.js, rule \"points-gd-gf\") over the listed results"
     }
    },
@@ -45406,12 +45514,15 @@
     }
    ],
    "crossCheck": {
-    "status": "not available",
-    "reason": "season revision not retrieved"
+    "status": "agrees",
+    "document": "wikipedia:en:2015–16 Football League Championship@1383808343",
+    "rowsCompared": 24,
+    "rowsAgree": 24,
+    "mismatches": []
    },
    "movements": {
     "status": "derived",
-    "method": "clubs of 2015/16 not in 2014/15 (entered) and the reverse (left), from the release's results; en-premier-league checked for the direction",
+    "method": "clubs of 2015/16 not in 2014/15 (entered) and the reverse (left), from the season results; en-premier-league checked for the direction",
     "entered": [
      {
       "club": "en-bristol-city",
@@ -45557,13 +45668,13 @@
     "wikipedia": 0
    },
    "licence": "CC0 1.0",
-   "note": "points deductions not verified (season revision not retrieved): computed from results only",
+   "note": "points adjustments applied: Birmingham City F.C. -9 (wikipedia:en:2018–19 EFL Championship@1372863678)",
    "provenance": {
     "metric": "league table",
     "value": "552 results",
     "nature": "DERIVED",
     "quality": "SINGLE_SOURCE",
-    "method": "points, goal difference, goals scored; clubs still level share positions (head-to-head and play-off not applied); computed by LANOVA from match results; points deductions not verified for this season",
+    "method": "points, goal difference, goals scored; clubs still level share positions (head-to-head and play-off not applied); computed by LANOVA from match results; points adjustments as published in the season revision",
     "source": {
      "id": "ofb-data-1.24.6",
      "ref": "data-1.24.6 (99fcbb6), match table match/match.215661ea.parquet"
@@ -46149,7 +46260,22 @@
        3144469
       ]
      },
-     "transformation": "league table: points, goal difference, goals scored; clubs still level share positions (head-to-head and play-off not applied) (lanova/markets/standings.js, rule \"points-gd-gf\") over the listed results"
+     "adjustments": {
+      "document": {
+       "id": "markets-input:wikipedia-season-tables",
+       "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
+       "sha256": "9ba0bffa94ddd2f69b536efa6ad6afc87c3e611e3c5325e40e7782d621d622ea"
+      },
+      "page": "wikipedia:en:2018–19 EFL Championship@1372863678",
+      "items": [
+       {
+        "club": "Birmingham City F.C.",
+        "points": -9,
+        "locator": "adjust_points_BIR"
+       }
+      ]
+     },
+     "transformation": "league table: points, goal difference, goals scored; clubs still level share positions (head-to-head and play-off not applied) (lanova/markets/standings.js, rule \"points-gd-gf\") over the listed results, with the listed points adjustments"
     }
    },
    "unresolved": [],
@@ -46337,23 +46463,9 @@
      "points": 62
     },
     {
-     "club": "en-birmingham-city",
-     "name": "Birmingham City F.C.",
-     "position": 14,
-     "sharedPositions": null,
-     "played": 46,
-     "won": 14,
-     "drawn": 19,
-     "lost": 13,
-     "goalsFor": 64,
-     "goalsAgainst": 58,
-     "goalDifference": 6,
-     "points": 61
-    },
-    {
      "club": "en-preston-north-end",
      "name": "Preston North End F.C.",
-     "position": 15,
+     "position": 14,
      "sharedPositions": null,
      "played": 46,
      "won": 16,
@@ -46367,7 +46479,7 @@
     {
      "club": "en-blackburn-rovers",
      "name": "Blackburn Rovers F.C.",
-     "position": 16,
+     "position": 15,
      "sharedPositions": null,
      "played": 46,
      "won": 16,
@@ -46381,7 +46493,7 @@
     {
      "club": "en-stoke-city",
      "name": "Stoke City F.C.",
-     "position": 17,
+     "position": 16,
      "sharedPositions": null,
      "played": 46,
      "won": 11,
@@ -46391,6 +46503,21 @@
      "goalsAgainst": 52,
      "goalDifference": -7,
      "points": 55
+    },
+    {
+     "club": "en-birmingham-city",
+     "name": "Birmingham City F.C.",
+     "position": 17,
+     "sharedPositions": null,
+     "played": 46,
+     "won": 14,
+     "drawn": 19,
+     "lost": 13,
+     "goalsFor": 64,
+     "goalsAgainst": 58,
+     "goalDifference": 6,
+     "points": 52,
+     "pointsAdjustment": -9
     },
     {
      "club": null,
@@ -46492,8 +46619,11 @@
     }
    ],
    "crossCheck": {
-    "status": "not available",
-    "reason": "season revision not retrieved"
+    "status": "agrees",
+    "document": "wikipedia:en:2018–19 EFL Championship@1372863678",
+    "rowsCompared": 24,
+    "rowsAgree": 24,
+    "mismatches": []
    },
    "movements": {
     "status": "not available",
@@ -46515,13 +46645,13 @@
     "wikipedia": 0
    },
    "licence": "CC0 1.0",
-   "note": "points deductions not verified (season revision not retrieved): computed from results only",
+   "note": "points adjustments applied: Wigan Athletic F.C. -12 (wikipedia:en:2019–20 EFL Championship@1383879356)",
    "provenance": {
     "metric": "league table",
     "value": "552 results",
     "nature": "DERIVED",
     "quality": "SINGLE_SOURCE",
-    "method": "points, goal difference, goals scored; clubs still level share positions (head-to-head and play-off not applied); computed by LANOVA from match results; points deductions not verified for this season",
+    "method": "points, goal difference, goals scored; clubs still level share positions (head-to-head and play-off not applied); computed by LANOVA from match results; points adjustments as published in the season revision",
     "source": {
      "id": "ofb-data-1.24.6",
      "ref": "data-1.24.6 (99fcbb6), match table match/match.215661ea.parquet"
@@ -47107,7 +47237,22 @@
        3152034
       ]
      },
-     "transformation": "league table: points, goal difference, goals scored; clubs still level share positions (head-to-head and play-off not applied) (lanova/markets/standings.js, rule \"points-gd-gf\") over the listed results"
+     "adjustments": {
+      "document": {
+       "id": "markets-input:wikipedia-season-tables",
+       "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
+       "sha256": "9ba0bffa94ddd2f69b536efa6ad6afc87c3e611e3c5325e40e7782d621d622ea"
+      },
+      "page": "wikipedia:en:2019–20 EFL Championship@1383879356",
+      "items": [
+       {
+        "club": "Wigan Athletic F.C.",
+        "points": -12,
+        "locator": "adjust_points_WIG"
+       }
+      ]
+     },
+     "transformation": "league table: points, goal difference, goals scored; clubs still level share positions (head-to-head and play-off not applied) (lanova/markets/standings.js, rule \"points-gd-gf\") over the listed results, with the listed points adjustments"
     }
    },
    "unresolved": [],
@@ -47281,23 +47426,9 @@
      "points": 63
     },
     {
-     "club": null,
-     "name": "Wigan Athletic F.C.",
-     "position": 13,
-     "sharedPositions": null,
-     "played": 46,
-     "won": 15,
-     "drawn": 14,
-     "lost": 17,
-     "goalsFor": 57,
-     "goalsAgainst": 56,
-     "goalDifference": 1,
-     "points": 59
-    },
-    {
      "club": "en-queens-park-rangers",
      "name": "Queens Park Rangers F.C.",
-     "position": 14,
+     "position": 13,
      "sharedPositions": null,
      "played": 46,
      "won": 16,
@@ -47311,7 +47442,7 @@
     {
      "club": null,
      "name": "Reading F.C.",
-     "position": 15,
+     "position": 14,
      "sharedPositions": null,
      "played": 46,
      "won": 15,
@@ -47325,7 +47456,7 @@
     {
      "club": "en-stoke-city",
      "name": "Stoke City F.C.",
-     "position": 16,
+     "position": 15,
      "sharedPositions": null,
      "played": 46,
      "won": 16,
@@ -47339,7 +47470,7 @@
     {
      "club": null,
      "name": "Sheffield Wednesday F.C.",
-     "position": 17,
+     "position": 16,
      "sharedPositions": null,
      "played": 46,
      "won": 15,
@@ -47353,7 +47484,7 @@
     {
      "club": "en-middlesbrough",
      "name": "Middlesbrough F.C.",
-     "position": 18,
+     "position": 17,
      "sharedPositions": null,
      "played": 46,
      "won": 13,
@@ -47367,7 +47498,7 @@
     {
      "club": null,
      "name": "Huddersfield Town A.F.C.",
-     "position": 19,
+     "position": 18,
      "sharedPositions": null,
      "played": 46,
      "won": 13,
@@ -47381,7 +47512,7 @@
     {
      "club": null,
      "name": "Luton Town F.C.",
-     "position": 20,
+     "position": 19,
      "sharedPositions": null,
      "played": 46,
      "won": 14,
@@ -47395,7 +47526,7 @@
     {
      "club": "en-birmingham-city",
      "name": "Birmingham City F.C.",
-     "position": 21,
+     "position": 20,
      "sharedPositions": null,
      "played": 46,
      "won": 12,
@@ -47409,7 +47540,7 @@
     {
      "club": null,
      "name": "Barnsley F.C.",
-     "position": 22,
+     "position": 21,
      "sharedPositions": null,
      "played": 46,
      "won": 12,
@@ -47423,7 +47554,7 @@
     {
      "club": "en-charlton-athletic",
      "name": "Charlton Athletic F.C.",
-     "position": 23,
+     "position": 22,
      "sharedPositions": null,
      "played": 46,
      "won": 12,
@@ -47433,6 +47564,21 @@
      "goalsAgainst": 65,
      "goalDifference": -15,
      "points": 48
+    },
+    {
+     "club": null,
+     "name": "Wigan Athletic F.C.",
+     "position": 23,
+     "sharedPositions": null,
+     "played": 46,
+     "won": 15,
+     "drawn": 14,
+     "lost": 17,
+     "goalsFor": 57,
+     "goalsAgainst": 56,
+     "goalDifference": 1,
+     "points": 47,
+     "pointsAdjustment": -12
     },
     {
      "club": "en-hull-city",
@@ -47450,12 +47596,15 @@
     }
    ],
    "crossCheck": {
-    "status": "not available",
-    "reason": "season revision not retrieved"
+    "status": "agrees",
+    "document": "wikipedia:en:2019–20 EFL Championship@1383879356",
+    "rowsCompared": 24,
+    "rowsAgree": 24,
+    "mismatches": []
    },
    "movements": {
     "status": "derived",
-    "method": "clubs of 2019/20 not in 2018/19 (entered) and the reverse (left), from the release's results; en-premier-league checked for the direction",
+    "method": "clubs of 2019/20 not in 2018/19 (entered) and the reverse (left), from the season results; en-premier-league checked for the direction",
     "entered": [
      {
       "club": null,
@@ -47549,13 +47698,13 @@
     "wikipedia": 0
    },
    "licence": "CC0 1.0",
-   "note": "points deductions not verified (season revision not retrieved): computed from results only",
+   "note": "points adjustments applied: Sheffield Wednesday F.C. -6 (wikipedia:en:2020–21 EFL Championship@1358361717)",
    "provenance": {
     "metric": "league table",
     "value": "552 results",
     "nature": "DERIVED",
     "quality": "SINGLE_SOURCE",
-    "method": "points, goal difference, goals scored; clubs still level share positions (head-to-head and play-off not applied); computed by LANOVA from match results; points deductions not verified for this season",
+    "method": "points, goal difference, goals scored; clubs still level share positions (head-to-head and play-off not applied); computed by LANOVA from match results; points adjustments as published in the season revision",
     "source": {
      "id": "ofb-data-1.24.6",
      "ref": "data-1.24.6 (99fcbb6), match table match/match.215661ea.parquet"
@@ -48141,7 +48290,22 @@
        3159570
       ]
      },
-     "transformation": "league table: points, goal difference, goals scored; clubs still level share positions (head-to-head and play-off not applied) (lanova/markets/standings.js, rule \"points-gd-gf\") over the listed results"
+     "adjustments": {
+      "document": {
+       "id": "markets-input:wikipedia-season-tables",
+       "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
+       "sha256": "9ba0bffa94ddd2f69b536efa6ad6afc87c3e611e3c5325e40e7782d621d622ea"
+      },
+      "page": "wikipedia:en:2020–21 EFL Championship@1358361717",
+      "items": [
+       {
+        "club": "Sheffield Wednesday F.C.",
+        "points": -6,
+        "locator": "adjust_points_SHW"
+       }
+      ]
+     },
+     "transformation": "league table: points, goal difference, goals scored; clubs still level share positions (head-to-head and play-off not applied) (lanova/markets/standings.js, rule \"points-gd-gf\") over the listed results, with the listed points adjustments"
     }
    },
    "unresolved": [],
@@ -48427,23 +48591,9 @@
      "points": 49
     },
     {
-     "club": null,
-     "name": "Sheffield Wednesday F.C.",
-     "position": 21,
-     "sharedPositions": null,
-     "played": 46,
-     "won": 12,
-     "drawn": 11,
-     "lost": 23,
-     "goalsFor": 40,
-     "goalsAgainst": 61,
-     "goalDifference": -21,
-     "points": 47
-    },
-    {
      "club": "en-derby-county",
      "name": "Derby County F.C.",
-     "position": 22,
+     "position": 21,
      "sharedPositions": null,
      "played": 46,
      "won": 11,
@@ -48457,7 +48607,7 @@
     {
      "club": null,
      "name": "Wycombe Wanderers F.C.",
-     "position": 23,
+     "position": 22,
      "sharedPositions": null,
      "played": 46,
      "won": 11,
@@ -48471,7 +48621,7 @@
     {
      "club": null,
      "name": "Rotherham United F.C.",
-     "position": 24,
+     "position": 23,
      "sharedPositions": null,
      "played": 46,
      "won": 11,
@@ -48481,15 +48631,33 @@
      "goalsAgainst": 60,
      "goalDifference": -16,
      "points": 42
+    },
+    {
+     "club": null,
+     "name": "Sheffield Wednesday F.C.",
+     "position": 24,
+     "sharedPositions": null,
+     "played": 46,
+     "won": 12,
+     "drawn": 11,
+     "lost": 23,
+     "goalsFor": 40,
+     "goalsAgainst": 61,
+     "goalDifference": -21,
+     "points": 41,
+     "pointsAdjustment": -6
     }
    ],
    "crossCheck": {
-    "status": "not available",
-    "reason": "season revision not retrieved"
+    "status": "agrees",
+    "document": "wikipedia:en:2020–21 EFL Championship@1358361717",
+    "rowsCompared": 24,
+    "rowsAgree": 24,
+    "mismatches": []
    },
    "movements": {
     "status": "derived",
-    "method": "clubs of 2020/21 not in 2019/20 (entered) and the reverse (left), from the release's results; en-premier-league checked for the direction",
+    "method": "clubs of 2020/21 not in 2019/20 (entered) and the reverse (left), from the season results; en-premier-league checked for the direction",
     "entered": [
      {
       "club": "en-bournemouth",
@@ -48583,13 +48751,13 @@
     "wikipedia": 0
    },
    "licence": "CC0 1.0",
-   "note": "5 play-off match(es) excluded from the league table; points deductions not verified (season revision not retrieved): computed from results only",
+   "note": "5 play-off match(es) excluded from the league table; points adjustments applied: Reading F.C. -6, Derby County F.C. -21 (wikipedia:en:2021–22 EFL Championship@1358361756)",
    "provenance": {
     "metric": "league table",
     "value": "552 results",
     "nature": "DERIVED",
     "quality": "SINGLE_SOURCE",
-    "method": "points, goal difference, goals scored; clubs still level share positions (head-to-head and play-off not applied); computed by LANOVA from match results; points deductions not verified for this season",
+    "method": "points, goal difference, goals scored; clubs still level share positions (head-to-head and play-off not applied); computed by LANOVA from match results; points adjustments as published in the season revision",
     "source": {
      "id": "ofb-data-1.24.6",
      "ref": "data-1.24.6 (99fcbb6), match table match/match.215661ea.parquet"
@@ -49175,7 +49343,27 @@
        3167159
       ]
      },
-     "transformation": "league table: points, goal difference, goals scored; clubs still level share positions (head-to-head and play-off not applied) (lanova/markets/standings.js, rule \"points-gd-gf\") over the listed results"
+     "adjustments": {
+      "document": {
+       "id": "markets-input:wikipedia-season-tables",
+       "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
+       "sha256": "9ba0bffa94ddd2f69b536efa6ad6afc87c3e611e3c5325e40e7782d621d622ea"
+      },
+      "page": "wikipedia:en:2021–22 EFL Championship@1358361756",
+      "items": [
+       {
+        "club": "Reading F.C.",
+        "points": -6,
+        "locator": "adjust_points_REA"
+       },
+       {
+        "club": "Derby County F.C.",
+        "points": -21,
+        "locator": "adjust_points_DER"
+       }
+      ]
+     },
+     "transformation": "league table: points, goal difference, goals scored; clubs still level share positions (head-to-head and play-off not applied) (lanova/markets/standings.js, rule \"points-gd-gf\") over the listed results, with the listed points adjustments"
     }
    },
    "unresolved": [],
@@ -49405,23 +49593,9 @@
      "points": 60
     },
     {
-     "club": "en-derby-county",
-     "name": "Derby County F.C.",
-     "position": 17,
-     "sharedPositions": null,
-     "played": 46,
-     "won": 14,
-     "drawn": 13,
-     "lost": 19,
-     "goalsFor": 45,
-     "goalsAgainst": 53,
-     "goalDifference": -8,
-     "points": 55
-    },
-    {
      "club": "en-bristol-city",
      "name": "Bristol City F.C.",
-     "position": 18,
+     "position": 17,
      "sharedPositions": null,
      "played": 46,
      "won": 15,
@@ -49435,7 +49609,7 @@
     {
      "club": "en-cardiff-city",
      "name": "Cardiff City F.C.",
-     "position": 19,
+     "position": 18,
      "sharedPositions": null,
      "played": 46,
      "won": 15,
@@ -49449,7 +49623,7 @@
     {
      "club": "en-hull-city",
      "name": "Hull City A.F.C.",
-     "position": 20,
+     "position": 19,
      "sharedPositions": null,
      "played": 46,
      "won": 14,
@@ -49463,7 +49637,7 @@
     {
      "club": "en-birmingham-city",
      "name": "Birmingham City F.C.",
-     "position": 21,
+     "position": 20,
      "sharedPositions": null,
      "played": 46,
      "won": 11,
@@ -49477,7 +49651,7 @@
     {
      "club": null,
      "name": "Reading F.C.",
-     "position": 22,
+     "position": 21,
      "sharedPositions": null,
      "played": 46,
      "won": 13,
@@ -49486,12 +49660,13 @@
      "goalsFor": 54,
      "goalsAgainst": 87,
      "goalDifference": -33,
-     "points": 47
+     "points": 41,
+     "pointsAdjustment": -6
     },
     {
      "club": null,
      "name": "Peterborough United F.C.",
-     "position": 23,
+     "position": 22,
      "sharedPositions": null,
      "played": 46,
      "won": 9,
@@ -49501,6 +49676,21 @@
      "goalsAgainst": 87,
      "goalDifference": -44,
      "points": 37
+    },
+    {
+     "club": "en-derby-county",
+     "name": "Derby County F.C.",
+     "position": 23,
+     "sharedPositions": null,
+     "played": 46,
+     "won": 14,
+     "drawn": 13,
+     "lost": 19,
+     "goalsFor": 45,
+     "goalsAgainst": 53,
+     "goalDifference": -8,
+     "points": 34,
+     "pointsAdjustment": -21
     },
     {
      "club": null,
@@ -49518,12 +49708,15 @@
     }
    ],
    "crossCheck": {
-    "status": "not available",
-    "reason": "season revision not retrieved"
+    "status": "agrees",
+    "document": "wikipedia:en:2021–22 EFL Championship@1358361756",
+    "rowsCompared": 24,
+    "rowsAgree": 24,
+    "mismatches": []
    },
    "movements": {
     "status": "derived",
-    "method": "clubs of 2021/22 not in 2020/21 (entered) and the reverse (left), from the release's results; en-premier-league checked for the direction",
+    "method": "clubs of 2021/22 not in 2020/21 (entered) and the reverse (left), from the season results; en-premier-league checked for the direction",
     "entered": [
      {
       "club": null,
@@ -49617,13 +49810,13 @@
     "wikipedia": 0
    },
    "licence": "CC0 1.0",
-   "note": "5 play-off match(es) excluded from the league table; points deductions not verified (season revision not retrieved): computed from results only",
+   "note": "5 play-off match(es) excluded from the league table; points adjustments applied: Reading F.C. -6, Wigan Athletic F.C. -6 (wikipedia:en:2022–23 EFL Championship@1385429981)",
    "provenance": {
     "metric": "league table",
     "value": "552 results",
     "nature": "DERIVED",
     "quality": "SINGLE_SOURCE",
-    "method": "points, goal difference, goals scored; clubs still level share positions (head-to-head and play-off not applied); computed by LANOVA from match results; points deductions not verified for this season",
+    "method": "points, goal difference, goals scored; clubs still level share positions (head-to-head and play-off not applied); computed by LANOVA from match results; points adjustments as published in the season revision",
     "source": {
      "id": "ofb-data-1.24.6",
      "ref": "data-1.24.6 (99fcbb6), match table match/match.215661ea.parquet"
@@ -50209,7 +50402,27 @@
        3170664
       ]
      },
-     "transformation": "league table: points, goal difference, goals scored; clubs still level share positions (head-to-head and play-off not applied) (lanova/markets/standings.js, rule \"points-gd-gf\") over the listed results"
+     "adjustments": {
+      "document": {
+       "id": "markets-input:wikipedia-season-tables",
+       "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
+       "sha256": "9ba0bffa94ddd2f69b536efa6ad6afc87c3e611e3c5325e40e7782d621d622ea"
+      },
+      "page": "wikipedia:en:2022–23 EFL Championship@1385429981",
+      "items": [
+       {
+        "club": "Reading F.C.",
+        "points": -6,
+        "locator": "adjust_points_REA"
+       },
+       {
+        "club": "Wigan Athletic F.C.",
+        "points": -6,
+        "locator": "adjust_points_WIG"
+       }
+      ]
+     },
+     "transformation": "league table: points, goal difference, goals scored; clubs still level share positions (head-to-head and play-off not applied) (lanova/markets/standings.js, rule \"points-gd-gf\") over the listed results, with the listed points adjustments"
     }
    },
    "unresolved": [],
@@ -50481,23 +50694,9 @@
      "points": 50
     },
     {
-     "club": null,
-     "name": "Reading F.C.",
-     "position": 20,
-     "sharedPositions": null,
-     "played": 46,
-     "won": 13,
-     "drawn": 11,
-     "lost": 22,
-     "goalsFor": 46,
-     "goalsAgainst": 68,
-     "goalDifference": -22,
-     "points": 50
-    },
-    {
      "club": "en-queens-park-rangers",
      "name": "Queens Park Rangers F.C.",
-     "position": 21,
+     "position": 20,
      "sharedPositions": null,
      "played": 46,
      "won": 13,
@@ -50511,7 +50710,7 @@
     {
      "club": "en-cardiff-city",
      "name": "Cardiff City F.C.",
-     "position": 22,
+     "position": 21,
      "sharedPositions": null,
      "played": 46,
      "won": 13,
@@ -50524,22 +50723,23 @@
     },
     {
      "club": null,
-     "name": "Wigan Athletic F.C.",
-     "position": 23,
+     "name": "Reading F.C.",
+     "position": 22,
      "sharedPositions": null,
      "played": 46,
-     "won": 10,
-     "drawn": 15,
-     "lost": 21,
-     "goalsFor": 38,
-     "goalsAgainst": 65,
-     "goalDifference": -27,
-     "points": 45
+     "won": 13,
+     "drawn": 11,
+     "lost": 22,
+     "goalsFor": 46,
+     "goalsAgainst": 68,
+     "goalDifference": -22,
+     "points": 44,
+     "pointsAdjustment": -6
     },
     {
      "club": null,
      "name": "Blackpool F.C.",
-     "position": 24,
+     "position": 23,
      "sharedPositions": null,
      "played": 46,
      "won": 11,
@@ -50549,15 +50749,33 @@
      "goalsAgainst": 72,
      "goalDifference": -24,
      "points": 44
+    },
+    {
+     "club": null,
+     "name": "Wigan Athletic F.C.",
+     "position": 24,
+     "sharedPositions": null,
+     "played": 46,
+     "won": 10,
+     "drawn": 15,
+     "lost": 21,
+     "goalsFor": 38,
+     "goalsAgainst": 65,
+     "goalDifference": -27,
+     "points": 39,
+     "pointsAdjustment": -6
     }
    ],
    "crossCheck": {
-    "status": "not available",
-    "reason": "season revision not retrieved"
+    "status": "agrees",
+    "document": "wikipedia:en:2022–23 EFL Championship@1385429981",
+    "rowsCompared": 24,
+    "rowsAgree": 24,
+    "mismatches": []
    },
    "movements": {
     "status": "derived",
-    "method": "clubs of 2022/23 not in 2021/22 (entered) and the reverse (left), from the release's results; en-premier-league checked for the direction",
+    "method": "clubs of 2022/23 not in 2021/22 (entered) and the reverse (left), from the season results; en-premier-league checked for the direction",
     "entered": [
      {
       "club": "en-burnley",
@@ -50651,13 +50869,13 @@
     "wikipedia": 0
    },
    "licence": "CC0 1.0",
-   "note": "5 play-off match(es) excluded from the league table; points deductions not verified (season revision not retrieved): computed from results only",
+   "note": "5 play-off match(es) excluded from the league table; no points adjustment in wikipedia:en:2023–24 EFL Championship@1374030992",
    "provenance": {
     "metric": "league table",
     "value": "552 results",
     "nature": "DERIVED",
     "quality": "SINGLE_SOURCE",
-    "method": "points, goal difference, goals scored; clubs still level share positions (head-to-head and play-off not applied); computed by LANOVA from match results; points deductions not verified for this season",
+    "method": "points, goal difference, goals scored; clubs still level share positions (head-to-head and play-off not applied); computed by LANOVA from match results; points adjustments as published in the season revision",
     "source": {
      "id": "ofb-data-1.24.6",
      "ref": "data-1.24.6 (99fcbb6), match table match/match.215661ea.parquet"
@@ -51243,6 +51461,15 @@
        3174160
       ]
      },
+     "adjustments": {
+      "document": {
+       "id": "markets-input:wikipedia-season-tables",
+       "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
+       "sha256": "9ba0bffa94ddd2f69b536efa6ad6afc87c3e611e3c5325e40e7782d621d622ea"
+      },
+      "page": "wikipedia:en:2023–24 EFL Championship@1374030992",
+      "items": []
+     },
      "transformation": "league table: points, goal difference, goals scored; clubs still level share positions (head-to-head and play-off not applied) (lanova/markets/standings.js, rule \"points-gd-gf\") over the listed results"
     }
    },
@@ -51586,12 +51813,15 @@
     }
    ],
    "crossCheck": {
-    "status": "not available",
-    "reason": "season revision not retrieved"
+    "status": "agrees",
+    "document": "wikipedia:en:2023–24 EFL Championship@1374030992",
+    "rowsCompared": 24,
+    "rowsAgree": 24,
+    "mismatches": []
    },
    "movements": {
     "status": "derived",
-    "method": "clubs of 2023/24 not in 2022/23 (entered) and the reverse (left), from the release's results; en-premier-league checked for the direction",
+    "method": "clubs of 2023/24 not in 2022/23 (entered) and the reverse (left), from the season results; en-premier-league checked for the direction",
     "entered": [
      {
       "club": "en-ipswich-town",
@@ -51685,13 +51915,13 @@
     "wikipedia": 0
    },
    "licence": "CC0 1.0",
-   "note": "5 play-off match(es) excluded from the league table; points deductions not verified (season revision not retrieved): computed from results only",
+   "note": "5 play-off match(es) excluded from the league table; points adjustments applied: Sheffield United F.C. -2 (wikipedia:en:2024–25 EFL Championship@1373970605)",
    "provenance": {
     "metric": "league table",
     "value": "552 results",
     "nature": "DERIVED",
     "quality": "SINGLE_SOURCE",
-    "method": "points, goal difference, goals scored; clubs still level share positions (head-to-head and play-off not applied); computed by LANOVA from match results; points deductions not verified for this season",
+    "method": "points, goal difference, goals scored; clubs still level share positions (head-to-head and play-off not applied); computed by LANOVA from match results; points adjustments as published in the season revision",
     "source": {
      "id": "ofb-data-1.24.6",
      "ref": "data-1.24.6 (99fcbb6), match table match/match.215661ea.parquet"
@@ -52277,7 +52507,22 @@
        3177582
       ]
      },
-     "transformation": "league table: points, goal difference, goals scored; clubs still level share positions (head-to-head and play-off not applied) (lanova/markets/standings.js, rule \"points-gd-gf\") over the listed results"
+     "adjustments": {
+      "document": {
+       "id": "markets-input:wikipedia-season-tables",
+       "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
+       "sha256": "9ba0bffa94ddd2f69b536efa6ad6afc87c3e611e3c5325e40e7782d621d622ea"
+      },
+      "page": "wikipedia:en:2024–25 EFL Championship@1373970605",
+      "items": [
+       {
+        "club": "Sheffield United F.C.",
+        "points": -2,
+        "locator": "adjust_points_SHU"
+       }
+      ]
+     },
+     "transformation": "league table: points, goal difference, goals scored; clubs still level share positions (head-to-head and play-off not applied) (lanova/markets/standings.js, rule \"points-gd-gf\") over the listed results, with the listed points adjustments"
     }
    },
    "unresolved": [],
@@ -52322,7 +52567,8 @@
      "goalsFor": 63,
      "goalsAgainst": 36,
      "goalDifference": 27,
-     "points": 92
+     "points": 90,
+     "pointsAdjustment": -2
     },
     {
      "club": "en-sunderland",
@@ -52620,12 +52866,15 @@
     }
    ],
    "crossCheck": {
-    "status": "not available",
-    "reason": "season revision not retrieved"
+    "status": "agrees",
+    "document": "wikipedia:en:2024–25 EFL Championship@1373970605",
+    "rowsCompared": 24,
+    "rowsAgree": 24,
+    "mismatches": []
    },
    "movements": {
     "status": "derived",
-    "method": "clubs of 2024/25 not in 2023/24 (entered) and the reverse (left), from the release's results; en-premier-league checked for the direction",
+    "method": "clubs of 2024/25 not in 2023/24 (entered) and the reverse (left), from the season results; en-premier-league checked for the direction",
     "entered": [
      {
       "club": "en-burnley",
@@ -52719,13 +52968,13 @@
     "wikipedia": 0
    },
    "licence": "CC0 1.0",
-   "note": "5 play-off match(es) excluded from the league table; points deductions not verified (season revision not retrieved): computed from results only",
+   "note": "5 play-off match(es) excluded from the league table; points adjustments applied: West Bromwich Albion F.C. -2, Leicester City F.C. -6, Sheffield Wednesday F.C. -18 (wikipedia:en:2025–26 EFL Championship@1386365119)",
    "provenance": {
     "metric": "league table",
     "value": "552 results",
     "nature": "DERIVED",
     "quality": "SINGLE_SOURCE",
-    "method": "points, goal difference, goals scored; clubs still level share positions (head-to-head and play-off not applied); computed by LANOVA from match results; points deductions not verified for this season",
+    "method": "points, goal difference, goals scored; clubs still level share positions (head-to-head and play-off not applied); computed by LANOVA from match results; points adjustments as published in the season revision",
     "source": {
      "id": "ofb-data-1.24.6",
      "ref": "data-1.24.6 (99fcbb6), match table match/match.215661ea.parquet"
@@ -53311,7 +53560,32 @@
        3185995
       ]
      },
-     "transformation": "league table: points, goal difference, goals scored; clubs still level share positions (head-to-head and play-off not applied) (lanova/markets/standings.js, rule \"points-gd-gf\") over the listed results"
+     "adjustments": {
+      "document": {
+       "id": "markets-input:wikipedia-season-tables",
+       "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
+       "sha256": "9ba0bffa94ddd2f69b536efa6ad6afc87c3e611e3c5325e40e7782d621d622ea"
+      },
+      "page": "wikipedia:en:2025–26 EFL Championship@1386365119",
+      "items": [
+       {
+        "club": "West Bromwich Albion F.C.",
+        "points": -2,
+        "locator": "adjust_points_WBA"
+       },
+       {
+        "club": "Leicester City F.C.",
+        "points": -6,
+        "locator": "adjust_points_LEI"
+       },
+       {
+        "club": "Sheffield Wednesday F.C.",
+        "points": -18,
+        "locator": "adjust_points_SHW"
+       }
+      ]
+     },
+     "transformation": "league table: points, goal difference, goals scored; clubs still level share positions (head-to-head and play-off not applied) (lanova/markets/standings.js, rule \"points-gd-gf\") over the listed results, with the listed points adjustments"
     }
    },
    "unresolved": [],
@@ -53569,23 +53843,9 @@
      "points": 55
     },
     {
-     "club": "en-west-bromwich-albion",
-     "name": "West Bromwich Albion F.C.",
-     "position": 19,
-     "sharedPositions": null,
-     "played": 46,
-     "won": 13,
-     "drawn": 14,
-     "lost": 19,
-     "goalsFor": 48,
-     "goalsAgainst": 58,
-     "goalDifference": -10,
-     "points": 53
-    },
-    {
      "club": "en-charlton-athletic",
      "name": "Charlton Athletic F.C.",
-     "position": 20,
+     "position": 19,
      "sharedPositions": null,
      "played": 46,
      "won": 13,
@@ -53597,23 +53857,9 @@
      "points": 53
     },
     {
-     "club": null,
-     "name": "Leicester City F.C.",
-     "position": 21,
-     "sharedPositions": null,
-     "played": 46,
-     "won": 12,
-     "drawn": 16,
-     "lost": 18,
-     "goalsFor": 58,
-     "goalsAgainst": 68,
-     "goalDifference": -10,
-     "points": 52
-    },
-    {
      "club": "en-blackburn-rovers",
      "name": "Blackburn Rovers F.C.",
-     "position": 22,
+     "position": 20,
      "sharedPositions": null,
      "played": 46,
      "won": 13,
@@ -53625,9 +53871,24 @@
      "points": 52
     },
     {
+     "club": "en-west-bromwich-albion",
+     "name": "West Bromwich Albion F.C.",
+     "position": 21,
+     "sharedPositions": null,
+     "played": 46,
+     "won": 13,
+     "drawn": 14,
+     "lost": 19,
+     "goalsFor": 48,
+     "goalsAgainst": 58,
+     "goalDifference": -10,
+     "points": 51,
+     "pointsAdjustment": -2
+    },
+    {
      "club": null,
      "name": "Oxford United F.C.",
-     "position": 23,
+     "position": 22,
      "sharedPositions": null,
      "played": 46,
      "won": 11,
@@ -53637,6 +53898,21 @@
      "goalsAgainst": 59,
      "goalDifference": -14,
      "points": 47
+    },
+    {
+     "club": null,
+     "name": "Leicester City F.C.",
+     "position": 23,
+     "sharedPositions": null,
+     "played": 46,
+     "won": 12,
+     "drawn": 16,
+     "lost": 18,
+     "goalsFor": 58,
+     "goalsAgainst": 68,
+     "goalDifference": -10,
+     "points": 46,
+     "pointsAdjustment": -6
     },
     {
      "club": null,
@@ -53650,16 +53926,20 @@
      "goalsFor": 29,
      "goalsAgainst": 89,
      "goalDifference": -60,
-     "points": 18
+     "points": 0,
+     "pointsAdjustment": -18
     }
    ],
    "crossCheck": {
-    "status": "not available",
-    "reason": "season revision not retrieved"
+    "status": "agrees",
+    "document": "wikipedia:en:2025–26 EFL Championship@1386365119",
+    "rowsCompared": 24,
+    "rowsAgree": 24,
+    "mismatches": []
    },
    "movements": {
     "status": "derived",
-    "method": "clubs of 2025/26 not in 2024/25 (entered) and the reverse (left), from the release's results; en-premier-league checked for the direction",
+    "method": "clubs of 2025/26 not in 2024/25 (entered) and the reverse (left), from the season results; en-premier-league checked for the direction",
     "entered": [
      {
       "club": "en-birmingham-city",
@@ -53753,13 +54033,13 @@
     "wikipedia": 0
    },
    "licence": "CC0 1.0",
-   "note": "in progress: results up to 2026-09-20; points deductions not verified (season revision not retrieved): computed from results only",
+   "note": "in progress: results up to 2026-09-20; points adjustments applied: Southampton F.C. -4 (wikipedia:en:2026–27 EFL Championship@1387321595)",
    "provenance": {
     "metric": "league table",
     "value": "95 results",
     "nature": "DERIVED",
     "quality": "UNVERIFIED",
-    "method": "points, goal difference, goals scored; clubs still level share positions (head-to-head and play-off not applied); computed by LANOVA from match results; points deductions not verified for this season",
+    "method": "points, goal difference, goals scored; clubs still level share positions (head-to-head and play-off not applied); computed by LANOVA from match results; points adjustments as published in the season revision",
     "source": {
      "id": "ofb-data-1.24.6",
      "ref": "data-1.24.6 (99fcbb6), match table match/match.215661ea.parquet"
@@ -53888,7 +54168,22 @@
        3192326
       ]
      },
-     "transformation": "league table: points, goal difference, goals scored; clubs still level share positions (head-to-head and play-off not applied) (lanova/markets/standings.js, rule \"points-gd-gf\") over the listed results"
+     "adjustments": {
+      "document": {
+       "id": "markets-input:wikipedia-season-tables",
+       "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
+       "sha256": "9ba0bffa94ddd2f69b536efa6ad6afc87c3e611e3c5325e40e7782d621d622ea"
+      },
+      "page": "wikipedia:en:2026–27 EFL Championship@1387321595",
+      "items": [
+       {
+        "club": "Southampton F.C.",
+        "points": -4,
+        "locator": "adjust_points_SOU"
+       }
+      ]
+     },
+     "transformation": "league table: points, goal difference, goals scored; clubs still level share positions (head-to-head and play-off not applied) (lanova/markets/standings.js, rule \"points-gd-gf\") over the listed results, with the listed points adjustments"
     }
    },
    "unresolved": [],
@@ -53936,23 +54231,9 @@
      "points": 15
     },
     {
-     "club": "en-southampton",
-     "name": "Southampton F.C.",
-     "position": 4,
-     "sharedPositions": null,
-     "played": 8,
-     "won": 4,
-     "drawn": 2,
-     "lost": 2,
-     "goalsFor": 19,
-     "goalsAgainst": 10,
-     "goalDifference": 9,
-     "points": 14
-    },
-    {
      "club": "en-wolverhampton-wanderers",
      "name": "Wolverhampton Wanderers F.C.",
-     "position": 5,
+     "position": 4,
      "sharedPositions": null,
      "played": 7,
      "won": 4,
@@ -53966,7 +54247,7 @@
     {
      "club": "en-west-bromwich-albion",
      "name": "West Bromwich Albion F.C.",
-     "position": 6,
+     "position": 5,
      "sharedPositions": null,
      "played": 8,
      "won": 4,
@@ -53980,7 +54261,7 @@
     {
      "club": "en-queens-park-rangers",
      "name": "Queens Park Rangers F.C.",
-     "position": 7,
+     "position": 6,
      "sharedPositions": null,
      "played": 8,
      "won": 3,
@@ -53994,7 +54275,7 @@
     {
      "club": "en-stoke-city",
      "name": "Stoke City F.C.",
-     "position": 8,
+     "position": 7,
      "sharedPositions": null,
      "played": 8,
      "won": 4,
@@ -54008,7 +54289,7 @@
     {
      "club": "en-bristol-city",
      "name": "Bristol City F.C.",
-     "position": 9,
+     "position": 8,
      "sharedPositions": null,
      "played": 8,
      "won": 4,
@@ -54022,7 +54303,7 @@
     {
      "club": "en-charlton-athletic",
      "name": "Charlton Athletic F.C.",
-     "position": 10,
+     "position": 9,
      "sharedPositions": null,
      "played": 8,
      "won": 3,
@@ -54036,7 +54317,7 @@
     {
      "club": "en-birmingham-city",
      "name": "Birmingham City F.C.",
-     "position": 11,
+     "position": 10,
      "sharedPositions": null,
      "played": 8,
      "won": 2,
@@ -54050,7 +54331,7 @@
     {
      "club": "en-millwall",
      "name": "Millwall F.C.",
-     "position": 12,
+     "position": 11,
      "sharedPositions": null,
      "played": 8,
      "won": 3,
@@ -54064,7 +54345,7 @@
     {
      "club": "en-lincoln-city",
      "name": "Lincoln City F.C.",
-     "position": 13,
+     "position": 12,
      "sharedPositions": null,
      "played": 8,
      "won": 3,
@@ -54074,6 +54355,21 @@
      "goalsAgainst": 8,
      "goalDifference": -1,
      "points": 11
+    },
+    {
+     "club": "en-southampton",
+     "name": "Southampton F.C.",
+     "position": 13,
+     "sharedPositions": null,
+     "played": 8,
+     "won": 4,
+     "drawn": 2,
+     "lost": 2,
+     "goalsFor": 19,
+     "goalsAgainst": 10,
+     "goalDifference": 9,
+     "points": 10,
+     "pointsAdjustment": -4
     },
     {
      "club": "en-wrexham",
@@ -54231,12 +54527,13 @@
     }
    ],
    "crossCheck": {
-    "status": "not available",
-    "reason": "season revision not retrieved"
+    "status": "not compared",
+    "reason": "season not complete",
+    "document": "wikipedia:en:2026–27 EFL Championship@1387321595"
    },
    "movements": {
     "status": "derived",
-    "method": "clubs of 2026/27 not in 2025/26 (entered) and the reverse (left), from the release's results; en-premier-league checked for the direction",
+    "method": "clubs of 2026/27 not in 2025/26 (entered) and the reverse (left), from the season results; en-premier-league checked for the direction",
     "entered": [
      {
       "club": "en-bolton-wanderers",
@@ -54680,7 +54977,7 @@
       "document": {
        "id": "markets-input:wikipedia-season-tables",
        "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
-       "sha256": "09af77b2dcafc5f9920415a245c3bcb1f0fce9b259d8a84b3509b86875fe5de6"
+       "sha256": "9ba0bffa94ddd2f69b536efa6ad6afc87c3e611e3c5325e40e7782d621d622ea"
       },
       "page": "wikipedia:en:2012–13 Bundesliga@1381749588",
       "items": []
@@ -55316,7 +55613,7 @@
       "document": {
        "id": "markets-input:wikipedia-season-tables",
        "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
-       "sha256": "09af77b2dcafc5f9920415a245c3bcb1f0fce9b259d8a84b3509b86875fe5de6"
+       "sha256": "9ba0bffa94ddd2f69b536efa6ad6afc87c3e611e3c5325e40e7782d621d622ea"
       },
       "page": "wikipedia:en:2013–14 Bundesliga@1381749602",
       "items": []
@@ -55588,7 +55885,7 @@
    },
    "movements": {
     "status": "derived",
-    "method": "clubs of 2013/14 not in 2012/13 (entered) and the reverse (left), from the release's results",
+    "method": "clubs of 2013/14 not in 2012/13 (entered) and the reverse (left), from the season results",
     "entered": [
      {
       "club": null,
@@ -55634,13 +55931,13 @@
     "wikipedia": 0
    },
    "licence": "CC0 1.0",
-   "note": "points deductions not verified (season revision not retrieved): computed from results only",
+   "note": "no points adjustment in wikipedia:en:2014–15 Bundesliga@1381750089",
    "provenance": {
     "metric": "league table",
     "value": "306 results",
     "nature": "DERIVED",
     "quality": "SINGLE_SOURCE",
-    "method": "DFL: points, goal difference, goals scored, head-to-head points, head-to-head away goals, away goals (head-to-head only when complete); play-off not in the data → shared positions; computed by LANOVA from match results; points deductions not verified for this season",
+    "method": "DFL: points, goal difference, goals scored, head-to-head points, head-to-head away goals, away goals (head-to-head only when complete); play-off not in the data → shared positions; computed by LANOVA from match results; points adjustments as published in the season revision",
     "source": {
      "id": "ofb-data-1.24.6",
      "ref": "data-1.24.6 (99fcbb6), match table match/match.215661ea.parquet"
@@ -55980,6 +56277,15 @@
        3125738
       ]
      },
+     "adjustments": {
+      "document": {
+       "id": "markets-input:wikipedia-season-tables",
+       "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
+       "sha256": "9ba0bffa94ddd2f69b536efa6ad6afc87c3e611e3c5325e40e7782d621d622ea"
+      },
+      "page": "wikipedia:en:2014–15 Bundesliga@1381750089",
+      "items": []
+     },
      "transformation": "league table: DFL: points, goal difference, goals scored, head-to-head points, head-to-head away goals, away goals (head-to-head only when complete); play-off not in the data → shared positions (lanova/markets/standings.js, rule \"dfl\") over the listed results"
     }
    },
@@ -56239,12 +56545,15 @@
     }
    ],
    "crossCheck": {
-    "status": "not available",
-    "reason": "season revision not retrieved"
+    "status": "agrees",
+    "document": "wikipedia:en:2014–15 Bundesliga@1381750089",
+    "rowsCompared": 18,
+    "rowsAgree": 18,
+    "mismatches": []
    },
    "movements": {
     "status": "derived",
-    "method": "clubs of 2014/15 not in 2013/14 (entered) and the reverse (left), from the release's results",
+    "method": "clubs of 2014/15 not in 2013/14 (entered) and the reverse (left), from the season results",
     "entered": [
      {
       "club": "de-1-koln",
@@ -56290,13 +56599,13 @@
     "wikipedia": 0
    },
    "licence": "CC0 1.0",
-   "note": "points deductions not verified (season revision not retrieved): computed from results only",
+   "note": "no points adjustment in wikipedia:en:2015–16 Bundesliga@1381750120",
    "provenance": {
     "metric": "league table",
     "value": "306 results",
     "nature": "DERIVED",
     "quality": "SINGLE_SOURCE",
-    "method": "DFL: points, goal difference, goals scored, head-to-head points, head-to-head away goals, away goals (head-to-head only when complete); play-off not in the data → shared positions; computed by LANOVA from match results; points deductions not verified for this season",
+    "method": "DFL: points, goal difference, goals scored, head-to-head points, head-to-head away goals, away goals (head-to-head only when complete); play-off not in the data → shared positions; computed by LANOVA from match results; points adjustments as published in the season revision",
     "source": {
      "id": "ofb-data-1.24.6",
      "ref": "data-1.24.6 (99fcbb6), match table match/match.215661ea.parquet"
@@ -56636,6 +56945,15 @@
        3131323
       ]
      },
+     "adjustments": {
+      "document": {
+       "id": "markets-input:wikipedia-season-tables",
+       "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
+       "sha256": "9ba0bffa94ddd2f69b536efa6ad6afc87c3e611e3c5325e40e7782d621d622ea"
+      },
+      "page": "wikipedia:en:2015–16 Bundesliga@1381750120",
+      "items": []
+     },
      "transformation": "league table: DFL: points, goal difference, goals scored, head-to-head points, head-to-head away goals, away goals (head-to-head only when complete); play-off not in the data → shared positions (lanova/markets/standings.js, rule \"dfl\") over the listed results"
     }
    },
@@ -56895,12 +57213,15 @@
     }
    ],
    "crossCheck": {
-    "status": "not available",
-    "reason": "season revision not retrieved"
+    "status": "agrees",
+    "document": "wikipedia:en:2015–16 Bundesliga@1381750120",
+    "rowsCompared": 18,
+    "rowsAgree": 18,
+    "mismatches": []
    },
    "movements": {
     "status": "derived",
-    "method": "clubs of 2015/16 not in 2014/15 (entered) and the reverse (left), from the release's results",
+    "method": "clubs of 2015/16 not in 2014/15 (entered) and the reverse (left), from the season results",
     "entered": [
      {
       "club": null,
@@ -56946,7 +57267,7 @@
     "wikipedia": 0
    },
    "licence": "CC0 1.0",
-   "note": "points deductions not verified (season revision not retrieved): computed from results only",
+   "note": "points deductions not verified (no sports table in the revision): computed from results only",
    "provenance": {
     "metric": "league table",
     "value": "306 results",
@@ -57551,12 +57872,13 @@
     }
    ],
    "crossCheck": {
-    "status": "not available",
-    "reason": "season revision not retrieved"
+    "status": "not compared",
+    "reason": "no sports table in the revision",
+    "document": "wikipedia:en:2016–17 Bundesliga@1385970138"
    },
    "movements": {
     "status": "derived",
-    "method": "clubs of 2016/17 not in 2015/16 (entered) and the reverse (left), from the release's results",
+    "method": "clubs of 2016/17 not in 2015/16 (entered) and the reverse (left), from the season results",
     "entered": [
      {
       "club": "de-rb-leipzig",
@@ -57602,13 +57924,13 @@
     "wikipedia": 0
    },
    "licence": "CC0 1.0",
-   "note": "points deductions not verified (season revision not retrieved): computed from results only",
+   "note": "no points adjustment in wikipedia:en:Template:2017–18 Bundesliga table@1206881439",
    "provenance": {
     "metric": "league table",
     "value": "306 results",
     "nature": "DERIVED",
     "quality": "SINGLE_SOURCE",
-    "method": "DFL: points, goal difference, goals scored, head-to-head points, head-to-head away goals, away goals (head-to-head only when complete); play-off not in the data → shared positions; computed by LANOVA from match results; points deductions not verified for this season",
+    "method": "DFL: points, goal difference, goals scored, head-to-head points, head-to-head away goals, away goals (head-to-head only when complete); play-off not in the data → shared positions; computed by LANOVA from match results; points adjustments as published in the season revision",
     "source": {
      "id": "ofb-data-1.24.6",
      "ref": "data-1.24.6 (99fcbb6), match table match/match.215661ea.parquet"
@@ -57948,6 +58270,15 @@
        3140286
       ]
      },
+     "adjustments": {
+      "document": {
+       "id": "markets-input:wikipedia-season-tables",
+       "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
+       "sha256": "9ba0bffa94ddd2f69b536efa6ad6afc87c3e611e3c5325e40e7782d621d622ea"
+      },
+      "page": "wikipedia:en:Template:2017–18 Bundesliga table@1206881439",
+      "items": []
+     },
      "transformation": "league table: DFL: points, goal difference, goals scored, head-to-head points, head-to-head away goals, away goals (head-to-head only when complete); play-off not in the data → shared positions (lanova/markets/standings.js, rule \"dfl\") over the listed results"
     }
    },
@@ -58207,12 +58538,15 @@
     }
    ],
    "crossCheck": {
-    "status": "not available",
-    "reason": "season revision not retrieved"
+    "status": "agrees",
+    "document": "wikipedia:en:Template:2017–18 Bundesliga table@1206881439",
+    "rowsCompared": 18,
+    "rowsAgree": 18,
+    "mismatches": []
    },
    "movements": {
     "status": "derived",
-    "method": "clubs of 2017/18 not in 2016/17 (entered) and the reverse (left), from the release's results",
+    "method": "clubs of 2017/18 not in 2016/17 (entered) and the reverse (left), from the season results",
     "entered": [
      {
       "club": null,
@@ -58258,13 +58592,13 @@
     "wikipedia": 0
    },
    "licence": "CC0 1.0",
-   "note": "points deductions not verified (season revision not retrieved): computed from results only",
+   "note": "no points adjustment in wikipedia:en:Template:2018–19 Bundesliga table@1206975941",
    "provenance": {
     "metric": "league table",
     "value": "306 results",
     "nature": "DERIVED",
     "quality": "SINGLE_SOURCE",
-    "method": "DFL: points, goal difference, goals scored, head-to-head points, head-to-head away goals, away goals (head-to-head only when complete); play-off not in the data → shared positions; computed by LANOVA from match results; points deductions not verified for this season",
+    "method": "DFL: points, goal difference, goals scored, head-to-head points, head-to-head away goals, away goals (head-to-head only when complete); play-off not in the data → shared positions; computed by LANOVA from match results; points adjustments as published in the season revision",
     "source": {
      "id": "ofb-data-1.24.6",
      "ref": "data-1.24.6 (99fcbb6), match table match/match.215661ea.parquet"
@@ -58604,6 +58938,15 @@
        3144773
       ]
      },
+     "adjustments": {
+      "document": {
+       "id": "markets-input:wikipedia-season-tables",
+       "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
+       "sha256": "9ba0bffa94ddd2f69b536efa6ad6afc87c3e611e3c5325e40e7782d621d622ea"
+      },
+      "page": "wikipedia:en:Template:2018–19 Bundesliga table@1206975941",
+      "items": []
+     },
      "transformation": "league table: DFL: points, goal difference, goals scored, head-to-head points, head-to-head away goals, away goals (head-to-head only when complete); play-off not in the data → shared positions (lanova/markets/standings.js, rule \"dfl\") over the listed results"
     }
    },
@@ -58863,12 +59206,15 @@
     }
    ],
    "crossCheck": {
-    "status": "not available",
-    "reason": "season revision not retrieved"
+    "status": "agrees",
+    "document": "wikipedia:en:Template:2018–19 Bundesliga table@1206975941",
+    "rowsCompared": 18,
+    "rowsAgree": 18,
+    "mismatches": []
    },
    "movements": {
     "status": "derived",
-    "method": "clubs of 2018/19 not in 2017/18 (entered) and the reverse (left), from the release's results",
+    "method": "clubs of 2018/19 not in 2017/18 (entered) and the reverse (left), from the season results",
     "entered": [
      {
       "club": null,
@@ -58914,13 +59260,13 @@
     "wikipedia": 0
    },
    "licence": "CC0 1.0",
-   "note": "points deductions not verified (season revision not retrieved): computed from results only",
+   "note": "no points adjustment in wikipedia:en:Template:2019–20 Bundesliga table@1206986608",
    "provenance": {
     "metric": "league table",
     "value": "306 results",
     "nature": "DERIVED",
     "quality": "SINGLE_SOURCE",
-    "method": "DFL: points, goal difference, goals scored, head-to-head points, head-to-head away goals, away goals (head-to-head only when complete); play-off not in the data → shared positions; computed by LANOVA from match results; points deductions not verified for this season",
+    "method": "DFL: points, goal difference, goals scored, head-to-head points, head-to-head away goals, away goals (head-to-head only when complete); play-off not in the data → shared positions; computed by LANOVA from match results; points adjustments as published in the season revision",
     "source": {
      "id": "ofb-data-1.24.6",
      "ref": "data-1.24.6 (99fcbb6), match table match/match.215661ea.parquet"
@@ -59260,6 +59606,15 @@
        3152409
       ]
      },
+     "adjustments": {
+      "document": {
+       "id": "markets-input:wikipedia-season-tables",
+       "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
+       "sha256": "9ba0bffa94ddd2f69b536efa6ad6afc87c3e611e3c5325e40e7782d621d622ea"
+      },
+      "page": "wikipedia:en:Template:2019–20 Bundesliga table@1206986608",
+      "items": []
+     },
      "transformation": "league table: DFL: points, goal difference, goals scored, head-to-head points, head-to-head away goals, away goals (head-to-head only when complete); play-off not in the data → shared positions (lanova/markets/standings.js, rule \"dfl\") over the listed results"
     }
    },
@@ -59519,12 +59874,15 @@
     }
    ],
    "crossCheck": {
-    "status": "not available",
-    "reason": "season revision not retrieved"
+    "status": "agrees",
+    "document": "wikipedia:en:Template:2019–20 Bundesliga table@1206986608",
+    "rowsCompared": 18,
+    "rowsAgree": 18,
+    "mismatches": []
    },
    "movements": {
     "status": "derived",
-    "method": "clubs of 2019/20 not in 2018/19 (entered) and the reverse (left), from the release's results",
+    "method": "clubs of 2019/20 not in 2018/19 (entered) and the reverse (left), from the season results",
     "entered": [
      {
       "club": "de-1-koln",
@@ -59582,13 +59940,13 @@
     "wikipedia": 0
    },
    "licence": "CC0 1.0",
-   "note": "points deductions not verified (season revision not retrieved): computed from results only",
+   "note": "no points adjustment in wikipedia:en:Template:2020–21 Bundesliga table@1206648331",
    "provenance": {
     "metric": "league table",
     "value": "306 results",
     "nature": "DERIVED",
     "quality": "SINGLE_SOURCE",
-    "method": "DFL: points, goal difference, goals scored, head-to-head points, head-to-head away goals, away goals (head-to-head only when complete); play-off not in the data → shared positions; computed by LANOVA from match results; points deductions not verified for this season",
+    "method": "DFL: points, goal difference, goals scored, head-to-head points, head-to-head away goals, away goals (head-to-head only when complete); play-off not in the data → shared positions; computed by LANOVA from match results; points adjustments as published in the season revision",
     "source": {
      "id": "ofb-data-1.24.6",
      "ref": "data-1.24.6 (99fcbb6), match table match/match.215661ea.parquet"
@@ -59928,6 +60286,15 @@
        3159876
       ]
      },
+     "adjustments": {
+      "document": {
+       "id": "markets-input:wikipedia-season-tables",
+       "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
+       "sha256": "9ba0bffa94ddd2f69b536efa6ad6afc87c3e611e3c5325e40e7782d621d622ea"
+      },
+      "page": "wikipedia:en:Template:2020–21 Bundesliga table@1206648331",
+      "items": []
+     },
      "transformation": "league table: DFL: points, goal difference, goals scored, head-to-head points, head-to-head away goals, away goals (head-to-head only when complete); play-off not in the data → shared positions (lanova/markets/standings.js, rule \"dfl\") over the listed results"
     }
    },
@@ -60187,12 +60554,15 @@
     }
    ],
    "crossCheck": {
-    "status": "not available",
-    "reason": "season revision not retrieved"
+    "status": "agrees",
+    "document": "wikipedia:en:Template:2020–21 Bundesliga table@1206648331",
+    "rowsCompared": 18,
+    "rowsAgree": 18,
+    "mismatches": []
    },
    "movements": {
     "status": "derived",
-    "method": "clubs of 2020/21 not in 2019/20 (entered) and the reverse (left), from the release's results",
+    "method": "clubs of 2020/21 not in 2019/20 (entered) and the reverse (left), from the season results",
     "entered": [
      {
       "club": null,
@@ -60238,13 +60608,13 @@
     "wikipedia": 0
    },
    "licence": "CC0 1.0",
-   "note": "points deductions not verified (season revision not retrieved): computed from results only",
+   "note": "no points adjustment in wikipedia:en:Template:2021–22 Bundesliga table@1268562825",
    "provenance": {
     "metric": "league table",
     "value": "306 results",
     "nature": "DERIVED",
     "quality": "SINGLE_SOURCE",
-    "method": "DFL: points, goal difference, goals scored, head-to-head points, head-to-head away goals, away goals (head-to-head only when complete); play-off not in the data → shared positions; computed by LANOVA from match results; points deductions not verified for this season",
+    "method": "DFL: points, goal difference, goals scored, head-to-head points, head-to-head away goals, away goals (head-to-head only when complete); play-off not in the data → shared positions; computed by LANOVA from match results; points adjustments as published in the season revision",
     "source": {
      "id": "ofb-data-1.24.6",
      "ref": "data-1.24.6 (99fcbb6), match table match/match.215661ea.parquet"
@@ -60584,6 +60954,15 @@
        3167479
       ]
      },
+     "adjustments": {
+      "document": {
+       "id": "markets-input:wikipedia-season-tables",
+       "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
+       "sha256": "9ba0bffa94ddd2f69b536efa6ad6afc87c3e611e3c5325e40e7782d621d622ea"
+      },
+      "page": "wikipedia:en:Template:2021–22 Bundesliga table@1268562825",
+      "items": []
+     },
      "transformation": "league table: DFL: points, goal difference, goals scored, head-to-head points, head-to-head away goals, away goals (head-to-head only when complete); play-off not in the data → shared positions (lanova/markets/standings.js, rule \"dfl\") over the listed results"
     }
    },
@@ -60843,12 +61222,15 @@
     }
    ],
    "crossCheck": {
-    "status": "not available",
-    "reason": "season revision not retrieved"
+    "status": "agrees",
+    "document": "wikipedia:en:Template:2021–22 Bundesliga table@1268562825",
+    "rowsCompared": 18,
+    "rowsAgree": 18,
+    "mismatches": []
    },
    "movements": {
     "status": "derived",
-    "method": "clubs of 2021/22 not in 2020/21 (entered) and the reverse (left), from the release's results",
+    "method": "clubs of 2021/22 not in 2020/21 (entered) and the reverse (left), from the season results",
     "entered": [
      {
       "club": null,
@@ -60894,13 +61276,13 @@
     "wikipedia": 0
    },
    "licence": "CC0 1.0",
-   "note": "points deductions not verified (season revision not retrieved): computed from results only",
+   "note": "no points adjustment in wikipedia:en:Template:2022–23 Bundesliga table@1268563662",
    "provenance": {
     "metric": "league table",
     "value": "306 results",
     "nature": "DERIVED",
     "quality": "SINGLE_SOURCE",
-    "method": "DFL: points, goal difference, goals scored, head-to-head points, head-to-head away goals, away goals (head-to-head only when complete); play-off not in the data → shared positions; computed by LANOVA from match results; points deductions not verified for this season",
+    "method": "DFL: points, goal difference, goals scored, head-to-head points, head-to-head away goals, away goals (head-to-head only when complete); play-off not in the data → shared positions; computed by LANOVA from match results; points adjustments as published in the season revision",
     "source": {
      "id": "ofb-data-1.24.6",
      "ref": "data-1.24.6 (99fcbb6), match table match/match.215661ea.parquet"
@@ -61240,6 +61622,15 @@
        3170969
       ]
      },
+     "adjustments": {
+      "document": {
+       "id": "markets-input:wikipedia-season-tables",
+       "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
+       "sha256": "9ba0bffa94ddd2f69b536efa6ad6afc87c3e611e3c5325e40e7782d621d622ea"
+      },
+      "page": "wikipedia:en:Template:2022–23 Bundesliga table@1268563662",
+      "items": []
+     },
      "transformation": "league table: DFL: points, goal difference, goals scored, head-to-head points, head-to-head away goals, away goals (head-to-head only when complete); play-off not in the data → shared positions (lanova/markets/standings.js, rule \"dfl\") over the listed results"
     }
    },
@@ -61499,12 +61890,15 @@
     }
    ],
    "crossCheck": {
-    "status": "not available",
-    "reason": "season revision not retrieved"
+    "status": "agrees",
+    "document": "wikipedia:en:Template:2022–23 Bundesliga table@1268563662",
+    "rowsCompared": 18,
+    "rowsAgree": 18,
+    "mismatches": []
    },
    "movements": {
     "status": "derived",
-    "method": "clubs of 2022/23 not in 2021/22 (entered) and the reverse (left), from the release's results",
+    "method": "clubs of 2022/23 not in 2021/22 (entered) and the reverse (left), from the season results",
     "entered": [
      {
       "club": "de-schalke-04",
@@ -61550,13 +61944,13 @@
     "wikipedia": 0
    },
    "licence": "CC0 1.0",
-   "note": "points deductions not verified (season revision not retrieved): computed from results only",
+   "note": "no points adjustment in wikipedia:en:Template:2023–24 Bundesliga table@1251954388",
    "provenance": {
     "metric": "league table",
     "value": "306 results",
     "nature": "DERIVED",
     "quality": "SINGLE_SOURCE",
-    "method": "DFL: points, goal difference, goals scored, head-to-head points, head-to-head away goals, away goals (head-to-head only when complete); play-off not in the data → shared positions; computed by LANOVA from match results; points deductions not verified for this season",
+    "method": "DFL: points, goal difference, goals scored, head-to-head points, head-to-head away goals, away goals (head-to-head only when complete); play-off not in the data → shared positions; computed by LANOVA from match results; points adjustments as published in the season revision",
     "source": {
      "id": "ofb-data-1.24.6",
      "ref": "data-1.24.6 (99fcbb6), match table match/match.215661ea.parquet"
@@ -61896,6 +62290,15 @@
        3174466
       ]
      },
+     "adjustments": {
+      "document": {
+       "id": "markets-input:wikipedia-season-tables",
+       "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
+       "sha256": "9ba0bffa94ddd2f69b536efa6ad6afc87c3e611e3c5325e40e7782d621d622ea"
+      },
+      "page": "wikipedia:en:Template:2023–24 Bundesliga table@1251954388",
+      "items": []
+     },
      "transformation": "league table: DFL: points, goal difference, goals scored, head-to-head points, head-to-head away goals, away goals (head-to-head only when complete); play-off not in the data → shared positions (lanova/markets/standings.js, rule \"dfl\") over the listed results"
     }
    },
@@ -62155,12 +62558,15 @@
     }
    ],
    "crossCheck": {
-    "status": "not available",
-    "reason": "season revision not retrieved"
+    "status": "agrees",
+    "document": "wikipedia:en:Template:2023–24 Bundesliga table@1251954388",
+    "rowsCompared": 18,
+    "rowsAgree": 18,
+    "mismatches": []
    },
    "movements": {
     "status": "derived",
-    "method": "clubs of 2023/24 not in 2022/23 (entered) and the reverse (left), from the release's results",
+    "method": "clubs of 2023/24 not in 2022/23 (entered) and the reverse (left), from the season results",
     "entered": [
      {
       "club": null,
@@ -62206,13 +62612,13 @@
     "wikipedia": 0
    },
    "licence": "CC0 1.0",
-   "note": "points deductions not verified (season revision not retrieved): computed from results only",
+   "note": "no points adjustment in wikipedia:en:Template:2024–25 Bundesliga table@1367274159",
    "provenance": {
     "metric": "league table",
     "value": "306 results",
     "nature": "DERIVED",
     "quality": "SINGLE_SOURCE",
-    "method": "DFL: points, goal difference, goals scored, head-to-head points, head-to-head away goals, away goals (head-to-head only when complete); play-off not in the data → shared positions; computed by LANOVA from match results; points deductions not verified for this season",
+    "method": "DFL: points, goal difference, goals scored, head-to-head points, head-to-head away goals, away goals (head-to-head only when complete); play-off not in the data → shared positions; computed by LANOVA from match results; points adjustments as published in the season revision",
     "source": {
      "id": "ofb-data-1.24.6",
      "ref": "data-1.24.6 (99fcbb6), match table match/match.215661ea.parquet"
@@ -62552,6 +62958,15 @@
        3177887
       ]
      },
+     "adjustments": {
+      "document": {
+       "id": "markets-input:wikipedia-season-tables",
+       "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
+       "sha256": "9ba0bffa94ddd2f69b536efa6ad6afc87c3e611e3c5325e40e7782d621d622ea"
+      },
+      "page": "wikipedia:en:Template:2024–25 Bundesliga table@1367274159",
+      "items": []
+     },
      "transformation": "league table: DFL: points, goal difference, goals scored, head-to-head points, head-to-head away goals, away goals (head-to-head only when complete); play-off not in the data → shared positions (lanova/markets/standings.js, rule \"dfl\") over the listed results"
     }
    },
@@ -62811,12 +63226,15 @@
     }
    ],
    "crossCheck": {
-    "status": "not available",
-    "reason": "season revision not retrieved"
+    "status": "agrees",
+    "document": "wikipedia:en:Template:2024–25 Bundesliga table@1367274159",
+    "rowsCompared": 18,
+    "rowsAgree": 18,
+    "mismatches": []
    },
    "movements": {
     "status": "derived",
-    "method": "clubs of 2024/25 not in 2023/24 (entered) and the reverse (left), from the release's results",
+    "method": "clubs of 2024/25 not in 2023/24 (entered) and the reverse (left), from the season results",
     "entered": [
      {
       "club": null,
@@ -62862,13 +63280,13 @@
     "wikipedia": 0
    },
    "licence": "CC0 1.0",
-   "note": "points deductions not verified (season revision not retrieved): computed from results only",
+   "note": "no points adjustment in wikipedia:en:Template:2025–26 Bundesliga table@1356116444",
    "provenance": {
     "metric": "league table",
     "value": "306 results",
     "nature": "DERIVED",
     "quality": "SINGLE_SOURCE",
-    "method": "DFL: points, goal difference, goals scored, head-to-head points, head-to-head away goals, away goals (head-to-head only when complete); play-off not in the data → shared positions; computed by LANOVA from match results; points deductions not verified for this season",
+    "method": "DFL: points, goal difference, goals scored, head-to-head points, head-to-head away goals, away goals (head-to-head only when complete); play-off not in the data → shared positions; computed by LANOVA from match results; points adjustments as published in the season revision",
     "source": {
      "id": "ofb-data-1.24.6",
      "ref": "data-1.24.6 (99fcbb6), match table match/match.215661ea.parquet"
@@ -63208,6 +63626,15 @@
        3186298
       ]
      },
+     "adjustments": {
+      "document": {
+       "id": "markets-input:wikipedia-season-tables",
+       "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
+       "sha256": "9ba0bffa94ddd2f69b536efa6ad6afc87c3e611e3c5325e40e7782d621d622ea"
+      },
+      "page": "wikipedia:en:Template:2025–26 Bundesliga table@1356116444",
+      "items": []
+     },
      "transformation": "league table: DFL: points, goal difference, goals scored, head-to-head points, head-to-head away goals, away goals (head-to-head only when complete); play-off not in the data → shared positions (lanova/markets/standings.js, rule \"dfl\") over the listed results"
     }
    },
@@ -63467,12 +63894,15 @@
     }
    ],
    "crossCheck": {
-    "status": "not available",
-    "reason": "season revision not retrieved"
+    "status": "agrees",
+    "document": "wikipedia:en:Template:2025–26 Bundesliga table@1356116444",
+    "rowsCompared": 18,
+    "rowsAgree": 18,
+    "mismatches": []
    },
    "movements": {
     "status": "derived",
-    "method": "clubs of 2025/26 not in 2024/25 (entered) and the reverse (left), from the release's results",
+    "method": "clubs of 2025/26 not in 2024/25 (entered) and the reverse (left), from the season results",
     "entered": [
      {
       "club": "de-1-koln",
@@ -63509,33 +63939,33 @@
    "status": "in-progress",
    "rule": "dfl",
    "matchesExpected": 306,
-   "matchesPlayed": 36,
+   "matchesPlayed": 79,
    "matchesExcluded": 0,
    "clubsInSource": 18,
-   "lastResult": "2026-09-20",
+   "lastResult": "2026-11-22",
    "origin": {
     "openfootball": 36,
-    "wikipedia": 0
+    "wikipedia": 43
    },
-   "licence": "CC0 1.0",
-   "note": "in progress: results up to 2026-09-20; 43 Wikipedia-sourced result(s) excluded: provenance not confirmed; points deductions not verified (no sports table in the revision): computed from results only",
+   "licence": "CC BY-SA 4.0",
+   "note": "in progress: results up to 2026-11-22; no points adjustment in wikipedia:en:Template:2026–27 Bundesliga table@1387131906",
    "provenance": {
     "metric": "league table",
-    "value": "36 results",
+    "value": "79 results",
     "nature": "DERIVED",
     "quality": "UNVERIFIED",
-    "method": "DFL: points, goal difference, goals scored, head-to-head points, head-to-head away goals, away goals (head-to-head only when complete); play-off not in the data → shared positions; computed by LANOVA from match results; points deductions not verified for this season",
+    "method": "DFL: points, goal difference, goals scored, head-to-head points, head-to-head away goals, away goals (head-to-head only when complete); play-off not in the data → shared positions; computed by LANOVA from match results; points adjustments as published in the season revision",
     "source": {
      "id": "ofb-data-1.24.6",
      "ref": "data-1.24.6 (99fcbb6), match table match/match.215661ea.parquet"
     },
     "period": {
      "label": "2026/27",
-     "end": "2026-09-20"
+     "end": "2026-11-22"
     },
     "updated": {
      "read": "2026-11-30",
-     "source": "2026-09-20"
+     "source": "2026-11-22"
     },
     "rights": {
      "status": "verified",
@@ -63591,8 +64021,97 @@
        3192817,
        3192818,
        3192819,
-       3192820
+       3192820,
+       3192821,
+       3192824,
+       3192826,
+       3192822,
+       3192827,
+       3192823,
+       3192825,
+       3192829,
+       3192831,
+       3192836,
+       3192835,
+       3192832,
+       3192834,
+       3192833,
+       3192837,
+       3192845,
+       3192844,
+       3192840,
+       3192842,
+       3192843,
+       3192847,
+       3192846,
+       3192848,
+       3192853,
+       3192851,
+       3192854,
+       3192850,
+       3192852,
+       3192856,
+       3192859,
+       3192860,
+       3192858,
+       3192861,
+       3192862,
+       3192864,
+       3192865,
+       3192868,
+       3192867,
+       3192871,
+       3192872,
+       3192869,
+       3192873,
+       3192874
       ]
+     },
+     "supporting": {
+      "path": "lanova/markets/data/inputs/wikipedia-results-evidence.json",
+      "sha256": "fcc23e95b22ce891c9d74cc3370f74fc44a282c24349f909f31497b13985dbec",
+      "documents": [
+       {
+        "id": "wikipedia:en:Template:2026–27 Bundesliga table@1387131906",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1387131906",
+        "wikitextSha256": "49b6e8d2a0bfa7eff5f06fdf1d80b5a1744fb0cc4540b445e1f364a6bd2a3f7a"
+       },
+       {
+        "id": "wikipedia:en:2026–27 Premier League@1387135459",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1387135459",
+        "wikitextSha256": "c50aca302d50e1060468b9d56037be5dab139e5d56c136fc70e48cd2354c2e09"
+       },
+       {
+        "id": "wikipedia:en:2024–25 La Liga@1378085900",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1378085900",
+        "wikitextSha256": "d4ea94783f531f8d379dc7e4be21f1b16381f5c82c24093c2df8440b11de4af3"
+       },
+       {
+        "id": "wikipedia:en:2012–13 Serie A@1385103416",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1385103416",
+        "wikitextSha256": "9a248b8c3ccfa4ac57d8843a50f5e88761e3f5d9a0d7b28ace471fdec7f4051a"
+       },
+       {
+        "id": "wikipedia:en:2024–25 Serie A@1386880712",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1386880712",
+        "wikitextSha256": "09a3c8afcd4f92edca6011ed029023b49f0482bf9d40b694d552eae6ff674141"
+       },
+       {
+        "id": "wikipedia:en:2026–27 Serie A@1387224122",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1387224122",
+        "wikitextSha256": "15ab3fdcd54a3965d01ca676729d531f146bcf804f93e52a2fd7fdde110413de"
+       }
+      ],
+      "rows": 43
+     },
+     "adjustments": {
+      "document": {
+       "id": "markets-input:wikipedia-season-tables",
+       "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
+       "sha256": "9ba0bffa94ddd2f69b536efa6ad6afc87c3e611e3c5325e40e7782d621d622ea"
+      },
+      "page": "wikipedia:en:Template:2026–27 Bundesliga table@1387131906",
+      "items": []
      },
      "transformation": "league table: DFL: points, goal difference, goals scored, head-to-head points, head-to-head away goals, away goals (head-to-head only when complete); play-off not in the data → shared positions (lanova/markets/standings.js, rule \"dfl\") over the listed results"
     }
@@ -63600,242 +64119,242 @@
    "unresolved": [],
    "rows": [
     {
-     "club": "de-borussia-dortmund",
-     "name": "Borussia Dortmund",
+     "club": "de-sc-freiburg",
+     "name": "SC Freiburg",
      "position": 1,
      "sharedPositions": null,
-     "played": 4,
-     "won": 4,
-     "drawn": 0,
-     "lost": 0,
-     "goalsFor": 9,
-     "goalsAgainst": 2,
-     "goalDifference": 7,
-     "points": 12
+     "played": 10,
+     "won": 7,
+     "drawn": 1,
+     "lost": 2,
+     "goalsFor": 21,
+     "goalsAgainst": 10,
+     "goalDifference": 11,
+     "points": 22
     },
     {
      "club": "de-bayern-munich",
      "name": "FC Bayern Munich",
      "position": 2,
      "sharedPositions": null,
-     "played": 4,
-     "won": 3,
-     "drawn": 1,
+     "played": 9,
+     "won": 6,
+     "drawn": 3,
      "lost": 0,
-     "goalsFor": 14,
-     "goalsAgainst": 2,
-     "goalDifference": 12,
-     "points": 10
-    },
-    {
-     "club": "de-sc-freiburg",
-     "name": "SC Freiburg",
-     "position": 3,
-     "sharedPositions": null,
-     "played": 4,
-     "won": 3,
-     "drawn": 1,
-     "lost": 0,
-     "goalsFor": 12,
-     "goalsAgainst": 3,
-     "goalDifference": 9,
-     "points": 10
-    },
-    {
-     "club": "de-augsburg",
-     "name": "FC Augsburg",
-     "position": 4,
-     "sharedPositions": null,
-     "played": 4,
-     "won": 2,
-     "drawn": 1,
-     "lost": 1,
-     "goalsFor": 11,
-     "goalsAgainst": 6,
-     "goalDifference": 5,
-     "points": 7
-    },
-    {
-     "club": "de-bayer-04-leverkusen",
-     "name": "Bayer 04 Leverkusen",
-     "position": 5,
-     "sharedPositions": null,
-     "played": 4,
-     "won": 2,
-     "drawn": 1,
-     "lost": 1,
-     "goalsFor": 10,
-     "goalsAgainst": 5,
-     "goalDifference": 5,
-     "points": 7
-    },
-    {
-     "club": "de-fsv-mainz-05",
-     "name": "1. FSV Mainz 05",
-     "position": 6,
-     "sharedPositions": null,
-     "played": 4,
-     "won": 2,
-     "drawn": 1,
-     "lost": 1,
-     "goalsFor": 10,
-     "goalsAgainst": 6,
-     "goalDifference": 4,
-     "points": 7
-    },
-    {
-     "club": "de-sv-elversberg",
-     "name": "SV Elversberg",
-     "position": 7,
-     "sharedPositions": null,
-     "played": 4,
-     "won": 2,
-     "drawn": 1,
-     "lost": 1,
-     "goalsFor": 8,
-     "goalsAgainst": 7,
-     "goalDifference": 1,
-     "points": 7
-    },
-    {
-     "club": "de-sv-werder-bremen",
-     "name": "SV Werder Bremen",
-     "position": 8,
-     "sharedPositions": null,
-     "played": 4,
-     "won": 2,
-     "drawn": 1,
-     "lost": 1,
-     "goalsFor": 8,
-     "goalsAgainst": 8,
-     "goalDifference": 0,
-     "points": 7
+     "goalsFor": 29,
+     "goalsAgainst": 9,
+     "goalDifference": 20,
+     "points": 21
     },
     {
      "club": "de-rb-leipzig",
      "name": "RB Leipzig",
+     "position": 3,
+     "sharedPositions": null,
+     "played": 10,
+     "won": 7,
+     "drawn": 0,
+     "lost": 3,
+     "goalsFor": 32,
+     "goalsAgainst": 14,
+     "goalDifference": 18,
+     "points": 21
+    },
+    {
+     "club": "de-borussia-dortmund",
+     "name": "Borussia Dortmund",
+     "position": 4,
+     "sharedPositions": null,
+     "played": 9,
+     "won": 6,
+     "drawn": 3,
+     "lost": 0,
+     "goalsFor": 16,
+     "goalsAgainst": 7,
+     "goalDifference": 9,
+     "points": 21
+    },
+    {
+     "club": "de-sv-werder-bremen",
+     "name": "SV Werder Bremen",
+     "position": 5,
+     "sharedPositions": null,
+     "played": 10,
+     "won": 5,
+     "drawn": 3,
+     "lost": 2,
+     "goalsFor": 21,
+     "goalsAgainst": 15,
+     "goalDifference": 6,
+     "points": 18
+    },
+    {
+     "club": "de-bayer-04-leverkusen",
+     "name": "Bayer 04 Leverkusen",
+     "position": 6,
+     "sharedPositions": null,
+     "played": 9,
+     "won": 5,
+     "drawn": 1,
+     "lost": 3,
+     "goalsFor": 22,
+     "goalsAgainst": 16,
+     "goalDifference": 6,
+     "points": 16
+    },
+    {
+     "club": "de-vfb-stuttgart",
+     "name": "VfB Stuttgart",
+     "position": 7,
+     "sharedPositions": null,
+     "played": 9,
+     "won": 4,
+     "drawn": 1,
+     "lost": 4,
+     "goalsFor": 13,
+     "goalsAgainst": 12,
+     "goalDifference": 1,
+     "points": 13
+    },
+    {
+     "club": "de-sv-elversberg",
+     "name": "SV Elversberg",
+     "position": 8,
+     "sharedPositions": null,
+     "played": 10,
+     "won": 4,
+     "drawn": 1,
+     "lost": 5,
+     "goalsFor": 17,
+     "goalsAgainst": 19,
+     "goalDifference": -2,
+     "points": 13
+    },
+    {
+     "club": "de-augsburg",
+     "name": "FC Augsburg",
      "position": 9,
      "sharedPositions": null,
-     "played": 4,
-     "won": 2,
-     "drawn": 0,
-     "lost": 2,
-     "goalsFor": 9,
-     "goalsAgainst": 5,
-     "goalDifference": 4,
-     "points": 6
+     "played": 10,
+     "won": 3,
+     "drawn": 3,
+     "lost": 4,
+     "goalsFor": 23,
+     "goalsAgainst": 21,
+     "goalDifference": 2,
+     "points": 12
     },
     {
      "club": "de-eintracht-frankfurt",
      "name": "Eintracht Frankfurt",
      "position": 10,
      "sharedPositions": null,
-     "played": 4,
-     "won": 1,
-     "drawn": 2,
-     "lost": 1,
-     "goalsFor": 9,
-     "goalsAgainst": 10,
-     "goalDifference": -1,
-     "points": 5
+     "played": 9,
+     "won": 3,
+     "drawn": 3,
+     "lost": 3,
+     "goalsFor": 15,
+     "goalsAgainst": 20,
+     "goalDifference": -5,
+     "points": 12
     },
     {
-     "club": "de-schalke-04",
-     "name": "Schalke 04",
+     "club": "de-fsv-mainz-05",
+     "name": "1. FSV Mainz 05",
      "position": 11,
      "sharedPositions": null,
-     "played": 4,
-     "won": 1,
-     "drawn": 2,
-     "lost": 1,
-     "goalsFor": 3,
-     "goalsAgainst": 4,
-     "goalDifference": -1,
-     "points": 5
-    },
-    {
-     "club": "de-sc-paderborn-07",
-     "name": "SC Paderborn 07",
-     "position": 12,
-     "sharedPositions": null,
-     "played": 4,
-     "won": 1,
+     "played": 10,
+     "won": 3,
      "drawn": 1,
-     "lost": 2,
-     "goalsFor": 3,
-     "goalsAgainst": 5,
-     "goalDifference": -2,
-     "points": 4
-    },
-    {
-     "club": "de-1-koln",
-     "name": "1. FC Köln",
-     "position": 13,
-     "sharedPositions": null,
-     "played": 4,
-     "won": 1,
-     "drawn": 1,
-     "lost": 2,
-     "goalsFor": 6,
-     "goalsAgainst": 9,
+     "lost": 6,
+     "goalsFor": 19,
+     "goalsAgainst": 22,
      "goalDifference": -3,
-     "points": 4
+     "points": 10
     },
     {
      "club": "de-tsg-1899-hoffenheim",
      "name": "TSG 1899 Hoffenheim",
-     "position": 14,
+     "position": 12,
      "sharedPositions": null,
-     "played": 4,
-     "won": 1,
+     "played": 9,
+     "won": 3,
      "drawn": 0,
-     "lost": 3,
-     "goalsFor": 7,
-     "goalsAgainst": 10,
+     "lost": 6,
+     "goalsFor": 14,
+     "goalsAgainst": 17,
      "goalDifference": -3,
-     "points": 3
+     "points": 9
     },
     {
-     "club": "de-vfb-stuttgart",
-     "name": "VfB Stuttgart",
-     "position": 15,
+     "club": "de-sc-paderborn-07",
+     "name": "SC Paderborn 07",
+     "position": 13,
      "sharedPositions": null,
-     "played": 4,
-     "won": 1,
-     "drawn": 0,
-     "lost": 3,
-     "goalsFor": 6,
-     "goalsAgainst": 9,
-     "goalDifference": -3,
-     "points": 3
+     "played": 9,
+     "won": 2,
+     "drawn": 3,
+     "lost": 4,
+     "goalsFor": 8,
+     "goalsAgainst": 15,
+     "goalDifference": -7,
+     "points": 9
     },
     {
      "club": "de-hamburger-sv",
      "name": "Hamburger SV",
-     "position": 16,
+     "position": 14,
      "sharedPositions": null,
-     "played": 4,
-     "won": 1,
+     "played": 9,
+     "won": 3,
      "drawn": 0,
-     "lost": 3,
-     "goalsFor": 2,
-     "goalsAgainst": 13,
-     "goalDifference": -11,
-     "points": 3
+     "lost": 6,
+     "goalsFor": 7,
+     "goalsAgainst": 23,
+     "goalDifference": -16,
+     "points": 9
+    },
+    {
+     "club": "de-schalke-04",
+     "name": "Schalke 04",
+     "position": 15,
+     "sharedPositions": null,
+     "played": 9,
+     "won": 1,
+     "drawn": 3,
+     "lost": 5,
+     "goalsFor": 5,
+     "goalsAgainst": 11,
+     "goalDifference": -6,
+     "points": 6
     },
     {
      "club": "de-1-union-berlin",
      "name": "1. FC Union Berlin",
+     "position": 16,
+     "sharedPositions": null,
+     "played": 9,
+     "won": 1,
+     "drawn": 3,
+     "lost": 5,
+     "goalsFor": 7,
+     "goalsAgainst": 25,
+     "goalDifference": -18,
+     "points": 6
+    },
+    {
+     "club": "de-1-koln",
+     "name": "1. FC Köln",
      "position": 17,
      "sharedPositions": null,
      "played": 4,
-     "won": 0,
+     "won": 1,
      "drawn": 1,
-     "lost": 3,
-     "goalsFor": 4,
-     "goalsAgainst": 17,
-     "goalDifference": -13,
-     "points": 1
+     "lost": 2,
+     "goalsFor": 6,
+     "goalsAgainst": 9,
+     "goalDifference": -3,
+     "points": 4
     },
     {
      "club": "de-borussia-monchengladbach",
@@ -63855,11 +64374,11 @@
    "crossCheck": {
     "status": "not compared",
     "reason": "season not complete",
-    "document": "wikipedia:en:2026–27 Bundesliga@1387133088"
+    "document": "wikipedia:en:Template:2026–27 Bundesliga table@1387131906"
    },
    "movements": {
     "status": "derived",
-    "method": "clubs of 2026/27 not in 2025/26 (entered) and the reverse (left), from the release's results",
+    "method": "clubs of 2026/27 not in 2025/26 (entered) and the reverse (left), from the season results",
     "entered": [
      {
       "club": "de-schalke-04",

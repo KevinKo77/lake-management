@@ -118,12 +118,13 @@
     "seasonsVerified": [
      "2012/13",
      "2013/14",
-     "2026/27"
-    ],
-    "seasonsNotVerified": [
      "2014/15",
      "2015/16",
      "2016/17",
+     "2024/25",
+     "2026/27"
+    ],
+    "seasonsNotVerified": [
      "2017/18",
      "2018/19",
      "2019/20",
@@ -131,7 +132,6 @@
      "2021/22",
      "2022/23",
      "2023/24",
-     "2024/25",
      "2025/26"
     ],
     "applied": [
@@ -154,16 +154,18 @@
       "season": "2012/13",
       "club": "S.S. Robur Siena",
       "points": -6
+     },
+     {
+      "season": "2014/15",
+      "club": "Parma FC",
+      "points": -7
      }
     ]
    },
    "externalCheck": {
-    "complete": 2,
+    "complete": 6,
     "withDifferences": [],
     "notCompared": [
-     "2014/15",
-     "2015/16",
-     "2016/17",
      "2017/18",
      "2018/19",
      "2019/20",
@@ -171,7 +173,6 @@
      "2021/22",
      "2022/23",
      "2023/24",
-     "2024/25",
      "2025/26"
     ]
    }
@@ -212,9 +213,7 @@
    },
    "pointsAdjustments": {
     "seasonsVerified": [
-     "2012/13"
-    ],
-    "seasonsNotVerified": [
+     "2012/13",
      "2013/14",
      "2014/15",
      "2015/16",
@@ -228,24 +227,76 @@
      "2025/26",
      "2026/27"
     ],
-    "applied": []
+    "seasonsNotVerified": [],
+    "applied": [
+     {
+      "season": "2018/19",
+      "club": "Birmingham City F.C.",
+      "points": -9
+     },
+     {
+      "season": "2019/20",
+      "club": "Wigan Athletic F.C.",
+      "points": -12
+     },
+     {
+      "season": "2020/21",
+      "club": "Sheffield Wednesday F.C.",
+      "points": -6
+     },
+     {
+      "season": "2021/22",
+      "club": "Reading F.C.",
+      "points": -6
+     },
+     {
+      "season": "2021/22",
+      "club": "Derby County F.C.",
+      "points": -21
+     },
+     {
+      "season": "2022/23",
+      "club": "Reading F.C.",
+      "points": -6
+     },
+     {
+      "season": "2022/23",
+      "club": "Wigan Athletic F.C.",
+      "points": -6
+     },
+     {
+      "season": "2024/25",
+      "club": "Sheffield United F.C.",
+      "points": -2
+     },
+     {
+      "season": "2025/26",
+      "club": "West Bromwich Albion F.C.",
+      "points": -2
+     },
+     {
+      "season": "2025/26",
+      "club": "Leicester City F.C.",
+      "points": -6
+     },
+     {
+      "season": "2025/26",
+      "club": "Sheffield Wednesday F.C.",
+      "points": -18
+     },
+     {
+      "season": "2026/27",
+      "club": "Southampton F.C.",
+      "points": -4
+     }
+    ]
    },
    "externalCheck": {
-    "complete": 1,
-    "withDifferences": [],
-    "notCompared": [
-     "2013/14",
-     "2014/15",
-     "2015/16",
-     "2018/19",
-     "2019/20",
-     "2020/21",
-     "2021/22",
-     "2022/23",
-     "2023/24",
-     "2024/25",
-     "2025/26"
-    ]
+    "complete": 11,
+    "withDifferences": [
+     "2014/15"
+    ],
+    "notCompared": []
    }
   },
   {
@@ -259,9 +310,9 @@
    "current": {
     "season": "2026/27",
     "status": "in-progress",
-    "matchesPlayed": 36,
+    "matchesPlayed": 79,
     "matchesExpected": 306,
-    "lastResult": "2026-09-20"
+    "lastResult": "2026-11-22"
    },
    "financialCoverage": {
     "clubsWithReportedFigures": 0,
@@ -282,12 +333,9 @@
    "pointsAdjustments": {
     "seasonsVerified": [
      "2012/13",
-     "2013/14"
-    ],
-    "seasonsNotVerified": [
+     "2013/14",
      "2014/15",
      "2015/16",
-     "2016/17",
      "2017/18",
      "2018/19",
      "2019/20",
@@ -299,24 +347,16 @@
      "2025/26",
      "2026/27"
     ],
+    "seasonsNotVerified": [
+     "2016/17"
+    ],
     "applied": []
    },
    "externalCheck": {
-    "complete": 2,
+    "complete": 13,
     "withDifferences": [],
     "notCompared": [
-     "2014/15",
-     "2015/16",
-     "2016/17",
-     "2017/18",
-     "2018/19",
-     "2019/20",
-     "2020/21",
-     "2021/22",
-     "2022/23",
-     "2023/24",
-     "2024/25",
-     "2025/26"
+     "2016/17"
     ]
    }
   }

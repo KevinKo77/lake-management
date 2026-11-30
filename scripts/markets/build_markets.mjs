@@ -20,7 +20,7 @@ const J = f => JSON.parse(readFileSync(f, 'utf8'));
 const reg = J(`${D}/source-registry.json`), sources = checkRegistry(reg), comps = J(`${D}/competitions.json`).competitions;
 const INPUT = `${D}/inputs/ofb-results-2012-2027.cc-by-sa.json`, WPEV = `${D}/inputs/wikipedia-results-evidence.json`, ES_CLUBS = 'lanova/cases/spain-data/clubs-2026-27.cc-by-sa.json', ES_RES = 'lanova/cases/spain-data/results-laliga-2026-27.cc-by-sa.json';
 const DICT = loadDictionary(J(`${D}/financial-metrics.json`)), FIN = {dictionary: DICT};
-const WD = `${D}/inputs/wikidata-clubs.cc0.json`, WST = `${D}/inputs/wikipedia-season-tables.json`, wd = J(WD).entities, wst = J(WST);
+const WD = `${D}/inputs/wikidata-clubs.cc0.json`, WST = `${D}/inputs/wikipedia-season-tables.json`, WSR = `${D}/inputs/wikipedia-season-results.json`, wd = J(WD).entities, wst = J(WST), wsr = J(WSR);
 const ofbRaw = J(INPUT), wpev = J(WPEV), esClubs = J('lanova/cases/spain-data/clubs-2026-27.cc-by-sa.json'), esRes = J('lanova/cases/spain-data/results-laliga-2026-27.cc-by-sa.json');
 const problems = [], check = (dp, where) => { for (const p of validateDatapoint(dp, sources, FIN)) problems.push(`${where}: ${p}`); return dp; };
 const shaFile = f => createHash('sha256').update(readFileSync(f)).digest('hex');
@@ -28,7 +28,12 @@ const shaFile = f => createHash('sha256').update(readFileSync(f)).digest('hex');
 const ix = Object.fromEntries(ofbRaw.columns.map((c, i) => [c, i])), confirmed = new Set(wpev.rows.filter(r => r.agrees).map(r => r.matchId));
 const allRows = ofbRaw.matches.map(m => Object.fromEntries(Object.entries(ix).map(([c, i]) => [c, m[i]])));
 const unconfirmed = allRows.filter(r => r.resultOrigin === 'wikipedia' && !confirmed.has(r.matchId));
-const ofb = {...ofbRaw, rows: allRows.map(r => (r.resultOrigin === 'wikipedia' && !confirmed.has(r.matchId) ? {...r, homeGoals: null, awayGoals: null, resultOrigin: null, excluded: 'Wikipedia provenance not confirmed'} : r))};
+// A season absent from the release is filled only from a usable Wikipedia results matrix (every cell read, every club
+// identified); a club the release never lists takes its identity from the pinned Wikidata extract.
+const gapPages = wsr.pages.filter(p => p.usable && !allRows.some(r => r.competition === p.competition && r.season === p.season));
+const gapClubs = Object.fromEntries(gapPages.flatMap(p => p.clubs).filter(c => !ofbRaw.clubs[c.club]).map(c => [c.club, {wikipediaTitle: c.club, name: wd[c.wikidataQid]?.labels.en ?? c.club, wikidataQid: c.wikidataQid, identityFrom: 'wikidata'}]));
+const gapRows = gapPages.flatMap(p => p.matches.map(m => ({matchId: m.matchId, competition: p.competition, season: p.season, date: null, home: m.home, away: m.away, homeGoals: m.homeGoals, awayGoals: m.awayGoals, resultOrigin: 'wikipedia-matrix', locator: m.locator, document: p.document})));
+const ofb = {...ofbRaw, clubs: {...ofbRaw.clubs, ...gapClubs}, rows: [...allRows.map(r => (r.resultOrigin === 'wikipedia' && !confirmed.has(r.matchId) ? {...r, homeGoals: null, awayGoals: null, resultOrigin: null, excluded: 'Wikipedia provenance not confirmed'} : r)), ...gapRows]};
 const DOCS = {
   ofbClub: {id: 'ofb:data-1.24.6:club', url: ofbRaw.source.archive, path: `${ofbRaw.source.files.club.path} (in the release archive)`, sha256: ofbRaw.source.files.club.sha256, archiveSha256: ofbRaw.source.archiveSha256},
   input: {id: 'markets-input:ofb-results', path: INPUT, sha256: shaFile(INPUT), derivedFrom: {url: ofbRaw.source.archive, file: ofbRaw.source.files.match.path, sha256: ofbRaw.source.files.match.sha256}},
@@ -36,6 +41,7 @@ const DOCS = {
   esRes: {id: 'lanova:spain-data:results-laliga-2026-27', path: ES_RES, sha256: shaFile(ES_RES)},
   wikidata: {id: 'markets-input:wikidata-clubs', path: WD, sha256: shaFile(WD)},
   seasonTables: {id: 'markets-input:wikipedia-season-tables', path: WST, sha256: shaFile(WST)},
+  seasonResults: {id: 'markets-input:wikipedia-season-results', path: WSR, sha256: shaFile(WSR)},
 };
 const slug = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/\b(f\.?c|a\.?f\.?c|c\.?f)\b\.?/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const NATIVE = {IT: 'it', DE: 'de', 'GB-ENG': 'en'}, FOOTBALL_CLUB = new Set(['Q476028', 'Q103229495']);
@@ -112,10 +118,17 @@ for (const comp of comps) for (const season of SEASONS) {
     const ms = ofb.rows.filter(r => r.competition === comp.id && r.season === season);
     if (!ms.length) { tables.push({competition: comp.id, season, status: 'unavailable', rows: [], provenance: unavailable({metric: 'league table', period: {label: season}, reason: season === CURRENT ? 'no 2026/27 results in any rights-verified source' : 'season not in the source release', pendingSources: [], read: READ})}); continue; }
     teams = [...new Set(ms.flatMap(r => [r.home, r.away]))].sort(); fixtures = ms.map(r => ({h: r.home, a: r.away, hg: r.homeGoals, ag: r.awayGoals}));
+    if (ms.every(r => r.resultOrigin === 'wikipedia-matrix')) {   // a season absent from the release, from its verified Wikipedia results matrix
+      const gp = gapPages.find(p => p.competition === comp.id && p.season === season);
+      origin = {wikipedia: ms.length}; sourceId = 'wikipedia-en-season-pages'; ref = `${gp.document}, results matrix (${gp.url})`;
+      extraNote = `season absent from the OpenFootballBase release: results read cell by cell from ${gp.document}`;
+      evidence = {document: DOCS.seasonResults, locator: {competition: comp.id, season, page: gp.document, matchIds: ms.map(r => r.matchId)}, supporting: {path: gp.file, sha256: gp.sha256}};
+    } else {
     origin = {openfootball: ms.filter(r => r.resultOrigin === 'openfootball').length, wikipedia: ms.filter(r => r.resultOrigin === 'wikipedia').length}; sourceId = 'ofb-data-1.24.6'; ref = OFB_REF;
     const excludedWp = ms.filter(r => r.excluded).length; if (excludedWp) extraNote = `${excludedWp} Wikipedia-sourced result(s) excluded: provenance not confirmed`;
     evidence = {document: DOCS.input, locator: {competition: comp.id, season, matchIds: ms.filter(r => r.homeGoals !== null).map(r => r.matchId)},
       ...(origin.wikipedia ? {supporting: {path: WPEV, sha256: shaFile(WPEV), documents: wpev.documents.map(d => ({id: d.id, url: d.url, wikitextSha256: d.wikitextSha256})), rows: origin.wikipedia}} : {})};
+    }
   }
   const played = fixtures.filter(f => f.hg !== null).length, lastDate = season === CURRENT && comp.id === 'es-laliga' ? esRes.matches.filter(m => m.status === 'completed').map(m => m.date).sort().at(-1) : (ofb.rows.filter(r => r.competition === comp.id && r.season === season && r.homeGoals !== null).map(r => r.date).sort().at(-1) ?? null);
   const excluded = ofb.problems.filter(p => p.startsWith(`${comp.ofbCode} ${season}`) && /not identified/.test(p)).length, playOffs = ofb.problems.filter(p => p.startsWith(`${comp.ofbCode} ${season}`) && /play-off match/.test(p)).length;
@@ -171,7 +184,7 @@ for (const comp of comps.filter(c => c.idPrefix)) for (let i = 1; i < SEASONS.le
   const label = x => ({club: titleToId.get(x) ?? null, name: ofb.clubs[x]?.name ?? x, wikidataQid: ofb.clubs[x]?.wikidataQid ?? null});
   const entered = [...cur].filter(x => !prev.has(x)).sort().map(x => ({...label(x), from: otherPrev?.has(x) ? `${other.id} (relegated)` : 'lower division, not covered (promoted)'}));
   const left = [...prev].filter(x => !cur.has(x)).sort().map(x => ({...label(x), to: otherCur?.has(x) ? `${other.id} (promoted)` : 'lower division, not covered (relegated)'}));
-  t.movements = {status: 'derived', method: `clubs of ${SEASONS[i]} not in ${SEASONS[i - 1]} (entered) and the reverse (left), from the release's results${other ? `; ${other.id} checked for the direction` : ''}`, entered, left};
+  t.movements = {status: 'derived', method: `clubs of ${SEASONS[i]} not in ${SEASONS[i - 1]} (entered) and the reverse (left), from the season results${other ? `; ${other.id} checked for the direction` : ''}`, entered, left};
 }
 function titlesOf(comp, season) { const ms = ofb.rows.filter(r => r.competition === comp && r.season === season); return ms.length ? new Set(ms.flatMap(r => [r.home, r.away])) : null; }
 

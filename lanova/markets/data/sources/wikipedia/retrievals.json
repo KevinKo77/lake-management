@@ -205,6 +205,1005 @@
    "attribution": "Wikipedia contributors, \"2013–14 Bundesliga\", revision 1381749602 (2026-10-24T15:16:14Z), https://en.wikipedia.org/w/index.php?oldid=1381749602 — CC BY-SA 4.0"
   },
   {
+   "key": "deu-bl-2014",
+   "lang": "en",
+   "page": "2014–15 Bundesliga",
+   "pageid": 42427650,
+   "revid": 1381750089,
+   "timestamp": "2026-10-24T15:21:19Z",
+   "size": 54202,
+   "mediawikiSha1": "2644c0f3b36170d3ebf37727eb8857be44136536",
+   "file": "lanova/markets/data/sources/wikipedia/deu-bl-2014-1381750089.wikitext",
+   "selection": {
+    "rule": "latest revision at or before 2026-11-23T13:49:13Z (generation time of OpenFootballBase data-1.24.6)",
+    "query": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvlimit=1&rvstart=2026-11-23T13:49:13Z&rvdir=older&rvprop=ids%7Ctimestamp%7Csha1%7Csize&format=json&formatversion=2&titles=2014%E2%80%9315%20Bundesliga",
+    "answeredAt": "2026-11-30T18:53:06Z",
+    "answer": {
+     "revid": 1381750089,
+     "sha1": "2644c0f3b36170d3ebf37727eb8857be44136536",
+     "size": 54202
+    }
+   },
+   "retrievals": [
+    {
+     "route": "index.php raw (action=raw&oldid)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1381750089&action=raw",
+     "retrievedAt": "2026-11-30T18:53:12Z",
+     "httpStatus": 200,
+     "lastModified": "Sat, 24 Oct 2026 15:21:19 GMT",
+     "sha1": "2644c0f3b36170d3ebf37727eb8857be44136536",
+     "sha256": "749953f3354a7a61cc90a84d8d7239ce251f1b42369ecbd831f8794587b816fe",
+     "bytes": 54202
+    },
+    {
+     "route": "index.php raw (action=raw&oldid&ctype), second retrieval",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1381750089&action=raw&ctype=text/x-wiki",
+     "retrievedAt": "2026-11-30T20:24:35Z",
+     "httpStatus": 200,
+     "lastModified": "Sat, 24 Oct 2026 15:21:19 GMT",
+     "sha1": "2644c0f3b36170d3ebf37727eb8857be44136536",
+     "sha256": "749953f3354a7a61cc90a84d8d7239ce251f1b42369ecbd831f8794587b816fe",
+     "bytes": 54202
+    }
+   ],
+   "competition": "de-bundesliga",
+   "season": "2014/15",
+   "role": "season page",
+   "licence": "CC BY-SA 4.0",
+   "attribution": "Wikipedia contributors, \"2014–15 Bundesliga\", revision 1381750089 (2026-10-24T15:21:19Z), https://en.wikipedia.org/w/index.php?oldid=1381750089 — CC BY-SA 4.0"
+  },
+  {
+   "key": "deu-bl-2015",
+   "lang": "en",
+   "page": "2015–16 Bundesliga",
+   "pageid": 45672987,
+   "revid": 1381750120,
+   "timestamp": "2026-10-24T15:21:35Z",
+   "size": 61737,
+   "mediawikiSha1": "2f986925c34108840007045bfe3a0241a9141344",
+   "file": "lanova/markets/data/sources/wikipedia/deu-bl-2015-1381750120.wikitext",
+   "selection": {
+    "rule": "latest revision at or before 2026-11-23T13:49:13Z (generation time of OpenFootballBase data-1.24.6)",
+    "query": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvlimit=1&rvstart=2026-11-23T13:49:13Z&rvdir=older&rvprop=ids%7Ctimestamp%7Csha1%7Csize&format=json&formatversion=2&titles=2015%E2%80%9316%20Bundesliga",
+    "answeredAt": "2026-11-30T18:53:18Z",
+    "answer": {
+     "revid": 1381750120,
+     "sha1": "2f986925c34108840007045bfe3a0241a9141344",
+     "size": 61737
+    }
+   },
+   "retrievals": [
+    {
+     "route": "index.php raw (action=raw&oldid)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1381750120&action=raw",
+     "retrievedAt": "2026-11-30T18:53:24Z",
+     "httpStatus": 200,
+     "lastModified": "Sat, 24 Oct 2026 15:21:35 GMT",
+     "sha1": "2f986925c34108840007045bfe3a0241a9141344",
+     "sha256": "b4ea4c7af05511468a8cb0d19ae59bdfce754e5f07808b23e35a4662448e6c54",
+     "bytes": 61737
+    },
+    {
+     "route": "index.php raw (action=raw&oldid&ctype), second retrieval",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1381750120&action=raw&ctype=text/x-wiki",
+     "retrievedAt": "2026-11-30T20:24:44Z",
+     "httpStatus": 200,
+     "lastModified": "Sat, 24 Oct 2026 15:21:35 GMT",
+     "sha1": "2f986925c34108840007045bfe3a0241a9141344",
+     "sha256": "b4ea4c7af05511468a8cb0d19ae59bdfce754e5f07808b23e35a4662448e6c54",
+     "bytes": 61737
+    }
+   ],
+   "competition": "de-bundesliga",
+   "season": "2015/16",
+   "role": "season page",
+   "licence": "CC BY-SA 4.0",
+   "attribution": "Wikipedia contributors, \"2015–16 Bundesliga\", revision 1381750120 (2026-10-24T15:21:35Z), https://en.wikipedia.org/w/index.php?oldid=1381750120 — CC BY-SA 4.0"
+  },
+  {
+   "key": "deu-bl-2016",
+   "lang": "en",
+   "page": "2016–17 Bundesliga",
+   "pageid": 46998610,
+   "revid": 1385970138,
+   "timestamp": "2026-11-16T05:01:23Z",
+   "size": 51814,
+   "mediawikiSha1": "4e713f6c45020c80a45463ade7571fa150d37a80",
+   "file": "lanova/markets/data/sources/wikipedia/deu-bl-2016-1385970138.wikitext",
+   "selection": {
+    "rule": "latest revision at or before 2026-11-23T13:49:13Z (generation time of OpenFootballBase data-1.24.6)",
+    "query": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvlimit=1&rvstart=2026-11-23T13:49:13Z&rvdir=older&rvprop=ids%7Ctimestamp%7Csha1%7Csize&format=json&formatversion=2&titles=2016%E2%80%9317%20Bundesliga",
+    "answeredAt": "2026-11-30T18:54:01Z",
+    "answer": {
+     "revid": 1385970138,
+     "sha1": "4e713f6c45020c80a45463ade7571fa150d37a80",
+     "size": 51814
+    }
+   },
+   "retrievals": [
+    {
+     "route": "index.php raw (action=raw&oldid)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1385970138&action=raw",
+     "retrievedAt": "2026-11-30T18:54:07Z",
+     "httpStatus": 200,
+     "lastModified": "Mon, 16 Nov 2026 05:01:23 GMT",
+     "sha1": "4e713f6c45020c80a45463ade7571fa150d37a80",
+     "sha256": "6edcf280c5f86c0b7c00f76abb5e00d6b0cafb3ae1331addb119b26e4bc38469",
+     "bytes": 51814
+    },
+    {
+     "route": "index.php raw (action=raw&oldid&ctype), second retrieval",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1385970138&action=raw&ctype=text/x-wiki",
+     "retrievedAt": "2026-11-30T20:24:52Z",
+     "httpStatus": 200,
+     "lastModified": "Mon, 16 Nov 2026 05:01:23 GMT",
+     "sha1": "4e713f6c45020c80a45463ade7571fa150d37a80",
+     "sha256": "6edcf280c5f86c0b7c00f76abb5e00d6b0cafb3ae1331addb119b26e4bc38469",
+     "bytes": 51814
+    }
+   ],
+   "competition": "de-bundesliga",
+   "season": "2016/17",
+   "role": "season page",
+   "licence": "CC BY-SA 4.0",
+   "attribution": "Wikipedia contributors, \"2016–17 Bundesliga\", revision 1385970138 (2026-11-16T05:01:23Z), https://en.wikipedia.org/w/index.php?oldid=1385970138 — CC BY-SA 4.0"
+  },
+  {
+   "key": "deu-bl-2017",
+   "lang": "en",
+   "page": "2017–18 Bundesliga",
+   "pageid": 53088509,
+   "revid": 1381750961,
+   "timestamp": "2026-10-24T15:29:44Z",
+   "size": 60803,
+   "mediawikiSha1": "8278e8e696b220cc3bc7331a2eb062c0327918ed",
+   "file": "lanova/markets/data/sources/wikipedia/deu-bl-2017-1381750961.wikitext",
+   "selection": {
+    "rule": "latest revision at or before 2026-11-23T13:49:13Z (generation time of OpenFootballBase data-1.24.6)",
+    "query": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvlimit=1&rvstart=2026-11-23T13:49:13Z&rvdir=older&rvprop=ids%7Ctimestamp%7Csha1%7Csize&format=json&formatversion=2&titles=2017%E2%80%9318%20Bundesliga",
+    "answeredAt": "2026-11-30T18:55:44Z",
+    "answer": {
+     "revid": 1381750961,
+     "sha1": "8278e8e696b220cc3bc7331a2eb062c0327918ed",
+     "size": 60803
+    }
+   },
+   "retrievals": [
+    {
+     "route": "index.php raw (action=raw&oldid)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1381750961&action=raw",
+     "retrievedAt": "2026-11-30T18:55:50Z",
+     "httpStatus": 200,
+     "lastModified": "Sat, 24 Oct 2026 15:29:44 GMT",
+     "sha1": "8278e8e696b220cc3bc7331a2eb062c0327918ed",
+     "sha256": "64a1e6a3e91c96de3c960a007731cc19ee2c28aa09e8eb35ff1a7608481fb6de",
+     "bytes": 60803
+    },
+    {
+     "route": "index.php raw (action=raw&oldid&ctype), second retrieval",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1381750961&action=raw&ctype=text/x-wiki",
+     "retrievedAt": "2026-11-30T20:25:00Z",
+     "httpStatus": 200,
+     "lastModified": "Sat, 24 Oct 2026 15:29:44 GMT",
+     "sha1": "8278e8e696b220cc3bc7331a2eb062c0327918ed",
+     "sha256": "64a1e6a3e91c96de3c960a007731cc19ee2c28aa09e8eb35ff1a7608481fb6de",
+     "bytes": 60803
+    }
+   ],
+   "competition": "de-bundesliga",
+   "season": "2017/18",
+   "role": "season page",
+   "licence": "CC BY-SA 4.0",
+   "attribution": "Wikipedia contributors, \"2017–18 Bundesliga\", revision 1381750961 (2026-10-24T15:29:44Z), https://en.wikipedia.org/w/index.php?oldid=1381750961 — CC BY-SA 4.0"
+  },
+  {
+   "key": "deu-bl-2017-tpl",
+   "lang": "en",
+   "page": "Template:2017–18 Bundesliga table",
+   "pageid": 53352700,
+   "revid": 1206881439,
+   "timestamp": "2024-02-13T10:46:08Z",
+   "size": 4845,
+   "mediawikiSha1": "374fa762f1fc4053bf4c28e72dc1d18d7d740411",
+   "file": "lanova/markets/data/sources/wikipedia/deu-bl-2017-tpl-1206881439.wikitext",
+   "selection": {
+    "rule": "latest revision at or before 2026-11-23T13:49:13Z (generation time of OpenFootballBase data-1.24.6)",
+    "query": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvlimit=1&rvstart=2026-11-23T13:49:13Z&rvdir=older&rvprop=ids%7Ctimestamp%7Csha1%7Csize&format=json&formatversion=2&titles=Template%3A2017%E2%80%9318%20Bundesliga%20table",
+    "answeredAt": "2026-11-30T19:17:22Z",
+    "answer": {
+     "revid": 1206881439,
+     "sha1": "374fa762f1fc4053bf4c28e72dc1d18d7d740411",
+     "size": 4845
+    }
+   },
+   "retrievals": [
+    {
+     "route": "index.php raw (action=raw&oldid)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1206881439&action=raw",
+     "retrievedAt": "2026-11-30T19:17:28Z",
+     "httpStatus": 200,
+     "sha1": "374fa762f1fc4053bf4c28e72dc1d18d7d740411",
+     "sha256": "65d4f57fb0e6f961f3c7ebbd45d97fda3e5fd79c8ba0c9e5dc5db0746ceba464",
+     "bytes": 4845
+    },
+    {
+     "route": "index.php raw (action=raw&oldid&ctype), second retrieval",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1206881439&action=raw&ctype=text/x-wiki",
+     "retrievedAt": "2026-11-30T20:25:08Z",
+     "httpStatus": 200,
+     "lastModified": "Tue, 13 Feb 2024 10:46:08 GMT",
+     "sha1": "374fa762f1fc4053bf4c28e72dc1d18d7d740411",
+     "sha256": "65d4f57fb0e6f961f3c7ebbd45d97fda3e5fd79c8ba0c9e5dc5db0746ceba464",
+     "bytes": 4845
+    }
+   ],
+   "competition": "de-bundesliga",
+   "season": "2017/18",
+   "role": "table template transcluded by deu-bl-2017",
+   "licence": "CC BY-SA 4.0",
+   "attribution": "Wikipedia contributors, \"Template:2017–18 Bundesliga table\", revision 1206881439 (2024-02-13T10:46:08Z), https://en.wikipedia.org/w/index.php?oldid=1206881439 — CC BY-SA 4.0"
+  },
+  {
+   "key": "deu-bl-2018",
+   "lang": "en",
+   "page": "2018–19 Bundesliga",
+   "pageid": 55519510,
+   "revid": 1383917620,
+   "timestamp": "2026-11-05T15:56:47Z",
+   "size": 54694,
+   "mediawikiSha1": "e46f0aa156c925d03aa900959e5b0916a86935e4",
+   "file": "lanova/markets/data/sources/wikipedia/deu-bl-2018-1383917620.wikitext",
+   "selection": {
+    "rule": "latest revision at or before 2026-11-23T13:49:13Z (generation time of OpenFootballBase data-1.24.6)",
+    "query": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvlimit=1&rvstart=2026-11-23T13:49:13Z&rvdir=older&rvprop=ids%7Ctimestamp%7Csha1%7Csize&format=json&formatversion=2&titles=2018%E2%80%9319%20Bundesliga",
+    "answeredAt": "2026-11-30T18:57:27Z",
+    "answer": {
+     "revid": 1383917620,
+     "sha1": "e46f0aa156c925d03aa900959e5b0916a86935e4",
+     "size": 54694
+    }
+   },
+   "retrievals": [
+    {
+     "route": "index.php raw (action=raw&oldid)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1383917620&action=raw",
+     "retrievedAt": "2026-11-30T18:57:33Z",
+     "httpStatus": 200,
+     "lastModified": "Thu, 05 Nov 2026 15:56:47 GMT",
+     "sha1": "e46f0aa156c925d03aa900959e5b0916a86935e4",
+     "sha256": "390d5a86726a241ed9d1cd48993e0bca1160a78e6a0449924094d4c8c8b11247",
+     "bytes": 54694
+    },
+    {
+     "route": "index.php raw (action=raw&oldid&ctype), second retrieval",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1383917620&action=raw&ctype=text/x-wiki",
+     "retrievedAt": "2026-11-30T20:25:16Z",
+     "httpStatus": 200,
+     "lastModified": "Thu, 05 Nov 2026 15:56:47 GMT",
+     "sha1": "e46f0aa156c925d03aa900959e5b0916a86935e4",
+     "sha256": "390d5a86726a241ed9d1cd48993e0bca1160a78e6a0449924094d4c8c8b11247",
+     "bytes": 54694
+    }
+   ],
+   "competition": "de-bundesliga",
+   "season": "2018/19",
+   "role": "season page",
+   "licence": "CC BY-SA 4.0",
+   "attribution": "Wikipedia contributors, \"2018–19 Bundesliga\", revision 1383917620 (2026-11-05T15:56:47Z), https://en.wikipedia.org/w/index.php?oldid=1383917620 — CC BY-SA 4.0"
+  },
+  {
+   "key": "deu-bl-2018-tpl",
+   "lang": "en",
+   "page": "Template:2018–19 Bundesliga table",
+   "pageid": 56489199,
+   "revid": 1206975941,
+   "timestamp": "2024-02-13T16:53:26Z",
+   "size": 4987,
+   "mediawikiSha1": "47269cb6a9db8eee6f88ad201e8062ce0de2f736",
+   "file": "lanova/markets/data/sources/wikipedia/deu-bl-2018-tpl-1206975941.wikitext",
+   "selection": {
+    "rule": "latest revision at or before 2026-11-23T13:49:13Z (generation time of OpenFootballBase data-1.24.6)",
+    "query": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvlimit=1&rvstart=2026-11-23T13:49:13Z&rvdir=older&rvprop=ids%7Ctimestamp%7Csha1%7Csize&format=json&formatversion=2&titles=Template%3A2018%E2%80%9319%20Bundesliga%20table",
+    "answeredAt": "2026-11-30T19:18:05Z",
+    "answer": {
+     "revid": 1206975941,
+     "sha1": "47269cb6a9db8eee6f88ad201e8062ce0de2f736",
+     "size": 4987
+    }
+   },
+   "retrievals": [
+    {
+     "route": "index.php raw (action=raw&oldid)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1206975941&action=raw",
+     "retrievedAt": "2026-11-30T19:18:11Z",
+     "httpStatus": 200,
+     "sha1": "47269cb6a9db8eee6f88ad201e8062ce0de2f736",
+     "sha256": "596ef379a59ce90ca5a2a2027598ef9447b6a0d381735fc8d1ff7e66622e6200",
+     "bytes": 4987
+    },
+    {
+     "route": "index.php raw (action=raw&oldid&ctype), second retrieval",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1206975941&action=raw&ctype=text/x-wiki",
+     "retrievedAt": "2026-11-30T20:25:25Z",
+     "httpStatus": 200,
+     "lastModified": "Tue, 13 Feb 2024 16:53:26 GMT",
+     "sha1": "47269cb6a9db8eee6f88ad201e8062ce0de2f736",
+     "sha256": "596ef379a59ce90ca5a2a2027598ef9447b6a0d381735fc8d1ff7e66622e6200",
+     "bytes": 4987
+    }
+   ],
+   "competition": "de-bundesliga",
+   "season": "2018/19",
+   "role": "table template transcluded by deu-bl-2018",
+   "licence": "CC BY-SA 4.0",
+   "attribution": "Wikipedia contributors, \"Template:2018–19 Bundesliga table\", revision 1206975941 (2024-02-13T16:53:26Z), https://en.wikipedia.org/w/index.php?oldid=1206975941 — CC BY-SA 4.0"
+  },
+  {
+   "key": "deu-bl-2019",
+   "lang": "en",
+   "page": "2019–20 Bundesliga",
+   "pageid": 59301421,
+   "revid": 1381750837,
+   "timestamp": "2026-10-24T15:28:24Z",
+   "size": 83227,
+   "mediawikiSha1": "d5b6b055d765a6a749735842338ae63e9e5a7598",
+   "file": "lanova/markets/data/sources/wikipedia/deu-bl-2019-1381750837.wikitext",
+   "selection": {
+    "rule": "latest revision at or before 2026-11-23T13:49:13Z (generation time of OpenFootballBase data-1.24.6)",
+    "query": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvlimit=1&rvstart=2026-11-23T13:49:13Z&rvdir=older&rvprop=ids%7Ctimestamp%7Csha1%7Csize&format=json&formatversion=2&titles=2019%E2%80%9320%20Bundesliga",
+    "answeredAt": "2026-11-30T18:57:39Z",
+    "answer": {
+     "revid": 1381750837,
+     "sha1": "d5b6b055d765a6a749735842338ae63e9e5a7598",
+     "size": 83227
+    }
+   },
+   "retrievals": [
+    {
+     "route": "index.php raw (action=raw&oldid)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1381750837&action=raw",
+     "retrievedAt": "2026-11-30T18:57:46Z",
+     "httpStatus": 200,
+     "lastModified": "Sat, 24 Oct 2026 15:28:24 GMT",
+     "sha1": "d5b6b055d765a6a749735842338ae63e9e5a7598",
+     "sha256": "4bc9496e12e300f382fa19f18e5f6e7bcda2135325c29d101e37ad3dcc324ef3",
+     "bytes": 83227
+    },
+    {
+     "route": "index.php raw (action=raw&oldid&ctype), second retrieval",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1381750837&action=raw&ctype=text/x-wiki",
+     "retrievedAt": "2026-11-30T20:25:33Z",
+     "httpStatus": 200,
+     "lastModified": "Sat, 24 Oct 2026 15:28:24 GMT",
+     "sha1": "d5b6b055d765a6a749735842338ae63e9e5a7598",
+     "sha256": "4bc9496e12e300f382fa19f18e5f6e7bcda2135325c29d101e37ad3dcc324ef3",
+     "bytes": 83227
+    }
+   ],
+   "competition": "de-bundesliga",
+   "season": "2019/20",
+   "role": "season page",
+   "licence": "CC BY-SA 4.0",
+   "attribution": "Wikipedia contributors, \"2019–20 Bundesliga\", revision 1381750837 (2026-10-24T15:28:24Z), https://en.wikipedia.org/w/index.php?oldid=1381750837 — CC BY-SA 4.0"
+  },
+  {
+   "key": "deu-bl-2019-tpl",
+   "lang": "en",
+   "page": "Template:2019–20 Bundesliga table",
+   "pageid": 60047701,
+   "revid": 1206986608,
+   "timestamp": "2024-02-13T17:32:15Z",
+   "size": 5018,
+   "mediawikiSha1": "10e430502077acdb7e5003522f01254b2c173ead",
+   "file": "lanova/markets/data/sources/wikipedia/deu-bl-2019-tpl-1206986608.wikitext",
+   "selection": {
+    "rule": "latest revision at or before 2026-11-23T13:49:13Z (generation time of OpenFootballBase data-1.24.6)",
+    "query": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvlimit=1&rvstart=2026-11-23T13:49:13Z&rvdir=older&rvprop=ids%7Ctimestamp%7Csha1%7Csize&format=json&formatversion=2&titles=Template%3A2019%E2%80%9320%20Bundesliga%20table",
+    "answeredAt": "2026-11-30T19:11:00Z",
+    "answer": {
+     "revid": 1206986608,
+     "sha1": "10e430502077acdb7e5003522f01254b2c173ead",
+     "size": 5018
+    }
+   },
+   "retrievals": [
+    {
+     "route": "index.php raw (action=raw&oldid)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1206986608&action=raw",
+     "retrievedAt": "2026-11-30T19:11:07Z",
+     "httpStatus": 200,
+     "sha1": "10e430502077acdb7e5003522f01254b2c173ead",
+     "sha256": "6bde01cec9b270c6cb50e8841aeca0557cd6c0a18d730d37e41f15ef41a8f7bb",
+     "bytes": 5018
+    },
+    {
+     "route": "index.php raw (action=raw&oldid&ctype), second retrieval",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1206986608&action=raw&ctype=text/x-wiki",
+     "retrievedAt": "2026-11-30T20:25:41Z",
+     "httpStatus": 200,
+     "lastModified": "Tue, 13 Feb 2024 17:32:15 GMT",
+     "sha1": "10e430502077acdb7e5003522f01254b2c173ead",
+     "sha256": "6bde01cec9b270c6cb50e8841aeca0557cd6c0a18d730d37e41f15ef41a8f7bb",
+     "bytes": 5018
+    }
+   ],
+   "competition": "de-bundesliga",
+   "season": "2019/20",
+   "role": "table template transcluded by deu-bl-2019",
+   "licence": "CC BY-SA 4.0",
+   "attribution": "Wikipedia contributors, \"Template:2019–20 Bundesliga table\", revision 1206986608 (2024-02-13T17:32:15Z), https://en.wikipedia.org/w/index.php?oldid=1206986608 — CC BY-SA 4.0"
+  },
+  {
+   "key": "deu-bl-2020",
+   "lang": "en",
+   "page": "2020–21 Bundesliga",
+   "pageid": 63155751,
+   "revid": 1381750230,
+   "timestamp": "2026-10-24T15:22:36Z",
+   "size": 67860,
+   "mediawikiSha1": "b03203a39584f1d8c603de18583244ddf5835e8a",
+   "file": "lanova/markets/data/sources/wikipedia/deu-bl-2020-1381750230.wikitext",
+   "selection": {
+    "rule": "latest revision at or before 2026-11-23T13:49:13Z (generation time of OpenFootballBase data-1.24.6)",
+    "query": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvlimit=1&rvstart=2026-11-23T13:49:13Z&rvdir=older&rvprop=ids%7Ctimestamp%7Csha1%7Csize&format=json&formatversion=2&titles=2020%E2%80%9321%20Bundesliga",
+    "answeredAt": "2026-11-30T18:57:52Z",
+    "answer": {
+     "revid": 1381750230,
+     "sha1": "b03203a39584f1d8c603de18583244ddf5835e8a",
+     "size": 67860
+    }
+   },
+   "retrievals": [
+    {
+     "route": "index.php raw (action=raw&oldid)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1381750230&action=raw",
+     "retrievedAt": "2026-11-30T18:57:58Z",
+     "httpStatus": 200,
+     "lastModified": "Sat, 24 Oct 2026 15:22:36 GMT",
+     "sha1": "b03203a39584f1d8c603de18583244ddf5835e8a",
+     "sha256": "983d3bc93d70bc9293184e780056e5f9136bfe327acb84417c9d939d4ef36ec6",
+     "bytes": 67860
+    },
+    {
+     "route": "index.php raw (action=raw&oldid&ctype), second retrieval",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1381750230&action=raw&ctype=text/x-wiki",
+     "retrievedAt": "2026-11-30T20:25:49Z",
+     "httpStatus": 200,
+     "lastModified": "Sat, 24 Oct 2026 15:22:36 GMT",
+     "sha1": "b03203a39584f1d8c603de18583244ddf5835e8a",
+     "sha256": "983d3bc93d70bc9293184e780056e5f9136bfe327acb84417c9d939d4ef36ec6",
+     "bytes": 67860
+    }
+   ],
+   "competition": "de-bundesliga",
+   "season": "2020/21",
+   "role": "season page",
+   "licence": "CC BY-SA 4.0",
+   "attribution": "Wikipedia contributors, \"2020–21 Bundesliga\", revision 1381750230 (2026-10-24T15:22:36Z), https://en.wikipedia.org/w/index.php?oldid=1381750230 — CC BY-SA 4.0"
+  },
+  {
+   "key": "deu-bl-2020-tpl",
+   "lang": "en",
+   "page": "Template:2020–21 Bundesliga table",
+   "pageid": 63107584,
+   "revid": 1206648331,
+   "timestamp": "2024-02-12T19:01:45Z",
+   "size": 4961,
+   "mediawikiSha1": "7f1c56efedfa7379ae5eeb45d76d38e147bb6447",
+   "file": "lanova/markets/data/sources/wikipedia/deu-bl-2020-tpl-1206648331.wikitext",
+   "selection": {
+    "rule": "latest revision at or before 2026-11-23T13:49:13Z (generation time of OpenFootballBase data-1.24.6)",
+    "query": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvlimit=1&rvstart=2026-11-23T13:49:13Z&rvdir=older&rvprop=ids%7Ctimestamp%7Csha1%7Csize&format=json&formatversion=2&titles=Template%3A2020%E2%80%9321%20Bundesliga%20table",
+    "answeredAt": "2026-11-30T19:11:13Z",
+    "answer": {
+     "revid": 1206648331,
+     "sha1": "7f1c56efedfa7379ae5eeb45d76d38e147bb6447",
+     "size": 4961
+    }
+   },
+   "retrievals": [
+    {
+     "route": "index.php raw (action=raw&oldid)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1206648331&action=raw",
+     "retrievedAt": "2026-11-30T19:11:19Z",
+     "httpStatus": 200,
+     "sha1": "7f1c56efedfa7379ae5eeb45d76d38e147bb6447",
+     "sha256": "1617e05cc0fba1d531b10747e176ba4d186b8364a3c09c00e057cf616f896fd8",
+     "bytes": 4961
+    },
+    {
+     "route": "index.php raw (action=raw&oldid&ctype), second retrieval",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1206648331&action=raw&ctype=text/x-wiki",
+     "retrievedAt": "2026-11-30T20:25:58Z",
+     "httpStatus": 200,
+     "lastModified": "Mon, 12 Feb 2024 19:01:45 GMT",
+     "sha1": "7f1c56efedfa7379ae5eeb45d76d38e147bb6447",
+     "sha256": "1617e05cc0fba1d531b10747e176ba4d186b8364a3c09c00e057cf616f896fd8",
+     "bytes": 4961
+    }
+   ],
+   "competition": "de-bundesliga",
+   "season": "2020/21",
+   "role": "table template transcluded by deu-bl-2020",
+   "licence": "CC BY-SA 4.0",
+   "attribution": "Wikipedia contributors, \"Template:2020–21 Bundesliga table\", revision 1206648331 (2024-02-12T19:01:45Z), https://en.wikipedia.org/w/index.php?oldid=1206648331 — CC BY-SA 4.0"
+  },
+  {
+   "key": "deu-bl-2021",
+   "lang": "en",
+   "page": "2021–22 Bundesliga",
+   "pageid": 65962696,
+   "revid": 1381750327,
+   "timestamp": "2026-10-24T15:23:39Z",
+   "size": 54140,
+   "mediawikiSha1": "4b0c713634ef821022bfb265cf1bdddd3f5934e9",
+   "file": "lanova/markets/data/sources/wikipedia/deu-bl-2021-1381750327.wikitext",
+   "selection": {
+    "rule": "latest revision at or before 2026-11-23T13:49:13Z (generation time of OpenFootballBase data-1.24.6)",
+    "query": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvlimit=1&rvstart=2026-11-23T13:49:13Z&rvdir=older&rvprop=ids%7Ctimestamp%7Csha1%7Csize&format=json&formatversion=2&titles=2021%E2%80%9322%20Bundesliga",
+    "answeredAt": "2026-11-30T18:58:04Z",
+    "answer": {
+     "revid": 1381750327,
+     "sha1": "4b0c713634ef821022bfb265cf1bdddd3f5934e9",
+     "size": 54140
+    }
+   },
+   "retrievals": [
+    {
+     "route": "index.php raw (action=raw&oldid)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1381750327&action=raw",
+     "retrievedAt": "2026-11-30T18:58:11Z",
+     "httpStatus": 200,
+     "lastModified": "Sat, 24 Oct 2026 15:23:39 GMT",
+     "sha1": "4b0c713634ef821022bfb265cf1bdddd3f5934e9",
+     "sha256": "8bbac7a837f17d55774f779f4a4e07e04c8a126ebfdac3f66ddd2357e5e23737",
+     "bytes": 54140
+    },
+    {
+     "route": "index.php raw (action=raw&oldid&ctype), second retrieval",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1381750327&action=raw&ctype=text/x-wiki",
+     "retrievedAt": "2026-11-30T20:26:06Z",
+     "httpStatus": 200,
+     "lastModified": "Sat, 24 Oct 2026 15:23:39 GMT",
+     "sha1": "4b0c713634ef821022bfb265cf1bdddd3f5934e9",
+     "sha256": "8bbac7a837f17d55774f779f4a4e07e04c8a126ebfdac3f66ddd2357e5e23737",
+     "bytes": 54140
+    }
+   ],
+   "competition": "de-bundesliga",
+   "season": "2021/22",
+   "role": "season page",
+   "licence": "CC BY-SA 4.0",
+   "attribution": "Wikipedia contributors, \"2021–22 Bundesliga\", revision 1381750327 (2026-10-24T15:23:39Z), https://en.wikipedia.org/w/index.php?oldid=1381750327 — CC BY-SA 4.0"
+  },
+  {
+   "key": "deu-bl-2021-tpl",
+   "lang": "en",
+   "page": "Template:2021–22 Bundesliga table",
+   "pageid": 66922678,
+   "revid": 1268562825,
+   "timestamp": "2025-01-10T11:16:56Z",
+   "size": 5333,
+   "mediawikiSha1": "f3a16723e2e96e58f9726b793cbae6034e2dc6b1",
+   "file": "lanova/markets/data/sources/wikipedia/deu-bl-2021-tpl-1268562825.wikitext",
+   "selection": {
+    "rule": "latest revision at or before 2026-11-23T13:49:13Z (generation time of OpenFootballBase data-1.24.6)",
+    "query": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvlimit=1&rvstart=2026-11-23T13:49:13Z&rvdir=older&rvprop=ids%7Ctimestamp%7Csha1%7Csize&format=json&formatversion=2&titles=Template%3A2021%E2%80%9322%20Bundesliga%20table",
+    "answeredAt": "2026-11-30T19:11:25Z",
+    "answer": {
+     "revid": 1268562825,
+     "sha1": "f3a16723e2e96e58f9726b793cbae6034e2dc6b1",
+     "size": 5333
+    }
+   },
+   "retrievals": [
+    {
+     "route": "index.php raw (action=raw&oldid)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1268562825&action=raw",
+     "retrievedAt": "2026-11-30T19:11:31Z",
+     "httpStatus": 200,
+     "sha1": "f3a16723e2e96e58f9726b793cbae6034e2dc6b1",
+     "sha256": "da72472b57e30b92b667cec62e67f13211cd2580291d1a58da9b10d9c96d7ece",
+     "bytes": 5333
+    },
+    {
+     "route": "index.php raw (action=raw&oldid&ctype), second retrieval",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1268562825&action=raw&ctype=text/x-wiki",
+     "retrievedAt": "2026-11-30T20:26:14Z",
+     "httpStatus": 200,
+     "lastModified": "Fri, 10 Jan 2025 11:16:56 GMT",
+     "sha1": "f3a16723e2e96e58f9726b793cbae6034e2dc6b1",
+     "sha256": "da72472b57e30b92b667cec62e67f13211cd2580291d1a58da9b10d9c96d7ece",
+     "bytes": 5333
+    }
+   ],
+   "competition": "de-bundesliga",
+   "season": "2021/22",
+   "role": "table template transcluded by deu-bl-2021",
+   "licence": "CC BY-SA 4.0",
+   "attribution": "Wikipedia contributors, \"Template:2021–22 Bundesliga table\", revision 1268562825 (2025-01-10T11:16:56Z), https://en.wikipedia.org/w/index.php?oldid=1268562825 — CC BY-SA 4.0"
+  },
+  {
+   "key": "deu-bl-2022",
+   "lang": "en",
+   "page": "2022–23 Bundesliga",
+   "pageid": 69146662,
+   "revid": 1381750393,
+   "timestamp": "2026-10-24T15:24:18Z",
+   "size": 75552,
+   "mediawikiSha1": "34fa3f1738d8ee55d862373ec355f5d86fd496d5",
+   "file": "lanova/markets/data/sources/wikipedia/deu-bl-2022-1381750393.wikitext",
+   "selection": {
+    "rule": "latest revision at or before 2026-11-23T13:49:13Z (generation time of OpenFootballBase data-1.24.6)",
+    "query": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvlimit=1&rvstart=2026-11-23T13:49:13Z&rvdir=older&rvprop=ids%7Ctimestamp%7Csha1%7Csize&format=json&formatversion=2&titles=2022%E2%80%9323%20Bundesliga",
+    "answeredAt": "2026-11-30T19:03:18Z",
+    "answer": {
+     "revid": 1381750393,
+     "sha1": "34fa3f1738d8ee55d862373ec355f5d86fd496d5",
+     "size": 75552
+    }
+   },
+   "retrievals": [
+    {
+     "route": "index.php raw (action=raw&oldid)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1381750393&action=raw",
+     "retrievedAt": "2026-11-30T19:03:24Z",
+     "httpStatus": 200,
+     "lastModified": "Sat, 24 Oct 2026 15:24:18 GMT",
+     "sha1": "34fa3f1738d8ee55d862373ec355f5d86fd496d5",
+     "sha256": "e739fd5ed3a2fcbe96d8228e8410cfae281fa82b52371cbffd61210a5d7ee839",
+     "bytes": 75552
+    },
+    {
+     "route": "index.php raw (action=raw&oldid&ctype), second retrieval",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1381750393&action=raw&ctype=text/x-wiki",
+     "retrievedAt": "2026-11-30T20:26:22Z",
+     "httpStatus": 200,
+     "lastModified": "Sat, 24 Oct 2026 15:24:18 GMT",
+     "sha1": "34fa3f1738d8ee55d862373ec355f5d86fd496d5",
+     "sha256": "e739fd5ed3a2fcbe96d8228e8410cfae281fa82b52371cbffd61210a5d7ee839",
+     "bytes": 75552
+    }
+   ],
+   "competition": "de-bundesliga",
+   "season": "2022/23",
+   "role": "season page",
+   "licence": "CC BY-SA 4.0",
+   "attribution": "Wikipedia contributors, \"2022–23 Bundesliga\", revision 1381750393 (2026-10-24T15:24:18Z), https://en.wikipedia.org/w/index.php?oldid=1381750393 — CC BY-SA 4.0"
+  },
+  {
+   "key": "deu-bl-2022-tpl",
+   "lang": "en",
+   "page": "Template:2022–23 Bundesliga table",
+   "pageid": 70173732,
+   "revid": 1268563662,
+   "timestamp": "2025-01-10T11:24:47Z",
+   "size": 4777,
+   "mediawikiSha1": "8a05712c60c292113e124fca34a5bdc040138266",
+   "file": "lanova/markets/data/sources/wikipedia/deu-bl-2022-tpl-1268563662.wikitext",
+   "selection": {
+    "rule": "latest revision at or before 2026-11-23T13:49:13Z (generation time of OpenFootballBase data-1.24.6)",
+    "query": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvlimit=1&rvstart=2026-11-23T13:49:13Z&rvdir=older&rvprop=ids%7Ctimestamp%7Csha1%7Csize&format=json&formatversion=2&titles=Template%3A2022%E2%80%9323%20Bundesliga%20table",
+    "answeredAt": "2026-11-30T19:12:08Z",
+    "answer": {
+     "revid": 1268563662,
+     "sha1": "8a05712c60c292113e124fca34a5bdc040138266",
+     "size": 4777
+    }
+   },
+   "retrievals": [
+    {
+     "route": "index.php raw (action=raw&oldid)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1268563662&action=raw",
+     "retrievedAt": "2026-11-30T19:12:14Z",
+     "httpStatus": 200,
+     "sha1": "8a05712c60c292113e124fca34a5bdc040138266",
+     "sha256": "bd053beecf785f8ed93c42f4149de681b42a7d3e4502bd686b98ccaea82443df",
+     "bytes": 4777
+    },
+    {
+     "route": "index.php raw (action=raw&oldid&ctype), second retrieval",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1268563662&action=raw&ctype=text/x-wiki",
+     "retrievedAt": "2026-11-30T20:26:30Z",
+     "httpStatus": 200,
+     "lastModified": "Fri, 10 Jan 2025 11:24:47 GMT",
+     "sha1": "8a05712c60c292113e124fca34a5bdc040138266",
+     "sha256": "bd053beecf785f8ed93c42f4149de681b42a7d3e4502bd686b98ccaea82443df",
+     "bytes": 4777
+    }
+   ],
+   "competition": "de-bundesliga",
+   "season": "2022/23",
+   "role": "table template transcluded by deu-bl-2022",
+   "licence": "CC BY-SA 4.0",
+   "attribution": "Wikipedia contributors, \"Template:2022–23 Bundesliga table\", revision 1268563662 (2025-01-10T11:24:47Z), https://en.wikipedia.org/w/index.php?oldid=1268563662 — CC BY-SA 4.0"
+  },
+  {
+   "key": "deu-bl-2023",
+   "lang": "en",
+   "page": "2023–24 Bundesliga",
+   "pageid": 70173742,
+   "revid": 1381750415,
+   "timestamp": "2026-10-24T15:24:29Z",
+   "size": 65337,
+   "mediawikiSha1": "c8fae1e7ae91a72568d909420e6a8a116c073f8c",
+   "file": "lanova/markets/data/sources/wikipedia/deu-bl-2023-1381750415.wikitext",
+   "selection": {
+    "rule": "latest revision at or before 2026-11-23T13:49:13Z (generation time of OpenFootballBase data-1.24.6)",
+    "query": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvlimit=1&rvstart=2026-11-23T13:49:13Z&rvdir=older&rvprop=ids%7Ctimestamp%7Csha1%7Csize&format=json&formatversion=2&titles=2023%E2%80%9324%20Bundesliga",
+    "answeredAt": "2026-11-30T19:04:01Z",
+    "answer": {
+     "revid": 1381750415,
+     "sha1": "c8fae1e7ae91a72568d909420e6a8a116c073f8c",
+     "size": 65337
+    }
+   },
+   "retrievals": [
+    {
+     "route": "index.php raw (action=raw&oldid)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1381750415&action=raw",
+     "retrievedAt": "2026-11-30T19:04:07Z",
+     "httpStatus": 200,
+     "lastModified": "Sat, 24 Oct 2026 15:24:29 GMT",
+     "sha1": "c8fae1e7ae91a72568d909420e6a8a116c073f8c",
+     "sha256": "6394ad3f362e3bc4a40d02219a4a69080d12b0b7e9a51b346618b2d2eb3c5c7a",
+     "bytes": 65337
+    },
+    {
+     "route": "index.php raw (action=raw&oldid&ctype), second retrieval",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1381750415&action=raw&ctype=text/x-wiki",
+     "retrievedAt": "2026-11-30T20:26:39Z",
+     "httpStatus": 200,
+     "lastModified": "Sat, 24 Oct 2026 15:24:29 GMT",
+     "sha1": "c8fae1e7ae91a72568d909420e6a8a116c073f8c",
+     "sha256": "6394ad3f362e3bc4a40d02219a4a69080d12b0b7e9a51b346618b2d2eb3c5c7a",
+     "bytes": 65337
+    }
+   ],
+   "competition": "de-bundesliga",
+   "season": "2023/24",
+   "role": "season page",
+   "licence": "CC BY-SA 4.0",
+   "attribution": "Wikipedia contributors, \"2023–24 Bundesliga\", revision 1381750415 (2026-10-24T15:24:29Z), https://en.wikipedia.org/w/index.php?oldid=1381750415 — CC BY-SA 4.0"
+  },
+  {
+   "key": "deu-bl-2023-tpl",
+   "lang": "en",
+   "page": "Template:2023–24 Bundesliga table",
+   "pageid": 73273410,
+   "revid": 1251954388,
+   "timestamp": "2024-10-19T00:55:03Z",
+   "size": 5113,
+   "mediawikiSha1": "ee53c78eda5cddaa72ac54760df877339ac318e4",
+   "file": "lanova/markets/data/sources/wikipedia/deu-bl-2023-tpl-1251954388.wikitext",
+   "selection": {
+    "rule": "latest revision at or before 2026-11-23T13:49:13Z (generation time of OpenFootballBase data-1.24.6)",
+    "query": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvlimit=1&rvstart=2026-11-23T13:49:13Z&rvdir=older&rvprop=ids%7Ctimestamp%7Csha1%7Csize&format=json&formatversion=2&titles=Template%3A2023%E2%80%9324%20Bundesliga%20table",
+    "answeredAt": "2026-11-30T19:18:17Z",
+    "answer": {
+     "revid": 1251954388,
+     "sha1": "ee53c78eda5cddaa72ac54760df877339ac318e4",
+     "size": 5113
+    }
+   },
+   "retrievals": [
+    {
+     "route": "index.php raw (action=raw&oldid)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1251954388&action=raw",
+     "retrievedAt": "2026-11-30T19:18:23Z",
+     "httpStatus": 200,
+     "sha1": "ee53c78eda5cddaa72ac54760df877339ac318e4",
+     "sha256": "06b07cedfc3108894b441ec3e69f9e3e743ed35c1654300a1e2dba1069927db3",
+     "bytes": 5113
+    },
+    {
+     "route": "index.php raw (action=raw&oldid&ctype), second retrieval",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1251954388&action=raw&ctype=text/x-wiki",
+     "retrievedAt": "2026-11-30T20:26:47Z",
+     "httpStatus": 200,
+     "lastModified": "Sat, 19 Oct 2024 00:55:03 GMT",
+     "sha1": "ee53c78eda5cddaa72ac54760df877339ac318e4",
+     "sha256": "06b07cedfc3108894b441ec3e69f9e3e743ed35c1654300a1e2dba1069927db3",
+     "bytes": 5113
+    }
+   ],
+   "competition": "de-bundesliga",
+   "season": "2023/24",
+   "role": "table template transcluded by deu-bl-2023",
+   "licence": "CC BY-SA 4.0",
+   "attribution": "Wikipedia contributors, \"Template:2023–24 Bundesliga table\", revision 1251954388 (2024-10-19T00:55:03Z), https://en.wikipedia.org/w/index.php?oldid=1251954388 — CC BY-SA 4.0"
+  },
+  {
+   "key": "deu-bl-2024",
+   "lang": "en",
+   "page": "2024–25 Bundesliga",
+   "pageid": 73014245,
+   "revid": 1381750710,
+   "timestamp": "2026-10-24T15:27:07Z",
+   "size": 56845,
+   "mediawikiSha1": "c03c13ffce252bb59892fe4ae0ae57b86d68a26c",
+   "file": "lanova/markets/data/sources/wikipedia/deu-bl-2024-1381750710.wikitext",
+   "selection": {
+    "rule": "latest revision at or before 2026-11-23T13:49:13Z (generation time of OpenFootballBase data-1.24.6)",
+    "query": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvlimit=1&rvstart=2026-11-23T13:49:13Z&rvdir=older&rvprop=ids%7Ctimestamp%7Csha1%7Csize&format=json&formatversion=2&titles=2024%E2%80%9325%20Bundesliga",
+    "answeredAt": "2026-11-30T19:04:13Z",
+    "answer": {
+     "revid": 1381750710,
+     "sha1": "c03c13ffce252bb59892fe4ae0ae57b86d68a26c",
+     "size": 56845
+    }
+   },
+   "retrievals": [
+    {
+     "route": "index.php raw (action=raw&oldid)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1381750710&action=raw",
+     "retrievedAt": "2026-11-30T19:04:20Z",
+     "httpStatus": 200,
+     "lastModified": "Sat, 24 Oct 2026 15:27:07 GMT",
+     "sha1": "c03c13ffce252bb59892fe4ae0ae57b86d68a26c",
+     "sha256": "e1cf3a63d2464ec850e34f6bfacc6c87918901f0be0235a9ae5a27fe71067cbe",
+     "bytes": 56845
+    },
+    {
+     "route": "index.php raw (action=raw&oldid&ctype), second retrieval",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1381750710&action=raw&ctype=text/x-wiki",
+     "retrievedAt": "2026-11-30T20:26:55Z",
+     "httpStatus": 200,
+     "lastModified": "Sat, 24 Oct 2026 15:27:07 GMT",
+     "sha1": "c03c13ffce252bb59892fe4ae0ae57b86d68a26c",
+     "sha256": "e1cf3a63d2464ec850e34f6bfacc6c87918901f0be0235a9ae5a27fe71067cbe",
+     "bytes": 56845
+    }
+   ],
+   "competition": "de-bundesliga",
+   "season": "2024/25",
+   "role": "season page",
+   "licence": "CC BY-SA 4.0",
+   "attribution": "Wikipedia contributors, \"2024–25 Bundesliga\", revision 1381750710 (2026-10-24T15:27:07Z), https://en.wikipedia.org/w/index.php?oldid=1381750710 — CC BY-SA 4.0"
+  },
+  {
+   "key": "deu-bl-2024-tpl",
+   "lang": "en",
+   "page": "Template:2024–25 Bundesliga table",
+   "pageid": 76180903,
+   "revid": 1367274159,
+   "timestamp": "2026-08-02T02:41:00Z",
+   "size": 4696,
+   "mediawikiSha1": "46b0e540e7d1c7f59792edc21064e219852dfaf8",
+   "file": "lanova/markets/data/sources/wikipedia/deu-bl-2024-tpl-1367274159.wikitext",
+   "selection": {
+    "rule": "latest revision at or before 2026-11-23T13:49:13Z (generation time of OpenFootballBase data-1.24.6)",
+    "query": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvlimit=1&rvstart=2026-11-23T13:49:13Z&rvdir=older&rvprop=ids%7Ctimestamp%7Csha1%7Csize&format=json&formatversion=2&titles=Template%3A2024%E2%80%9325%20Bundesliga%20table",
+    "answeredAt": "2026-11-30T19:19:00Z",
+    "answer": {
+     "revid": 1367274159,
+     "sha1": "46b0e540e7d1c7f59792edc21064e219852dfaf8",
+     "size": 4696
+    }
+   },
+   "retrievals": [
+    {
+     "route": "index.php raw (action=raw&oldid)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1367274159&action=raw",
+     "retrievedAt": "2026-11-30T19:19:06Z",
+     "httpStatus": 200,
+     "sha1": "46b0e540e7d1c7f59792edc21064e219852dfaf8",
+     "sha256": "8db93aa41e076232c78488687f70dd27c2935b66de75ddaa35b42ac80b69494b",
+     "bytes": 4696
+    },
+    {
+     "route": "index.php raw (action=raw&oldid&ctype), second retrieval",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1367274159&action=raw&ctype=text/x-wiki",
+     "retrievedAt": "2026-11-30T20:27:03Z",
+     "httpStatus": 200,
+     "lastModified": "Sun, 02 Aug 2026 02:41:00 GMT",
+     "sha1": "46b0e540e7d1c7f59792edc21064e219852dfaf8",
+     "sha256": "8db93aa41e076232c78488687f70dd27c2935b66de75ddaa35b42ac80b69494b",
+     "bytes": 4696
+    }
+   ],
+   "competition": "de-bundesliga",
+   "season": "2024/25",
+   "role": "table template transcluded by deu-bl-2024",
+   "licence": "CC BY-SA 4.0",
+   "attribution": "Wikipedia contributors, \"Template:2024–25 Bundesliga table\", revision 1367274159 (2026-08-02T02:41:00Z), https://en.wikipedia.org/w/index.php?oldid=1367274159 — CC BY-SA 4.0"
+  },
+  {
+   "key": "deu-bl-2025",
+   "lang": "en",
+   "page": "2025–26 Bundesliga",
+   "pageid": 75868521,
+   "revid": 1381750517,
+   "timestamp": "2026-10-24T15:25:37Z",
+   "size": 65957,
+   "mediawikiSha1": "f5489c1a87da2ed5e8d6c073567751dae56c6246",
+   "file": "lanova/markets/data/sources/wikipedia/deu-bl-2025-1381750517.wikitext",
+   "selection": {
+    "rule": "latest revision at or before 2026-11-23T13:49:13Z (generation time of OpenFootballBase data-1.24.6)",
+    "query": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvlimit=1&rvstart=2026-11-23T13:49:13Z&rvdir=older&rvprop=ids%7Ctimestamp%7Csha1%7Csize&format=json&formatversion=2&titles=2025%E2%80%9326%20Bundesliga",
+    "answeredAt": "2026-11-30T19:09:27Z",
+    "answer": {
+     "revid": 1381750517,
+     "sha1": "f5489c1a87da2ed5e8d6c073567751dae56c6246",
+     "size": 65957
+    }
+   },
+   "retrievals": [
+    {
+     "route": "index.php raw (action=raw&oldid)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1381750517&action=raw",
+     "retrievedAt": "2026-11-30T19:09:33Z",
+     "httpStatus": 200,
+     "lastModified": "Sat, 24 Oct 2026 15:25:37 GMT",
+     "sha1": "f5489c1a87da2ed5e8d6c073567751dae56c6246",
+     "sha256": "88535ede0b4410f791cbefa9a913a48f8ef1236959f0952cece5a02d1867bb92",
+     "bytes": 65957
+    },
+    {
+     "route": "index.php raw (action=raw&oldid&ctype), second retrieval",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1381750517&action=raw&ctype=text/x-wiki",
+     "retrievedAt": "2026-11-30T20:27:11Z",
+     "httpStatus": 200,
+     "lastModified": "Sat, 24 Oct 2026 15:25:37 GMT",
+     "sha1": "f5489c1a87da2ed5e8d6c073567751dae56c6246",
+     "sha256": "88535ede0b4410f791cbefa9a913a48f8ef1236959f0952cece5a02d1867bb92",
+     "bytes": 65957
+    }
+   ],
+   "competition": "de-bundesliga",
+   "season": "2025/26",
+   "role": "season page",
+   "licence": "CC BY-SA 4.0",
+   "attribution": "Wikipedia contributors, \"2025–26 Bundesliga\", revision 1381750517 (2026-10-24T15:25:37Z), https://en.wikipedia.org/w/index.php?oldid=1381750517 — CC BY-SA 4.0"
+  },
+  {
+   "key": "deu-bl-2025-tpl",
+   "lang": "en",
+   "page": "Template:2025–26 Bundesliga table",
+   "pageid": 79533664,
+   "revid": 1356116444,
+   "timestamp": "2026-05-25T21:05:53Z",
+   "size": 5317,
+   "mediawikiSha1": "cac25c4eb417116b8ec0b3b688a440cf542ed20b",
+   "file": "lanova/markets/data/sources/wikipedia/deu-bl-2025-tpl-1356116444.wikitext",
+   "selection": {
+    "rule": "latest revision at or before 2026-11-23T13:49:13Z (generation time of OpenFootballBase data-1.24.6)",
+    "query": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvlimit=1&rvstart=2026-11-23T13:49:13Z&rvdir=older&rvprop=ids%7Ctimestamp%7Csha1%7Csize&format=json&formatversion=2&titles=Template%3A2025%E2%80%9326%20Bundesliga%20table",
+    "answeredAt": "2026-11-30T19:19:12Z",
+    "answer": {
+     "revid": 1356116444,
+     "sha1": "cac25c4eb417116b8ec0b3b688a440cf542ed20b",
+     "size": 5317
+    }
+   },
+   "retrievals": [
+    {
+     "route": "index.php raw (action=raw&oldid)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1356116444&action=raw",
+     "retrievedAt": "2026-11-30T19:19:18Z",
+     "httpStatus": 200,
+     "sha1": "cac25c4eb417116b8ec0b3b688a440cf542ed20b",
+     "sha256": "a44a0582e28e57f01568bad13c15192d6d4dba0d02313966905653bbd17799a7",
+     "bytes": 5317
+    },
+    {
+     "route": "index.php raw (action=raw&oldid&ctype), second retrieval",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1356116444&action=raw&ctype=text/x-wiki",
+     "retrievedAt": "2026-11-30T20:27:20Z",
+     "httpStatus": 200,
+     "lastModified": "Mon, 25 May 2026 21:05:53 GMT",
+     "sha1": "cac25c4eb417116b8ec0b3b688a440cf542ed20b",
+     "sha256": "a44a0582e28e57f01568bad13c15192d6d4dba0d02313966905653bbd17799a7",
+     "bytes": 5317
+    }
+   ],
+   "competition": "de-bundesliga",
+   "season": "2025/26",
+   "role": "table template transcluded by deu-bl-2025",
+   "licence": "CC BY-SA 4.0",
+   "attribution": "Wikipedia contributors, \"Template:2025–26 Bundesliga table\", revision 1356116444 (2026-05-25T21:05:53Z), https://en.wikipedia.org/w/index.php?oldid=1356116444 — CC BY-SA 4.0"
+  },
+  {
    "key": "deu-bl-2026",
    "lang": "en",
    "page": "2026–27 Bundesliga",
@@ -253,6 +1252,53 @@
    "attribution": "Wikipedia contributors, \"2026–27 Bundesliga\", revision 1387133088 (2026-11-22T18:37:30Z), https://en.wikipedia.org/w/index.php?oldid=1387133088 — CC BY-SA 4.0"
   },
   {
+   "key": "deu-bl-2026-tpl",
+   "lang": "en",
+   "page": "Template:2026–27 Bundesliga table",
+   "pageid": 82424370,
+   "revid": 1387131906,
+   "timestamp": "2026-11-22T18:30:53Z",
+   "size": 9280,
+   "mediawikiSha1": "12e34c05329ecbe542bd8a81e278f741707d066d",
+   "file": "lanova/markets/data/sources/wikipedia/deu-bl-2026-tpl-1387131906.wikitext",
+   "selection": {
+    "rule": "latest revision at or before 2026-11-23T13:49:13Z (generation time of OpenFootballBase data-1.24.6)",
+    "query": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvlimit=1&rvstart=2026-11-23T13:49:13Z&rvdir=older&rvprop=ids%7Ctimestamp%7Csha1%7Csize&format=json&formatversion=2&titles=Template%3A2026%E2%80%9327%20Bundesliga%20table",
+    "answeredAt": "2026-11-30T19:33:27Z",
+    "answer": {
+     "revid": 1387131906,
+     "sha1": "12e34c05329ecbe542bd8a81e278f741707d066d",
+     "size": 9280
+    }
+   },
+   "retrievals": [
+    {
+     "route": "index.php raw (action=raw&oldid)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1387131906&action=raw",
+     "retrievedAt": "2026-11-30T19:33:33Z",
+     "httpStatus": 200,
+     "sha1": "12e34c05329ecbe542bd8a81e278f741707d066d",
+     "sha256": "49b6e8d2a0bfa7eff5f06fdf1d80b5a1744fb0cc4540b445e1f364a6bd2a3f7a",
+     "bytes": 9280
+    },
+    {
+     "route": "index.php raw (action=raw&oldid&ctype), second retrieval",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1387131906&action=raw&ctype=text/x-wiki",
+     "retrievedAt": "2026-11-30T20:27:28Z",
+     "httpStatus": 200,
+     "lastModified": "Sun, 22 Nov 2026 18:30:53 GMT",
+     "sha1": "12e34c05329ecbe542bd8a81e278f741707d066d",
+     "sha256": "49b6e8d2a0bfa7eff5f06fdf1d80b5a1744fb0cc4540b445e1f364a6bd2a3f7a",
+     "bytes": 9280
+    }
+   ],
+   "competition": "de-bundesliga",
+   "season": "2026/27",
+   "role": "table template transcluded by deu-bl-2026",
+   "licence": "CC BY-SA 4.0",
+   "attribution": "Wikipedia contributors, \"Template:2026–27 Bundesliga table\", revision 1387131906 (2026-11-22T18:30:53Z), https://en.wikipedia.org/w/index.php?oldid=1387131906 — CC BY-SA 4.0"
+  },
+  {
    "key": "eng-ch-2012",
    "lang": "en",
    "page": "2012–13 Football League Championship",
@@ -299,6 +1345,678 @@
    "role": "season page",
    "licence": "CC BY-SA 4.0",
    "attribution": "Wikipedia contributors, \"2012–13 Football League Championship\", revision 1374527595 (2026-09-12T16:38:09Z), https://en.wikipedia.org/w/index.php?oldid=1374527595 — CC BY-SA 4.0"
+  },
+  {
+   "key": "eng-ch-2013",
+   "lang": "en",
+   "page": "2013–14 Football League Championship",
+   "pageid": 38829660,
+   "revid": 1386679670,
+   "timestamp": "2026-11-19T23:02:48Z",
+   "size": 74624,
+   "mediawikiSha1": "e2dced91327c89ba9a326935c42bbc93eb8c2814",
+   "file": "lanova/markets/data/sources/wikipedia/eng-ch-2013-1386679670.wikitext",
+   "selection": {
+    "rule": "latest revision at or before 2026-11-23T13:49:13Z (generation time of OpenFootballBase data-1.24.6)",
+    "query": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvlimit=1&rvstart=2026-11-23T13:49:13Z&rvdir=older&rvprop=ids%7Ctimestamp%7Csha1%7Csize&format=json&formatversion=2&titles=2013%E2%80%9314%20Football%20League%20Championship",
+    "answeredAt": "2026-11-30T19:10:10Z",
+    "answer": {
+     "revid": 1386679670,
+     "sha1": "e2dced91327c89ba9a326935c42bbc93eb8c2814",
+     "size": 74624
+    }
+   },
+   "retrievals": [
+    {
+     "route": "index.php raw (action=raw&oldid)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1386679670&action=raw",
+     "retrievedAt": "2026-11-30T19:10:16Z",
+     "httpStatus": 200,
+     "lastModified": "Thu, 19 Nov 2026 23:02:48 GMT",
+     "sha1": "e2dced91327c89ba9a326935c42bbc93eb8c2814",
+     "sha256": "93d00984b34d21bd1f6c19ce93c8123f2c4898e27f984c04f843000034f904bb",
+     "bytes": 74624
+    },
+    {
+     "route": "index.php raw (action=raw&oldid&ctype), second retrieval",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1386679670&action=raw&ctype=text/x-wiki",
+     "retrievedAt": "2026-11-30T20:27:36Z",
+     "httpStatus": 200,
+     "lastModified": "Thu, 19 Nov 2026 23:02:48 GMT",
+     "sha1": "e2dced91327c89ba9a326935c42bbc93eb8c2814",
+     "sha256": "93d00984b34d21bd1f6c19ce93c8123f2c4898e27f984c04f843000034f904bb",
+     "bytes": 74624
+    }
+   ],
+   "competition": "en-championship",
+   "season": "2013/14",
+   "role": "season page",
+   "licence": "CC BY-SA 4.0",
+   "attribution": "Wikipedia contributors, \"2013–14 Football League Championship\", revision 1386679670 (2026-11-19T23:02:48Z), https://en.wikipedia.org/w/index.php?oldid=1386679670 — CC BY-SA 4.0"
+  },
+  {
+   "key": "eng-ch-2014",
+   "lang": "en",
+   "page": "2014–15 Football League Championship",
+   "pageid": 42474192,
+   "revid": 1386681694,
+   "timestamp": "2026-11-19T23:22:29Z",
+   "size": 72374,
+   "mediawikiSha1": "44fa7b11049ee1fcfb46da52801ee835f9dba367",
+   "file": "lanova/markets/data/sources/wikipedia/eng-ch-2014-1386681694.wikitext",
+   "selection": {
+    "rule": "latest revision at or before 2026-11-23T13:49:13Z (generation time of OpenFootballBase data-1.24.6)",
+    "query": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvlimit=1&rvstart=2026-11-23T13:49:13Z&rvdir=older&rvprop=ids%7Ctimestamp%7Csha1%7Csize&format=json&formatversion=2&titles=2014%E2%80%9315%20Football%20League%20Championship",
+    "answeredAt": "2026-11-30T19:10:22Z",
+    "answer": {
+     "revid": 1386681694,
+     "sha1": "44fa7b11049ee1fcfb46da52801ee835f9dba367",
+     "size": 72374
+    }
+   },
+   "retrievals": [
+    {
+     "route": "index.php raw (action=raw&oldid)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1386681694&action=raw",
+     "retrievedAt": "2026-11-30T19:10:28Z",
+     "httpStatus": 200,
+     "lastModified": "Thu, 19 Nov 2026 23:22:29 GMT",
+     "sha1": "44fa7b11049ee1fcfb46da52801ee835f9dba367",
+     "sha256": "c2f7df04eefc70222a82b94baa48d14ebbca5f3498f0efff0783f8a6ccdd4e4f",
+     "bytes": 72374
+    },
+    {
+     "route": "index.php raw (action=raw&oldid&ctype), second retrieval",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1386681694&action=raw&ctype=text/x-wiki",
+     "retrievedAt": "2026-11-30T20:27:44Z",
+     "httpStatus": 200,
+     "lastModified": "Thu, 19 Nov 2026 23:22:29 GMT",
+     "sha1": "44fa7b11049ee1fcfb46da52801ee835f9dba367",
+     "sha256": "c2f7df04eefc70222a82b94baa48d14ebbca5f3498f0efff0783f8a6ccdd4e4f",
+     "bytes": 72374
+    }
+   ],
+   "competition": "en-championship",
+   "season": "2014/15",
+   "role": "season page",
+   "licence": "CC BY-SA 4.0",
+   "attribution": "Wikipedia contributors, \"2014–15 Football League Championship\", revision 1386681694 (2026-11-19T23:22:29Z), https://en.wikipedia.org/w/index.php?oldid=1386681694 — CC BY-SA 4.0"
+  },
+  {
+   "key": "eng-ch-2015",
+   "lang": "en",
+   "page": "2015–16 Football League Championship",
+   "pageid": 44021130,
+   "revid": 1383808343,
+   "timestamp": "2026-11-05T00:12:52Z",
+   "size": 75990,
+   "mediawikiSha1": "1ea092aa719cff24094762ae86d72593b71c0b46",
+   "file": "lanova/markets/data/sources/wikipedia/eng-ch-2015-1383808343.wikitext",
+   "selection": {
+    "rule": "latest revision at or before 2026-11-23T13:49:13Z (generation time of OpenFootballBase data-1.24.6)",
+    "query": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvlimit=1&rvstart=2026-11-23T13:49:13Z&rvdir=older&rvprop=ids%7Ctimestamp%7Csha1%7Csize&format=json&formatversion=2&titles=2015%E2%80%9316%20Football%20League%20Championship",
+    "answeredAt": "2026-11-30T19:10:34Z",
+    "answer": {
+     "revid": 1383808343,
+     "sha1": "1ea092aa719cff24094762ae86d72593b71c0b46",
+     "size": 75990
+    }
+   },
+   "retrievals": [
+    {
+     "route": "index.php raw (action=raw&oldid)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1383808343&action=raw",
+     "retrievedAt": "2026-11-30T19:10:41Z",
+     "httpStatus": 200,
+     "lastModified": "Thu, 05 Nov 2026 00:12:52 GMT",
+     "sha1": "1ea092aa719cff24094762ae86d72593b71c0b46",
+     "sha256": "819b9614b4d913eef23d409830d87db87ebaec17af61fa72e5443fe200867a45",
+     "bytes": 75990
+    },
+    {
+     "route": "index.php raw (action=raw&oldid&ctype), second retrieval",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1383808343&action=raw&ctype=text/x-wiki",
+     "retrievedAt": "2026-11-30T20:27:53Z",
+     "httpStatus": 200,
+     "lastModified": "Thu, 05 Nov 2026 00:12:52 GMT",
+     "sha1": "1ea092aa719cff24094762ae86d72593b71c0b46",
+     "sha256": "819b9614b4d913eef23d409830d87db87ebaec17af61fa72e5443fe200867a45",
+     "bytes": 75990
+    }
+   ],
+   "competition": "en-championship",
+   "season": "2015/16",
+   "role": "season page",
+   "licence": "CC BY-SA 4.0",
+   "attribution": "Wikipedia contributors, \"2015–16 Football League Championship\", revision 1383808343 (2026-11-05T00:12:52Z), https://en.wikipedia.org/w/index.php?oldid=1383808343 — CC BY-SA 4.0"
+  },
+  {
+   "key": "eng-ch-2016",
+   "lang": "en",
+   "page": "2016–17 EFL Championship",
+   "pageid": 48739436,
+   "revid": 1385004420,
+   "timestamp": "2026-11-11T09:59:05Z",
+   "size": 76829,
+   "mediawikiSha1": "1644b954f5f6c919c73c131f092c24bc4837ebfc",
+   "file": "lanova/markets/data/sources/wikipedia/eng-ch-2016-1385004420.wikitext",
+   "selection": {
+    "rule": "latest revision at or before 2026-11-23T13:49:13Z (generation time of OpenFootballBase data-1.24.6)",
+    "query": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvlimit=1&rvstart=2026-11-23T13:49:13Z&rvdir=older&rvprop=ids%7Ctimestamp%7Csha1%7Csize&format=json&formatversion=2&titles=2016%E2%80%9317%20EFL%20Championship",
+    "answeredAt": "2026-11-30T19:33:19Z",
+    "answer": {
+     "revid": 1385004420,
+     "sha1": "1644b954f5f6c919c73c131f092c24bc4837ebfc",
+     "size": 76829
+    }
+   },
+   "retrievals": [
+    {
+     "route": "index.php raw (action=raw&oldid)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1385004420&action=raw",
+     "retrievedAt": "2026-11-30T19:33:25Z",
+     "httpStatus": 200,
+     "lastModified": "Wed, 11 Nov 2026 09:59:05 GMT",
+     "sha1": "1644b954f5f6c919c73c131f092c24bc4837ebfc",
+     "sha256": "b1ab21d79243e8f46159f6cc8da9c83c39a9c2c0119936456afa72fbfcc383bc",
+     "bytes": 76829
+    },
+    {
+     "route": "index.php raw (action=raw&oldid&ctype), second retrieval",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1385004420&action=raw&ctype=text/x-wiki",
+     "retrievedAt": "2026-11-30T20:28:01Z",
+     "httpStatus": 200,
+     "lastModified": "Wed, 11 Nov 2026 09:59:05 GMT",
+     "sha1": "1644b954f5f6c919c73c131f092c24bc4837ebfc",
+     "sha256": "b1ab21d79243e8f46159f6cc8da9c83c39a9c2c0119936456afa72fbfcc383bc",
+     "bytes": 76829
+    }
+   ],
+   "competition": "en-championship",
+   "season": "2016/17",
+   "role": "season page",
+   "licence": "CC BY-SA 4.0",
+   "attribution": "Wikipedia contributors, \"2016–17 EFL Championship\", revision 1385004420 (2026-11-11T09:59:05Z), https://en.wikipedia.org/w/index.php?oldid=1385004420 — CC BY-SA 4.0"
+  },
+  {
+   "key": "eng-ch-2017",
+   "lang": "en",
+   "page": "2017–18 EFL Championship",
+   "pageid": 53420277,
+   "revid": 1358361606,
+   "timestamp": "2026-06-08T05:34:49Z",
+   "size": 73284,
+   "mediawikiSha1": "23983edbc6cf45d2a39ae3220e5e7f0eb47c6e9b",
+   "file": "lanova/markets/data/sources/wikipedia/eng-ch-2017-1358361606.wikitext",
+   "selection": {
+    "rule": "latest revision at or before 2026-11-23T13:49:13Z (generation time of OpenFootballBase data-1.24.6)",
+    "query": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvlimit=1&rvstart=2026-11-23T13:49:13Z&rvdir=older&rvprop=ids%7Ctimestamp%7Csha1%7Csize&format=json&formatversion=2&titles=2017%E2%80%9318%20EFL%20Championship",
+    "answeredAt": "2026-11-30T19:34:01Z",
+    "answer": {
+     "revid": 1358361606,
+     "sha1": "23983edbc6cf45d2a39ae3220e5e7f0eb47c6e9b",
+     "size": 73284
+    }
+   },
+   "retrievals": [
+    {
+     "route": "index.php raw (action=raw&oldid)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1358361606&action=raw",
+     "retrievedAt": "2026-11-30T19:34:07Z",
+     "httpStatus": 200,
+     "lastModified": "Mon, 08 Jun 2026 05:34:49 GMT",
+     "sha1": "23983edbc6cf45d2a39ae3220e5e7f0eb47c6e9b",
+     "sha256": "b4227b8f6774c859dfc304913a52440895be816ba71accdd92e822d9d7da2bd8",
+     "bytes": 73284
+    },
+    {
+     "route": "index.php raw (action=raw&oldid&ctype), second retrieval",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1358361606&action=raw&ctype=text/x-wiki",
+     "retrievedAt": "2026-11-30T20:28:09Z",
+     "httpStatus": 200,
+     "lastModified": "Mon, 08 Jun 2026 05:34:49 GMT",
+     "sha1": "23983edbc6cf45d2a39ae3220e5e7f0eb47c6e9b",
+     "sha256": "b4227b8f6774c859dfc304913a52440895be816ba71accdd92e822d9d7da2bd8",
+     "bytes": 73284
+    }
+   ],
+   "competition": "en-championship",
+   "season": "2017/18",
+   "role": "season page",
+   "licence": "CC BY-SA 4.0",
+   "attribution": "Wikipedia contributors, \"2017–18 EFL Championship\", revision 1358361606 (2026-06-08T05:34:49Z), https://en.wikipedia.org/w/index.php?oldid=1358361606 — CC BY-SA 4.0"
+  },
+  {
+   "key": "eng-ch-2018",
+   "lang": "en",
+   "page": "2018–19 EFL Championship",
+   "pageid": 57084394,
+   "revid": 1372863678,
+   "timestamp": "2026-09-02T17:28:57Z",
+   "size": 69729,
+   "mediawikiSha1": "046f08cd148381a568941f51ed77048cd6fbae4c",
+   "file": "lanova/markets/data/sources/wikipedia/eng-ch-2018-1372863678.wikitext",
+   "selection": {
+    "rule": "latest revision at or before 2026-11-23T13:49:13Z (generation time of OpenFootballBase data-1.24.6)",
+    "query": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvlimit=1&rvstart=2026-11-23T13:49:13Z&rvdir=older&rvprop=ids%7Ctimestamp%7Csha1%7Csize&format=json&formatversion=2&titles=2018%E2%80%9319%20EFL%20Championship",
+    "answeredAt": "2026-11-30T19:34:14Z",
+    "answer": {
+     "revid": 1372863678,
+     "sha1": "046f08cd148381a568941f51ed77048cd6fbae4c",
+     "size": 69729
+    }
+   },
+   "retrievals": [
+    {
+     "route": "index.php raw (action=raw&oldid)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1372863678&action=raw",
+     "retrievedAt": "2026-11-30T19:34:20Z",
+     "httpStatus": 200,
+     "lastModified": "Wed, 02 Sep 2026 17:28:57 GMT",
+     "sha1": "046f08cd148381a568941f51ed77048cd6fbae4c",
+     "sha256": "1330547498c78f2c3e13a653d52d08a5fb82da0df34d01c1260c5a25bb95bbbc",
+     "bytes": 69729
+    },
+    {
+     "route": "index.php raw (action=raw&oldid&ctype), second retrieval",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1372863678&action=raw&ctype=text/x-wiki",
+     "retrievedAt": "2026-11-30T20:28:17Z",
+     "httpStatus": 200,
+     "lastModified": "Wed, 02 Sep 2026 17:28:57 GMT",
+     "sha1": "046f08cd148381a568941f51ed77048cd6fbae4c",
+     "sha256": "1330547498c78f2c3e13a653d52d08a5fb82da0df34d01c1260c5a25bb95bbbc",
+     "bytes": 69729
+    }
+   ],
+   "competition": "en-championship",
+   "season": "2018/19",
+   "role": "season page",
+   "licence": "CC BY-SA 4.0",
+   "attribution": "Wikipedia contributors, \"2018–19 EFL Championship\", revision 1372863678 (2026-09-02T17:28:57Z), https://en.wikipedia.org/w/index.php?oldid=1372863678 — CC BY-SA 4.0"
+  },
+  {
+   "key": "eng-ch-2019",
+   "lang": "en",
+   "page": "2019–20 EFL Championship",
+   "pageid": 60237611,
+   "revid": 1383879356,
+   "timestamp": "2026-11-05T08:42:03Z",
+   "size": 76340,
+   "mediawikiSha1": "c6d6dab44dd7f489ab7908e2a6f96d504946b358",
+   "file": "lanova/markets/data/sources/wikipedia/eng-ch-2019-1383879356.wikitext",
+   "selection": {
+    "rule": "latest revision at or before 2026-11-23T13:49:13Z (generation time of OpenFootballBase data-1.24.6)",
+    "query": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvlimit=1&rvstart=2026-11-23T13:49:13Z&rvdir=older&rvprop=ids%7Ctimestamp%7Csha1%7Csize&format=json&formatversion=2&titles=2019%E2%80%9320%20EFL%20Championship",
+    "answeredAt": "2026-11-30T19:37:27Z",
+    "answer": {
+     "revid": 1383879356,
+     "sha1": "c6d6dab44dd7f489ab7908e2a6f96d504946b358",
+     "size": 76340
+    }
+   },
+   "retrievals": [
+    {
+     "route": "index.php raw (action=raw&oldid)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1383879356&action=raw",
+     "retrievedAt": "2026-11-30T19:37:34Z",
+     "httpStatus": 200,
+     "lastModified": "Thu, 05 Nov 2026 08:42:03 GMT",
+     "sha1": "c6d6dab44dd7f489ab7908e2a6f96d504946b358",
+     "sha256": "90ef828b718667c3a09a969fb9fa542a356e6c32e44438f42204e99e39ddabd4",
+     "bytes": 76340
+    },
+    {
+     "route": "index.php raw (action=raw&oldid&ctype), second retrieval",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1383879356&action=raw&ctype=text/x-wiki",
+     "retrievedAt": "2026-11-30T20:28:25Z",
+     "httpStatus": 200,
+     "lastModified": "Thu, 05 Nov 2026 08:42:03 GMT",
+     "sha1": "c6d6dab44dd7f489ab7908e2a6f96d504946b358",
+     "sha256": "90ef828b718667c3a09a969fb9fa542a356e6c32e44438f42204e99e39ddabd4",
+     "bytes": 76340
+    }
+   ],
+   "competition": "en-championship",
+   "season": "2019/20",
+   "role": "season page",
+   "licence": "CC BY-SA 4.0",
+   "attribution": "Wikipedia contributors, \"2019–20 EFL Championship\", revision 1383879356 (2026-11-05T08:42:03Z), https://en.wikipedia.org/w/index.php?oldid=1383879356 — CC BY-SA 4.0"
+  },
+  {
+   "key": "eng-ch-2020",
+   "lang": "en",
+   "page": "2020–21 EFL Championship",
+   "pageid": 64225545,
+   "revid": 1358361717,
+   "timestamp": "2026-06-08T05:36:00Z",
+   "size": 81974,
+   "mediawikiSha1": "713922f935918f3d7b0ce529dd9731427f602ed8",
+   "file": "lanova/markets/data/sources/wikipedia/eng-ch-2020-1358361717.wikitext",
+   "selection": {
+    "rule": "latest revision at or before 2026-11-23T13:49:13Z (generation time of OpenFootballBase data-1.24.6)",
+    "query": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvlimit=1&rvstart=2026-11-23T13:49:13Z&rvdir=older&rvprop=ids%7Ctimestamp%7Csha1%7Csize&format=json&formatversion=2&titles=2020%E2%80%9321%20EFL%20Championship",
+    "answeredAt": "2026-11-30T19:38:10Z",
+    "answer": {
+     "revid": 1358361717,
+     "sha1": "713922f935918f3d7b0ce529dd9731427f602ed8",
+     "size": 81974
+    }
+   },
+   "retrievals": [
+    {
+     "route": "index.php raw (action=raw&oldid)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1358361717&action=raw",
+     "retrievedAt": "2026-11-30T19:38:16Z",
+     "httpStatus": 200,
+     "lastModified": "Mon, 08 Jun 2026 05:36:00 GMT",
+     "sha1": "713922f935918f3d7b0ce529dd9731427f602ed8",
+     "sha256": "812f601b6d02606b5196baae9820034879fcba1921a8ce75ecf4820d93f36c23",
+     "bytes": 81974
+    },
+    {
+     "route": "index.php raw (action=raw&oldid&ctype), second retrieval",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1358361717&action=raw&ctype=text/x-wiki",
+     "retrievedAt": "2026-11-30T20:28:34Z",
+     "httpStatus": 200,
+     "lastModified": "Mon, 08 Jun 2026 05:36:00 GMT",
+     "sha1": "713922f935918f3d7b0ce529dd9731427f602ed8",
+     "sha256": "812f601b6d02606b5196baae9820034879fcba1921a8ce75ecf4820d93f36c23",
+     "bytes": 81974
+    }
+   ],
+   "competition": "en-championship",
+   "season": "2020/21",
+   "role": "season page",
+   "licence": "CC BY-SA 4.0",
+   "attribution": "Wikipedia contributors, \"2020–21 EFL Championship\", revision 1358361717 (2026-06-08T05:36:00Z), https://en.wikipedia.org/w/index.php?oldid=1358361717 — CC BY-SA 4.0"
+  },
+  {
+   "key": "eng-ch-2021",
+   "lang": "en",
+   "page": "2021–22 EFL Championship",
+   "pageid": 67469135,
+   "revid": 1358361756,
+   "timestamp": "2026-06-08T05:36:26Z",
+   "size": 72181,
+   "mediawikiSha1": "02ef07b87df40160107740505b4e826a380fdf6e",
+   "file": "lanova/markets/data/sources/wikipedia/eng-ch-2021-1358361756.wikitext",
+   "selection": {
+    "rule": "latest revision at or before 2026-11-23T13:49:13Z (generation time of OpenFootballBase data-1.24.6)",
+    "query": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvlimit=1&rvstart=2026-11-23T13:49:13Z&rvdir=older&rvprop=ids%7Ctimestamp%7Csha1%7Csize&format=json&formatversion=2&titles=2021%E2%80%9322%20EFL%20Championship",
+    "answeredAt": "2026-11-30T19:38:23Z",
+    "answer": {
+     "revid": 1358361756,
+     "sha1": "02ef07b87df40160107740505b4e826a380fdf6e",
+     "size": 72181
+    }
+   },
+   "retrievals": [
+    {
+     "route": "index.php raw (action=raw&oldid)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1358361756&action=raw",
+     "retrievedAt": "2026-11-30T19:38:29Z",
+     "httpStatus": 200,
+     "lastModified": "Mon, 08 Jun 2026 05:36:26 GMT",
+     "sha1": "02ef07b87df40160107740505b4e826a380fdf6e",
+     "sha256": "f179f06eadba8b2a62fb29084a6087d97198a3fb0b98e29b1e46f4669f4f27de",
+     "bytes": 72181
+    },
+    {
+     "route": "index.php raw (action=raw&oldid&ctype), second retrieval",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1358361756&action=raw&ctype=text/x-wiki",
+     "retrievedAt": "2026-11-30T20:28:42Z",
+     "httpStatus": 200,
+     "lastModified": "Mon, 08 Jun 2026 05:36:26 GMT",
+     "sha1": "02ef07b87df40160107740505b4e826a380fdf6e",
+     "sha256": "f179f06eadba8b2a62fb29084a6087d97198a3fb0b98e29b1e46f4669f4f27de",
+     "bytes": 72181
+    }
+   ],
+   "competition": "en-championship",
+   "season": "2021/22",
+   "role": "season page",
+   "licence": "CC BY-SA 4.0",
+   "attribution": "Wikipedia contributors, \"2021–22 EFL Championship\", revision 1358361756 (2026-06-08T05:36:26Z), https://en.wikipedia.org/w/index.php?oldid=1358361756 — CC BY-SA 4.0"
+  },
+  {
+   "key": "eng-ch-2022",
+   "lang": "en",
+   "page": "2022–23 EFL Championship",
+   "pageid": 70495309,
+   "revid": 1385429981,
+   "timestamp": "2026-11-13T06:57:11Z",
+   "size": 85815,
+   "mediawikiSha1": "5788f7a653818a4f7c69a9245952d021d7495e90",
+   "file": "lanova/markets/data/sources/wikipedia/eng-ch-2022-1385429981.wikitext",
+   "selection": {
+    "rule": "latest revision at or before 2026-11-23T13:49:13Z (generation time of OpenFootballBase data-1.24.6)",
+    "query": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvlimit=1&rvstart=2026-11-23T13:49:13Z&rvdir=older&rvprop=ids%7Ctimestamp%7Csha1%7Csize&format=json&formatversion=2&titles=2022%E2%80%9323%20EFL%20Championship",
+    "answeredAt": "2026-11-30T19:46:07Z",
+    "answer": {
+     "revid": 1385429981,
+     "sha1": "5788f7a653818a4f7c69a9245952d021d7495e90",
+     "size": 85815
+    }
+   },
+   "retrievals": [
+    {
+     "route": "index.php raw (action=raw&oldid)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1385429981&action=raw",
+     "retrievedAt": "2026-11-30T19:46:13Z",
+     "httpStatus": 200,
+     "lastModified": "Fri, 13 Nov 2026 06:57:11 GMT",
+     "sha1": "5788f7a653818a4f7c69a9245952d021d7495e90",
+     "sha256": "7584e5abc958c0a03bab3a53efc82cdab968b10fc04f120b9a0e0a88ef8b5272",
+     "bytes": 85815
+    },
+    {
+     "route": "index.php raw (action=raw&oldid&ctype), second retrieval",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1385429981&action=raw&ctype=text/x-wiki",
+     "retrievedAt": "2026-11-30T20:28:50Z",
+     "httpStatus": 200,
+     "lastModified": "Fri, 13 Nov 2026 06:57:11 GMT",
+     "sha1": "5788f7a653818a4f7c69a9245952d021d7495e90",
+     "sha256": "7584e5abc958c0a03bab3a53efc82cdab968b10fc04f120b9a0e0a88ef8b5272",
+     "bytes": 85815
+    }
+   ],
+   "competition": "en-championship",
+   "season": "2022/23",
+   "role": "season page",
+   "licence": "CC BY-SA 4.0",
+   "attribution": "Wikipedia contributors, \"2022–23 EFL Championship\", revision 1385429981 (2026-11-13T06:57:11Z), https://en.wikipedia.org/w/index.php?oldid=1385429981 — CC BY-SA 4.0"
+  },
+  {
+   "key": "eng-ch-2023",
+   "lang": "en",
+   "page": "2023–24 EFL Championship",
+   "pageid": 70968654,
+   "revid": 1374030992,
+   "timestamp": "2026-09-09T11:26:02Z",
+   "size": 85956,
+   "mediawikiSha1": "ab57222c470abdf1e9dd0a8650990631d0d12240",
+   "file": "lanova/markets/data/sources/wikipedia/eng-ch-2023-1374030992.wikitext",
+   "selection": {
+    "rule": "latest revision at or before 2026-11-23T13:49:13Z (generation time of OpenFootballBase data-1.24.6)",
+    "query": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvlimit=1&rvstart=2026-11-23T13:49:13Z&rvdir=older&rvprop=ids%7Ctimestamp%7Csha1%7Csize&format=json&formatversion=2&titles=2023%E2%80%9324%20EFL%20Championship",
+    "answeredAt": "2026-11-30T20:00:22Z",
+    "answer": {
+     "revid": 1374030992,
+     "sha1": "ab57222c470abdf1e9dd0a8650990631d0d12240",
+     "size": 85956
+    }
+   },
+   "retrievals": [
+    {
+     "route": "index.php raw (action=raw&oldid)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1374030992&action=raw",
+     "retrievedAt": "2026-11-30T20:00:28Z",
+     "httpStatus": 200,
+     "lastModified": "Wed, 09 Sep 2026 11:26:02 GMT",
+     "sha1": "ab57222c470abdf1e9dd0a8650990631d0d12240",
+     "sha256": "a9a594e88daac974d210b7796f4e08764253184f26085bf0713fc54cd76fbf0c",
+     "bytes": 85956
+    },
+    {
+     "route": "index.php raw (action=raw&oldid&ctype), second retrieval",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1374030992&action=raw&ctype=text/x-wiki",
+     "retrievedAt": "2026-11-30T20:28:58Z",
+     "httpStatus": 200,
+     "lastModified": "Wed, 09 Sep 2026 11:26:02 GMT",
+     "sha1": "ab57222c470abdf1e9dd0a8650990631d0d12240",
+     "sha256": "a9a594e88daac974d210b7796f4e08764253184f26085bf0713fc54cd76fbf0c",
+     "bytes": 85956
+    }
+   ],
+   "competition": "en-championship",
+   "season": "2023/24",
+   "role": "season page",
+   "licence": "CC BY-SA 4.0",
+   "attribution": "Wikipedia contributors, \"2023–24 EFL Championship\", revision 1374030992 (2026-09-09T11:26:02Z), https://en.wikipedia.org/w/index.php?oldid=1374030992 — CC BY-SA 4.0"
+  },
+  {
+   "key": "eng-ch-2024",
+   "lang": "en",
+   "page": "2024–25 EFL Championship",
+   "pageid": 76606324,
+   "revid": 1373970605,
+   "timestamp": "2026-09-09T01:45:11Z",
+   "size": 103852,
+   "mediawikiSha1": "6a80c54071dea08f8ff8689938cf9e9eda67b91c",
+   "file": "lanova/markets/data/sources/wikipedia/eng-ch-2024-1373970605.wikitext",
+   "selection": {
+    "rule": "latest revision at or before 2026-11-23T13:49:13Z (generation time of OpenFootballBase data-1.24.6)",
+    "query": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvlimit=1&rvstart=2026-11-23T13:49:13Z&rvdir=older&rvprop=ids%7Ctimestamp%7Csha1%7Csize&format=json&formatversion=2&titles=2024%E2%80%9325%20EFL%20Championship",
+    "answeredAt": "2026-11-30T20:01:05Z",
+    "answer": {
+     "revid": 1373970605,
+     "sha1": "6a80c54071dea08f8ff8689938cf9e9eda67b91c",
+     "size": 103852
+    }
+   },
+   "retrievals": [
+    {
+     "route": "index.php raw (action=raw&oldid)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1373970605&action=raw",
+     "retrievedAt": "2026-11-30T20:01:11Z",
+     "httpStatus": 200,
+     "lastModified": "Wed, 09 Sep 2026 01:45:11 GMT",
+     "sha1": "6a80c54071dea08f8ff8689938cf9e9eda67b91c",
+     "sha256": "5cda7955c54ad5ce2b4055d89e85abc2446d132ec0d249798bc2e766ec948b3c",
+     "bytes": 103852
+    },
+    {
+     "route": "index.php raw (action=raw&oldid&ctype), second retrieval",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1373970605&action=raw&ctype=text/x-wiki",
+     "retrievedAt": "2026-11-30T20:29:07Z",
+     "httpStatus": 200,
+     "lastModified": "Wed, 09 Sep 2026 01:45:11 GMT",
+     "sha1": "6a80c54071dea08f8ff8689938cf9e9eda67b91c",
+     "sha256": "5cda7955c54ad5ce2b4055d89e85abc2446d132ec0d249798bc2e766ec948b3c",
+     "bytes": 103852
+    }
+   ],
+   "competition": "en-championship",
+   "season": "2024/25",
+   "role": "season page",
+   "licence": "CC BY-SA 4.0",
+   "attribution": "Wikipedia contributors, \"2024–25 EFL Championship\", revision 1373970605 (2026-09-09T01:45:11Z), https://en.wikipedia.org/w/index.php?oldid=1373970605 — CC BY-SA 4.0"
+  },
+  {
+   "key": "eng-ch-2025",
+   "lang": "en",
+   "page": "2025–26 EFL Championship",
+   "pageid": 79604105,
+   "revid": 1386365119,
+   "timestamp": "2026-11-18T03:57:16Z",
+   "size": 103726,
+   "mediawikiSha1": "b14543aa1114dff35185a92165b35ae805219259",
+   "file": "lanova/markets/data/sources/wikipedia/eng-ch-2025-1386365119.wikitext",
+   "selection": {
+    "rule": "latest revision at or before 2026-11-23T13:49:13Z (generation time of OpenFootballBase data-1.24.6)",
+    "query": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvlimit=1&rvstart=2026-11-23T13:49:13Z&rvdir=older&rvprop=ids%7Ctimestamp%7Csha1%7Csize&format=json&formatversion=2&titles=2025%E2%80%9326%20EFL%20Championship",
+    "answeredAt": "2026-11-30T20:01:17Z",
+    "answer": {
+     "revid": 1386365119,
+     "sha1": "b14543aa1114dff35185a92165b35ae805219259",
+     "size": 103726
+    }
+   },
+   "retrievals": [
+    {
+     "route": "index.php raw (action=raw&oldid)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1386365119&action=raw",
+     "retrievedAt": "2026-11-30T20:01:23Z",
+     "httpStatus": 200,
+     "lastModified": "Wed, 18 Nov 2026 03:57:16 GMT",
+     "sha1": "b14543aa1114dff35185a92165b35ae805219259",
+     "sha256": "dd831747ed04a5fcf713b4148716f955140ac7a1fca8a0e6b7060fde8b3deb8b",
+     "bytes": 103726
+    },
+    {
+     "route": "index.php raw (action=raw&oldid&ctype), second retrieval",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1386365119&action=raw&ctype=text/x-wiki",
+     "retrievedAt": "2026-11-30T20:29:15Z",
+     "httpStatus": 200,
+     "lastModified": "Wed, 18 Nov 2026 03:57:16 GMT",
+     "sha1": "b14543aa1114dff35185a92165b35ae805219259",
+     "sha256": "dd831747ed04a5fcf713b4148716f955140ac7a1fca8a0e6b7060fde8b3deb8b",
+     "bytes": 103726
+    }
+   ],
+   "competition": "en-championship",
+   "season": "2025/26",
+   "role": "season page",
+   "licence": "CC BY-SA 4.0",
+   "attribution": "Wikipedia contributors, \"2025–26 EFL Championship\", revision 1386365119 (2026-11-18T03:57:16Z), https://en.wikipedia.org/w/index.php?oldid=1386365119 — CC BY-SA 4.0"
+  },
+  {
+   "key": "eng-ch-2026",
+   "lang": "en",
+   "page": "2026–27 EFL Championship",
+   "pageid": 82934740,
+   "revid": 1387321595,
+   "timestamp": "2026-11-23T11:43:13Z",
+   "size": 60531,
+   "mediawikiSha1": "fe10750facb9c0d832ea6556150b308959e0e670",
+   "file": "lanova/markets/data/sources/wikipedia/eng-ch-2026-1387321595.wikitext",
+   "selection": {
+    "rule": "latest revision at or before 2026-11-23T13:49:13Z (generation time of OpenFootballBase data-1.24.6)",
+    "query": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvlimit=1&rvstart=2026-11-23T13:49:13Z&rvdir=older&rvprop=ids%7Ctimestamp%7Csha1%7Csize&format=json&formatversion=2&titles=2026%E2%80%9327%20EFL%20Championship",
+    "answeredAt": "2026-11-30T20:01:29Z",
+    "answer": {
+     "revid": 1387321595,
+     "sha1": "fe10750facb9c0d832ea6556150b308959e0e670",
+     "size": 60531
+    }
+   },
+   "retrievals": [
+    {
+     "route": "index.php raw (action=raw&oldid)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1387321595&action=raw",
+     "retrievedAt": "2026-11-30T20:01:36Z",
+     "httpStatus": 200,
+     "lastModified": "Mon, 23 Nov 2026 11:43:13 GMT",
+     "sha1": "fe10750facb9c0d832ea6556150b308959e0e670",
+     "sha256": "a27d8b2b5be35d87570e940ef4eecde122664aadb5348449d06e31a400a6f442",
+     "bytes": 60531
+    },
+    {
+     "route": "index.php raw (action=raw&oldid&ctype), second retrieval",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1387321595&action=raw&ctype=text/x-wiki",
+     "retrievedAt": "2026-11-30T20:29:23Z",
+     "httpStatus": 200,
+     "lastModified": "Mon, 23 Nov 2026 11:43:13 GMT",
+     "sha1": "fe10750facb9c0d832ea6556150b308959e0e670",
+     "sha256": "a27d8b2b5be35d87570e940ef4eecde122664aadb5348449d06e31a400a6f442",
+     "bytes": 60531
+    }
+   ],
+   "competition": "en-championship",
+   "season": "2026/27",
+   "role": "season page",
+   "licence": "CC BY-SA 4.0",
+   "attribution": "Wikipedia contributors, \"2026–27 EFL Championship\", revision 1387321595 (2026-11-23T11:43:13Z), https://en.wikipedia.org/w/index.php?oldid=1387321595 — CC BY-SA 4.0"
   },
   {
    "key": "ita-sa-2012",
@@ -397,6 +2115,486 @@
    "attribution": "Wikipedia contributors, \"2013–14 Serie A\", revision 1385154650 (2026-11-12T04:11:15Z), https://en.wikipedia.org/w/index.php?oldid=1385154650 — CC BY-SA 4.0"
   },
   {
+   "key": "ita-sa-2014",
+   "lang": "en",
+   "page": "2014–15 Serie A",
+   "pageid": 42428012,
+   "revid": 1386682194,
+   "timestamp": "2026-11-19T23:27:09Z",
+   "size": 56069,
+   "mediawikiSha1": "3f114983280d7691150d44524e9548459db7312e",
+   "file": "lanova/markets/data/sources/wikipedia/ita-sa-2014-1386682194.wikitext",
+   "selection": {
+    "rule": "latest revision at or before 2026-11-23T13:49:13Z (generation time of OpenFootballBase data-1.24.6)",
+    "query": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvlimit=1&rvstart=2026-11-23T13:49:13Z&rvdir=older&rvprop=ids%7Ctimestamp%7Csha1%7Csize&format=json&formatversion=2&titles=2014%E2%80%9315%20Serie%20A",
+    "answeredAt": "2026-11-30T20:03:13Z",
+    "answer": {
+     "revid": 1386682194,
+     "sha1": "3f114983280d7691150d44524e9548459db7312e",
+     "size": 56069
+    }
+   },
+   "retrievals": [
+    {
+     "route": "index.php raw (action=raw&oldid)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1386682194&action=raw",
+     "retrievedAt": "2026-11-30T20:03:19Z",
+     "httpStatus": 200,
+     "lastModified": "Thu, 19 Nov 2026 23:27:09 GMT",
+     "sha1": "3f114983280d7691150d44524e9548459db7312e",
+     "sha256": "45d7840fac1ae8581bba0f6bca6c4f77da61af073737e37054d0df1cd7b6bfe9",
+     "bytes": 56069
+    },
+    {
+     "route": "index.php raw (action=raw&oldid&ctype), second retrieval",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1386682194&action=raw&ctype=text/x-wiki",
+     "retrievedAt": "2026-11-30T20:29:31Z",
+     "httpStatus": 200,
+     "lastModified": "Thu, 19 Nov 2026 23:27:09 GMT",
+     "sha1": "3f114983280d7691150d44524e9548459db7312e",
+     "sha256": "45d7840fac1ae8581bba0f6bca6c4f77da61af073737e37054d0df1cd7b6bfe9",
+     "bytes": 56069
+    }
+   ],
+   "competition": "it-serie-a",
+   "season": "2014/15",
+   "role": "season page",
+   "licence": "CC BY-SA 4.0",
+   "attribution": "Wikipedia contributors, \"2014–15 Serie A\", revision 1386682194 (2026-11-19T23:27:09Z), https://en.wikipedia.org/w/index.php?oldid=1386682194 — CC BY-SA 4.0"
+  },
+  {
+   "key": "ita-sa-2015",
+   "lang": "en",
+   "page": "2015–16 Serie A",
+   "pageid": 46359427,
+   "revid": 1386693705,
+   "timestamp": "2026-11-20T00:54:01Z",
+   "size": 52689,
+   "mediawikiSha1": "885deddd7d2997a02d8a3f50ff9569b26753d7e7",
+   "file": "lanova/markets/data/sources/wikipedia/ita-sa-2015-1386693705.wikitext",
+   "selection": {
+    "rule": "latest revision at or before 2026-11-23T13:49:13Z (generation time of OpenFootballBase data-1.24.6)",
+    "query": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvlimit=1&rvstart=2026-11-23T13:49:13Z&rvdir=older&rvprop=ids%7Ctimestamp%7Csha1%7Csize&format=json&formatversion=2&titles=2015%E2%80%9316%20Serie%20A",
+    "answeredAt": "2026-11-30T20:03:25Z",
+    "answer": {
+     "revid": 1386693705,
+     "sha1": "885deddd7d2997a02d8a3f50ff9569b26753d7e7",
+     "size": 52689
+    }
+   },
+   "retrievals": [
+    {
+     "route": "index.php raw (action=raw&oldid)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1386693705&action=raw",
+     "retrievedAt": "2026-11-30T20:03:31Z",
+     "httpStatus": 200,
+     "lastModified": "Fri, 20 Nov 2026 00:54:01 GMT",
+     "sha1": "885deddd7d2997a02d8a3f50ff9569b26753d7e7",
+     "sha256": "a65640da0a660bf273a6fe0074417abf3b7293643d418ed18d9a9b5fcb393ffe",
+     "bytes": 52689
+    },
+    {
+     "route": "index.php raw (action=raw&oldid&ctype), second retrieval",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1386693705&action=raw&ctype=text/x-wiki",
+     "retrievedAt": "2026-11-30T20:29:40Z",
+     "httpStatus": 200,
+     "lastModified": "Fri, 20 Nov 2026 00:54:01 GMT",
+     "sha1": "885deddd7d2997a02d8a3f50ff9569b26753d7e7",
+     "sha256": "a65640da0a660bf273a6fe0074417abf3b7293643d418ed18d9a9b5fcb393ffe",
+     "bytes": 52689
+    }
+   ],
+   "competition": "it-serie-a",
+   "season": "2015/16",
+   "role": "season page",
+   "licence": "CC BY-SA 4.0",
+   "attribution": "Wikipedia contributors, \"2015–16 Serie A\", revision 1386693705 (2026-11-20T00:54:01Z), https://en.wikipedia.org/w/index.php?oldid=1386693705 — CC BY-SA 4.0"
+  },
+  {
+   "key": "ita-sa-2016",
+   "lang": "en",
+   "page": "2016–17 Serie A",
+   "pageid": 49965333,
+   "revid": 1385004598,
+   "timestamp": "2026-11-11T10:01:23Z",
+   "size": 58495,
+   "mediawikiSha1": "e86c0b1547817a2f673c2d5b3fc60a428354034d",
+   "file": "lanova/markets/data/sources/wikipedia/ita-sa-2016-1385004598.wikitext",
+   "selection": {
+    "rule": "latest revision at or before 2026-11-23T13:49:13Z (generation time of OpenFootballBase data-1.24.6)",
+    "query": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvlimit=1&rvstart=2026-11-23T13:49:13Z&rvdir=older&rvprop=ids%7Ctimestamp%7Csha1%7Csize&format=json&formatversion=2&titles=2016%E2%80%9317%20Serie%20A",
+    "answeredAt": "2026-11-30T20:04:08Z",
+    "answer": {
+     "revid": 1385004598,
+     "sha1": "e86c0b1547817a2f673c2d5b3fc60a428354034d",
+     "size": 58495
+    }
+   },
+   "retrievals": [
+    {
+     "route": "index.php raw (action=raw&oldid)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1385004598&action=raw",
+     "retrievedAt": "2026-11-30T20:04:14Z",
+     "httpStatus": 200,
+     "lastModified": "Wed, 11 Nov 2026 10:01:23 GMT",
+     "sha1": "e86c0b1547817a2f673c2d5b3fc60a428354034d",
+     "sha256": "d98a10fa12d5aa756acfaf2dac761481009df64a4cec3415ed7dfc241c728f0a",
+     "bytes": 58495
+    },
+    {
+     "route": "index.php raw (action=raw&oldid&ctype), second retrieval",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1385004598&action=raw&ctype=text/x-wiki",
+     "retrievedAt": "2026-11-30T20:29:48Z",
+     "httpStatus": 200,
+     "lastModified": "Wed, 11 Nov 2026 10:01:23 GMT",
+     "sha1": "e86c0b1547817a2f673c2d5b3fc60a428354034d",
+     "sha256": "d98a10fa12d5aa756acfaf2dac761481009df64a4cec3415ed7dfc241c728f0a",
+     "bytes": 58495
+    }
+   ],
+   "competition": "it-serie-a",
+   "season": "2016/17",
+   "role": "season page",
+   "licence": "CC BY-SA 4.0",
+   "attribution": "Wikipedia contributors, \"2016–17 Serie A\", revision 1385004598 (2026-11-11T10:01:23Z), https://en.wikipedia.org/w/index.php?oldid=1385004598 — CC BY-SA 4.0"
+  },
+  {
+   "key": "ita-sa-2017",
+   "lang": "en",
+   "page": "2017–18 Serie A",
+   "pageid": 53523415,
+   "revid": 1383809025,
+   "timestamp": "2026-11-05T00:16:15Z",
+   "size": 52500,
+   "mediawikiSha1": "b51f12533c58869478b6c7b88844c5052418a4fe",
+   "file": "lanova/markets/data/sources/wikipedia/ita-sa-2017-1383809025.wikitext",
+   "selection": {
+    "rule": "latest revision at or before 2026-11-23T13:49:13Z (generation time of OpenFootballBase data-1.24.6)",
+    "query": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvlimit=1&rvstart=2026-11-23T13:49:13Z&rvdir=older&rvprop=ids%7Ctimestamp%7Csha1%7Csize&format=json&formatversion=2&titles=2017%E2%80%9318%20Serie%20A",
+    "answeredAt": "2026-11-30T20:04:20Z",
+    "answer": {
+     "revid": 1383809025,
+     "sha1": "b51f12533c58869478b6c7b88844c5052418a4fe",
+     "size": 52500
+    }
+   },
+   "retrievals": [
+    {
+     "route": "index.php raw (action=raw&oldid)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1383809025&action=raw",
+     "retrievedAt": "2026-11-30T20:04:26Z",
+     "httpStatus": 200,
+     "lastModified": "Thu, 05 Nov 2026 00:16:15 GMT",
+     "sha1": "b51f12533c58869478b6c7b88844c5052418a4fe",
+     "sha256": "4e5fa71fb0adecc71d37c53c9e4f23ada51aa3a5c009ac9c072528392d5da3bd",
+     "bytes": 52500
+    },
+    {
+     "route": "index.php raw (action=raw&oldid&ctype), second retrieval",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1383809025&action=raw&ctype=text/x-wiki",
+     "retrievedAt": "2026-11-30T20:29:56Z",
+     "httpStatus": 200,
+     "lastModified": "Thu, 05 Nov 2026 00:16:15 GMT",
+     "sha1": "b51f12533c58869478b6c7b88844c5052418a4fe",
+     "sha256": "4e5fa71fb0adecc71d37c53c9e4f23ada51aa3a5c009ac9c072528392d5da3bd",
+     "bytes": 52500
+    }
+   ],
+   "competition": "it-serie-a",
+   "season": "2017/18",
+   "role": "season page",
+   "licence": "CC BY-SA 4.0",
+   "attribution": "Wikipedia contributors, \"2017–18 Serie A\", revision 1383809025 (2026-11-05T00:16:15Z), https://en.wikipedia.org/w/index.php?oldid=1383809025 — CC BY-SA 4.0"
+  },
+  {
+   "key": "ita-sa-2018",
+   "lang": "en",
+   "page": "2018–19 Serie A",
+   "pageid": 57006209,
+   "revid": 1380540864,
+   "timestamp": "2026-10-16T10:18:39Z",
+   "size": 52724,
+   "mediawikiSha1": "92d969e53476f43b70dd016de64fbced2c06167e",
+   "file": "lanova/markets/data/sources/wikipedia/ita-sa-2018-1380540864.wikitext",
+   "selection": {
+    "rule": "latest revision at or before 2026-11-23T13:49:13Z (generation time of OpenFootballBase data-1.24.6)",
+    "query": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvlimit=1&rvstart=2026-11-23T13:49:13Z&rvdir=older&rvprop=ids%7Ctimestamp%7Csha1%7Csize&format=json&formatversion=2&titles=2018%E2%80%9319%20Serie%20A",
+    "answeredAt": "2026-11-30T20:05:03Z",
+    "answer": {
+     "revid": 1380540864,
+     "sha1": "92d969e53476f43b70dd016de64fbced2c06167e",
+     "size": 52724
+    }
+   },
+   "retrievals": [
+    {
+     "route": "index.php raw (action=raw&oldid)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1380540864&action=raw",
+     "retrievedAt": "2026-11-30T20:05:09Z",
+     "httpStatus": 200,
+     "lastModified": "Fri, 16 Oct 2026 10:18:39 GMT",
+     "sha1": "92d969e53476f43b70dd016de64fbced2c06167e",
+     "sha256": "ea079f456f22d8b5e905d19b78883ee8d641edc6abdaa94a31058cb90d03b63a",
+     "bytes": 52724
+    },
+    {
+     "route": "index.php raw (action=raw&oldid&ctype), second retrieval",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1380540864&action=raw&ctype=text/x-wiki",
+     "retrievedAt": "2026-11-30T20:30:04Z",
+     "httpStatus": 200,
+     "lastModified": "Fri, 16 Oct 2026 10:18:39 GMT",
+     "sha1": "92d969e53476f43b70dd016de64fbced2c06167e",
+     "sha256": "ea079f456f22d8b5e905d19b78883ee8d641edc6abdaa94a31058cb90d03b63a",
+     "bytes": 52724
+    }
+   ],
+   "competition": "it-serie-a",
+   "season": "2018/19",
+   "role": "season page",
+   "licence": "CC BY-SA 4.0",
+   "attribution": "Wikipedia contributors, \"2018–19 Serie A\", revision 1380540864 (2026-10-16T10:18:39Z), https://en.wikipedia.org/w/index.php?oldid=1380540864 — CC BY-SA 4.0"
+  },
+  {
+   "key": "ita-sa-2019",
+   "lang": "en",
+   "page": "2019–20 Serie A",
+   "pageid": 59906442,
+   "revid": 1375932850,
+   "timestamp": "2026-09-20T23:59:15Z",
+   "size": 61089,
+   "mediawikiSha1": "5acd67dda56f54d1a93fef34dbaf8e33bb0bda52",
+   "file": "lanova/markets/data/sources/wikipedia/ita-sa-2019-1375932850.wikitext",
+   "selection": {
+    "rule": "latest revision at or before 2026-11-23T13:49:13Z (generation time of OpenFootballBase data-1.24.6)",
+    "query": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvlimit=1&rvstart=2026-11-23T13:49:13Z&rvdir=older&rvprop=ids%7Ctimestamp%7Csha1%7Csize&format=json&formatversion=2&titles=2019%E2%80%9320%20Serie%20A",
+    "answeredAt": "2026-11-30T20:10:17Z",
+    "answer": {
+     "revid": 1375932850,
+     "sha1": "5acd67dda56f54d1a93fef34dbaf8e33bb0bda52",
+     "size": 61089
+    }
+   },
+   "retrievals": [
+    {
+     "route": "index.php raw (action=raw&oldid)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1375932850&action=raw",
+     "retrievedAt": "2026-11-30T20:10:23Z",
+     "httpStatus": 200,
+     "lastModified": "Sun, 20 Sep 2026 23:59:15 GMT",
+     "sha1": "5acd67dda56f54d1a93fef34dbaf8e33bb0bda52",
+     "sha256": "c1747da3663d2ccb4a9a9ee7b69eaa0b96dac9118d0b1db5e98bd9136900b15c",
+     "bytes": 61089
+    },
+    {
+     "route": "index.php raw (action=raw&oldid&ctype), second retrieval",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1375932850&action=raw&ctype=text/x-wiki",
+     "retrievedAt": "2026-11-30T20:30:13Z",
+     "httpStatus": 200,
+     "lastModified": "Sun, 20 Sep 2026 23:59:15 GMT",
+     "sha1": "5acd67dda56f54d1a93fef34dbaf8e33bb0bda52",
+     "sha256": "c1747da3663d2ccb4a9a9ee7b69eaa0b96dac9118d0b1db5e98bd9136900b15c",
+     "bytes": 61089
+    }
+   ],
+   "competition": "it-serie-a",
+   "season": "2019/20",
+   "role": "season page",
+   "licence": "CC BY-SA 4.0",
+   "attribution": "Wikipedia contributors, \"2019–20 Serie A\", revision 1375932850 (2026-09-20T23:59:15Z), https://en.wikipedia.org/w/index.php?oldid=1375932850 — CC BY-SA 4.0"
+  },
+  {
+   "key": "ita-sa-2020",
+   "lang": "en",
+   "page": "2020–21 Serie A",
+   "pageid": 63270760,
+   "revid": 1375819828,
+   "timestamp": "2026-09-20T07:15:08Z",
+   "size": 53687,
+   "mediawikiSha1": "4247479ed4271749d1dee989ccea86fbf9f881ec",
+   "file": "lanova/markets/data/sources/wikipedia/ita-sa-2020-1375819828.wikitext",
+   "selection": {
+    "rule": "latest revision at or before 2026-11-23T13:49:13Z (generation time of OpenFootballBase data-1.24.6)",
+    "query": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvlimit=1&rvstart=2026-11-23T13:49:13Z&rvdir=older&rvprop=ids%7Ctimestamp%7Csha1%7Csize&format=json&formatversion=2&titles=2020%E2%80%9321%20Serie%20A",
+    "answeredAt": "2026-11-30T20:10:29Z",
+    "answer": {
+     "revid": 1375819828,
+     "sha1": "4247479ed4271749d1dee989ccea86fbf9f881ec",
+     "size": 53687
+    }
+   },
+   "retrievals": [
+    {
+     "route": "index.php raw (action=raw&oldid)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1375819828&action=raw",
+     "retrievedAt": "2026-11-30T20:10:36Z",
+     "httpStatus": 200,
+     "lastModified": "Sun, 20 Sep 2026 07:15:08 GMT",
+     "sha1": "4247479ed4271749d1dee989ccea86fbf9f881ec",
+     "sha256": "30cf23107ba44af1400bd1c72a2ba82494cd0224c99e4905dca730467ac6948d",
+     "bytes": 53687
+    },
+    {
+     "route": "index.php raw (action=raw&oldid&ctype), second retrieval",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1375819828&action=raw&ctype=text/x-wiki",
+     "retrievedAt": "2026-11-30T20:30:21Z",
+     "httpStatus": 200,
+     "lastModified": "Sun, 20 Sep 2026 07:15:08 GMT",
+     "sha1": "4247479ed4271749d1dee989ccea86fbf9f881ec",
+     "sha256": "30cf23107ba44af1400bd1c72a2ba82494cd0224c99e4905dca730467ac6948d",
+     "bytes": 53687
+    }
+   ],
+   "competition": "it-serie-a",
+   "season": "2020/21",
+   "role": "season page",
+   "licence": "CC BY-SA 4.0",
+   "attribution": "Wikipedia contributors, \"2020–21 Serie A\", revision 1375819828 (2026-09-20T07:15:08Z), https://en.wikipedia.org/w/index.php?oldid=1375819828 — CC BY-SA 4.0"
+  },
+  {
+   "key": "ita-sa-2021",
+   "lang": "en",
+   "page": "2021–22 Serie A",
+   "pageid": 66913959,
+   "revid": 1376310118,
+   "timestamp": "2026-09-23T10:43:01Z",
+   "size": 69124,
+   "mediawikiSha1": "cebbb85f2478a13f9831040cbadaa67ccb762397",
+   "file": "lanova/markets/data/sources/wikipedia/ita-sa-2021-1376310118.wikitext",
+   "selection": {
+    "rule": "latest revision at or before 2026-11-23T13:49:13Z (generation time of OpenFootballBase data-1.24.6)",
+    "query": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvlimit=1&rvstart=2026-11-23T13:49:13Z&rvdir=older&rvprop=ids%7Ctimestamp%7Csha1%7Csize&format=json&formatversion=2&titles=2021%E2%80%9322%20Serie%20A",
+    "answeredAt": "2026-11-30T20:11:12Z",
+    "answer": {
+     "revid": 1376310118,
+     "sha1": "cebbb85f2478a13f9831040cbadaa67ccb762397",
+     "size": 69124
+    }
+   },
+   "retrievals": [
+    {
+     "route": "index.php raw (action=raw&oldid)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1376310118&action=raw",
+     "retrievedAt": "2026-11-30T20:11:18Z",
+     "httpStatus": 200,
+     "lastModified": "Wed, 23 Sep 2026 10:43:01 GMT",
+     "sha1": "cebbb85f2478a13f9831040cbadaa67ccb762397",
+     "sha256": "62887a020d80a4af0bee0df2f4ccc5c9bba1a5ca6a49855e3c424babccdc18aa",
+     "bytes": 69124
+    },
+    {
+     "route": "index.php raw (action=raw&oldid&ctype), second retrieval",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1376310118&action=raw&ctype=text/x-wiki",
+     "retrievedAt": "2026-11-30T20:30:29Z",
+     "httpStatus": 200,
+     "lastModified": "Wed, 23 Sep 2026 10:43:01 GMT",
+     "sha1": "cebbb85f2478a13f9831040cbadaa67ccb762397",
+     "sha256": "62887a020d80a4af0bee0df2f4ccc5c9bba1a5ca6a49855e3c424babccdc18aa",
+     "bytes": 69124
+    }
+   ],
+   "competition": "it-serie-a",
+   "season": "2021/22",
+   "role": "season page",
+   "licence": "CC BY-SA 4.0",
+   "attribution": "Wikipedia contributors, \"2021–22 Serie A\", revision 1376310118 (2026-09-23T10:43:01Z), https://en.wikipedia.org/w/index.php?oldid=1376310118 — CC BY-SA 4.0"
+  },
+  {
+   "key": "ita-sa-2022",
+   "lang": "en",
+   "page": "2022–23 Serie A",
+   "pageid": 70231251,
+   "revid": 1372820637,
+   "timestamp": "2026-09-02T12:47:18Z",
+   "size": 67621,
+   "mediawikiSha1": "84aafc80f628f2a375d01f025870f5134bb2e43d",
+   "file": "lanova/markets/data/sources/wikipedia/ita-sa-2022-1372820637.wikitext",
+   "selection": {
+    "rule": "latest revision at or before 2026-11-23T13:49:13Z (generation time of OpenFootballBase data-1.24.6)",
+    "query": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvlimit=1&rvstart=2026-11-23T13:49:13Z&rvdir=older&rvprop=ids%7Ctimestamp%7Csha1%7Csize&format=json&formatversion=2&titles=2022%E2%80%9323%20Serie%20A",
+    "answeredAt": "2026-11-30T20:16:26Z",
+    "answer": {
+     "revid": 1372820637,
+     "sha1": "84aafc80f628f2a375d01f025870f5134bb2e43d",
+     "size": 67621
+    }
+   },
+   "retrievals": [
+    {
+     "route": "index.php raw (action=raw&oldid)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1372820637&action=raw",
+     "retrievedAt": "2026-11-30T20:16:32Z",
+     "httpStatus": 200,
+     "lastModified": "Wed, 02 Sep 2026 12:47:18 GMT",
+     "sha1": "84aafc80f628f2a375d01f025870f5134bb2e43d",
+     "sha256": "07fec532c80df00f900fa55bdff197dd5ab91459a3066efd47bff947b31fb8b5",
+     "bytes": 67621
+    },
+    {
+     "route": "index.php raw (action=raw&oldid&ctype), second retrieval",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1372820637&action=raw&ctype=text/x-wiki",
+     "retrievedAt": "2026-11-30T20:30:37Z",
+     "httpStatus": 200,
+     "lastModified": "Wed, 02 Sep 2026 12:47:18 GMT",
+     "sha1": "84aafc80f628f2a375d01f025870f5134bb2e43d",
+     "sha256": "07fec532c80df00f900fa55bdff197dd5ab91459a3066efd47bff947b31fb8b5",
+     "bytes": 67621
+    }
+   ],
+   "competition": "it-serie-a",
+   "season": "2022/23",
+   "role": "season page",
+   "licence": "CC BY-SA 4.0",
+   "attribution": "Wikipedia contributors, \"2022–23 Serie A\", revision 1372820637 (2026-09-02T12:47:18Z), https://en.wikipedia.org/w/index.php?oldid=1372820637 — CC BY-SA 4.0"
+  },
+  {
+   "key": "ita-sa-2023",
+   "lang": "en",
+   "page": "2023–24 Serie A",
+   "pageid": 73141878,
+   "revid": 1377576935,
+   "timestamp": "2026-09-30T01:49:39Z",
+   "size": 60279,
+   "mediawikiSha1": "9e09a6e3aa8178ab5fdb292823e8eb2ff64f73c1",
+   "file": "lanova/markets/data/sources/wikipedia/ita-sa-2023-1377576935.wikitext",
+   "selection": {
+    "rule": "latest revision at or before 2026-11-23T13:49:13Z (generation time of OpenFootballBase data-1.24.6)",
+    "query": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvlimit=1&rvstart=2026-11-23T13:49:13Z&rvdir=older&rvprop=ids%7Ctimestamp%7Csha1%7Csize&format=json&formatversion=2&titles=2023%E2%80%9324%20Serie%20A",
+    "answeredAt": "2026-11-30T20:24:10Z",
+    "answer": {
+     "revid": 1377576935,
+     "sha1": "9e09a6e3aa8178ab5fdb292823e8eb2ff64f73c1",
+     "size": 60279
+    }
+   },
+   "retrievals": [
+    {
+     "route": "index.php raw (action=raw&oldid)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1377576935&action=raw",
+     "retrievedAt": "2026-11-30T20:24:16Z",
+     "httpStatus": 200,
+     "lastModified": "Wed, 30 Sep 2026 01:49:39 GMT",
+     "sha1": "9e09a6e3aa8178ab5fdb292823e8eb2ff64f73c1",
+     "sha256": "c9f25a465ba8fbbb1a2392f8ab7999ee70afb7654acc609ad060d754adcbfda9",
+     "bytes": 60279
+    },
+    {
+     "route": "index.php raw (action=raw&oldid&ctype), second retrieval",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1377576935&action=raw&ctype=text/x-wiki",
+     "retrievedAt": "2026-11-30T20:30:46Z",
+     "httpStatus": 200,
+     "lastModified": "Wed, 30 Sep 2026 01:49:39 GMT",
+     "sha1": "9e09a6e3aa8178ab5fdb292823e8eb2ff64f73c1",
+     "sha256": "c9f25a465ba8fbbb1a2392f8ab7999ee70afb7654acc609ad060d754adcbfda9",
+     "bytes": 60279
+    }
+   ],
+   "competition": "it-serie-a",
+   "season": "2023/24",
+   "role": "season page",
+   "licence": "CC BY-SA 4.0",
+   "attribution": "Wikipedia contributors, \"2023–24 Serie A\", revision 1377576935 (2026-09-30T01:49:39Z), https://en.wikipedia.org/w/index.php?oldid=1377576935 — CC BY-SA 4.0"
+  },
+  {
    "key": "ita-sa-2024",
    "lang": "en",
    "page": "2024–25 Serie A",
@@ -443,6 +2641,101 @@
    "role": "season page",
    "licence": "CC BY-SA 4.0",
    "attribution": "Wikipedia contributors, \"2024–25 Serie A\", revision 1386880712 (2026-11-21T04:46:42Z), https://en.wikipedia.org/w/index.php?oldid=1386880712 — CC BY-SA 4.0"
+  },
+  {
+   "key": "ita-sa-2024-tpl",
+   "lang": "en",
+   "page": "Template:2024–25 Serie A table",
+   "pageid": 76260889,
+   "revid": 1385843231,
+   "timestamp": "2026-11-15T14:18:56Z",
+   "size": 5225,
+   "mediawikiSha1": "edb69611b347baa7c8af30e485cd04ee2c2527a5",
+   "file": "lanova/markets/data/sources/wikipedia/ita-sa-2024-tpl-1385843231.wikitext",
+   "selection": {
+    "rule": "latest revision at or before 2026-11-23T13:49:13Z (generation time of OpenFootballBase data-1.24.6)",
+    "query": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvlimit=1&rvstart=2026-11-23T13:49:13Z&rvdir=older&rvprop=ids%7Ctimestamp%7Csha1%7Csize&format=json&formatversion=2&titles=Template%3A2024%E2%80%9325%20Serie%20A%20table",
+    "answeredAt": "2026-11-30T19:34:09Z",
+    "answer": {
+     "revid": 1385843231,
+     "sha1": "edb69611b347baa7c8af30e485cd04ee2c2527a5",
+     "size": 5225
+    }
+   },
+   "retrievals": [
+    {
+     "route": "index.php raw (action=raw&oldid)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1385843231&action=raw",
+     "retrievedAt": "2026-11-30T19:34:16Z",
+     "httpStatus": 200,
+     "sha1": "edb69611b347baa7c8af30e485cd04ee2c2527a5",
+     "sha256": "ae9e18f4c6a3e004d7786d226396add797b3fad977e1eba8532fda6e1b75dfa2",
+     "bytes": 5225
+    },
+    {
+     "route": "index.php raw (action=raw&oldid&ctype), second retrieval",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1385843231&action=raw&ctype=text/x-wiki",
+     "retrievedAt": "2026-11-30T20:30:54Z",
+     "httpStatus": 200,
+     "lastModified": "Sun, 15 Nov 2026 14:18:56 GMT",
+     "sha1": "edb69611b347baa7c8af30e485cd04ee2c2527a5",
+     "sha256": "ae9e18f4c6a3e004d7786d226396add797b3fad977e1eba8532fda6e1b75dfa2",
+     "bytes": 5225
+    }
+   ],
+   "competition": "it-serie-a",
+   "season": "2024/25",
+   "role": "table template transcluded by ita-sa-2024",
+   "licence": "CC BY-SA 4.0",
+   "attribution": "Wikipedia contributors, \"Template:2024–25 Serie A table\", revision 1385843231 (2026-11-15T14:18:56Z), https://en.wikipedia.org/w/index.php?oldid=1385843231 — CC BY-SA 4.0"
+  },
+  {
+   "key": "ita-sa-2025",
+   "lang": "en",
+   "page": "2025–26 Serie A",
+   "pageid": 79749780,
+   "revid": 1384111201,
+   "timestamp": "2026-11-06T17:22:27Z",
+   "size": 67640,
+   "mediawikiSha1": "cec8616be68193f0df9ebd69de413a29290ae3e3",
+   "file": "lanova/markets/data/sources/wikipedia/ita-sa-2025-1384111201.wikitext",
+   "selection": {
+    "rule": "latest revision at or before 2026-11-23T13:49:13Z (generation time of OpenFootballBase data-1.24.6)",
+    "query": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvlimit=1&rvstart=2026-11-23T13:49:13Z&rvdir=older&rvprop=ids%7Ctimestamp%7Csha1%7Csize&format=json&formatversion=2&titles=2025%E2%80%9326%20Serie%20A",
+    "answeredAt": "2026-11-30T20:24:23Z",
+    "answer": {
+     "revid": 1384111201,
+     "sha1": "cec8616be68193f0df9ebd69de413a29290ae3e3",
+     "size": 67640
+    }
+   },
+   "retrievals": [
+    {
+     "route": "index.php raw (action=raw&oldid)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1384111201&action=raw",
+     "retrievedAt": "2026-11-30T20:24:29Z",
+     "httpStatus": 200,
+     "lastModified": "Fri, 06 Nov 2026 17:22:27 GMT",
+     "sha1": "cec8616be68193f0df9ebd69de413a29290ae3e3",
+     "sha256": "0d9b940657123ffdb6a7253ab6971796abbf168268c8eca5c75d1f87f3efd4fe",
+     "bytes": 67640
+    },
+    {
+     "route": "index.php raw (action=raw&oldid&ctype), second retrieval",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1384111201&action=raw&ctype=text/x-wiki",
+     "retrievedAt": "2026-11-30T20:31:02Z",
+     "httpStatus": 200,
+     "lastModified": "Fri, 06 Nov 2026 17:22:27 GMT",
+     "sha1": "cec8616be68193f0df9ebd69de413a29290ae3e3",
+     "sha256": "0d9b940657123ffdb6a7253ab6971796abbf168268c8eca5c75d1f87f3efd4fe",
+     "bytes": 67640
+    }
+   ],
+   "competition": "it-serie-a",
+   "season": "2025/26",
+   "role": "season page",
+   "licence": "CC BY-SA 4.0",
+   "attribution": "Wikipedia contributors, \"2025–26 Serie A\", revision 1384111201 (2026-11-06T17:22:27Z), https://en.wikipedia.org/w/index.php?oldid=1384111201 — CC BY-SA 4.0"
   },
   {
    "key": "ita-sa-2026",

@@ -4,7 +4,7 @@
  "builder": "scripts/markets/build_markets.mjs",
  "inputs": {
   "lanova/markets/data/inputs/ofb-results-2012-2027.cc-by-sa.json": "e0017232d3c9f6fd532e45f693d2050be4bba52215e592219b2a647112de56e8",
-  "lanova/markets/data/inputs/wikipedia-results-evidence.json": "c58e15e25197a26393654207f2fb9dda7d17febb7bae35b38ee4a4ff0722ab40",
+  "lanova/markets/data/inputs/wikipedia-results-evidence.json": "fcc23e95b22ce891c9d74cc3370f74fc44a282c24349f909f31497b13985dbec",
   "lanova/markets/data/financial-metrics.json": "9a26f8a2eecf865498127477e55960e029b2b68b584b0459ee0b41ba39527c9f",
   "lanova/markets/data/source-registry.json": "e3ee887f9d5ba87d471c39964e8f6affe5733f8c3d9f502803774884cb99786d",
   "lanova/markets/data/competitions.json": "8ce1fc6abbda0c050390a53ffdc0aed2aa52abf69b3c4cbc37aae05e7f466782",
@@ -13,9 +13,9 @@
  },
  "outputs": {
   "lanova/markets/data/clubs.cc-by-sa.json": "2f2f4a9f28b38b68b9bd99cc42ec495f2c0b75059d1f4111e329d02b97878509",
-  "lanova/markets/data/standings.cc-by-sa.json": "d4b9cf3a6f6ea1a80327882bedb615a44714b781d8095944c984a82ddaabf548",
+  "lanova/markets/data/standings.cc-by-sa.json": "6465eb7532679c1941c0d5963f7f38a50fe1ccbde4b27b5c65f5925bf9919c39",
   "lanova/markets/data/financials.json": "8ed5c40c0be3bc91ef1e3c799b309d7d6430ddc71e3eaea4b3df171e44e89e18",
   "lanova/markets/data/feed.json": "ff9e1b249a85b1f4afbf59683459fb4caa12919f7cd6b34196fbb259e4d3089e",
-  "lanova/markets/data/coverage.json": "8db09dd6f9577d404c8d78f0444d69ab5a0eaf26d065c7ecf6f1a90703ce0138"
+  "lanova/markets/data/coverage.json": "c7d00f3e29015ebbe4d23e534630ef002a66761011779de2d5ef7657e4f1fa82"
  }
 }

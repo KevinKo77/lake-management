@@ -1,0 +1,2029 @@
+{{Short description|English football tournament}}
+{{Use British English|date=May 2026}}
+{{Use dmy dates|date=June 2026}}
+{{Infobox football league season
+| competition = [[EFL Championship]]
+| season = [[2025–26 in English football|2025–26]]
+| dates = {{nowrap|8 August 2025 – <br /> 2 May 2026}}
+| winners = [[Coventry City F.C.|Coventry City]]<br>1st Championship title<br>Second [[List of winners of the EFL Championship and predecessors|2nd tier]] title
+| promoted = Coventry City <br /> [[Ipswich Town F.C.|Ipswich Town]] <br /> [[Hull City A.F.C.|Hull City]]
+| relegated = [[Oxford United F.C.|Oxford United]] <br /> [[Leicester City F.C.|Leicester City]] <br /> [[Sheffield Wednesday F.C.|Sheffield Wednesday]]
+| matches = 552
+| total goals = 1438
+| best player = [[Hayden Hackney]] <br /> {{small|([[Middlesbrough F.C.|Middlesbrough]])}} <br /> {{small|([[EFL Awards#2026 Awards|Player of the Season]])}}
+| league topscorer = [[Žan Vipotnik]] <br /> {{small|([[Swansea City A.F.C.|Swansea City)]]}} <br /> {{small|(23 goals)}}
+| best goalkeeper = [[Carl Rushworth]] <br /> {{small|(Coventry City)}} <br />{{small|(17 clean sheets)}}
+| biggest home win = Coventry City 7–1 <br /> [[Queens Park Rangers F.C.|Queens Park Rangers]] <br /> {{small|(23 August 2025)}}
+| biggest away win = Sheffield Wednesday <br /> 0–5 Coventry City <br /> {{small|(4 October 2025)}} <br /> [[West Bromwich Albion F.C.|West Bromwich Albion]] <br /> 0–5 [[Norwich City F.C.|Norwich City]] <br /> {{small|(20 January 2026)}} <br /> [[Bristol City F.C.|Bristol City]] 0–5 <br /> [[Derby County F.C.|Derby County]] <br /> {{small|(30 January 2026)}}
+| highest scoring = Derby County 3–5 <br /> Coventry City <br /> {{small|(16 August 2025)}} <br /> Coventry City 7–1 <br /> Queens Park Rangers <br /> {{small|(23 August 2025)}} <br /> [[Wrexham A.F.C.|Wrexham]] 5–3 <br /> [[Sheffield United F.C.|Sheffield United]] <br /> {{small|(26 December 2025)}} <br /> Wrexham 5–3 <br /> Ipswich Town <br /> {{small|(21 February 2026)}}
+| longest wins = [[Southampton F.C.|Southampton]] <br /> {{small|(7 games)}}
+| longest unbeaten = Southampton <br /> {{small|(21 games)}}{{refn|group=z|21 games unbeaten includes 19 league games and 2 play-off matches.}}
+| longest winless = Sheffield Wednesday <br /> {{small|(39 games)}}
+| longest losses = Sheffield Wednesday <br /> {{small|(13 games)}}
+| highest attendance = 34,988 <br /> Middlesbrough 1–1 <br /> Bristol City <br /> {{small|(14 March 2026)}}<ref>{{cite web |last=Woodcock |first=Ian |date=14 March 2026 |title=Middlesbrough 1–1 Bristol City: Robins snatch late draw |url=https://www.bbc.co.uk/sport/football/live/cn5g9l7n7qzt |access-date=8 May 2026 |publisher=BBC Sport}}</ref>
+| lowest attendance = 7,081 <br /> Sheffield Wednesday <br /> 0–1 Middlesbrough <br /> {{small|(22 October 2025)}}
+| average attendance = {{formatnum:{{#expr:((12208071/552) round 0)}}}}
+| attendance = {{formatnum: {{#expr: 
+
+<!--Round 1--> 
++27508+21778+29052+30970+26035+26546+11492+16804+25746+24653+28033+31102
+
+<!--Round 2-->
++30465+20382+10656+19552+24721+18021+16797+21683+15816+19517+29128+20667
+
+<!--Round 3-->
++27849+22183+20518+15543+27342+29015+26381+18381+26835+28922+24818+10628
+
+<!--Round 4-->
++30971+26610+16875+25328+13580+21385+29155+17877+11279+20226+19740+19075
+
+<!--Round 5-->
++28012+23293+11362+19391+30547+20003+24676+15152+17964+25596+10608+30889
+
+<!--Round 6-->
++27803+27441+13142+30857+16481+29143+22085+26201+20225+30165+23440+14586
+
+<!--Round 7-->
++24235+30585+14942+10613+19004+29141+11352+15295+20132+28605+25200+17973
+
+<!--Round 8-->
++27323+11013+23329+18624+29357+24707+27053+25966+14802+24640+19646+15470
+
+<!--Round 9-->
++10669+14751+21030+22224+24200+29573+17865+20397+14991+16601+19187+29809
+
+<!--Round 10-->
++27805+11197+17408+27256+27215+23009+29606+26249+27431+27254+24068+30496
+
+<!--Round 11-->
++12104+25844+20211+28006+13792+20321+16857+24219+14254+17308+10547+7081
+
+<!--Round 12-->
++16542+30109+28447+20164+13686+24923+28931+20804+30046+18738+27261+14729
+
+<!--Round 13-->
++10617+27925+25724+23622+27903+20405+11023+17505+28473+27233+23241+19278
+
+<!--Round 14-->
++25408+21499+17147+26391+27184+28389+10362+29589+15911+16404+28156+19877
+
+<!--Round 15-->
++19574+20147+23205+15788+26378+26213+26529+27607+27421+16783+22898+11873
+
+<!--Round 16-->
++21635+23842+22708+29216+28080+29442+29147+29897+11138+20423+16657+32740
+
+<!--Round 17-->
++21271+26726+24922+21105+14251+16113+25921+11122+13958+23785+10450+24282
+
+<!--Round 18-->
++11307+28834+20388+22331+31141+25402+18732+25571+22652+22200+10643+26086
+
+<!--Round 19-->
++21105+30784+18871+22587+29025+17842+16745+28044+29309+17318+12285+18713
+
+<!--Round 20-->
++10255+17258+18477+25577+26865+18163+16834+14947+21397+24424+27008+19464
+
+<!--Round 21-->
++22217+25627+10379+23089+26822+29505+28948+24055+16419+19652+10667+23466
+
+<!--Round 22-->
++20368+11657+14831+30584+24259+19594+28877+21218+28680+17500+28271+19285
+
+<!--Round 23-->
++28082+18843+30139+30485+31475+26594+11500+20449+27929+26314+25050+10611
+
+<!--Round 24-->
++31213+31354+31421+18077+26553+11413+20401+22532+24206+23485+10616+27895
+
+<!--Round 25-->
++16494+24649+20789+30266+23152+28199+18069+17452+30182+17416+20816+29644
+
+<!--Round 26-->
++27932+16327+11367+22409+29939+26077+14242+25656+27130+20441+26436+20251
+
+<!--Round 27-->
++23568+31410+26715+19074+19647+11160+17641+21351+27117+22045+10650+16753
+
+<!--Round 28-->
++16266+28605+25539+10478+14174+22396+13897+21031+10609+25967+17577+20992
+
+<!--Round 29-->
++20099+25723+19004+27904+11640+23418+21912+30479+17502+28638+20290+25452
+
+<!--Round 30-->
++23512+28730+23297+23529+13769+27549+28616+18007+11509+20413+17321+18691
+
+<!--Round 31-->
++21290+29498+25628+27721+27886+30218+20848+16034+23991+10663+16776+27764
+
+<!--Round 32-->
++25827+10211+27307+14836+27841+20092+14611+16607+22488+30908+22915
+
+<!--Round 33-->
++19792+21928+23997+18009+23479+28918+19153+26537+29476+19211+10610+30457
+
+<!--Round 34-->
++10999+20391+26019+20233+18249+20847+10499+26422+16636+25141+27696+20153
+
+<!--Round 35-->
++21866+27831+29136+20228+21844+31516+27594+11054+15489+17376+23850+26918+26103
+
+<!--Round 36-->
++14009+14100+21504+23493+18541+30937+28704+28307+16147+15940+16378+26605
+
+<!--Round 37-->
++25476+15939+18508+19653+10502+22330+25212+24668+25503+9993+22127+27835
+
+<!--Round 38-->
++10641+31281+34988+11325+27588+27494+17802+25285+23437+22085+23245+19253
+
+<!--Round 39-->
++16604+18959+29928+29129+23659+23008+22004+16962+27997+30428+19493+17732
+
+<!--Round 40-->
++32100+27842+20925+28797+26613+11477+17532+26457+25450+25927+31349+31180
+
+<!--Round 41-->
++20356+18855+21581+21858+31095+29381+15046+24223+19961+18168+22507+10547
+
+<!--Round 42-->
++23447+31647+26826+16745+18902+27386+27017+11223+27850+31206+22718+28054
+
+<!--Round 43-->
++19657+29281+18934+20344+23149+22706+17996+23538+17776+18495+10633+29684
+
+<!--Round 44-->
++31182+27062+25058+11128+13835+28446+20961+22805+23789+19706+25245+25987
+
+<!--Round 45-->
++25571+28729+20671+27482+25318+27210+26454+12476+17131+27115+24894+31003
+
+<!--Round 46-->
++19436+24671+32538+24616+29636+18043+20478+20085+33750+19245+19174+10716}}}}
+| prevseason = [[2024–25 EFL Championship|2024–25]]
+| nextseason = [[2026–27 EFL Championship|2026–27]]
+}} The '''2025–26 EFL Championship''' (referred to as the '''Sky Bet Championship''' for sponsorship purposes) was the 10th season of the [[EFL Championship]] under its current title and the 34th season under its current league division format.
+
+The 2025–26 season consisted of 33 weekend rounds, 9 midweek rounds and 4 bank holiday rounds.<ref>{{Cite web |last=EFL |date=3 April 2025 |title=EFL fixture release and opening day dates for 2025/26 announced |url=https://www.efl.com/news/2025/april/03/efl-fixture-release-and-opening-day-dates-for-2025-26-announced/ |archive-url=https://web.archive.org/web/20250403132438/https://www.efl.com/news/2025/april/03/efl-fixture-release-and-opening-day-dates-for-2025-26-announced/ |archive-date=3 April 2025 |access-date=6 April 2025 |website=EFL |language=en}}</ref>
+
+== Team changes ==
+The following teams changed division since the [[2024–25 in English football|2024–25 season]]:
+{{col-begin|width=auto}}
+{{col-break}}
+{{col-2}}
+
+=== To Championship ===
+
+''' Promoted from [[2024–25 EFL League One|League One]] '''
+* [[Birmingham City F.C.|Birmingham City]]
+* [[Wrexham A.F.C.|Wrexham]]
+* [[Charlton Athletic F.C.|Charlton Athletic]]
+
+''' Relegated from the [[2024–25 Premier League|Premier League]] '''
+* [[Leicester City F.C.|Leicester City]]
+* [[Ipswich Town F.C.|Ipswich Town]]
+* [[Southampton F.C.|Southampton]]
+{{col-2}}
+
+=== From Championship ===
+
+''' Promoted to the [[2025–26 Premier League|Premier League]] '''
+* [[Leeds United F.C.|Leeds United]]
+* [[Burnley F.C.|Burnley]]
+* [[Sunderland A.F.C.|Sunderland]]
+
+''' Relegated to [[2025–26 EFL League One|League One]] '''
+*[[Luton Town F.C.|Luton Town]]
+*[[Plymouth Argyle F.C.|Plymouth Argyle]]
+* [[Cardiff City F.C.|Cardiff City]]
+{{col-end}}
+
+== Stadiums and locations ==
+
+:'' Note: Table lists in alphabetical order.''
+
+{| class="wikitable sortable"
+!Team
+!Location
+!Stadium
+!Capacity
+|-
+| [[Birmingham City F.C.|Birmingham City]]
+| [[Birmingham]] {{small|([[Bordesley, Birmingham|Bordesley]])}}
+| [[St Andrew's (stadium)|St Andrew's]]
+| align="center"| 29,409
+|-
+| [[Blackburn Rovers F.C.|Blackburn Rovers]]
+| [[Blackburn]]
+| [[Ewood Park]]
+| align="center"|31,367
+|-
+| [[Bristol City F.C.|Bristol City]]
+| [[Bristol]]
+| [[Ashton Gate (stadium)|Ashton Gate]]
+| align="center"|26,462
+|-
+| [[Charlton Athletic F.C.|Charlton Athletic]]
+| [[Greater London|London]] {{small|([[Charlton, London|Charlton]])}}
+| [[The Valley (stadium)|The Valley]]
+| align="center"| 27,111
+|-
+| [[Coventry City F.C.|Coventry City]]
+| [[Coventry]]
+| [[Coventry Building Society Arena]]
+| align="center"| 32,609
+|-
+| [[Derby County F.C.|Derby County]]
+| [[Derby]]
+| [[Pride Park Stadium|Pride Park]]
+|align="center"|32,926
+|-
+| [[Hull City A.F.C.|Hull City]]
+| [[Kingston upon Hull]]
+| [[MKM Stadium]]
+|align="center"|25,586
+|-
+| [[Ipswich Town F.C.|Ipswich Town]]
+| [[Ipswich]]
+| [[Portman Road]]
+| align="center"| 30,056
+|-
+| [[Leicester City F.C.|Leicester City]] 
+| [[Leicester]] 
+| [[King Power Stadium]] 
+| align="center"| 32,259
+|-
+| [[Middlesbrough F.C.|Middlesbrough]]
+| [[Middlesbrough]]
+| [[Riverside Stadium]]
+|align="center"|34,742
+|-
+| [[Millwall F.C.|Millwall]]
+| [[London]] {{small|([[Bermondsey]])}}
+| [[The Den]]
+| align="center"| 20,146
+|-
+| [[Norwich City F.C.|Norwich City]]
+| [[Norwich]]
+| [[Carrow Road]]
+| align="center"| 27,359
+|-
+| [[Oxford United F.C.|Oxford United]]
+| [[Oxford]] 
+| [[Kassam Stadium]]
+| align="center"| 12,500
+|-
+| [[Portsmouth F.C.|Portsmouth]]
+| [[Portsmouth]]
+| [[Fratton Park]]
+| align="center"| 20,867
+|-
+| [[Preston North End F.C.|Preston North End]]
+| [[Preston, Lancashire|Preston]]
+| [[Deepdale]]
+|align="center"|23,408
+|-
+| [[Queens Park Rangers F.C.|Queens Park Rangers]]
+| [[London]] <br><small>([[Shepherd's Bush]])</small>
+| [[Loftus Road]]
+| align="center"| 18,439
+|-
+| [[Sheffield United F.C.|Sheffield United]]
+| [[Sheffield]] <br><small>([[Highfield, Sheffield|Highfield]])</small>
+| [[Bramall Lane]]
+| align="center"| 32,050
+|-
+| [[Sheffield Wednesday F.C.|Sheffield Wednesday]]
+| [[Sheffield]] <br><small>([[Hillsborough, Sheffield|Hillsborough]])</small>
+| [[Hillsborough Stadium]]
+| align="center"| 39,732
+|-
+|[[Southampton F.C.|Southampton]]
+|[[Southampton]]
+|[[St Mary's Stadium]]
+| align="center" |32,384
+|-
+| [[Stoke City F.C.|Stoke City]]
+| [[Stoke-on-Trent]]
+| [[bet365 Stadium]]
+| align="center"| 30,089
+|-
+| [[Swansea City A.F.C.|Swansea City]]
+| [[Swansea]]
+| [[Swansea.com Stadium]]
+| align="center" | 21,088
+|-
+| [[Watford F.C.|Watford]]
+| [[Watford]]
+| [[Vicarage Road]]
+| align="center" | 22,200
+|-
+| [[West Bromwich Albion F.C.|West Bromwich Albion]]
+| [[West Bromwich]] 
+| [[The Hawthorns]] 
+| align="center"| 26,850
+|-
+| [[Wrexham A.F.C.|Wrexham]]
+| [[Wrexham]]
+| [[Racecourse Ground]]
+| align="center"| 10,669
+|}
+For the 2025–26 season, the combined stadium capacity of the 24 clubs was 640,410, with an average of 26,684.
+{{location map+|England|float=right|width=320
+|caption=Locations of the 2025–26 EFL Championship teams
+|places=
+{{location map~ |England |lat=51.516 |long=-0.092 |label_size=80 |label={{background colour|white|[[Football in London|London]]}}|mark=Blue pog.svg |position=bottom}}
+{{location map~ |England |lat=52.476 |long=-1.868 |label_size=80 |label={{nowrap|{{background colour|white|[[Birmingham City F.C.|Birmingham<br> City]]}}}} |position=bottom}}
+{{location map~ |England |lat=53.729 |long=-2.49  |label_size=80 |label={{background colour|white|[[Blackburn Rovers F.C.|Blackburn Rovers]]}} |position=bottom}}
+{{location map~ |England |lat=51.44  |long=-2.62  |label_size=80 |label={{background colour|white|{{nobr|[[Bristol City F.C.|Bristol City]]}}}} |position=bottom}}
+{{location map~ |England |lat=52.448 |long=-1.495 |label_size=80 |label={{background colour|white|{{nowrap|[[Coventry City F.C.|Coventry City]]}}}} |position=right}}
+{{location map~ |England |lat=52.915 |long=-1.448 |label_size=80 |label={{background colour|white|{{nowrap|[[Derby County F.C.|Derby County]]}}}}| label size=60 |position=right}}
+{{location map~ |England |lat=53.746 |long=-0.368 |label_size=80 |label={{background colour|white|[[Hull City A.F.C.|Hull City]]}}  |position=right}}
+{{location map~ |England |lat=52.055 |long= 1.145 |label_size=80 |label={{raise|{{background colour|white|[[Ipswich Town F.C.|{{nowrap|Ipswich<br>Town}}]]}}}} |position=left}}
+{{location map~ |England |lat=52.62  |long=-1.142 |label_size=80 |label={{raise|{{background colour|white|{{nowrap|[[Leicester City F.C.|Leicester City]]}}}}}} |position=right}}
+{{location map~ |England |lat=54.578 |long=-1.217 |label_size=80 |label={{background colour|white|[[Middlesbrough F.C.|Middlesbrough]]}} |position=left}}
+{{location map~ |England |lat=52.622 |long= 1.31  |label_size=80 |label={{background colour|white|{{nowrap|[[Norwich City F.C.|Norwich<br>City]]}}}} |position=bottom}}
+{{location map~ |England |lat=51.716 |long=-1.208 |label_size=80 |label={{background colour|white|{{nowrap|[[Oxford United F.C.|Oxford<br>United]]}}}} |position=bottom}}
+{{location map~ |England |lat=53.772 |long=-2.688 |label_size=80 |label={{background color|white|{{nowrap|[[Preston North End F.C.|Preston<br>North<br>End]]}}}} |position=top}}
+{{location map~ |England |lat=50.796 |long=-1.064 |label_size=80 |label={{background colour|white|[[Portsmouth F.C.|Portsmouth]]}} |position=right}}
+{{location map~ |England |lat=53.37  |long=-1.47  |label_size=80 |label={{background colour|white|{{nowrap|[[Sheffield United F.C.|Sheffield United]]}}}} |position=bottom}}
+{{location map~ |England |lat=53.411 |long=-1.5   |label_size=80 |label={{background colour|white|{{nowrap|[[Sheffield Wednesday F.C.|Sheffield Wednesday]]}}}} |position=right}}
+{{location map~ |England |lat=50.906 |long=-1.392 |label_size=80 |label={{background colour|white|[[Southampton F.C.|Southampton]]}} |position=left}}
+{{location map~ |England |lat=52.989 |long=-2.175 |label_size=80 |label={{background colour|white|{{nowrap|[[Stoke City F.C.|Stoke City]]}}}} |position=bottom}}
+{{location map~ |England |lat=51.643 |long=-3.935 |label_size=80 |label={{background colour|white|{{nowrap|[[Swansea City A.F.C.|Swansea<br>City]]}}}} |position=top}}
+{{location map~ |England |lat=51.65  |long=-0.402 |label_size=80 |label={{background colour|white|[[Watford F.C.|Watford]]}} |position=right}}
+{{location map~ |England |lat=52.509 |long=-1.963 |label_size=80 |label={{background colour|white|{{nowrap|[[West Bromwich Albion F.C.|West Bromwich Albion]]}}}} |position=left}}
+{{location map~ |England |lat=53.052 |long=-3.004 |label_size=80 |label={{background colour|white|[[Wrexham A.F.C.|Wrexham]]}} |position=left}}
+
+<!--DISPLAY OF LONDON TEAMS IN UPPER RIGHT CORNER-->
+{{Location map~ |England |mark=TransparentPlaceholder.png |marksize=1 |lat=55.7 |long=-.7 |label_size=80|label='''{{nowrap|[[Football in London|London]] teams:}}'''<br/>
+[[Charlton Athletic F.C.|Charlton<br>Athletic]]<br>
+[[Millwall F.C.|Millwall]]<br>
+{{nowrap|[[Queens Park Rangers F.C.|Queens<br>Park Rangers]]}}
+|position=right}}
+}}
+
+{{Location map+|Greater London
+ |width=320
+ |float=right
+ |caption=Greater London EFL Championship football clubs
+ |alt=Greater London EFL Championship football clubs
+ |places =
+{{location map~ |Greater London |lat=51.4874774|long=0.0362143 |mark=Blue 000080 pog.svg |marksize= |label_size=80 |label={{background colour|white|[[Charlton Athletic F.C.|Charlton&nbsp;Athletic]]}} |position=right}}
+{{location map~ |Greater London |lat=51.487293 |long=-0.050644 |mark=Blue 000080 pog.svg |marksize= |label_size=80 |label={{background colour|white|[[Millwall F.C.|Millwall]]}} |position=left}}
+{{location map~ |Greater London |lat=51.509398 |long=-0.231755 |mark=Blue 000080 pog.svg |marksize= |label_size=80 |label={{background colour|white|{{nobr|[[Queens Park Rangers F.C.|Queens<br>Park<br>Rangers]]}}}} |position=top}}
+}}
+
+== Personnel and sponsoring ==
+{| class="wikitable sortable"
+! rowspan="2" |Team
+! rowspan="2" |Manager
+! rowspan="2" |Captain
+! rowspan="2" |Kit manufacturer
+! colspan="2" |Shirt sponsor(s)
+|-
+!Main
+!Other(s)
+|-
+| Birmingham City
+| {{#invoke:flag|icon|WAL}} [[Chris Davies (football coach)|Chris Davies]]
+| {{#invoke:flag|icon|AUT}} [[Christoph Klarer]]<ref>{{cite web |date= 16 August 2025 |title= Christoph Klarer named captain of Birmingham City |url= https://bcfc.com/pages/en/media-article/christoph-klarer-named-captain-of-birmingham-city |publisher= Birmingham City F.C. |access-date= 21 August 2025 }}</ref>
+| [[Nike, Inc.|Nike]]
+| Undefeated<ref>{{cite press release|title= Undefeated named Blues' new principal partner and sponsor|date= 26 July 2023|website= Birmingham City Football Club|location= [[Birmingham]]|access-date= 28 July 2023|url= https://www.bcfc.com/news/all/undefeated-named-blues-new-principal-partner-and-sponsor|archive-date= 5 February 2024|archive-url= https://web.archive.org/web/20240205080340/https://www.bcfc.com/news/all/undefeated-named-blues-new-principal-partner-and-sponsor|url-status= live}}</ref>
+| {{collapsible list|{{smalldiv|
+* '''Back:''' Visit [[Birmingham, Alabama]]
+* '''Sleeve:''' ''None''
+* '''Shorts:''' SheMed<ref>{{cite web|date= 19 September 2025|title= Birmingham City & SheMed join forces to champion community health|url= https://bcfc.com/pages/en/media-article/birmingham-city-and-shemed-join-forces-to-champion-community-health|publisher= Birmingham City F.C.|access-date= 1 November 2025|archive-date= 15 November 2025|archive-url= https://web.archive.org/web/20251115052524/https://bcfc.com/pages/en/media-article/birmingham-city-and-shemed-join-forces-to-champion-community-health|url-status= live}}</ref>
+}}
+}}
+|-
+| Blackburn Rovers
+|{{#invoke:flag|icon|NIR}} [[Michael O'Neill (footballer)|Michael O'Neill]] 
+|{{#invoke:flag|icon|ENG}} [[Todd Cantwell]]
+| [[Macron (sportswear)|Macron]]
+| Watson Ramsbottom Solicitors<ref>{{cite web|date= 13 June 2025|title= Rovers renew Watson Ramsbottom partnership|url= https://www.rovers.co.uk/news/2025/june/13/rovers-renew-watson-ramsbottom-partnership-/|publisher= Blackburn Rovers F.C.|access-date= 23 April 2026|archive-date= 24 April 2026|archive-url= https://web.archive.org/web/20260424061135/https://www.rovers.co.uk/news/2025/june/13/rovers-renew-watson-ramsbottom-partnership-/|url-status= live}}</ref>
+| {{collapsible list|{{smalldiv|
+* '''Back:''' ''Suits Me''<ref>{{cite web |title=Suits Me sign up as back of shirt sponsor for 2025-26! |url=https://www.rovers.co.uk/news/2025/august/19/suits-me-sign-up-as-back-of-shirt-sponsor-for-2025-26-/ |website=rovers.co.uk |access-date=1 May 2026 |date=19 August 2025}}</ref>
+* '''Sleeve:''' [[Venky's]]
+* '''Shorts:''' [[Venky's]]
+}}
+}}
+|-
+| Bristol City
+| {{#invoke:flag|icon|ENG}} [[Roy Hodgson]] (interim)
+| {{#invoke:flag|icon|IRL}} [[Jason Knight (footballer)|Jason Knight]]
+| [[O'Neills]]
+| [[Fever (app)|Fever]]<ref>{{cite web |title=Fever to become men's Front of Shirt and Official Ticketing and Experience Partner |url=https://www.bcfc.co.uk/city-men-news/fever-to-become-mens-front-of-shirt-and-official-ticketing-and-experience-partner/ |website=Bristol City Football Club |date=27 March 2025 |access-date=12 May 2025 |archive-date=27 March 2025 |archive-url=https://web.archive.org/web/20250327213534/https://www.bcfc.co.uk/city-men-news/fever-to-become-mens-front-of-shirt-and-official-ticketing-and-experience-partner/ |url-status=live }}</ref>
+| {{collapsible list|{{smalldiv|
+* '''Back:''' GoSkippy
+* '''Sleeve:''' Exacta Technologies
+* '''Shorts:''' Digital NRG
+}}
+}}
+|-
+| Charlton Athletic
+| {{#invoke:flag|icon|WAL}} [[Nathan Jones (Welsh footballer)|Nathan Jones]]
+| {{#invoke:flag|icon|SCO}} [[Greg Docherty]]<ref>{{cite press release |url=https://www.charltonafc.com/news/greg-docherty-named-club-captain |title=Greg Docherty named club captain |publisher=Charlton Athletic A.F.C. |date=1 August 2024 |access-date=11 August 2024 |archive-date=7 August 2024 |archive-url=https://web.archive.org/web/20240807104713/https://www.charltonafc.com/news/greg-docherty-named-club-captain |url-status=live }}</ref>
+| [[Reebok]]<ref>{{cite web | url=https://www.charltonafc.com/news/charlton-announce-reebok-partnership | title=Charlton announce Reebok partnership &#124; Charlton Athletic Football Club | access-date=2 June 2025 | archive-date=1 June 2025 | archive-url=https://web.archive.org/web/20250601130522/https://www.charltonafc.com/news/charlton-announce-reebok-partnership | url-status=live }}</ref>
+| [[RSK Group]]<ref name=":0">{{cite web |title=Charlton announce five-year partnership with RSK |url=https://www.charltonafc.com/news/view/62013ec4ae09b/charlton-announce-five-year-partnership-with-rsk |publisher=Charlton Athletic A.F.C. |date=9 March 2022 |access-date=13 April 2024 |archive-date=22 May 2024 |archive-url=https://web.archive.org/web/20240522015643/https://www.charltonafc.com/news/view/62013ec4ae09b/charlton-announce-five-year-partnership-with-rsk |url-status=live }}</ref>
+|{{collapsible list|{{smalldiv|
+* '''Back:''' [[University of Greenwich]]
+* '''Sleeve:''' [[Christopher Ward (watchmaker)|Christopher Ward]]
+* '''Shorts:''' ''None''
+}}
+}}
+|-
+| Coventry City
+| {{#invoke:flag|icon|ENG}} [[Frank Lampard]]
+| {{#invoke:flag|icon|ENG}} [[Matt Grimes]]<ref>{{cite web |url=https://www.ccfc.co.uk/news/2025/september/11/matt-grimes-named-coventry-city-captain-and-liam-kitching-vice-captain/ |title=Matt Grimes named Coventry City captain and Liam Kitching vice-captain |publisher=Coventry City F.C. |date=11 September 2025 }}</ref>
+| [[Hummel International|Hummel]]<ref>{{cite web|title=NEWS: Coventry City sign kit supply agreement with hummel|url=https://www.ccfc.co.uk/news/2023/february/news-coventry-city-sign-kit-supply-agreement-with-hummel/|website=Coventry City Football Club|date=24 February 2023|access-date=27 April 2024|archive-date=20 March 2023|archive-url=https://web.archive.org/web/20230320200113/https://www.ccfc.co.uk/news/2023/february/news-coventry-city-sign-kit-supply-agreement-with-hummel/|url-status=live}}</ref>
+| [[Monzo]]<ref>{{cite news |url=https://www.ccfc.co.uk/news/2024/july/11/news--monzo-announced-as-new-front-of-shirt-sponsor-and-principal-partner-/ |title=Monzo announced as new Front of Shirt Sponsor and Principal Partner |website=Coventry City Football Club |location=Coventry |date=11 July 2024 |access-date=12 July 2024 |archive-date=12 July 2024 |archive-url=https://web.archive.org/web/20240712111552/https://www.ccfc.co.uk/news/2024/july/11/news--monzo-announced-as-new-front-of-shirt-sponsor-and-principal-partner-/ |url-status=live }}</ref>
+| {{collapsible list|{{smalldiv|
+* '''Back:''' [[Monzo|Monzo Business]]
+* '''Sleeve:''' XL Motors<ref>{{cite web |url=https://www.ccfc.co.uk/news/2025/august/06/news--xl-motors-announced-as-new-club-partner/ |title=NEWS: XL Motors announced as new Club Partner |publisher=Coventry City F.C. |date=6 August 2025 }}</ref>
+* '''Shorts:''' ''None''
+}}
+}}
+|-
+| Derby County
+| {{#invoke:flag|icon|ENG}} [[John Eustace]]
+| {{#invoke:flag|icon|ENG}} [[Lewis Travis]]<ref>{{cite news|title='Natural leader' Travis named Derby captain|url=https://www.bbc.co.uk/sport/football/articles/ce8610l1nylo|website=BBC Sport|date=15 September 2025|accessdate=15 September 2025|archive-date=20 September 2025|archive-url=https://web.archive.org/web/20250920035416/https://www.bbc.co.uk/sport/football/articles/ce8610l1nylo|url-status=live}}</ref>
+| [[Puma (brand)|Puma]]
+| FanHub
+| {{collapsible list|{{smalldiv|
+* '''Back:''' HSG UK
+* '''Sleeve:''' Tonic Weight Loss Surgery
+* '''Shorts:''' HSG UK
+}}
+}}
+|-
+| Hull City
+| {{#invoke:flag|icon|BIH}} [[Sergej Jakirović]]
+| {{#invoke:flag|icon|ENG}} [[Lewie Coyle]]
+| [[Kappa (brand)|Kappa]]
+| [[Corendon Airlines]]<ref>{{cite press release|url= https://www.wearehullcity.co.uk/news/2022/july/corendon-airlines-become-front-of-shirt-sponsors/|title= Anex Tour Agree Principal Partnership|date= 30 September 2023|publisher= Hull City A.F.C.|location= [[Kingston upon Hull]]|access-date= 16 July 2025|archive-date= 27 January 2023|archive-url= https://web.archive.org/web/20230127040952/https://www.wearehullcity.co.uk/news/2022/july/corendon-airlines-become-front-of-shirt-sponsors/|url-status= live}}</ref>
+|{{collapsible list|{{smalldiv|
+* '''Back:''' ''None''
+* '''Sleeve:''' Anex Tour
+* '''Shorts:''' ''None''
+}}
+}}
+|-
+| Ipswich Town
+| {{#invoke:flag|icon|NIR}} [[Kieran McKenna]]
+| {{#invoke:flag|icon|IRL}} [[Dara O'Shea]]<ref>{{cite press release |url=https://www.itfc.co.uk/news/2025/august/04/dara-oshea-named-ipswich-town-captain/ |title=Dara Named Captain |website=Ipswich Town Football Club|location=Ipswich |date=4 August 2025 |access-date=4 August 2025}}</ref>
+| [[Umbro]]
+| Halo Service Solutions<ref>{{cite press release |url=https://www.itfc.co.uk/news/2025/june/30/halo-new-front-of-shirt-sponsor/ |title=HALO NEW FRONT-OF-SHIRT SPONSOR |website=Ipswich Town Football Club |location=Ipswich |date=30 June 2025 |access-date=30 June 2025 |archive-date=30 June 2025 |archive-url=https://web.archive.org/web/20250630134753/https://www.itfc.co.uk/news/2025/june/30/halo-new-front-of-shirt-sponsor/ |url-status=live }}</ref>
+|{{collapsible list|{{smalldiv|
+* '''Back:''' ''None''
+* '''Sleeve:''' Tingley Ted's
+* '''Shorts:''' Fleximize <ref>{{cite web |url=https://www.itfc.co.uk/news/2025/july/04/fleximize-to-sponsor-town-shorts/ |title=NEWS: FLEXIMIZE TO SPONSOR TOWN SHORTS |publisher=Ipswich Town Football Club |date=4 July 2025 |access-date=28 April 2026 |archive-date=29 April 2026 |archive-url=https://web.archive.org/web/20260429060903/https://www.itfc.co.uk/news/2025/july/04/fleximize-to-sponsor-town-shorts/ |url-status=live }}</ref>
+}}
+}}
+|-
+| Leicester City
+| {{#invoke:flag|icon|ENG}} [[Gary Rowett]]
+| {{#invoke:flag|icon|POR}} [[Ricardo Pereira (footballer, born 1993)|Ricardo Pereira]]
+| [[Adidas]]<ref>{{cite press release |title=Leicester City & adidas Announce Multi-Year Partnership |url=https://www.lcfc.com/news/691507/leicester-city--adidas-announce-multiyear-partnership/press-release |website=Leicester City F.C. |location=[[Leicester]] |access-date=4 May 2024 |date=16 May 2018 |archive-date=28 June 2018 |archive-url=https://web.archive.org/web/20180628204843/https://www.lcfc.com/news/691507/leicester-city--adidas-announce-multiyear-partnership/press-release |url-status=live}}</ref>
+|[[TGP Europe|BC.GAME]]<ref>{{cite press release |url=https://www.lcfc.com/pages/en/media-article/leicester-city-lcfc-bc-game-official-principal-partner |title=BC.GAME Returns As Leicester City's Official Principal Partner |website=Leicester City Football Club |location=Leicester |date=17 October 2025 |access-date=20 October 2025 |archive-date=23 October 2025 |archive-url=https://web.archive.org/web/20251023040639/https://www.lcfc.com/pages/en/media-article/leicester-city-lcfc-bc-game-official-principal-partner |url-status=live }}</ref>
+|{{collapsible list|{{smalldiv|
+* '''Back:''' ''None''
+* '''Sleeve:''' [[Sabeco Brewery|Bia Saigon]]
+* '''Shorts:''' ''None''
+}}
+}}
+|-
+| Middlesbrough
+| {{#invoke:flag|icon|SWE}} [[Kim Hellberg]]
+| {{#invoke:flag|icon|ENG}} [[Dael Fry]] 
+| [[Castore]]<ref>{{cite web|title=Castore announced as official technical kit supplier|url=https://www.mfc.co.uk/news/2025/june/09/castore-announced-as-official-technical-kit-supplier|website=Middlesbrough Football Club|date=9 June 2025 |access-date=9 June 2025}}</ref>
+| [[Unibet]]<ref name="boro20250602">{{cite web | title=Boro's New Home Shirt Revealed – Pre-Order Now | date=2 July 2025 | url=https://www.mfc.co.uk/news/2025/july/02/boro-s-new-home-shirt-revealed---pre-order-now/ | access-date=3 July 2025 | archive-date=3 July 2025 | archive-url=https://web.archive.org/web/20250703133328/https://www.mfc.co.uk/news/2025/july/02/boro-s-new-home-shirt-revealed---pre-order-now/ | url-status=live }}</ref>
+| {{collapsible list|{{smalldiv|
+* '''Back:''' Perco Foods
+* '''Sleeve:''' Telcoss
+* '''Shorts:''' [[The NOCO Company|NOCO]]
+}}
+}}
+|-
+| Millwall
+| {{#invoke:flag|icon|SCO}} [[Alex Neil (footballer)|Alex Neil]]
+| {{#invoke:flag|icon|ENG}} [[Jake Cooper (footballer, born 1995)|Jake Cooper]]
+| [[Erreà]]
+|Wiggett Group{{ref|1|1}}<ref>{{cite web |title=Millwall announce Wiggett Group as new front-of-shirt sponsor |url=https://www.millwallfc.co.uk/news/2025/december/22/millwall-announce-wiggett-group-as-new-front-of-shirt-sponsor-/ |website=Millwall Football Club |publisher=Millwall Football Club |access-date=24 December 2025 |archive-date=6 January 2026 |archive-url=https://web.archive.org/web/20260106213050/https://www.millwallfc.co.uk/news/2025/december/22/millwall-announce-wiggett-group-as-new-front-of-shirt-sponsor-/ |url-status=live }}</ref>
+|{{collapsible list|{{smalldiv|
+* '''Back:''' Wiggett Group
+* '''Sleeve:''' FXD Capital
+* '''Shorts:''' ''None''
+}}
+}}
+|-
+| Norwich City
+| {{#invoke:flag|icon|BEL}} [[Philippe Clement]]
+| {{#invoke:flag|icon|SCO}} [[Kenny McLean]]
+| [[Joma]]<ref>{{cite press release|date=1 July 2021|title=Club announces Joma as new technical kit partner|url=https://www.canaries.co.uk/News/2021/july/club-announces-joma-as-new-technical-kit-partner/|url-status=live|access-date=1 July 2021|website=Norwich City Football Club|location=[[Norwich]]|archive-url=https://web.archive.org/web/20210701091118/https://www.canaries.co.uk/News/2021/july/club-announces-joma-as-new-technical-kit-partner/ |archive-date=1 July 2021}}</ref>
+| Blakely Clothing<ref>{{cite news|url=https://www.canaries.co.uk/content/blakely-named-as-new-front-of-shirt-sponsor|title=Blakely named as new front-of-shirt sponsor|website=Norwich City F.C.|date=27 June 2024|archive-date=4 June 2025|access-date=18 April 2025|archive-url=https://web.archive.org/web/20250604021113/https://www.canaries.co.uk/content/blakely-named-as-new-front-of-shirt-sponsor|url-status=live}}</ref>
+| {{collapsible list|{{smalldiv|
+* '''Back:''' Green Light Consultancy Group
+* '''Sleeve:''' ''Willy's Pies''
+* '''Shorts:''' ''BetWright''
+}}
+}}
+|-
+| Oxford United
+| {{#invoke:flag|icon|ENG}} [[Matt Bloomfield]]
+| {{#invoke:flag|icon|ENG}} [[Cameron Brannagan]]
+| Macron
+| [[Baxi]]
+| {{collapsible list|{{smalldiv|
+* '''Back:''' ''None''
+* '''Sleeve:''' Caprinos Pizza
+* '''Shorts:''' ''None''
+}}
+}}
+|-
+| Portsmouth
+| {{#invoke:flag|icon|ENG}} [[John Mousinho]]
+| {{#invoke:flag|icon|ENG}} [[Marlon Pack]]
+| Nike
+| [[University of Portsmouth]]
+| {{collapsible list|{{smalldiv|
+* '''Back:''' Aura.com (H) / TotalAV (A)
+* '''Sleeve:''' BeeBu
+* '''Shorts:''' MG Richmond
+}}
+}}
+|-
+| Preston North End
+| {{#invoke:flag|icon|ENG}} [[Paul Heckingbottom]]
+| {{#invoke:flag|icon|ENG}} [[Benjamin Whiteman]]
+| Castore
+| [[SpudBros]]<ref>{{cite web|date=25 June 2025|title=PNE Team Up With Spud Bros In New Partnership|url=https://www.pnefc.net/news/2025/june/25/spudbros-preston-north-end-partnership/|website=Preston North End Football Club|access-date=25 June 2025|archive-date=25 June 2025|archive-url=https://web.archive.org/web/20250625094644/https://www.pnefc.net/news/2025/june/25/spudbros-preston-north-end-partnership/|url-status=live}}</ref> 
+| {{collapsible list|{{smalldiv|
+* '''Back:''' Pub Casino
+* '''Sleeve:''' CPC
+* '''Shorts:''' ''None''
+}}
+}}
+|-
+| Queens Park Rangers
+| {{#invoke:flag|icon|FRA}} [[Julien Stéphan]]
+| {{#invoke:flag|icon|IRL}} [[Jimmy Dunne (footballer, born 1997)|Jimmy Dunne]]
+| Erreà<ref>{{cite web|title=QPR extend Erreà kit deal|url=https://www.qpr.co.uk/news/2024/april/25/2425-home-kit-unveiled/|website=Queens Park Rangers Football Club|date=8 December 2022|access-date=27 April 2024|archive-date=25 April 2024|archive-url=https://web.archive.org/web/20240425112346/https://www.qpr.co.uk/news/2024/april/25/2425-home-kit-unveiled/|url-status=live}}</ref>
+| CopyBet<ref>{{cite web|title=2024/25 home kit unveiled|url=https://www.qpr.co.uk/news/2023/august/18/myguava-confirmed-as-new-sleeve-partner/|website=Queens Park Rangers Football Club|date=25 April 2024|access-date=27 April 2024|archive-date=18 August 2023|archive-url=https://web.archive.org/web/20230818131040/https://www.qpr.co.uk/news/2023/august/18/myguava-confirmed-as-new-sleeve-partner/|url-status=live}}</ref>
+| {{collapsible list|{{smalldiv|
+* '''Back:''' Xtra Maintenance
+* '''Sleeve:''' MyGuava
+* '''Shorts:''' MyGuava Business
+}}
+}}
+|-
+| Sheffield United
+| {{#invoke:flag|icon|ENG}} [[Chris Wilder]]
+| {{#invoke:flag|icon|ENG}} [[Japhet Tanganga]] 
+| Erreà
+| Midnite<ref>{{cite press release|url=https://www.sufc.co.uk/news/2025/june/30/midnite/|title=Midnite named principal partner of Sheffield United|publisher=Sheffield United Football Club|date=30 June 2025|access-date=30 June 2025|archive-date=3 July 2025|archive-url=https://web.archive.org/web/20250703082453/https://www.sufc.co.uk/news/2025/june/30/midnite/|url-status=live}}</ref> 
+| {{collapsible list|{{smalldiv|
+* '''Back:''' ''None''
+* '''Sleeve:''' Village Hotel Club
+* '''Shorts:''' [[The NOCO Company|NOCO]]
+}}
+}}
+|-
+| Sheffield Wednesday
+| {{#invoke:flag|icon|DEN}} [[Henrik Pedersen (football manager)|Henrik Pedersen]]
+| {{#invoke:flag|icon|SCO}} [[Liam Palmer]]<ref>{{cite news |title=Palmer named Owls captain |url=https://www.swfc.co.uk/news/2026/january/30/palmer-named-owls-captain/ |access-date=30 January 2026 |publisher=Sheffield Wednesday FC |date=30 January 2026 |archive-date=30 January 2026 |archive-url=https://web.archive.org/web/20260130161625/https://www.swfc.co.uk/news/2026/january/30/palmer-named-owls-captain/ |url-status=live }}</ref>
+| Macron
+| Mr Vegas<ref>{{Cite web
+ |author       = <!-- not stated -->
+ |date         = 15 July 2025
+ |title        = Owls welcome Mr Vegas as Principal Shirt Sponsor for 2025/26
+ |url          = https://www.swfc.co.uk/news/2025/july/15/owls-welcome-mr-vegas-as-principal-shirt-sponsor-for-2025-26/
+ |website      = www.swfc.co.uk
+ |publisher    = Sheffield Wednesday FC
+ |access-date  = 17 July 2025
+ |archive-date = 16 July 2025
+ |archive-url  = https://web.archive.org/web/20250716053629/https://www.swfc.co.uk/news/2025/july/15/owls-welcome-mr-vegas-as-principal-shirt-sponsor-for-2025-26/
+ |url-status   = live
+}}</ref>
+| {{collapsible list|{{smalldiv|
+* '''Back:''' ''None''
+* '''Sleeve:''' ''None''
+* '''Shorts:''' Sheffield Wednesday Supporters Trust
+}}
+}}
+|-
+| Southampton
+| {{#invoke:flag|icon|GER}} [[Tonda Eckert]]
+| {{#invoke:flag|icon|ENG}} [[Jack Stephens (footballer)|Jack Stephens]]<ref>{{Cite press release |title=Russell Martin on James Ward-Prowse and club captaincy |date=11 August 2023 |website=Southampton Football Club |location=[[Southampton]] |url=https://www.southamptonfc.com/en/news/article/martin-on-potential-ward-prowse-transfer-and-club-captaincy |access-date=13 August 2023 |archive-date=3 November 2023 |archive-url=https://web.archive.org/web/20231103083446/https://www.southamptonfc.com/en/news/article/martin-on-potential-ward-prowse-transfer-and-club-captaincy |url-status=live }}</ref>
+| Puma<ref>{{cite press release |title=PUMA officially becomes a Saint |date=24 April 2024 |website=Southampton Football Club |location=[[Southampton]] |url=https://www.southamptonfc.com/en/news/article/puma-officially-becomes-a-saint |access-date=27 May 2024 |archive-date=5 June 2024 |archive-url=https://web.archive.org/web/20240605013122/https://www.southamptonfc.com/en/news/article/puma-officially-becomes-a-saint |url-status=live }}</ref>
+| [[P&O Cruises]]<ref>{{cite news |title=P&O Cruises becomes Official Front-of-Shirt Partner |url=https://www.southamptonfc.com/en/news/article/p-and-o-cruises-becomes-official-front-of-shirt-partner |publisher=Southampton FC |access-date=1 July 2025 |date=1 July 2025 |archive-date=23 July 2025 |archive-url=https://web.archive.org/web/20250723065710/https://www.southamptonfc.com/en/news/article/p-and-o-cruises-becomes-official-front-of-shirt-partner |url-status=live }}</ref>
+| {{collapsible list|{{smalldiv|
+* '''Back:''' Midnite
+* '''Sleeve:''' [[Garmin]]
+* '''Shorts:''' Midnite
+}}
+}}
+|-
+| Stoke City
+| {{#invoke:flag|icon|ENG}} [[Mark Robins]]
+| {{#invoke:flag|icon|ENG}} [[Ben Gibson]]
+| Macron
+| [[bet365]]
+| {{collapsible list|{{smalldiv|
+* '''Back:''' ''None''
+* '''Sleeve:'''  ''None''
+* '''Shorts:'''  ''None''
+}}
+}}
+|-
+| Swansea City
+| {{#invoke:flag|icon|POR}} [[Vítor Matos]]
+| {{#invoke:flag|icon|WAL}} [[Ben Cabango]]
+| Joma<ref>{{cite web|date=1 June 2023|title=Swansea City and Joma agree two-year extension|url=https://www.swanseacity.com/news/swansea-city-and-joma-agree-two-year-extension|website=Swansea City A.F.C.|access-date=23 April 2024|archive-date=1 June 2023|archive-url=https://web.archive.org/web/20230601165705/https://www.swanseacity.com/news/swansea-city-and-joma-agree-two-year-extension|url-status=live}}</ref>
+| Reviva Coffee<ref>{{cite web|date=15 July 2025|title=Swansea City and Reviva Coffee continue front-of-shirt partnership into 2025–26 season|url=https://www.swanseacity.com/news/swansea-city-and-reviva-coffee-continue-front-shirt-partnership-2025-26-season|website=Swansea City Football Club|access-date=25 July 2025|archive-date=16 July 2025|archive-url=https://web.archive.org/web/20250716065726/https://www.swanseacity.com/news/swansea-city-and-reviva-coffee-continue-front-shirt-partnership-2025-26-season|url-status=live}}</ref>
+| {{collapsible list|{{smalldiv|
+* '''Back:''' [[Swansea Building Society]]
+* '''Sleeve:''' [[Central Florida|Visit Central Florida]]
+* '''Shorts:''' First Grade Projects
+}}
+}}
+|-
+| Watford
+|{{#invoke:flag|icon|ENG}} [[Edward Still]]  
+| {{#invoke:flag|icon|MAR}} [[Imrân Louza]]
+| [[Kelme (company)|Kelme]]
+| MrQ.com
+| {{collapsible list|{{smalldiv|
+* '''Back:''' [[Koka (brand)|Koka]]
+* '''Sleeve:''' [[University of Hertfordshire]]
+* '''Shorts:''' [[Asus]]
+}}
+}}
+|-
+| West Bromwich Albion
+| {{#invoke:flag|icon|SCO}} [[James Morrison (footballer)|James Morrison]]
+| {{#invoke:flag|icon|ENG}} [[Jed Wallace]]
+| Macron<ref>{{cite press release|title=Albion join forces with Macron|url=https://www.wba.co.uk/news/albion-join-forces-macron|website=West Bromwich Albion Football Club|location=[[West Bromwich]]|access-date=12 June 2024|date=12 June 2024|archive-date=5 July 2024|archive-url=https://web.archive.org/web/20240705104808/https://www.wba.co.uk/news/albion-join-forces-macron|url-status=live}}</ref>
+| Ideal Heating<ref>{{Cite web |title=Ideal Heating sign-up for record-breaking extension as Principal Sponsor |url=https://www.wba.co.uk/news/ideal-heating-sign-record-breaking-extension-principal-sponsor |date=21 December 2023 |access-date=23 April 2026 |website=West Bromwich Albion FC |archive-date=28 April 2026 |archive-url=https://web.archive.org/web/20260428103617/https://www.wba.co.uk/news/ideal-heating-sign-record-breaking-extension-principal-sponsor |url-status=live }}</ref>
+| {{collapsible list|{{smalldiv|
+* '''Back:''' Mega Riches
+* '''Sleeve:''' BarberBoss
+* '''Shorts:''' ''None''
+}}
+}}
+|-
+| Wrexham
+| {{#invoke:flag|icon|ENG}} [[Phil Parkinson]]
+| {{#invoke:flag|icon|SCO}} [[Dominic Hyam]]
+| Macron<ref> {{ cite web |date= 12 February 2016 |title= Wrexham Kit Chosen By Fans |url= http://www.wrexham.com/sport/wrexham-kit-chosen-by-fans-107660.html |website= wrexham.com |url-status= live |archive-url= https://web.archive.org/web/20160802205826/http://www.wrexham.com/sport/wrexham-kit-chosen-by-fans-107660.html |archive-date= 2 August 2016 |access-date= 10 August 2025 }} </ref><ref>{{cite news |date=20 June 2025 |title=Wrexham AFC renew partnership with Macron as Official Technical Kit Supplier |url=https://www.wrexhamafc.co.uk/news/2025/june/20/wrexham-afc-renew-partnership-with-macron-as-official-technical-kit-supplier/ |access-date=10 August 2025 |publisher=Wrexham A.F.C. |archive-date=28 August 2025 |archive-url=https://web.archive.org/web/20250828093032/https://www.wrexhamafc.co.uk/news/2025/june/20/wrexham-afc-renew-partnership-with-macron-as-official-technical-kit-supplier/ |url-status=live }}</ref>
+| [[United Airlines]]<ref>{{Cite web |title=United Airlines Debuts New, Limited-Edition Wrexham AFC Amenity Kits and Pajamas |url=https://united.mediaroom.com/2024-05-21-United-Airlines-Debuts-New,-Limited-Edition-Wrexham-AFC-Amenity-Kits-and-Pajamas#assets_117 |date=21 May 2024 |access-date=21 May 2024 |website=United.com |archive-date=21 May 2024 |archive-url=https://web.archive.org/web/20240521122132/https://united.mediaroom.com/2024-05-21-United-Airlines-Debuts-New,-Limited-Edition-Wrexham-AFC-Amenity-Kits-and-Pajamas#assets_117 |url-status=live }}</ref><ref>{{cite news
+|author      = <!-- not stated -->
+|date        = 8 June 2023
+|title       = United Airlines Unveiled as Front of Shirt Sponsor of Rob McElhenney and Ryan Reynolds' Wrexham AFC Starting with the 2023–2024 Season
+|url         = https://www.businesswire.com/news/home/20230608005309/en/United-Airlines-Unveiled-as-Front-of-Shirt-Sponsor-of-Rob-McElhenney-and-Ryan-Reynolds-Wrexham-AFC-Starting-with-the-2023-2024-Season
+|publisher   = Business Wire
+|access-date = 17 July 2025
+}}</ref> 
+|{{collapsible list|{{smalldiv|
+* '''Back:''' [[Meta Quest]]
+* '''Sleeve:''' [[HP Inc.|HP]]
+* '''Shorts:''' ''None''
+}}
+}}
+|}
+
+# {{note|1}} Millwall's shirt sponsor was MyGuava until 22 December 2025 when the deal was ended prematurely.<ref>{{cite web |title=Club Statement: MyGuava |url=https://www.millwallfc.co.uk/news/2025/december/22/club-statement--my-guava/ |website=Millwall Football Club |publisher=Millwall Football Club |access-date=24 December 2025 |archive-date=24 December 2025 |archive-url=https://web.archive.org/web/20251224173948/https://www.millwallfc.co.uk/news/2025/december/22/club-statement--my-guava/ |url-status=live }}</ref>
+
+== Managerial changes==
+{| class="wikitable sortable"
+!Team
+!Outgoing manager
+!Manner of departure
+!Date of vacancy
+!Position in the table
+!Incoming manager
+!Date of appointment
+|-
+|[[Norwich City F.C.|Norwich City]]
+|{{#invoke:flag|icon|ENG}} [[Jack Wilshere]]
+|rowspan="2"| End of interim spell
+|rowspan="2" | 3 May 2025
+|rowspan="11" | ''Pre-season''
+|{{#invoke:flag|icon|ENG}} [[Liam Manning]]<ref name="Manning">{{cite news |date=3 June 2025 |title=Norwich City appoint Liam Manning as head coach |url=https://www.canaries.co.uk/content/norwich-city-appoint-liam-manning-as-head-coach |website=Norwich City |archive-date=7 June 2025 |access-date=3 June 2025 |archive-url=https://web.archive.org/web/20250607183129/https://www.canaries.co.uk/content/norwich-city-appoint-liam-manning-as-head-coach |url-status=live }}</ref>
+|3 June 2025
+|-
+|[[West Bromwich Albion F.C.|West Bromwich Albion]]
+|{{#invoke:flag|icon|SCO}} [[James Morrison (footballer)|James Morrison]]
+|{{#invoke:flag|icon|ENG}} [[Ryan Mason]]<ref>{{cite news |date=2 June 2025 |title=Ryan Mason Appointed Albion Men's First Team Head Coach |url=https://www.wba.co.uk/news/ryan-mason-appointed-albion-mens-first-team-head-coach |website=West Bromwich Albion |archive-date=7 June 2025 |access-date=2 June 2025 |archive-url=https://web.archive.org/web/20250607190758/https://www.wba.co.uk/news/ryan-mason-appointed-albion-mens-first-team-head-coach |url-status=live }}</ref>
+|2 June 2025
+|-
+| [[Watford F.C.|Watford]]
+|{{#invoke:flag|icon|ENG}} [[Tom Cleverley]]<ref>{{cite web |date=6 May 2025 |title=Club Statement: Tom Cleverley |url=https://www.watfordfc.com/news/2025/may/06/club-statement-tom-cleverley/ |access-date=6 May 2025 |website=Watford F.C. |archive-date=6 May 2025 |archive-url=https://web.archive.org/web/20250506121652/https://www.watfordfc.com/news/2025/may/06/club-statement-tom-cleverley/ |url-status=live }}</ref>
+|rowspan="2" |Sacked
+| 6 May 2025
+|{{#invoke:flag|fbaicon|URU}} [[Paulo Pezzolano]]<ref>{{cite web |date=13 May 2025 |title=Official: Pezzolano appointed head coach |url=https://www.watfordfc.com/news/2025/may/13/official-pezzolano-head-coach/ |access-date=13 May 2025 |website=Watford F.C. |archive-date=13 May 2025 |archive-url=https://web.archive.org/web/20250513180923/https://www.watfordfc.com/news/2025/may/13/official-pezzolano-head-coach/ |url-status=live }}</ref>
+| 13 May 2025
+|-
+|[[Hull City A.F.C.|Hull City]]
+|{{#invoke:flag|icon|ESP}} [[Rubén Sellés]]<ref>{{cite web |date=15 May 2025 |title=Club Statement: Rubén Sellés |url=https://www.wearehullcity.co.uk/news/2025/may/15/club-statement-ruben-selles/ |access-date=15 May 2025 |website=Hull City |archive-date=15 May 2025 |archive-url=https://web.archive.org/web/20250515204528/https://www.wearehullcity.co.uk/news/2025/may/15/club-statement-ruben-selles/ |url-status=live }}</ref>
+| 15 May 2025
+|{{#invoke:flag|icon|BIH}} [[Sergej Jakirović]]<ref>{{cite news |date=11 June 2025 |title=Jakirović Appointed New Head Coach |url=https://www.wearehullcity.co.uk/news/2025/june/11/jakirovic-appointed-new-head-coach/ |website=Hull City |archive-date=11 June 2025 |access-date=11 June 2025 |archive-url=https://web.archive.org/web/20250611092330/https://www.wearehullcity.co.uk/news/2025/june/11/jakirovic-appointed-new-head-coach/ |url-status=live }}</ref>
+|11 June 2025
+|-
+|[[Southampton F.C.|Southampton]]
+|{{#invoke:flag|icon|ENG}} [[Simon Rusk]]
+|End of interim spell
+| 25 May 2025
+|{{#invoke:flag|icon|ENG}} [[Will Still]]<ref>{{cite news |date=25 May 2025 |title=Still appointed as new Men's First Team Manager |url=https://www.southamptonfc.com/en/news/article/still-appointed-as-new-mens-first-team-manager |website=Southampton FC |archive-date=1 June 2025 |access-date=25 May 2025 |archive-url=https://web.archive.org/web/20250601000106/https://www.southamptonfc.com/en/news/article/still-appointed-as-new-mens-first-team-manager |url-status=live }}</ref>
+| 25 May 2025
+|-
+|[[Bristol City F.C.|Bristol City]]
+|{{#invoke:flag|icon|ENG}} [[Liam Manning]]<ref name="Manning"/>
+|Signed by [[Norwich City F.C.|Norwich City]]
+|3 June 2025
+|{{#invoke:flag|icon|AUT}} [[Gerhard Struber]]<ref>{{cite news |date=19 June 2025 |title=Struber appointed Head Coach |url=https://www.bcfc.co.uk/city-men-news/struber-appointed-head-coach/ |website=Bristol City}}</ref>
+|19 June 2025
+|-
+|[[Middlesbrough F.C.|Middlesbrough]]
+|{{#invoke:flag|icon|ENG}} [[Michael Carrick]]<ref>{{cite news |date=4 June 2025 |title=Club Statement: Michael Carrick |url=https://www.mfc.co.uk/news/2025/june/04/club-statement--michael-carrick/ |website=Middlesbrough FC |archive-date=7 June 2025 |access-date=4 June 2025 |archive-url=https://web.archive.org/web/20250607172850/https://www.mfc.co.uk/news/2025/june/04/club-statement--michael-carrick/ |url-status=live }}</ref>
+|Sacked
+|4 June 2025
+|{{#invoke:flag|icon|WAL}} [[Rob Edwards (footballer, born 1982)|Rob Edwards]]<ref>{{cite news |date=24 June 2025 |title=Rob Edwards appointed head coach |url=https://www.mfc.co.uk/news/2025/june/24/rob-edwards-appointed-head-coach/ |website=Middlesbrough FC |archive-date=24 June 2025 |access-date=24 June 2025 |archive-url=https://web.archive.org/web/20250624112210/https://www.mfc.co.uk/news/2025/june/24/rob-edwards-appointed-head-coach/ |url-status=live }}</ref>
+|24 June 2025
+|-
+|[[Sheffield United F.C.|Sheffield United]]
+|{{#invoke:flag|icon|ENG}} [[Chris Wilder]]<ref>{{cite news |date=18 June 2025 |title=Club Statement – Chris Wilder |url=https://www.sufc.co.uk/news/2025/june/18/club-statement/ |website=Sheffield United |archive-date=21 June 2025 |access-date=18 June 2025 |archive-url=https://web.archive.org/web/20250621172051/https://www.sufc.co.uk/news/2025/june/18/club-statement/ |url-status=live }}</ref>
+|rowspan="4" |Mutual consent
+|18 June 2025
+|{{#invoke:flag|icon|ESP}} [[Rubén Sellés]]<ref>{{cite news |date=18 June 2025 |title=Rubén is Our Man |url=https://www.sufc.co.uk/news/2025/june/18/ruben-is-our-man/ |website=Sheffield United |archive-date=19 June 2025 |access-date=18 June 2025 |archive-url=https://web.archive.org/web/20250619073248/https://www.sufc.co.uk/news/2025/june/18/ruben-is-our-man/ |url-status=live }}</ref>
+|18 June 2025
+|-
+|[[Queens Park Rangers F.C.|Queens Park Rangers]]
+|{{#invoke:flag|icon|ESP}} [[Martí Cifuentes]]<ref>{{cite web |date=24 June 2025 |title=Martí Cifuentes departs |url=https://www.qpr.co.uk/news/2025/june/24/mart-cifuentes-departs/ |access-date=24 June 2025 |website=Queens Park Rangers |archive-date=6 August 2025 |archive-url=https://web.archive.org/web/20250806214533/https://www.qpr.co.uk/news/2025/june/24/mart-cifuentes-departs/ |url-status=live }}</ref>
+|24 June 2025
+|{{#invoke:flag|icon|FRA}} [[Julien Stéphan]]<ref>{{cite web |date=25 June 2025 |title=Julien Stéphan Named QPR Head Coach |url=https://www.qpr.co.uk/news/2025/june/25/julien-stephan-named-qpr-head-coach/ |access-date=25 June 2025 |website=Queens Park Rangers |archive-date=6 August 2025 |archive-url=https://web.archive.org/web/20250806203048/https://www.qpr.co.uk/news/2025/june/25/julien-stephan-named-qpr-head-coach/ |url-status=live }}</ref>
+|25 June 2025
+|-
+|[[Leicester City F.C.|Leicester City]]
+|{{#invoke:flag|icon|NED}} [[Ruud van Nistelrooy]]<ref>{{cite web |date=27 June 2025 |title=Ruud van Nistelrooy: First team manager and Leicester City agree to part ways |url=https://www.lcfc.com/pages/en/media-article/ruud-van-nistelrooy-first-team-manager-and-leicester-city-agree-to-part-ways |access-date=27 June 2025 |website=lcfc.co.uk |archive-date=27 June 2025 |archive-url=https://web.archive.org/web/20250627112954/https://www.lcfc.com/pages/en/media-article/ruud-van-nistelrooy-first-team-manager-and-leicester-city-agree-to-part-ways |url-status=live }}</ref>
+|27 June 2025
+|{{#invoke:flag|icon|ESP}} [[Martí Cifuentes]]<ref>{{cite web |date=15 July 2025 |title=Leicester City Appoint Martí Cifuentes As Manager |url=https://www.lcfc.com/pages/en/media-article/leicester-city-appoint-marti-cifuentes-lcfc-new-manager |access-date=15 July 2025 |website=lcfc.co.uk |archive-date=15 July 2025 |archive-url=https://web.archive.org/web/20250715173303/https://www.lcfc.com/pages/en/media-article/leicester-city-appoint-marti-cifuentes-lcfc-new-manager |url-status=live }}</ref>
+|15 July 2025
+|-
+|[[Sheffield Wednesday F.C.|Sheffield Wednesday]]
+|{{#invoke:flag|icon|GER}} [[Danny Röhl]]<ref>{{cite web |date=29 July 2025 |title=Danny Röhl leaves Wednesday |url=https://www.swfc.co.uk/news/2025/july/29/danny-/ |access-date=29 July 2025 |website=swfc.co.uk |archive-date=2 August 2025 |archive-url=https://web.archive.org/web/20250802010006/https://www.swfc.co.uk/news/2025/july/29/danny-/ |url-status=live }}</ref>
+|29 July 2025
+|{{#invoke:flag|icon|DEN}} [[Henrik Pedersen (football manager)|Henrik Pedersen]]<ref>{{cite news |date=31 July 2025 |title=Henrik Pedersen confirmed as Owls manager |url=https://www.swfc.co.uk/news/2025/july/31/henrik-pedersen-confirmed-as-owls-manager/ |access-date=31 July 2025 |publisher=Sheffield Wednesday FC}}</ref>
+|31 July 2025
+|-
+|[[Sheffield United F.C.|Sheffield United]]
+||{{#invoke:flag|icon|ESP}} [[Rubén Sellés]]<ref>{{cite news |date=14 September 2025 |title=Club Statement |url=https://www.sufc.co.uk/news/2025/september/14/club-statement/ |access-date=14 September 2025 |publisher=Sheffield United FC}}</ref>
+|rowspan="5" |Sacked
+|14 September 2025
+|24th
+|{{#invoke:flag|icon|ENG}} [[Chris Wilder]]<ref>{{Cite news |date=15 September 2025 |title=Welcome back, Chris |url=https://www.sufc.co.uk/news/2025/september/15/welcome-back-chris/ |work=Sheffield United}}</ref>
+|15 September 2025 
+|-
+|[[Watford F.C.|Watford]]
+|{{#invoke:flag|fbaicon|URU}} [[Paulo Pezzolano]]<ref name="auto">{{Cite news |date=8 October 2025 |title=Club Statement: Head Coach |url=https://www.watfordfc.com/news/2025/october/08/club-statement-head-coach/ |work=watfordfc.com |archive-date=8 October 2025 |access-date=8 October 2025 |archive-url=https://web.archive.org/web/20251008110923/https://www.watfordfc.com/news/2025/october/08/club-statement-head-coach/ |url-status=live }}</ref>
+|8 October 2025
+|11th
+|{{#invoke:flag|icon|ESP}} [[Javi Gracia]]<ref name="auto"/>
+|8 October 2025
+|-
+|[[Southampton F.C.|Southampton]]
+|{{#invoke:flag|icon|ENG}} [[Will Still]]<ref name="will still sacked">{{Cite web |date=2 November 2025 |title=Club statement: Will Still |url=https://www.southamptonfc.com/en/news/article/club-statement-will-still |access-date=2 November 2025 |website=Southampton F.C. |language=en-GB}}</ref>
+|2 November 2025
+|21st
+|{{#invoke:flag|icon|GER}} [[Tonda Eckert]]{{efn|Eckert was initially named interim head coach before being appointed on a permanent basis on 5 December 2025.}}<ref>{{Cite web |date=5 December 2025 |title=Eckert confirmed as new Men's First Team Head Coach |url=https://www.southamptonfc.com/en/news/article/eckert-confirmed-as-new-mens-first-team-head-coach |access-date=5 December 2025 |website=Southampton F.C. |language=en-GB |archive-date=6 December 2025 |archive-url=https://web.archive.org/web/20251206065426/https://www.southamptonfc.com/en/news/article/eckert-confirmed-as-new-mens-first-team-head-coach |url-status=live }}</ref>
+|2 November 2025
+|-
+|[[Norwich City F.C.|Norwich City]]
+|{{#invoke:flag|icon|ENG}} [[Liam Manning]]<ref>{{Cite news |date=8 November 2025 |title=Norwich City part company with Liam Manning |url=https://www.canaries.co.uk/content/norwich-city-part-company-with-liam-manning |access-date=8 November 2025 |website=Norwich City F.C |language=en-GB |archive-date=8 November 2025 |archive-url=https://web.archive.org/web/20251108194928/https://www.canaries.co.uk/content/norwich-city-part-company-with-liam-manning |url-status=live }}</ref>
+|8 November 2025
+|23rd
+|{{#invoke:flag|icon|BEL}} [[Philippe Clement]]<ref>{{cite news |date=18 November 2025 |title=Norwich City appoint Philippe Clement as head coach |url=https://www.canaries.co.uk/content/norwich-city-appoint-philippe-clement-as-head-coach |access-date=18 November 2025 |website=Norwich City F.C |language=en-GB}}
+</ref>
+|18 November 2025
+|-
+|[[Swansea City A.F.C.|Swansea City]]
+|{{#invoke:flag|icon|IRL}} [[Alan Sheehan]]<ref>{{Cite news |date=11 November 2025 |title=Club Statement Alan Sheehan |url=https://www.swanseacity.com/news/club-statement-alan-sheehan |access-date=11 November 2025 |website=Swansea City A.F.C |language=en-GB |archive-date=12 December 2025 |archive-url=https://web.archive.org/web/20251212095747/https://www.swanseacity.com/news/club-statement-alan-sheehan |url-status=live }}</ref>
+|11 November 2025
+|18th
+|{{#invoke:flag|icon|POR}} [[Vítor Matos]]<ref>{{Cite news |date=24 November 2025 |title=Swansea City Appoint Vitor Matos As Head Coach |url=https://www.swanseacity.com/news/swansea-city-appoint-vitor-matos-head-coach |access-date=24 November 2025 |website=Swansea City A.F.C |language=en-GB |archive-date=24 November 2025 |archive-url=https://web.archive.org/web/20251124131941/https://www.swanseacity.com/news/swansea-city-appoint-vitor-matos-head-coach |url-status=live }}</ref>
+|rowspan="2"|24 November 2025
+|-
+|[[Middlesbrough F.C.|Middlesbrough]]
+|{{#invoke:flag|icon|WAL}} [[Rob Edwards (footballer, born 1982)|Rob Edwards]]<ref>{{cite news |date=12 November 2025 |title=Club Statement |url=https://www.mfc.co.uk/news/2025/november/12/club-statement/ |website=Middlesborugh FC}}</ref>
+|Signed by [[Wolverhampton Wanderers F.C.|Wolverhampton Wanderers]] 
+|12 November 2025
+|2nd
+|{{#invoke:flag|icon|SWE}} [[Kim Hellberg]]<ref>{{citenews |date=24 November 2025 |title=Kim Hellberg Appointed Boro Head Coach |url=https://www.mfc.co.uk/news/2025/november/24/kim-hellberg-appointed-boro-head-coach/ |website=Middlesborugh FC |archive-date=24 November 2025 |access-date=24 November 2025 |archive-url=https://web.archive.org/web/20251124132038/https://www.mfc.co.uk/news/2025/november/24/kim-hellberg-appointed-boro-head-coach/ |url-status=live }}</ref>
+|-
+|[[Oxford United F.C.|Oxford United]]
+|{{#invoke:flag|icon|ENG}} [[Gary Rowett]]<ref>{{Cite news |date=23 December 2025 |title=Club Statement: Gary Rowett |url=https://www.oufc.co.uk/news/club-statement-gary-rowett |work=OUFC |archive-date=23 December 2025 |access-date=23 December 2025 |archive-url=https://web.archive.org/web/20251223103745/https://www.oufc.co.uk/news/club-statement-gary-rowett |url-status=live }}</ref>
+|rowspan="3"|Sacked
+|23 December 2025
+|22nd
+|{{#invoke:flag|icon|ENG}} [[Matt Bloomfield]]<ref> {{cite web |date=9 January 2026 |title=Matt Bloomfield Appointed Oxford United Head Coach |url=https://www.oufc.co.uk/news/matt-bloomfield-appointed-oxford-united-head-coach |accessdate=9 January 2026 |website=Oxford United}}</ref>
+|9 January 2026
+|-
+|[[West Bromwich Albion F.C.|West Bromwich Albion]]
+|{{#invoke:flag|icon|ENG}} [[Ryan Mason]]<ref>{{Cite news |date=6 January 2026 |title=Club Statement: Ryan Mason |url=https://www.wba.co.uk/news/club-statement-ryan-mason |access-date=6 January 2026 |website=West Bromwich Albion F.C. |language=en-GB |archive-date=6 January 2026 |archive-url=https://web.archive.org/web/20260106120747/https://www.wba.co.uk/news/club-statement-ryan-mason |url-status=live }}</ref>
+|6 January 2026
+|18th
+|{{#invoke:flag|icon|WAL}} [[Eric Ramsay (football manager)|Eric Ramsay]]<ref>{{Cite news |date=11 January 2026 |title=Eric Ramsay Appointed Albion Men's First Team Head Coach |url=https://www.wba.co.uk/news/eric-ramsay-appointed-albion-mens-first-team-head-coach |access-date=11 January 2026 |website=West Bromwich Albion F.C. |language=en-GB}}</ref>
+|11 January 2026
+|-
+|[[Leicester City F.C.|Leicester City]]
+|{{#invoke:flag|icon|ESP}} [[Martí Cifuentes]]<ref>{{Cite news |date=25 January 2026 |title=Leicester City Statement: Martí Cifuentes |url=https://www.lcfc.com/pages/en/media-article/leicester-city-lcfc-statement-marti-cifuentes-manager |access-date=25 January 2026 |website=Leicester City F.C. |archive-date=25 January 2026 |archive-url=https://web.archive.org/web/20260125163146/https://www.lcfc.com/pages/en/media-article/leicester-city-lcfc-statement-marti-cifuentes-manager |url-status=live }}</ref>
+|25 January 2026
+|14th
+|{{#invoke:flag|icon|ENG}} [[Gary Rowett]]<ref>{{Cite news |date=18 February 2026 |title=Gary Rowett: Leicester City Appoint New Manager Until The End Of The Season |url=https://www.lcfc.com/pages/en/media-article/gary-rowett-leicester-city-new-manager-lcfc-press-release |access-date=18 February 2026 |website=Leicester City F.C.}}</ref>
+|18 February 2026
+|-
+|[[Watford F.C.|Watford]]
+|{{#invoke:flag|icon|ESP}} [[Javi Gracia]]<ref>{{Cite news |date=1 February 2026 |title=Club Statement: Javi Gracia |url=https://www.watfordfc.com/news/2026/february/01/club-statement-javi-gracia/ |access-date=1 February 2026 |website=Watford F.C.}}</ref>
+|Resigned
+|1 February 2026
+|10th 
+|{{#invoke:flag|icon|ENG}} [[Edward Still]]<ref>{{Cite news |date=9 February 2026 |title=Official: Hornets Appoint Still As Head Coach |url=https://www.watfordfc.com/news/2026/february/09/ed-still-watford-head-coach/ |access-date=9 February 2026 |website=Watford F.C.}}</ref>
+|9 February 2026 
+|-
+|[[Blackburn Rovers F.C.|Blackburn Rovers]]
+|{{#invoke:flag|icon|FRA}} [[Valérien Ismaël]]<ref>{{Cite news |date=2 February 2026 |title=Club Statement: Valérien Ismaël |url=https://www.rovers.co.uk/news/2026/february/02/club-statement--val-rien-isma-l/ |access-date=2 February 2026 |website=Blackburn Rovers F.C.}}</ref>
+|Mutual consent
+|2 February 2026
+|22nd
+|{{#invoke:flag|icon|NIR}} [[Michael O'Neill (footballer)|Michael O'Neill]]<ref>{{Cite news |date=13 February 2026 |title=Michael O’Neill takes charge until end of season |url=https://www.rovers.co.uk/news/2026/february/13/michael-o-neill-takes-charge-until-end-of-season/ |access-date=13 February 2026 |website=Blackburn Rovers F.C.}}</ref>
+|13 February 2026
+|-
+|[[West Bromwich Albion F.C.|West Bromwich Albion]]
+|{{#invoke:flag|icon|WAL}} [[Eric Ramsay (football manager)|Eric Ramsay]]<ref>{{Cite news |date=24 February 2026 |title=Club Statement Eric Ramsay |url=https://www.wba.co.uk/news/club-statement-eric-ramsay |access-date=24 February 2026 |website=West Bromwich Albion F.C. |language=en-GB}}</ref>
+|rowspan="2"|Sacked
+|24 February 2026
+|21st 
+|{{#invoke:flag|icon|SCO}} [[James Morrison (footballer)|James Morrison]]{{efn|Morrison was appointed interim head coach until the end of the season on 4 March 2026, before being appointed on a permanent basis on 30 April 2026.}}<ref>{{Cite news |date=4 March 2026 |title=Interim Head Coach James Morrison Adds Matt Gill To Staff |url=https://www.wba.co.uk/news/interim-head-coach-james-morrison-adds-matt-gill-staff |access-date=5 March 2026 |website=West Bromwich Albion F.C. |language=en-GB}}</ref><ref>{{Cite news |date=30 April 2026 |title=James Morrison appointed Albion Head Coach |url=https://www.wba.co.uk/news/james-morrison-appointed-albion-head-coach |access-date=30 April 2026 |website=West Bromwich Albion F.C. |language=en-GB |archive-date=14 May 2026 |archive-url=https://web.archive.org/web/20260514125452/https://www.wba.co.uk/news/james-morrison-appointed-albion-head-coach |url-status=live }}</ref>
+|24 February 2026
+|-
+|[[Bristol City F.C.|Bristol City]]
+|{{#invoke:flag|icon|AUT}} [[Gerhard Struber]]<ref name="BristolCity202603">{{cite news |date=27 March 2026 |title=Hodgson appointed as Struber departs |url=https://www.bcfc.co.uk/city-men-news/hodgson-appointed-as-struber-departs/ |access-date=June 19, 2026 |website=Bristol City F.C.}}</ref>
+|27 March 2026
+|16th
+|{{#invoke:flag|icon|ENG}} [[Roy Hodgson]] (interim)<ref name="BristolCity202603"/>
+|27 March 2026
+|}
+{{notelist}}
+
+==League table==
+<onlyinclude>{{#invoke:Sports table|main|style=WDL|class_rules=1) Points; 2) Goal difference; 3) Number of goals scored; 4) Head-to-head results; 5) Wins; 6) Away goals; 7) Penalty points (sec 9.5); 8) Number of 12-point sending off offences; 9) Play-off (only if needed to determine promotion/relegation)<ref name="EFL Regulationsb23-24">{{cite web|title=EFL Regulations Section 3 – The League; subsection 9 – Method of Determining League Positions|url=https://www.efl.com/governance/regulations/#heading-method-of-determining-league-positions|website=English Football League|access-date=8 April 2022|archive-date=30 May 2024|archive-url=https://web.archive.org/web/20240530171741/https://www.efl.com/governance/regulations/#heading-method-of-determining-league-positions|url-status=live}}</ref>
+|show_limit=5
+
+<!--Update team positions here-->
+|team_order= COV, IPS, MIL, SOU, MID, HUL, WRX, DER, NOR, BIR, SWA, BRC, SHU, PNE, QPR, WAT, STO, POR, CHA, BLB, WBA, OXF, LEI, SHW
+
+<!--Update team results here and then (if needed) positions above. Don't forget to update the date (update parameter).-->
+|update=complete
+|win_BIR=17|draw_BIR=13|loss_BIR=16|gf_BIR=57|ga_BIR=56<!-- Birmingham City -->
+|win_BLB=13|draw_BLB=13|loss_BLB=20|gf_BLB=42|ga_BLB=56<!-- Blackburn Rovers -->
+|win_BRC=17|draw_BRC=11|loss_BRC=18|gf_BRC=59|ga_BRC=59<!-- Bristol City -->
+|win_CHA=13|draw_CHA=14|loss_CHA=19|gf_CHA=44|ga_CHA=58<!-- Charlton Athletic -->
+|win_COV=28|draw_COV=11|loss_COV=7 |gf_COV=97|ga_COV=45<!-- Coventry City -->
+|win_DER=20|draw_DER=9 |loss_DER=17|gf_DER=67|ga_DER=59<!-- Derby County -->
+|win_HUL=21|draw_HUL=10|loss_HUL=15|gf_HUL=70|ga_HUL=66<!-- Hull City -->
+|win_IPS=23|draw_IPS=15|loss_IPS=8 |gf_IPS=80|ga_IPS=47<!-- Ipswich Town -->
+|win_LEI=12|draw_LEI=16|loss_LEI=18|gf_LEI=58|ga_LEI=68<!-- Leicester City -->
+|win_MID=22|draw_MID=14|loss_MID=10|gf_MID=72|ga_MID=47<!-- Middlesbrough -->
+|win_MIL=24|draw_MIL=11|loss_MIL=11|gf_MIL=64|ga_MIL=49<!-- Millwall -->
+|win_NOR=19|draw_NOR=8 |loss_NOR=19|gf_NOR=63|ga_NOR=56<!-- Norwich City -->
+|win_OXF=11|draw_OXF=14|loss_OXF=21|gf_OXF=45|ga_OXF=59<!-- Oxford United  -->
+|win_PNE=15|draw_PNE=15|loss_PNE=16|gf_PNE=55|ga_PNE=62<!-- Preston North End -->
+|win_POR=14|draw_POR=13|loss_POR=19|gf_POR=49|ga_POR=64<!-- Portsmouth -->
+|win_QPR=16|draw_QPR=10|loss_QPR=20|gf_QPR=61|ga_QPR=73<!-- Queens Park Rangers -->
+|win_SHU=18|draw_SHU=6 |loss_SHU=22|gf_SHU=66|ga_SHU=66<!-- Sheffield United -->
+|win_SHW=2 |draw_SHW=12|loss_SHW=32|gf_SHW=29|ga_SHW=89<!-- Sheffield Wednesday -->
+|win_SOU=22|draw_SOU=14|loss_SOU=10|gf_SOU=82|ga_SOU=56<!-- Southampton -->
+|win_STO=15|draw_STO=10|loss_STO=21|gf_STO=51|ga_STO=56<!-- Stoke City -->
+|win_SWA=18|draw_SWA=10|loss_SWA=18|gf_SWA=57|ga_SWA=59<!-- Swansea City -->
+|win_WAT=14|draw_WAT=15|loss_WAT=17|gf_WAT=53|ga_WAT=65<!-- Watford -->
+|win_WBA=13|draw_WBA=14|loss_WBA=19|gf_WBA=48|ga_WBA=58<!-- West Bromwich Albion -->
+|win_WRX=19|draw_WRX=14|loss_WRX=13|gf_WRX=69|ga_WRX=65<!-- Wrexham -->
+|source=[https://www.efl.com/competitions/efl-championship EFL Official Website]
+
+<!--Team status-->
+|status_COV=CP
+|status_IPS=P
+|status_SOU=D
+|status_HUL=OP
+|status_OXF=R
+|status_LEI=R
+|status_SHW=R
+
+|note_SOU=Southampton qualified for the play-offs and defeated Middlesbrough to qualify for the final, but were subsequently disqualified for multiple breaches of EFL regulations related to the [[Southampton F.C. espionage incident |unauthorised filming]] of other clubs' training, with Middlesbrough taking their place in the play-off final.<ref>{{cite news |url=https://www.bbc.co.uk/sport/football/articles/cwy2pnpqjl7o |work=[[BBC Sport]] |last=Johnson |first=Dale |language=en |date=19 May 2026 |access-date=19 May 2026 |title=Southampton expelled from play-offs for spying on Middlesbrough who have been reinstated to the play-off Final |archive-date=19 May 2026 |archive-url=https://web.archive.org/web/20260519181309/https://www.bbc.co.uk/sport/football/articles/cwy2pnpqjl7o |url-status=live }}</ref>
+
+<!--Points deductions-->
+|hth_SHW = Sheffield Wednesday were deducted twelve points due to filing for administration on 24 October 2025, then deducted a further six points on 1 December 2025 for failing to fulfil payment obligations.<ref>{{cite news |url=https://www.skysports.com/football/news/11688/13456407/sheffield-wednesday-championship-club-file-for-administration |work=[[Sky Sports]] |language=en |date=24 October 2025 |access-date=24 October 2025 |title=Sheffield Wednesday: Championship club file for administration}}</ref><ref>{{cite news |url=https://www.skysports.com/football/news/11095/13477838/sheffield-wednesday-handed-further-six-point-deduction-for-breaching-efl-regulations-after-going-into-administration |work=[[Sky Sports]] |language=en |date=1 December 2025 |access-date=1 December 2025 |title=Sheffield Wednesday handed further six-point deduction for breaching EFL regulations after going into administration |archive-date=1 December 2025 |archive-url=https://web.archive.org/web/20251201123131/https://www.skysports.com/football/news/11095/13477838/sheffield-wednesday-handed-further-six-point-deduction-for-breaching-efl-regulations-after-going-into-administration |url-status=live }}</ref>
+|adjust_points_SHW = -18
+
+|hth_LEI = Leicester City were deducted six points on 5 February 2026 for breaching [[Profit and Sustainability Rules|PSR]] rules.<ref>{{cite news |url=https://www.efl.com/news/2026/february/05/premier-league-commission---/ |work=[[English Football League|EFL]] |language=en |date=5 February 2026 |access-date=5 February 2026 |title=Premier League Commission – Leicester City Football Club |archive-date=5 February 2026 |archive-url=https://web.archive.org/web/20260205171926/https://www.efl.com/news/2026/february/05/premier-league-commission---/ |url-status=live }}</ref>
+|adjust_points_LEI = -6
+
+|hth_WBA = West Bromwich Albion were deducted two points on 24 April 2026 for breaching [[Profit and Sustainability Rules|PSR]] rules.<ref>{{cite news|url=https://www.bbc.co.uk/sport/football/articles/c70528784kjo |work=[[BBC Sport]] |last=Wheeler |first=Dan |language=en |date=24 April 2026 |access-date=24 April 2026 |title=West Brom docked two points for financial breaches}}</ref>
+|adjust_points_WBA = -2
+
+<!--Update team qualifications here (defined below)-->
+|result1=PL|result2=PL|result3=POSF|result4=POSF|result5=POSF|result6=POSF|result22=REL|result23=REL|result24=REL
+
+<!--Team definitions (wikilinks in table)-->
+|name_BIR=[[Birmingham City F.C.|Birmingham City]]
+|name_BLB=[[Blackburn Rovers F.C.|Blackburn Rovers]]
+|name_BRC=[[Bristol City F.C.|Bristol City]]
+|name_CHA=[[Charlton Athletic F.C.|Charlton Athletic]]
+|name_COV=[[Coventry City F.C.|Coventry City]]
+|name_DER=[[Derby County F.C.|Derby County]]
+|name_HUL=[[Hull City A.F.C.|Hull City]]
+|name_IPS=[[Ipswich Town F.C.|Ipswich Town]]
+|name_LEI=[[Leicester City F.C.|Leicester City]] 
+|name_MID=[[Middlesbrough F.C.|Middlesbrough]]
+|name_MIL=[[Millwall F.C.|Millwall]] 
+|name_NOR=[[Norwich City F.C.|Norwich City]]
+|name_OXF=[[Oxford United F.C.|Oxford United]]
+|name_POR=[[Portsmouth F.C.|Portsmouth]]
+|name_PNE=[[Preston North End F.C.|Preston North End]]
+|name_QPR=[[Queens Park Rangers F.C.|Queens Park Rangers]]
+|name_SHU=[[Sheffield United F.C.|Sheffield United]]
+|name_SHW=[[Sheffield Wednesday F.C.|Sheffield Wednesday]]
+|name_SOU=[[Southampton F.C.|Southampton]]
+|name_STO=[[Stoke City F.C.|Stoke City]]
+|name_SWA=[[Swansea City A.F.C.|Swansea City]]
+|name_WAT=[[Watford F.C.|Watford]]
+|name_WBA=[[West Bromwich Albion F.C.|West Bromwich Albion]]
+|name_WRX=[[Wrexham A.F.C.|Wrexham]]
+
+<!--Qualification and relegation column definitions-->
+|res_col_header=Promotion, qualification or relegation
+|col_PL=green1  |text_PL=Promotion to the {{nowrap|[[2026–27 Premier League|Premier League]]}}
+|col_POSF=yellow1 |text_POSF=Qualification for the {{nowrap|[[2026 EFL play-offs#Championship|Championship play-offs]]}}
+|col_REL=red1   |text_REL=Relegation to {{nowrap|[[2026–27 EFL League One|EFL League One]]}}
+}}</onlyinclude>
+
+== Results ==
+{{#invoke:sports results|main
+| source = [https://www.efl.com/competitions/efl-championship/ efl.com]
+| update        = complete
+| a_note        = yes
+| matches_style = FBR
+|team1=BIR |team2=BLA |team3=BRI |team4=CHA |team5=COV |team6=DER |team7=HUL |team8=IPS |team9=LEI |team10=MID |team11=MIL |team12=NOR |team13=OXF |team14=POR |team15=PNE |team16=QPR |team17=SHU |team18=SHW |team19=SOU |team20=STO |team21=SWA |team22=WAT |team23=WBA |team24=WRX
+| name_BIR     = [[Birmingham City  F.C.|Birmingham City]]
+| name_BLA     = [[Blackburn Rovers F.C.|Blackburn Rovers]]
+| name_BRI     = [[Bristol City F.C.|Bristol City]]
+| name_CHA     = [[Charlton Athletic F.C.|Charlton Athletic]]
+| name_COV     = [[Coventry City F.C.|Coventry City]]
+| name_DER     = [[Derby County F.C.|Derby County]]
+| name_HUL     = [[Hull City A.F.C.|Hull City]]
+| name_IPS     = [[Ipswich Town F.C.|Ipswich Town]]
+| name_LEI     = [[Leicester City F.C.|Leicester City]]
+| name_MID     = [[Middlesbrough F.C.|Middlesbrough]]
+| name_MIL     = [[Millwall F.C.|Millwall]]
+| name_NOR     = [[Norwich City F.C.|Norwich City]]
+| name_OXF     = [[Oxford United F.C.|Oxford United]]
+| name_POR     = [[Portsmouth F.C.|Portsmouth]]
+| name_PNE     = [[Preston North End F.C.|Preston North End]]
+| name_QPR     = [[Queens Park Rangers F.C.|Queens Park Rangers]]
+| name_SHU     = [[Sheffield United F.C.|Sheffield United]]
+| name_SHW     = [[Sheffield Wednesday F.C.|Sheffield Wednesday]]
+| name_SOU     = [[Southampton F.C.|Southampton]]
+| name_STO     = [[Stoke City F.C.|Stoke City]]
+| name_SWA     = [[Swansea City A.F.C.|Swansea City]]
+| name_WAT     = [[Watford F.C.|Watford]]
+| name_WBA     = {{nowrap|[[West Bromwich Albion F.C.|West Bromwich Albion]]}}
+| name_WRX     = [[Wrexham A.F.C.|Wrexham]]
+
+| match_BIR_BLA = 0-1
+| match_BIR_BRI = 2-1
+| match_BIR_CHA = 1–1
+| match_BIR_COV = 3–2
+| match_BIR_DER = 1–1
+| match_BIR_HUL = 2–3
+| match_BIR_IPS = 1–1
+| match_BIR_LEI = 2–1
+| match_BIR_MID = 1–3
+| match_BIR_MIL = 4–0
+| match_BIR_NOR = 4–1
+| match_BIR_OXF = 1–0
+| match_BIR_PNE = 2–1
+| match_BIR_POR = 4–0
+| match_BIR_QPR = 1–0
+| match_BIR_SHU = 1–1
+| match_BIR_SHW = 2–2
+| match_BIR_SOU = 1–1
+| match_BIR_STO = 1–1
+| match_BIR_SWA = 1–0
+| match_BIR_WAT = 2–1
+| match_BIR_WBA = 0-0
+| match_BIR_WRX = 2–0
+
+| match_BLA_BIR = 1–2
+| match_BLA_BRI = 1–2
+| match_BLA_CHA = 2–2
+| match_BLA_COV = 1–1
+| match_BLA_DER = 1–2
+| match_BLA_HUL = 0–1
+| match_BLA_IPS = 1–1
+| match_BLA_LEI = 0-1
+| match_BLA_MID = 0–0
+| match_BLA_MIL = 2–0
+| match_BLA_NOR = 0–2
+| match_BLA_OXF = 1–1
+| match_BLA_POR = 1-1
+| match_BLA_PNE = 1-0
+| match_BLA_QPR = 0–1
+| match_BLA_SHU = 1–3
+| match_BLA_SHW = 1–0
+| match_BLA_SOU = 2–1
+| match_BLA_STO = 1–1
+| match_BLA_SWA = 1–2
+| match_BLA_WAT = 1–1
+| match_BLA_WBA = 0-0
+| match_BLA_WRX = 0–2
+
+| match_BRI_BIR = 1–0
+| match_BRI_BLA = 0–1
+| match_BRI_CHA = 0–0
+| match_BRI_COV = 0-2
+| match_BRI_DER = 0–5
+| match_BRI_HUL = 4–2
+| match_BRI_IPS = 1–1
+| match_BRI_LEI = 2–2
+| match_BRI_MID = 2–0
+| match_BRI_MIL = 0–1
+| match_BRI_NOR = 2–4
+| match_BRI_OXF = 1–3
+| match_BRI_POR = 5–0
+| match_BRI_PNE = 0–2
+| match_BRI_QPR = 1–2
+| match_BRI_SHU = 1-0
+| match_BRI_SHW = 2–0
+| match_BRI_SOU = 3–1
+| match_BRI_STO = 2-0
+| match_BRI_SWA = 3–0
+| match_BRI_WAT = 1–2
+| match_BRI_WBA = 0–1
+| match_BRI_WRX = 2–2
+
+| match_CHA_BIR = 1-0
+| match_CHA_BLA = 3–0
+| match_CHA_BRI = 1–2
+| match_CHA_COV = 1–1
+| match_CHA_DER = 1–2
+| match_CHA_HUL = 2–1
+| match_CHA_IPS = 1–2
+| match_CHA_LEI = 0–1
+| match_CHA_MID = 1–2
+| match_CHA_MIL = [[South London derby|1–1]]
+| match_CHA_NOR = 0–1
+| match_CHA_OXF = 1–0
+| match_CHA_POR = 1–3
+| match_CHA_PNE = 1–2
+| match_CHA_QPR = [[London derbies|0–0]]
+| match_CHA_SHU = 1–0
+| match_CHA_SHW = 2–1
+| match_CHA_SOU = 1–5
+| match_CHA_STO = 1-0
+| match_CHA_SWA = 1–1
+| match_CHA_WAT = 1–0
+| match_CHA_WBA = 1–0
+| match_CHA_WRX = 0–1
+
+| match_COV_BIR = 3–0
+| match_COV_BLA = 2–0
+| match_COV_BRI = 1–0
+| match_COV_CHA = 3–1
+| match_COV_DER = 3–2
+| match_COV_HUL = 0–0
+| match_COV_IPS = 0–2
+| match_COV_LEI = [[M69 derby|2–1]]
+| match_COV_MID = 3–1
+| match_COV_MIL = 2–1
+| match_COV_NOR = 1–1
+| match_COV_OXF = 0–0
+| match_COV_PNE = 3–0
+| match_COV_POR = 5–1
+| match_COV_QPR = 7–1
+| match_COV_SHU = 3–1
+| match_COV_SHW = 0–0
+| match_COV_SOU = 1–2
+| match_COV_STO = 2–1
+| match_COV_SWA = 1–0
+| match_COV_WAT = 3–1
+| match_COV_WBA = 3–2
+| match_COV_WRX = 3–1
+
+| match_DER_BIR = 1–0
+| match_DER_BLA = 3–1
+| match_DER_BRI = 1–1
+| match_DER_CHA = 1–1
+| match_DER_COV = 3–5
+| match_DER_HUL = 2–1
+| match_DER_IPS = 1–2
+| match_DER_LEI = [[Derby County F.C.–Leicester City F.C. rivalry|1–3]]
+| match_DER_MID = 1–0
+| match_DER_MIL = 1–1
+| match_DER_NOR = 1–0
+| match_DER_OXF = 1–0
+| match_DER_POR = 1–1
+| match_DER_PNE = 0–1
+| match_DER_QPR = 1–0
+| match_DER_SHU = 1-2
+| match_DER_SHW = 2-1
+| match_DER_SOU = 1–1
+| match_DER_STO = 2-0
+| match_DER_SWA = 2–0
+| match_DER_WAT = 2–3
+| match_DER_WBA = 1–1
+| match_DER_WRX = 1–2
+
+| match_HUL_BIR = 1–1
+| match_HUL_BLA = 0–3
+| match_HUL_BRI = 2–3
+| match_HUL_CHA = 1–1
+| match_HUL_COV = 0–0
+| match_HUL_DER = 4–2
+| match_HUL_IPS = 0–2
+| match_HUL_LEI = 2–1
+| match_HUL_MID = 1–4
+| match_HUL_MIL = 1-3
+| match_HUL_NOR = 2-1
+| match_HUL_OXF = 3–2
+| match_HUL_POR = 3–2
+| match_HUL_PNE = 2–2
+| match_HUL_QPR = 1-3
+| match_HUL_SHU = 1–0
+| match_HUL_SHW = 3–1
+| match_HUL_SOU = 3–1
+| match_HUL_STO = 0–1
+| match_HUL_SWA = 2–1
+| match_HUL_WAT = 0–0
+| match_HUL_WBA = 1–0
+| match_HUL_WRX = 2–0
+
+| match_IPS_BIR = 2-1
+| match_IPS_BLA = 3–0
+| match_IPS_BRI = 2–0
+| match_IPS_CHA = 0–3
+| match_IPS_COV = 3–0
+| match_IPS_DER = 2–2
+| match_IPS_HUL = 1–0
+| match_IPS_LEI = 1-1
+| match_IPS_MID = 2–2
+| match_IPS_MIL = 1-1
+| match_IPS_NOR = [[East Anglian derby|3–1]]
+| match_IPS_OXF = 2–1
+| match_IPS_POR = 2–1
+| match_IPS_QPR = 3-0
+| match_IPS_PNE = 1–1
+| match_IPS_SHU = 5–0
+| match_IPS_SHW = 3–1
+| match_IPS_SOU = 1–1
+| match_IPS_STO = 1–0
+| match_IPS_SWA = 3–0
+| match_IPS_WAT = 1–1
+| match_IPS_WBA = 1–0
+| match_IPS_WRX = 0–0
+
+| match_LEI_BIR = 2–0
+| match_LEI_BLA = 0–2
+| match_LEI_BRI = 2–0
+| match_LEI_CHA = 0–2
+| match_LEI_COV = [[M69 derby|0–0]]
+| match_LEI_DER = [[Derby County F.C.–Leicester City F.C. rivalry|2–1]]
+| match_LEI_HUL = 2–2
+| match_LEI_IPS = 3–1
+| match_LEI_MIL = 1–1
+| match_LEI_MID = 1–1
+| match_LEI_NOR = 0–2
+| match_LEI_OXF = 1–2
+| match_LEI_POR = 1–1
+| match_LEI_PNE = 2–2
+| match_LEI_QPR = 1–3
+| match_LEI_SHU = 2–3
+| match_LEI_SHW = 2–1
+| match_LEI_SOU = 3-4
+| match_LEI_STO = 2–1
+| match_LEI_SWA = 0–1
+| match_LEI_WAT = 1–2
+| match_LEI_WBA = 2–1
+| match_LEI_WRX = 1–1
+
+| match_MID_BIR = 2–1
+| match_MID_BLA = 0–0
+| match_MID_BRI = 1–1
+| match_MID_CHA = 0–1
+| match_MID_COV = 2–4
+| match_MID_DER = 2–1
+| match_MID_HUL = 0–1
+| match_MID_IPS = 2–1
+| match_MID_LEI = 1–1
+| match_MID_MIL = 1–2
+| match_MID_NOR = 1–0
+| match_MID_OXF = 0-0
+| match_MID_POR = 0–1
+| match_MID_PNE = 4–0
+| match_MID_QPR = 3–1
+| match_MID_SHU = 1–0
+| match_MID_SHW = 1–0
+| match_MID_SOU = 4–0
+| match_MID_STO = 0–0
+| match_MID_SWA = 1–0
+| match_MID_WAT = 5–1
+| match_MID_WBA = 2–1
+| match_MID_WRX = 1–1
+
+| match_MIL_BIR = 3–0
+| match_MIL_BLA = 1-2
+| match_MIL_BRI = 2–1
+| match_MIL_CHA = [[South London derby|4–0]]
+| match_MIL_COV = 0–4
+| match_MIL_DER = 1–0
+| match_MIL_HUL = 1–3
+| match_MIL_IPS = 0–0
+| match_MIL_LEI = 1–0
+| match_MIL_MID = 0–3
+| match_MIL_NOR = 1-2
+| match_MIL_OXF = 2-0
+| match_MIL_POR = 1-3
+| match_MIL_PNE = 1–1
+| match_MIL_QPR = [[London derbies|2–0]]
+| match_MIL_SHU = 1–1
+| match_MIL_SHW = 1–0
+| match_MIL_SOU = 3–2
+| match_MIL_STO = 2–0
+| match_MIL_SWA = 2–1
+| match_MIL_WAT = 1–0
+| match_MIL_WBA = 3–0
+| match_MIL_WRX = 0–2
+
+| match_NOR_BIR = 1-2
+| match_NOR_BLA = 2–0
+| match_NOR_BRI = 0–1
+| match_NOR_CHA = 1–0
+| match_NOR_COV = 2–1
+| match_NOR_DER = 2–1
+| match_NOR_HUL = 0–2
+| match_NOR_IPS = [[East Anglian derby|0–2]]
+| match_NOR_LEI = 1–2
+| match_NOR_MID = 1–2
+| match_NOR_MIL = 1–2
+| match_NOR_OXF = 1–1
+| match_NOR_POR = 1–1
+| match_NOR_PNE = 2–0
+| match_NOR_QPR = 3–1
+| match_NOR_SHU = 2–1
+| match_NOR_SHW = 2–0
+| match_NOR_SOU = 2–1
+| match_NOR_STO = 0–2
+| match_NOR_SWA = 1-1
+| match_NOR_WAT = 0–1
+| match_NOR_WBA = 0–1
+| match_NOR_WRX = 2–3
+
+| match_OXF_BIR = 0–2
+| match_OXF_BLA = 1–0
+| match_OXF_BRI = 0–0
+| match_OXF_CHA = 1–1
+| match_OXF_COV = 2–2
+| match_OXF_DER = 1–0
+| match_OXF_HUL = 1-1
+| match_OXF_IPS = 2–1
+| match_OXF_LEI = 2–2
+| match_OXF_MID = 1–1
+| match_OXF_MIL = 2–2
+| match_OXF_NOR = 0-3
+| match_OXF_POR = 0–1
+| match_OXF_PNE = 1–2
+| match_OXF_QPR = 0–0
+| match_OXF_SHU = 0–1
+| match_OXF_SHW = 4-1
+| match_OXF_SOU = 2–1
+| match_OXF_STO = 0–3
+| match_OXF_SWA = 0–1
+| match_OXF_WAT = 2–0
+| match_OXF_WBA = 2–1
+| match_OXF_WRX = 0–1
+
+| match_POR_BIR = 1-1
+| match_POR_BLA = 2–1
+| match_POR_BRI = 0–1
+| match_POR_CHA = 2–1
+| match_POR_COV = 1–2
+| match_POR_DER = 0-1
+| match_POR_HUL = 0–1
+| match_POR_IPS = 2–0
+| match_POR_LEI = 1–0
+| match_POR_MID = 1–0
+| match_POR_MIL = 3–1
+| match_POR_NOR = 1–2
+| match_POR_OXF = 2-2
+| match_POR_PNE = 1–0
+| match_POR_QPR = 1–1
+| match_POR_SHU = 0–1
+| match_POR_SHW = 0–2
+| match_POR_SOU = [[South Coast derby|1–1]]
+| match_POR_STO = 0–1
+| match_POR_SWA = 1–2
+| match_POR_WAT = 2–2
+| match_POR_WBA = 3–0
+| match_POR_WRX = 0–0
+
+| match_PNE_BIR = 0–1
+| match_PNE_BLA = 1–2
+| match_PNE_BRI = 0–0
+| match_PNE_CHA = 2–0
+| match_PNE_COV = 1–1
+| match_PNE_DER = 0–1
+| match_PNE_HUL = 0–3
+| match_PNE_IPS = 1–0
+| match_PNE_LEI = 2–1
+| match_PNE_MID = 2–2
+| match_PNE_MIL = 0–2
+| match_PNE_NOR = 1–1
+| match_PNE_OXF = 1–3
+| match_PNE_POR = 1–0
+| match_PNE_QPR = 1-1
+| match_PNE_SHU = 3–2
+| match_PNE_SHW = 3–0
+| match_PNE_SOU = 1-3
+| match_PNE_STO = 3-1
+| match_PNE_SWA = 2–1
+| match_PNE_WAT = 2–2
+| match_PNE_WBA = 0–2
+| match_PNE_WRX = 1–1
+
+| match_QPR_BIR = 2–1
+| match_QPR_BLA = 1–3
+| match_QPR_BRI = 0–0
+| match_QPR_CHA = [[London derbies|3–1]]
+| match_QPR_COV = 2–1
+| match_QPR_DER = 2-3
+| match_QPR_HUL = 3–2
+| match_QPR_IPS = 1–4
+| match_QPR_LEI = 4–1
+| match_QPR_MID = 0-4
+| match_QPR_MIL = [[London derbies|1–2]]
+| match_QPR_NOR = 1–2
+| match_QPR_OXF = 0–0
+| match_QPR_POR = 6–1
+| match_QPR_PNE = 1–1
+| match_QPR_SHU = 0–2
+| match_QPR_SHW = 3–0
+| match_QPR_SOU = 1–2
+| match_QPR_STO = 1–0
+| match_QPR_SWA = 1–2
+| match_QPR_WAT = 2–1
+| match_QPR_WBA = 3–1
+| match_QPR_WRX = 2–3
+
+| match_SHU_BIR = 3–0
+| match_SHU_BLA = 1–3
+| match_SHU_BRI = 1–4
+| match_SHU_CHA = 0–1
+| match_SHU_COV = 1–2
+| match_SHU_DER = 1–3
+| match_SHU_HUL = 2–1
+| match_SHU_IPS = 3–1
+| match_SHU_LEI = 3–1
+| match_SHU_MID = 1-2
+| match_SHU_MIL = 0–1
+| match_SHU_NOR = 1–1
+| match_SHU_OXF = 3–1
+| match_SHU_POR = 3–0
+| match_SHU_PNE = 2-3
+| match_SHU_QPR = 0–0
+| match_SHU_STO = 4–0
+| match_SHU_SHW = [[Steel City derby|2–1]]
+| match_SHU_SOU = 1–2
+| match_SHU_SWA = 3–3
+| match_SHU_WAT = 1–0
+| match_SHU_WBA = 1-1
+| match_SHU_WRX = 1–2
+
+| match_SHW_BIR = 0–2
+| match_SHW_BLA = 0–0
+| match_SHW_BRI = 0–3
+| match_SHW_CHA = 1-1
+| match_SHW_COV = 0–5
+| match_SHW_DER = 0–3
+| match_SHW_HUL = 2–2
+| match_SHW_IPS = 0–2
+| match_SHW_LEI = 1-1
+| match_SHW_MID = 0–1
+| match_SHW_MIL = 1–2
+| match_SHW_NOR = 1–1
+| match_SHW_OXF = 1–2
+| match_SHW_POR = 0–1
+| match_SHW_PNE = 2–3
+| match_SHW_QPR = 1–1
+| match_SHW_SHU = [[Steel City derby|0–3]]
+| match_SHW_SOU = 1–3
+| match_SHW_STO = 0–3
+| match_SHW_SWA = 0–2
+| match_SHW_WAT = 1–1
+| match_SHW_WBA = 2-1
+| match_SHW_WRX = 0–1
+
+| match_SOU_BIR = 3–1
+| match_SOU_BLA = 3–0
+| match_SOU_BRI = 2–2
+| match_SOU_CHA = 1-1
+| match_SOU_COV = 1–1
+| match_SOU_DER = 2–1
+| match_SOU_HUL = 1–2
+| match_SOU_IPS = 2–2
+| match_SOU_LEI = 3–0
+| match_SOU_MID = 1–1
+| match_SOU_MIL = 0–0
+| match_SOU_NOR = 1-0
+| match_SOU_OXF = 2–0
+| match_SOU_POR = [[South Coast derby|0–0]]
+| match_SOU_PNE = 0–2
+| match_SOU_QPR = 5–0
+| match_SOU_SHU = 1–0
+| match_SOU_SHW = 3–1
+| match_SOU_STO = 1–2
+| match_SOU_SWA = 0–0
+| match_SOU_WAT = 1–0
+| match_SOU_WBA = 3–2
+| match_SOU_WRX = 2–1
+
+| match_STO_BIR = 1–0
+| match_STO_BLA = 1–1
+| match_STO_BRI = 5–1
+| match_STO_CHA = 3–0
+| match_STO_COV = 0–1
+| match_STO_DER = 3–1
+| match_STO_HUL = 1–2
+| match_STO_IPS = 3–3
+| match_STO_LEI = 2-2
+| match_STO_MID = 1–2
+| match_STO_MIL = 1–3
+| match_STO_NOR = 1–1
+| match_STO_OXF = 2–1
+| match_STO_POR = 1-3
+| match_STO_PNE = 0–0
+| match_STO_QPR = 0–0
+| match_STO_SHU = 1–2
+| match_STO_SHW = 2–0
+| match_STO_SOU = 0–2
+| match_STO_SWA = 2–1
+| match_STO_WAT = 3–1
+| match_STO_WBA = 0–1
+| match_STO_WRX = 1–0
+
+| match_SWA_BIR = 1–1
+| match_SWA_BLA = 3–1
+| match_SWA_BRI = 1-0
+| match_SWA_CHA = 3-1
+| match_SWA_COV = 0–3
+| match_SWA_DER = 1–2
+| match_SWA_HUL = 2–2
+| match_SWA_IPS = 1–4
+| match_SWA_LEI = 1–3
+| match_SWA_MID = 2–2
+| match_SWA_MIL = 1–1
+| match_SWA_NOR = 2—1
+| match_SWA_OXF = 2–0
+| match_SWA_POR = 1–0
+| match_SWA_PNE = 1–1
+| match_SWA_QPR = 0–1
+| match_SWA_SHU = 1–0
+| match_SWA_SHW = 4–0
+| match_SWA_SOU = 1–2
+| match_SWA_STO = 2-0
+| match_SWA_WAT = 1–1
+| match_SWA_WBA = 1–0
+| match_SWA_WRX = 2–1
+
+| match_WAT_BIR = 3–0
+| match_WAT_BLA = 0–1
+| match_WAT_BRI = 1–1
+| match_WAT_CHA = 1-1
+| match_WAT_COV = 0-4
+| match_WAT_DER = 2-0
+| match_WAT_HUL = 2–1
+| match_WAT_IPS = 0–2
+| match_WAT_LEI = 0–0
+| match_WAT_MID = 3–0
+| match_WAT_MIL = 0–2
+| match_WAT_NOR = 3–2
+| match_WAT_OXF = 2–1
+| match_WAT_POR = 1–1
+| match_WAT_PNE = 1–1
+| match_WAT_QPR = 2–1
+| match_WAT_SHU = 0–2
+| match_WAT_SHW = 1–1
+| match_WAT_SOU = 2–2
+| match_WAT_STO = 1–0
+| match_WAT_SWA = 0–2
+| match_WAT_WBA = 2–1
+| match_WAT_WRX = 3-1
+
+| match_WBA_BIR = 1–1
+| match_WBA_BLA = 1–0
+| match_WBA_BRI = 1–2
+| match_WBA_CHA = 1–1
+| match_WBA_COV = 0-2
+| match_WBA_DER = 0–1
+| match_WBA_HUL = 3–0
+| match_WBA_IPS = 0–0
+| match_WBA_LEI = 1–1
+| match_WBA_MID = 2–3
+| match_WBA_MIL = 0–0
+| match_WBA_NOR = 0–5
+| match_WBA_OXF = 2–1
+| match_WBA_POR = 1–1
+| match_WBA_PNE = 2–1
+| match_WBA_QPR = 2–1
+| match_WBA_SHU = 2–0
+| match_WBA_SHW = 0–0
+| match_WBA_SOU = 1–1
+| match_WBA_SWA = 3–2
+| match_WBA_STO = 0–0
+| match_WBA_WAT = 3–0
+| match_WBA_WRX = 2–2
+
+| match_WRX_BLA = 1–1
+| match_WRX_BIR = 1–1
+| match_WRX_BRI = 2–0
+| match_WRX_CHA = 1–0
+| match_WRX_COV = 3–2
+| match_WRX_DER = 1–1
+| match_WRX_HUL = 1–2
+| match_WRX_IPS = 5-3
+| match_WRX_LEI = 1–1
+| match_WRX_MID = 2-2
+| match_WRX_MIL = 0–2
+| match_WRX_OXF = 1–0
+| match_WRX_POR = 2–1
+| match_WRX_PNE = 2–1
+| match_WRX_NOR = 1–2
+| match_WRX_QPR = 1–3
+| match_WRX_SHU = 5–3
+| match_WRX_SHW = 2–2
+| match_WRX_SOU = 1–5
+| match_WRX_STO = 2–0
+| match_WRX_SWA = 2–0
+| match_WRX_WAT = 2–2
+| match_WRX_WBA = 2–3
+}}
+
+== Play-offs ==
+{{Main|2026 EFL play-offs}}
+
+=== Bracket ===
+{{#invoke:bracket|4TeamBracket
+| sets=2/1 | aggregate=y | nowrap=y
+| boldwinner = y
+| RD1=Semi-finals
+| RD2=Final
+| RD1-seed1=3 
+| RD1-team1= [[Millwall F.C.|Millwall]]
+| RD1-score1-1=0
+| RD1-score1-2=0
+| RD1-score1-agg=0
+| RD1-seed2= 6
+| RD1-team2= [[Hull City A.F.C.|Hull City]]
+| RD1-score2-1=0
+| RD1-score2-2=2
+| RD1-score2-agg=2
+
+| RD1-seed3= 4
+| RD1-team3= <s>[[Southampton F.C.|Southampton]] {{aet}}</s>
+| RD1-score3-1=<s>0</s>
+| RD1-score3-2=<s>2</s>
+| RD1-score3-agg=<s>2</s>
+| RD1-seed4= 5
+| RD1-team4= '''[[Middlesbrough F.C.|Middlesbrough]]'''
+| RD1-score4-1=0
+| RD1-score4-2=1
+| RD1-score4-agg=1
+
+| RD2-seed1= 6
+| RD2-team1= [[Hull City A.F.C.|Hull City]]
+| RD2-score1=1
+| RD2-seed2= 5
+| RD2-team2= [[Middlesbrough F.C.|Middlesbrough]]  
+| RD2-score2=0
+}}
+
+=== Semi-finals ===
+{{#section:2026 EFL play-offs|Championship semi-finals}}
+
+===Championship Final===
+{{Main|2026 EFL Championship play-off final}}
+{{:2026 EFL Championship play-off final}}
+
+==Season statistics==
+===Top scorers===
+{| class="wikitable" style="text-align:center"
+!Rank
+!Player
+!Club
+!Goals
+|-
+|rowspan="1"|1
+|align="left" | {{#invoke:flag|icon|SVN}} [[Žan Vipotnik]]
+|align="left"| Swansea City
+|rowspan="1"|23
+|-
+|2
+|align="left"| {{#invoke:flag|icon|SCO}} [[Oli McBurnie]]<sup>1</sup>
+|align="left"| Hull City
+|18
+|-
+|3
+|align="left" | {{#invoke:flag|icon|USA}} [[Haji Wright]]
+|align="left"| Coventry City
+|17
+|-
+|rowspan="2"|4
+|align="left"| {{#invoke:flag|icon|ENG}} [[Jack Clarke (footballer, born 2000)|Jack Clarke]]
+|align="left"| Ipswich Town
+|rowspan="2"|16
+|-
+|align="left"| {{#invoke:flag|icon|ENG}} [[Josh Windass]]
+|align="left"| Wrexham
+|-
+|rowspan="1"|6
+|align="left"| {{#invoke:flag|icon|ENG}} [[Joe Gelhardt]]<sup>1</sup>
+|align="left"| Hull City
+|rowspan="1"|15
+|-
+|rowspan="1"|7
+|align="left"| {{#invoke:flag|icon|ENG}} [[Morgan Whittaker]]
+|align="left" rowspan="2"| Middlesbrough
+|rowspan="1"|14
+|-
+|rowspan="3"|8
+|align="left"| {{#invoke:flag|icon|SCO}} [[Tommy Conway]]
+|rowspan="3"|13
+|-
+|align="left"| {{#invoke:flag|icon|ENG}} [[Ellis Simms]]
+|align="left" rowspan="2"| Coventry City
+|-
+|align="left"| {{#invoke:flag|icon|GHA}} [[Brandon Thomas-Asante]]
+|}
+
+* <sup>1</sup> Includes 1 goal in the Championship play-offs.
+
+===Hat-tricks===
+{{main|List of EFL Championship hat-tricks}}
+{| class="wikitable"
+!Player
+!For
+!Against
+!Result
+!Date
+|-
+|{{#invoke:flag|icon|ENG}} [[Jaden Philogene]]
+|Ipswich Town
+|Sheffield United
+|5–0 (H)<ref>{{cite news|url=https://www.bbc.co.uk/sport/football/live/c7408r78j39t |title=Ipswich Town 5–0 Sheffield United: Ipswich rout sorry Sheff Utd to deepen Selles' woe |work=BBC Sport |date=12 September 2025 |access-date=13 September 2025}}</ref>
+|12 September 2025
+|-
+|{{#invoke:flag|icon|WAL}} [[Kieffer Moore]]
+|Wrexham
+|Coventry City
+|3–2 (H)<ref>{{cite news |url=https://www.bbc.com/sport/football/live/cd7r8gypvejt |title=Moore hat-trick inflicts first league defeat on Sky Blues |work=BBC Sport |date=31 October 2025 |access-date=31 October 2025 |archive-date=31 October 2025 |archive-url=https://web.archive.org/web/20251031212426/https://www.bbc.com/sport/football/live/cd7r8gypvejt |url-status=live }}</ref>
+|31 October 2025
+|-
+|{{#invoke:flag|icon|ENG}} [[Carlton Morris]]
+|Derby County
+|Sheffield United
+|3–1 (A)<ref>{{cite web|url=https://www.bbc.co.uk/sport/football/live/c8jr1zdr73lt|title=Sheffield United 1–3 Derby County: Carlton Morris scores hat-trick in Rams win|publisher=BBC Sport|date=1 November 2025|accessdate=1 November 2025}}</ref>
+|rowspan="2"|1 November 2025
+|-
+|{{#invoke:flag|icon|ENG}} [[Divin Mubama]]
+|Stoke City
+|Bristol City
+|5–1 (H)<ref>{{cite web|url=https://www.bbc.co.uk/sport/football/live/c9wv1z4vpzkt|title=Stoke City 5–1 Bristol City: Divin Mubama scores hat-trick as Potters go third|publisher=BBC Sport|date=1 November 2025|accessdate=1 November 2025|archive-date=19 November 2025|archive-url=https://web.archive.org/web/20251119200243/https://www.bbc.co.uk/sport/football/live/c9wv1z4vpzkt|url-status=live}}</ref>
+|-
+|{{#invoke:flag|icon|ENG}} [[Tom Ince]]
+|Watford
+|Birmingham City
+|3–0 (H)<ref>{{cite web|url=https://www.bbc.co.uk/sport/football/live/cd0k14p5g91t|title=Watford 3–0 Birmingham City: Tom Ince scores hat-trick in Hornets win|publisher=BBC Sport|date=1 January 2026|accessdate=1 January 2026|archive-date=1 January 2026|archive-url=https://web.archive.org/web/20260101143746/https://www.bbc.co.uk/sport/football/live/cd0k14p5g91t|url-status=live}}</ref>
+|1 January 2026
+|-
+|{{#invoke:flag|icon|AUS}} [[Mohamed Touré (soccer, born 2004)|Mohamed Touré]]
+|Norwich City
+|Oxford United
+|3–0 (A)<ref>{{cite web|url=https://www.bbc.co.uk/sport/football/live/c301g59e71jt|title=Oxford United 0–3 Norwich City: Toure scores hat-trick as Norwich beat Oxford|publisher=BBC Sport|date=10 February 2026|accessdate=10 February 2026|archive-date=10 February 2026|archive-url=https://web.archive.org/web/20260210221306/https://www.bbc.co.uk/sport/football/live/c301g59e71jt|url-status=live}}</ref>
+|10 February 2026
+|-
+|{{#invoke:flag|icon|USA}} [[Haji Wright]]
+|Coventry City
+|Middlesbrough
+|3–1 (H)<ref> {{cite web|url=https://www.bbc.co.uk/sport/football/live/cze03ypy54et |title=Coventry City 3–1 Middlesbrough: Wright hat-trick helps Coventry beat Boro to go top| publisher=BBC Sport|date=16 February 2026|accessdate=17 February 2026}}</ref>
+|16 February 2026
+|-
+|{{#invoke:flag|icon|AUS}} [[Mohamed Touré (soccer, born 2004)|Mohamed Touré]]
+|Norwich City
+|Bristol City
+|4–2 (A)<ref>{{cite web|url=https://www.bbc.co.uk/sport/football/live/c203l0rq65nt|title=Bristol City 2–4 Norwich City: Toure scores three as Norwich win at Bristol City|publisher=BBC Sport|date=18 April 2026|accessdate=18 April 2026|archive-date=18 April 2026|archive-url=https://web.archive.org/web/20260418071138/https://www.bbc.co.uk/sport/football/live/c203l0rq65nt|url-status=live}}</ref>
+|18 April 2026
+|-
+|{{#invoke:flag|icon|CRO}} [[Adrian Segečić]]
+|Portsmouth
+|Stoke City
+|3–1 (A)<ref> {{cite web|url= https://www.bbc.co.uk/sport/football/live/c33lkvnddyjt|title=Stoke City 1–3 Portsmouth: Segecic scores hat-trick in Portsmouth win at Stoke| publisher=BBC Sport|date=25 April 2026|accessdate=25 April 2026}}</ref>
+|25 April 2026
+|-
+|{{#invoke:flag|icon|ENG}} [[Ellis Simms]]
+|Coventry City
+|Watford
+|4–0 (A)<ref> {{cite web|url=https://www.bbc.co.uk/sport/football/live/cn0pl10znxet|title=Watford 0–4 Coventry City: Simms scores hat-trick as Coventry win at Watford| publisher=BBC Sport|date=2 May 2026|accessdate=2 May 2026}}</ref>
+|2 May 2026
+|}
+
+===Clean sheets===
+{| class="wikitable" style="text-align:center"
+!Rank
+!Player
+!Club
+!Clean sheets
+|-
+|rowspan="1"|1
+|align="left"| {{#invoke:flag|icon|ENG}} [[Carl Rushworth]]
+|align="left"| Coventry City
+|rowspan="1"|17
+|-
+|rowspan="1"|2
+|align="left"| {{#invoke:flag|icon|ENG}} [[Christian Walton]]
+|align="left"| Ipswich Town
+|rowspan="1"|16
+|-
+|rowspan="2"|3
+|align="left"| {{#invoke:flag|icon|ENG}} [[Sol Brynn]]<sup>1</sup>
+|align="left"| Middlesbrough
+|rowspan="2"|14
+|-
+|align="left"| {{#invoke:flag|icon|CRO}} [[Ivor Pandur]]<sup>3</sup>
+|align="left"| Hull City
+|-
+|rowspan="2"|5
+|align="left"| {{#invoke:flag|icon|CHI}} [[Lawrence Vigouroux]]
+|align="left"| Swansea City
+|rowspan="2"|12
+|-
+|align="left"| {{#invoke:flag|icon|CZE}} [[Radek Vítek]]
+|align="left"| Bristol City
+|-
+|rowspan="1"|7
+|align="left"| {{#invoke:flag|icon|BEL}} [[Thomas Kaminski]]
+|align="left"| Charlton Athletic
+|rowspan="1"|11
+|-
+|rowspan="2"|8
+|align="left"| {{#invoke:flag|icon|NGA}} [[Arthur Okonkwo]]
+|align="left"| Wrexham
+|rowspan="2"|10
+|-
+|align="left"| {{#invoke:flag|icon|IRL}} [[Max O'Leary]]
+|align="left"| West Bromwich Albion
+|}
+
+* <sup>1</sup> Includes 1 clean sheet in the Championship play-offs.
+* <sup>3</sup> Includes 3 clean sheets in the Championship play-offs.
+
+===Discipline===
+====Player====
+* '''Most yellow cards''': '''13'''
+**{{#invoke:flag|icon|ENG}} [[Matt Crooks]] {{small|(Hull City)}}
+* '''Most red cards''': '''1'''
+**''Fifty-six players''
+
+====Club====
+* '''Most yellow cards''': '''115'''
+**Hull City
+* '''Most red cards''': '''6'''
+**Sheffield United
+* '''Fewest yellow cards''': '''68'''
+**Sheffield Wednesday
+* '''Fewest red cards''': '''1'''
+**''Eleven teams''
+
+==Awards==
+
+===Monthly===
+
+{| class="wikitable"
+! rowspan="1" |Month
+! colspan="2" |[[EFL Championship Manager of the Month|Manager of the Month]]
+! colspan="2" |[[EFL Championship Player of the Month|Player of the Month]]
+! rowspan="1" |Ref
+|-
+|August
+|{{#invoke:flag|icon|WAL}} [[Rob Edwards (footballer, born 1982)|Rob Edwards]]
+|Middlesbrough
+|{{#invoke:flag|icon|USA}} [[Josh Sargent]]
+|Norwich City
+|<ref>{{cite web|url=https://www.efl.com/news/2025/september/12/sky-bet-championship--manager-and-player-of-the-month-august-winners/|title=Sky Bet Championship: Manager and Player of the Month August Winners|website=EFL|date=12 September 2025|accessdate=12 September 2025}}</ref>
+|-
+|September
+|{{#invoke:flag|icon|NIR}} [[Kieran McKenna]]
+|Ipswich Town
+|{{#invoke:flag|icon|SCO}} [[Oli McBurnie]]
+|Hull City
+|<ref>{{cite web|url=https://www.efl.com/news/2025/october/10/sky-bet-championship-manager-and-player-of-the-month-winners/|title=Sky Bet Championship: Manager and Player of the Month September Winners|website=EFL|date=10 October 2025|accessdate=10 October 2025}}</ref>
+|-
+|October
+|rowspan="2"|{{#invoke:flag|icon|ENG}} [[Frank Lampard]]
+|rowspan="2"|Coventry City
+|{{#invoke:flag|icon|GHA}} [[Brandon Thomas-Asante]]
+|rowspan="2"|Coventry City
+|<ref>{{cite web|url= https://www.efl.com/news/2025/november/14/sky-bet-championship--manager-and-player-of-the-month-october-winners/ |title= Sky Bet Championship: Manager and Player of the Month October winners |website=EFL|date=14 November 2025|accessdate=14 November 2025}}</ref>
+|-
+|November
+|{{#invoke:flag|icon|ENG}} [[Ellis Simms]]
+|<ref>{{cite web|url=https://www.efl.com/news/2025/december/12/sky-bet-championship-manager-and-player-of-the-month-winners/|title=Sky Bet Championship: Manager and Player of the Month November winners|website=EFL|date=12 December 2025|accessdate=12 December 2025|archive-date=13 December 2025|archive-url=https://web.archive.org/web/20251213214706/https://www.efl.com/news/2025/december/12/sky-bet-championship-manager-and-player-of-the-month-winners/|url-status=live}}</ref>
+|-
+|December
+|{{#invoke:flag|icon|NIR}} [[Kieran McKenna]]
+|Ipswich Town
+|{{#invoke:flag|icon|ENG}} [[Patrick Bamford]]
+|Sheffield United
+|<ref>{{cite web|url=https://www.efl.com/news/2026/january/16/sky-bet-championship-manager-and-player-of-the-month-winners/|title=Sky Bet Championship Manager and Player of the Month winners|website=EFL|date=16 January 2026|accessdate=16 January 2026|archive-date=16 January 2026|archive-url=https://web.archive.org/web/20260116074118/https://www.efl.com/news/2026/january/16/sky-bet-championship-manager-and-player-of-the-month-winners/|url-status=live}}</ref>
+|-
+|January
+|{{#invoke:flag|icon|SWE}} [[Kim Hellberg]]
+|Middlesbrough
+|{{#invoke:flag|icon|IRL}} [[Alan Browne (footballer)|Alan Browne]]
+|Middlesbrough
+|<ref>{{cite web|url= https://www.efl.com/news/2026/february/13/sky-bet-championship-manager-and-player-of-the-month-winners/|title=Sky Bet Championship Manager and Player of the Month winners |website=EFL|date=13 February 2026|accessdate=13 February 2026}}</ref>
+|-
+|February
+|rowspan="3"|{{#invoke:flag|icon|GER}} [[Tonda Eckert]]
+|rowspan="3"|Southampton
+|{{#invoke:flag|icon|NGA}} [[Femi Azeez]]
+|rowspan="2"|Millwall
+|<ref>{{cite web|url= https://www.bbc.co.uk/sport/football/articles/clyx5n8vlzpo |title=Southampton's Tonda Eckert and Millwall's Femi Azeez win February EFL awards|website=BBC Sport|date=13 March 2026|accessdate=13 March 2026}}</ref>
+|-
+|March
+|{{#invoke:flag|icon|ENG}} [[Josh Coburn]]
+|<ref>{{cite web|url=https://www.efl.com/news/2026/april/10/sky-bet-championship-manager-and-player-of-the-month-march-winners/|title=Sky Bet Championship Manager and Player of the Month March winners|website=EFL|date=10 April 2026|accessdate=10 April 2026|archive-date=25 April 2026|archive-url=https://web.archive.org/web/20260425044147/https://www.efl.com/news/2026/april/10/sky-bet-championship-manager-and-player-of-the-month-march-winners/|url-status=live}}</ref>
+|-
+|April
+|{{#invoke:flag|icon|CRO}} [[Adrian Segečić]]
+|Portsmouth
+|<ref>{{cite web|url=https://www.efl.com/news/2026/may/08/sky-bet-championship-manager-and-player-of-the-month-winners/|title=Sky Bet Championship Manager and Player of the Month April winners|website=EFL|date=8 May 2026|accessdate=8 May 2026}}</ref>
+|}
+
+=== Annual ===
+{| class="wikitable"
+|-
+!Award
+!Winner
+!Club
+|- 
+!Player Of The Season
+|{{#invoke:flag|icon|ENG}} [[Hayden Hackney]]<ref>{{Cite web|url=https://www.efl.com/news/2026/april/19/hayden-hackney-is-crowned-player-of-the-season-2026/|title=Hayden Hackney is crowned Championship Player of the Season 2026|website=EFL|date=19 April 2026|access-date=19 April 2026|archive-date=8 May 2026|archive-url=https://web.archive.org/web/20260508224839/https://www.efl.com/news/2026/april/19/hayden-hackney-is-crowned-player-of-the-season-2026/|url-status=live}}</ref>
+|Middlesbrough
+|- 
+!Young Player Of The Season
+|{{#invoke:flag|icon|WAL}} [[Jordan James (footballer, born 2004)|Jordan James]]<ref>{{cite news|title=Jordan James wins EFL Young Player of the Season 2026|url=https://www.efl.com/news/2026/april/19/wins-efl-young-player-of-the-season-2026/|access-date=19 April 2026|website=EFL|date=19 April 2026|archive-date=24 April 2026|archive-url=https://web.archive.org/web/20260424075654/https://www.efl.com/news/2026/april/19/wins-efl-young-player-of-the-season-2026/|url-status=live}}</ref>
+|rowspan="2"|Leicester City
+|-
+!Apprentice Of The Season
+|{{#invoke:flag|icon|ENG}} [[Louis Page (footballer, born 2008)|Louis Page]]<ref>{{cite news|title=Leicester's Louis Page named Apprentice of The Season 2026|url=https://www.efl.com/news/2026/april/19/leicester-s-louis-page-named-/|access-date=19 April 2026|website=EFL|date=19 April 2026|archive-date=25 April 2026|archive-url=https://web.archive.org/web/20260425062947/https://www.efl.com/news/2026/april/19/leicester-s-louis-page-named-/|url-status=live}}</ref>
+|}
+
+'''<big>Championship Team Of The Season</big>'''
+{| class="wikitable plainrowheaders" style="text-align: left"
+! scope="col" |Pos.
+! scope="col" |Player
+! scope="col" |Club
+!Ref.
+|-
+| style="text-align:center" |GK
+! scope="row" |{{#invoke:flag|icon|ENG}} [[Carl Rushworth]]
+|Coventry City
+| rowspan="12" |<ref>{{Cite web |url=https://www.efl.com/news/2026/april/19/see-who-made-the-efl-team-of-the-season-lineups/ |title=See who made the EFL Team of the Season lineups |access-date=29 August 2026 |website=EFL |date=19 April 2026}}</ref>
+|-
+| style="text-align:center" |RB
+! scope="row" |{{#invoke:flag|icon|NED}} [[Milan van Ewijk]]
+|Coventry City
+|-
+| style="text-align:center" |CB
+! scope="row" |{{#invoke:flag|icon|FRA}} [[Tristan Crama]]
+|Millwall
+|-
+| style="text-align:center" |CB
+! scope="row" |{{#invoke:flag|icon|ENG}} [[Callum Doyle]]
+|Wrexham
+|-
+| style="text-align:center" |LB
+! scope="row" |{{#invoke:flag|icon|ENG}} [[Josh Tymon]]
+|Swansea City
+|-
+| style="text-align:center" |CM
+! scope="row" |{{#invoke:flag|icon|ENG}} [[Matt Grimes]]
+|Coventry City
+|-
+| style="text-align:center" |CM
+! scope="row" |{{#invoke:flag|icon|ENG}} [[Hayden Hackney]]
+|Middlesbrough
+|-
+| style="text-align:center" |AM
+! scope="row" |{{#invoke:flag|icon|NGA}} [[Femi Azeez]]
+|Millwall
+|-
+| style="text-align:center" |RW
+! scope="row" |{{#invoke:flag|icon|WAL}} [[Sorba Thomas]]
+|Stoke City
+|-
+| style="text-align:center" |LW
+! scope="row" |{{#invoke:flag|icon|USA}} [[Haji Wright]]
+|Coventry City
+|-
+| style="text-align:center" |FW
+! scope="row" |{{#invoke:flag|icon|SVN}} [[Žan Vipotnik]]
+|Swansea City
+|-
+| style="text-align:center" |Manager
+! scope="row" |{{#invoke:flag|icon|ENG}} [[Frank Lampard]]
+|Coventry City
+|}
+
+==Attendances==
+
+EFL Championship clubs listed by average home league attendance in the 2025–26 season:<ref>https://www.worldfootball.net/competition/co20/se97250/attendance/</ref>
+
+{|class="wikitable sortable" style="text-align: center;"
+!width=25| {{Tooltip|Pos|Position}}
+!width=200| Club
+!Average<br>attendance
+|-
+| 1 ||align="left"| Coventry City || 30,290
+|-
+| 2 ||align="left"| Derby County || 28,911
+|-
+| 3 ||align="left"| Leicester City || 28,907
+|-
+| 4 ||align="left"| Southampton FC || 28,444
+|-
+| 5 ||align="left"| Ipswich Town || 28,303
+|-
+| 6 ||align="left"| Sheffield United || 27,676
+|-
+| 7 ||align="left"| Middlesbrough FC || 27,622
+|-
+| 8 ||align="left"| Birmingham City || 27,163
+|-
+| 9 ||align="left"| Norwich City || 25,886
+|-
+| 10 ||align="left"| Sheffield Wednesday || 23,828
+|-
+| 11 ||align="left"| Stoke City || 23,698
+|-
+| 12 ||align="left"| West Bromwich Albion || 23,582
+|-
+| 13 ||align="left"| Bristol City || 23,270
+|-
+| 14 ||align="left"| Hull City || 21,400
+|-
+| 15 ||align="left"| Portsmouth FC || 20,120
+|-
+| 16 ||align="left"| Charlton Athletic || 20,066
+|-
+| 17 ||align="left"| Watford FC || 18,613
+|-
+| 18 ||align="left"| Millwall || 17,135
+|-
+| 19 ||align="left"| Preston North End || 16,813
+|-
+| 20 ||align="left"| Swansea City || 16,786
+|-
+| 21 ||align="left"| Queens Park Rangers || 16,675
+|-
+| 22 ||align="left"| Blackburn Rovers || 14,800
+|-
+| 23 ||align="left"| Oxford United || 11,078
+|-
+| 24 ||align="left"| Wrexham AFC || 10,668
+|}
+
+== Notes ==
+{{reflist|group=z}}
+
+== References ==
+<references />
+
+{{EFL Championship}}
+{{2025–26 in English men's football}}
+
+{{DEFAULTSORT:EFL Championship}}
+[[Category:2025–26 EFL Championship| ]]
+[[Category:EFL Championship seasons|2025–26]]
+[[Category:2025–26 English Football League|1]]
+[[Category:2025–26 in European men's second-tier association football leagues|England]]

@@ -4,13 +4,14 @@
  *   1. points adjustments (`adjust_points_XXX`): the only deductions LANOVA applies, each with its revision and locator;
  *   2. an external check of LANOVA's computed tables: order, W/D/L, goals for/against of the published table.
  * A club is matched to the release's Wikipedia title exactly, through the Wikidata enwiki sitelink of the same entity
- * (renamed page), or by the same title up to punctuation when unique in the season (old redirect such as "A.C. Milan"); an unmatched club makes the season's adjustments unusable (fail closed).
+ * (renamed page, also when linked through an old redirect differing only in punctuation), or by the same title up to punctuation when unique in the season (old redirect such as "A.C. Milan"); an unmatched club makes the season's adjustments unusable (fail closed).
  * Output: lanova/markets/data/inputs/wikipedia-season-tables.json (reproducible).
  * Usage (repo root): node scripts/markets/wikipedia_season_tables.mjs [--check]
  */
 import {readFileSync, writeFileSync} from 'node:fs';
 import {createHash} from 'node:crypto';
 import {fileURLToPath} from 'node:url';
+import {seasonResults} from './wikipedia_season_results.mjs';
 
 const D = 'lanova/markets/data', LOG = `${D}/sources/wikipedia/retrievals.json`;
 export const OUT = `${D}/inputs/wikipedia-season-tables.json`;
@@ -48,6 +49,8 @@ export function seasonTables(read = p => readFileSync(p)) {
   const log = J(LOG), input = J(`${D}/inputs/ofb-results-2012-2027.cc-by-sa.json`), wd = J(`${D}/inputs/wikidata-clubs.cc0.json`).entities;
   const ix = Object.fromEntries(input.columns.map((c, i) => [c, i])), byQid = new Map(Object.values(input.clubs).filter(c => c.wikidataQid).map(c => [c.wikidataQid, c.wikipediaTitle]));
   const enwiki = new Map(Object.entries(wd).filter(([, e]) => e.enwiki).map(([q, e]) => [e.enwiki, q]));
+  // a season absent from the release takes its clubs from the usable results matrix of the same revisions
+  const extra = new Map(seasonResults(read).out.pages.filter(p => p.usable).map(p => [`${p.competition}|${p.season}`, new Set(p.clubs.map(c => c.club))]));
   const pages = [];
   const bySeason = new Map();
   for (const x of log.revisions.filter(x => TABLE_COMPS.includes(x.competition))) { const k = `${x.competition}|${x.season}`; if (!bySeason.has(k)) bySeason.set(k, []); bySeason.get(k).push(x); }
@@ -55,10 +58,12 @@ export function seasonTables(read = p => readFileSync(p)) {
     // the season page, or the table template it transcludes: the revision that holds the sports table
     const parsed = cand.map(x => ({x, bytes: read(x.file)})).map(o => ({...o, st: readSportsTable(o.bytes.toString('utf8'))}));
     const pick = parsed.find(o => o.st) ?? parsed[0], r = pick.x, bytes = pick.bytes, st = pick.st, problems = [];
-    const teams = new Set(input.matches.filter(m => m[ix.competition] === r.competition && m[ix.season] === r.season).flatMap(m => [m[ix.home], m[ix.away]]));
+    const inRelease = input.matches.filter(m => m[ix.competition] === r.competition && m[ix.season] === r.season);
+    const teams = inRelease.length ? new Set(inRelease.flatMap(m => [m[ix.home], m[ix.away]])) : extra.get(`${r.competition}|${r.season}`) ?? new Set();
     const rows = (st?.teams ?? []).map(t => {
       let club = t.link && teams.has(t.link) ? t.link : null, via = null;
       if (!club && t.link && enwiki.has(t.link)) { const title = byQid.get(enwiki.get(t.link)); if (title && teams.has(title)) { club = title; via = `Wikidata ${enwiki.get(t.link)} (enwiki "${t.link}")`; } }
+      if (!club && t.link) { const qs = [...enwiki].filter(([e]) => fold(e) === fold(t.link)).map(([, q]) => q); const title = qs.length === 1 ? byQid.get(qs[0]) : null; if (title && teams.has(title)) { club = title; via = `Wikidata ${qs[0]} (enwiki "${[...enwiki].find(([, q]) => q === qs[0])[0]}", same title up to punctuation as "${t.link}")`; } }
       if (!club && t.link) { const hits = [...teams].filter(x => fold(x) === fold(t.link)); if (hits.length === 1) { club = hits[0]; via = `same title up to punctuation ("${t.link}")`; } }
       if (!club) problems.push(`${t.code}: "${t.link}" does not match a club of the release for ${r.competition} ${r.season}`);
       return {...t, club, ...(via ? {matchedVia: via} : {})};

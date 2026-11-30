@@ -19,36 +19,56 @@ Historical identities (clubs of 2012/13–2026/27 not in a covered league in 202
 
 ## League tables by season (target: 2012/13–2026/27)
 
-Legend: results played/expected · `adj n` points adjustments applied from a verified season revision (`adj 0`: revision verified, none) · `✓ext` agrees with the published final table (position, W/D/L, goals).
+Legend: results played/expected · `adj n` points adjustments applied from a verified season revision (`adj 0`: revision verified, none) · `✓ext` agrees with the published final table (position, W/D/L, goals) · `wp-matrix` season absent from the OpenFootballBase release, results read cell by cell from the verified Wikipedia results matrix (its `✓ext` compares with the table of the same revision: a consistency check, not a second source).
 
 | Season | Premier League | LaLiga (Primera División) | LaLiga 2 (Segunda División) | Serie A | EFL Championship | Bundesliga |
 |---|---|---|---|---|---|---|
 | 2012/13 | complete 380/380 | complete 380/380 | complete 462/462 | complete 380/380 · adj 4 · ✓ext | complete 552/552 · adj 0 · ✓ext | complete 306/306 · adj 0 · ✓ext |
-| 2013/14 | complete 380/380 | complete 380/380 | complete 462/462 | complete 380/380 · adj 0 · ✓ext | complete 552/552 | complete 306/306 · adj 0 · ✓ext |
-| 2014/15 | complete 380/380 | complete 380/380 | incomplete 420/462 | complete 380/380 | complete 552/552 | complete 306/306 |
-| 2015/16 | complete 380/380 | complete 380/380 | incomplete 420/462 | complete 380/380 | complete 552/552 | complete 306/306 |
-| 2016/17 | complete 380/380 | complete 380/380 | complete 462/462 | complete 380/380 | unavailable | complete 306/306 |
-| 2017/18 | complete 380/380 | complete 380/380 | complete 462/462 | complete 380/380 | unavailable | complete 306/306 |
-| 2018/19 | complete 380/380 | complete 380/380 | complete 462/462 | complete 380/380 | complete 552/552 | complete 306/306 |
-| 2019/20 | complete 380/380 | complete 380/380 | complete 462/462 | complete 380/380 | complete 552/552 | complete 306/306 |
-| 2020/21 | complete 380/380 | complete 380/380 | complete 462/462 | complete 380/380 | complete 552/552 | complete 306/306 |
-| 2021/22 | complete 380/380 | complete 380/380 | unavailable | complete 380/380 | complete 552/552 | complete 306/306 |
-| 2022/23 | complete 380/380 | complete 380/380 | unavailable | complete 380/380 | complete 552/552 | complete 306/306 |
-| 2023/24 | complete 380/380 | complete 380/380 | unavailable | complete 380/380 | complete 552/552 | complete 306/306 |
-| 2024/25 | complete 380/380 | complete 380/380 | incomplete 453/462 | complete 380/380 | complete 552/552 | complete 306/306 |
-| 2025/26 | complete 380/380 | complete 380/380 | incomplete 131/462 | complete 380/380 | complete 552/552 | complete 306/306 |
-| 2026/27 | in progress 109/380 | in progress 129/380 | unavailable | in progress 119/380 · adj 0 | in progress 95/552 | in progress 36/306 |
+| 2013/14 | complete 380/380 | complete 380/380 | complete 462/462 | complete 380/380 · adj 0 · ✓ext | complete 552/552 · adj 0 · ✓ext | complete 306/306 · adj 0 · ✓ext |
+| 2014/15 | complete 380/380 | complete 380/380 | incomplete 420/462 | complete 380/380 · adj 1 · ✓ext | complete 552/552 · adj 0 · ≠ext | complete 306/306 · adj 0 · ✓ext |
+| 2015/16 | complete 380/380 | complete 380/380 | incomplete 420/462 | complete 380/380 · adj 0 · ✓ext | complete 552/552 · adj 0 · ✓ext | complete 306/306 · adj 0 · ✓ext |
+| 2016/17 | complete 380/380 | complete 380/380 | complete 462/462 | complete 380/380 · adj 0 · ✓ext | unavailable | complete 306/306 |
+| 2017/18 | complete 380/380 | complete 380/380 | complete 462/462 | complete 380/380 | unavailable | complete 306/306 · adj 0 · ✓ext |
+| 2018/19 | complete 380/380 | complete 380/380 | complete 462/462 | complete 380/380 | complete 552/552 · adj 1 · ✓ext | complete 306/306 · adj 0 · ✓ext |
+| 2019/20 | complete 380/380 | complete 380/380 | complete 462/462 | complete 380/380 | complete 552/552 · adj 1 · ✓ext | complete 306/306 · adj 0 · ✓ext |
+| 2020/21 | complete 380/380 | complete 380/380 | complete 462/462 | complete 380/380 | complete 552/552 · adj 1 · ✓ext | complete 306/306 · adj 0 · ✓ext |
+| 2021/22 | complete 380/380 | complete 380/380 | unavailable | complete 380/380 | complete 552/552 · adj 2 · ✓ext | complete 306/306 · adj 0 · ✓ext |
+| 2022/23 | complete 380/380 | complete 380/380 | unavailable | complete 380/380 | complete 552/552 · adj 2 · ✓ext | complete 306/306 · adj 0 · ✓ext |
+| 2023/24 | complete 380/380 | complete 380/380 | unavailable | complete 380/380 | complete 552/552 · adj 0 · ✓ext | complete 306/306 · adj 0 · ✓ext |
+| 2024/25 | complete 380/380 | complete 380/380 | incomplete 453/462 | complete 380/380 · adj 0 · ✓ext | complete 552/552 · adj 1 · ✓ext | complete 306/306 · adj 0 · ✓ext |
+| 2025/26 | complete 380/380 | complete 380/380 | incomplete 131/462 | complete 380/380 | complete 552/552 · adj 3 · ✓ext | complete 306/306 · adj 0 · ✓ext |
+| 2026/27 | in progress 109/380 | in progress 129/380 | unavailable | in progress 119/380 · adj 0 | in progress 95/552 · adj 1 | in progress 79/306 · adj 0 |
 
 | Competition | Complete | Incomplete in the source | Unavailable | Deductions verified (seasons) | External check agrees |
 |---|---|---|---|---|---|
 | Premier League | 14/15 | — | — | not applied (not in the source) | — |
 | LaLiga (Primera División) | 14/15 | — | — | not applied (not in the source) | — |
 | LaLiga 2 (Segunda División) | 7/15 | 2014/15, 2015/16, 2024/25, 2025/26 | 2021/22, 2022/23, 2023/24, 2026/27 | not applied (not in the source) | — |
-| Serie A | 14/15 | — | — | 3 (2012/13, 2013/14, 2026/27) | 2 |
-| EFL Championship | 12/15 | — | 2016/17, 2017/18 | 1 (2012/13) | 1 |
-| Bundesliga | 14/15 | — | — | 2 (2012/13, 2013/14) | 2 |
+| Serie A | 14/15 | — | — | 7 (2012/13, 2013/14, 2014/15, 2015/16, 2016/17, 2024/25, 2026/27) | 6 |
+| EFL Championship | 12/15 | — | 2016/17, 2017/18 | 13 (2012/13, 2013/14, 2014/15, 2015/16, 2018/19, 2019/20, 2020/21, 2021/22, 2022/23, 2023/24, 2024/25, 2025/26, 2026/27) | 11; differences: 2014/15 |
+| Bundesliga | 14/15 | — | — | 14 (2012/13, 2013/14, 2014/15, 2015/16, 2017/18, 2018/19, 2019/20, 2020/21, 2021/22, 2022/23, 2023/24, 2024/25, 2025/26, 2026/27) | 13 |
 
-Wikipedia-sourced results: 528/571 confirmed cell by cell in a committed revision; the other 43 are excluded from the tables until their revision is verified.
+Wikipedia-sourced results: 571/571 confirmed cell by cell in a committed revision; the other 0 are excluded from the tables until their revision is verified.
+
+## Remaining gaps in the verified Wikipedia revisions
+
+| Competition | Season | Use | Reason (fail closed) |
+|---|---|---|---|
+| de-bundesliga | 2016/17 | season table (deductions, external check) | no sports table in the revision |
+| en-championship | 2016/17 | season table (deductions, external check) | NEW: "Newcastle United F.C." does not match a club of the release for en-championship 2016/17 (+24) |
+| en-championship | 2017/18 | season table (deductions, external check) | WOL: "Wolverhampton Wanderers F.C." does not match a club of the release for en-championship 2017/18 (+24) |
+| it-serie-a | 2017/18 | season table (deductions, external check) | no sports table in the revision |
+| it-serie-a | 2018/19 | season table (deductions, external check) | no sports table in the revision |
+| it-serie-a | 2019/20 | season table (deductions, external check) | no sports table in the revision |
+| it-serie-a | 2020/21 | season table (deductions, external check) | no sports table in the revision |
+| it-serie-a | 2021/22 | season table (deductions, external check) | no sports table in the revision |
+| it-serie-a | 2022/23 | season table (deductions, external check) | no sports table in the revision |
+| it-serie-a | 2023/24 | season table (deductions, external check) | no sports table in the revision |
+| it-serie-a | 2025/26 | season table (deductions, external check) | no sports table in the revision |
+| en-championship | 2016/17 | results (season absent from the release) | BRT: "Burton Albion F.C." is not identified (no release title or Wikidata entity) |
+| en-championship | 2017/18 | results (season absent from the release) | BRT: "Burton Albion F.C." is not identified (no release title or Wikidata entity) |
+
+A season without a usable revision keeps its computed table, marked "points deductions not verified". A revision is committed only after two identical retrievals whose SHA-1 equals MediaWiki's.
 
 ## Source and rights registry
 

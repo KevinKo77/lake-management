@@ -253,7 +253,7 @@ test('Wikipedia sources: committed revision bytes reproduce the recorded hashes;
   // the 69 Premier League 2026/27 and LaLiga 2024/25 records of the previous audit stay confirmed
   const prev = v.record.rows.filter(r => [1387135459, 1378085900].includes(r.revid)); assert.equal(prev.length, 69); assert.ok(prev.every(r => r.confirmed));
   assert.deepEqual(v.record.revisions.slice(0, 2).map(r => [r.revid, r.sha1]), [[1387135459, '189360730c9c5c8cdbb6c994b367e5add14cf636'], [1378085900, 'd23d93f335c03038d3866b44800f01d795464698']]);
-  assert.ok(s.confirmed >= 528, 'Serie A 2012/13, 2024/25, 2026/27 confirmed'); assert.ok(v.record.rows.every(r => r.confirmed || r.evidenceAgrees));
+  assert.equal(s.confirmed, 571, 'every Wikipedia-sourced record confirmed, Bundesliga 2026/27 included'); assert.ok(v.record.rows.every(r => r.confirmed || r.evidenceAgrees));
   for (const r of v.record.revisions) assert.ok(Object.values(r.checks).every(Boolean) && r.retrievals >= 2, r.revid);
 });
 

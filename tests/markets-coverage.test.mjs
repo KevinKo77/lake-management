@@ -7,6 +7,7 @@ import {createHash} from 'node:crypto';
 import {computeTable, RULES} from '../lanova/markets/standings.js';
 import {checkMarkets, POLICY} from '../scripts/markets/check_markets.mjs';
 import {readSportsTable, seasonTables} from '../scripts/markets/wikipedia_season_tables.mjs';
+import {readResultsMatrix, seasonResults} from '../scripts/markets/wikipedia_season_results.mjs';
 
 const D = 'lanova/markets/data', J = f => JSON.parse(readFileSync(`${D}/${f}`, 'utf8'));
 const CL = J('clubs.cc-by-sa.json'), ST = J('standings.cc-by-sa.json'), COV = J('coverage.json'), FIN = J('financials.json'), COMPS = J('competitions.json').competitions, IN = J('inputs/ofb-results-2012-2027.cc-by-sa.json'), WD = J('inputs/wikidata-clubs.cc0.json').entities;
@@ -100,6 +101,32 @@ test('Wikipedia season tables reproduce from committed bytes; the parser reads e
   assert.deepEqual(t.teams.map(x => [x.code, x.link, x.position, x.adjust]), [['AAA', 'A F.C.', 1, -3], ['BBB', 'B', 2, 0]]);
   const g = readSportsTable('{{#invoke:Sports table|main|auto_generate_standings=y\n|name_KÖL=[[1. FC Köln]]|adjust_points_KÖL=-1\n}}');
   assert.deepEqual(g.teams.map(x => [x.code, x.position, x.adjust]), [['KÖL', null, -1]]);
+});
+
+test('second increment: every Wikipedia-sourced result confirmed (Bundesliga 2026/27 included), deductions known independently', () => {
+  const ev = J('inputs/wikipedia-results-evidence.json'); assert.equal(ev.rows.length, 571); assert.ok(ev.rows.every(r => r.agrees));
+  const bl = T('de-bundesliga', '2026/27'); assert.doesNotMatch(bl.note ?? '', /excluded: provenance not confirmed/); assert.ok(bl.matchesPlayed > 36);
+  // independently known deductions (official decisions), each from its verified season revision
+  for (const [c, s, n, p] of [['en-championship', '2018/19', 'Birmingham', -9], ['en-championship', '2019/20', 'Wigan', -12], ['en-championship', '2020/21', 'Sheffield Wednesday', -6], ['en-championship', '2021/22', 'Derby', -21], ['it-serie-a', '2014/15', 'Parma', -7]]) {
+    const t = T(c, s), r = row(t, n); assert.equal(r?.pointsAdjustment, p, `${c} ${s} ${n}`); assert.ok(t.provenance.evidence.adjustments.items.some(a => a.points === p));
+  }
+  // a club linked through an old redirect (Palermo F.C. → Palermo FC, Wikidata Q2674) is matched, not guessed
+  const pal = seasonTables().out.pages.find(p => p.competition === 'it-serie-a' && p.season === '2016/17');
+  assert.ok(pal.usable); assert.match(pal.rows.find(r => r.code === 'PAL').matchedVia, /Wikidata Q2674/);
+});
+
+test('seasons absent from the release: read from the verified results matrix only when every club is identified (fail closed)', () => {
+  const m = readResultsMatrix('{{#invoke:Sports results\n|team1=B&HA|team2=AAA\n|name_B&HA=[[Brighton & Hove Albion F.C.|Brighton]]\n|name_AAA=[[A F.C.]]\n|match_B&HA_AAA=[[x|2–1]]\n|match_AAA_B&HA=0–0<ref>r</ref>\n}}');
+  assert.deepEqual(m.names, {'B&HA': 'Brighton & Hove Albion F.C.', AAA: 'A F.C.'}); assert.deepEqual(m.cells, {'B&HA_AAA': [2, 1], 'AAA_B&HA': [0, 0]});
+  const sr = seasonResults().out; assert.equal(seasonResults().text, readFileSync(`${D}/inputs/wikipedia-season-results.json`, 'utf8'));
+  assert.deepEqual(sr.pages.map(p => [p.competition, p.season]), [['en-championship', '2016/17'], ['en-championship', '2017/18']], 'only seasons the release does not hold');
+  const ix = Object.fromEntries(IN.columns.map((c, i) => [c, i]));
+  for (const p of sr.pages) assert.ok(!IN.matches.some(x => x[ix.competition] === p.competition && x[ix.season] === p.season));
+  for (const p of sr.pages.filter(x => !x.usable)) { assert.ok(p.problems.length); assert.equal(T(p.competition, p.season).status, 'unavailable'); }
+  // with an identity for every club, the page becomes usable and complete (in memory only: nothing invented is committed)
+  const wd = J('inputs/wikidata-clubs.cc0.json'); wd.entities.Q0 = {enwiki: 'Burton Albion F.C.', labels: {en: 'test'}, instanceOf: ['Q476028'], country: ['Q145']};
+  const t = seasonResults(p => (p.endsWith('wikidata-clubs.cc0.json') ? Buffer.from(JSON.stringify(wd)) : readFileSync(p))).out.pages;
+  for (const p of t) { assert.ok(p.usable, p.problems.join('; ')); assert.equal(p.matches.length, 552); assert.equal(p.clubs.length, 24); }
 });
 
 // ------------------------------------------------------------------ adversarial (publication gate)
