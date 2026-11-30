@@ -25,7 +25,7 @@ Legend: results played/expected · `adj n` points adjustments applied from a ver
 |---|---|---|---|---|---|---|
 | 2012/13 | complete 380/380 | complete 380/380 | complete 462/462 | complete 380/380 · adj 4 · ✓ext | complete 552/552 · adj 0 · ✓ext | complete 306/306 · adj 0 · ✓ext |
 | 2013/14 | complete 380/380 | complete 380/380 | complete 462/462 | complete 380/380 · adj 0 · ✓ext | complete 552/552 · adj 0 · ✓ext | complete 306/306 · adj 0 · ✓ext |
-| 2014/15 | complete 380/380 | complete 380/380 | incomplete 420/462 | complete 380/380 · adj 1 · ✓ext | complete 552/552 · adj 0 · ≠ext | complete 306/306 · adj 0 · ✓ext |
+| 2014/15 | complete 380/380 | complete 380/380 | incomplete 420/462 | complete 380/380 · adj 1 · ✓ext | complete 552/552 · adj 1 · ✓ext | complete 306/306 · adj 0 · ✓ext |
 | 2015/16 | complete 380/380 | complete 380/380 | incomplete 420/462 | complete 380/380 · adj 0 · ✓ext | complete 552/552 · adj 0 · ✓ext | complete 306/306 · adj 0 · ✓ext |
 | 2016/17 | complete 380/380 | complete 380/380 | complete 462/462 | complete 380/380 · adj 0 · ✓ext | unavailable | complete 306/306 |
 | 2017/18 | complete 380/380 | complete 380/380 | complete 462/462 | complete 380/380 | unavailable | complete 306/306 · adj 0 · ✓ext |
@@ -45,7 +45,7 @@ Legend: results played/expected · `adj n` points adjustments applied from a ver
 | LaLiga (Primera División) | 14/15 | — | — | not applied (not in the source) | — |
 | LaLiga 2 (Segunda División) | 7/15 | 2014/15, 2015/16, 2024/25, 2025/26 | 2021/22, 2022/23, 2023/24, 2026/27 | not applied (not in the source) | — |
 | Serie A | 14/15 | — | — | 7 (2012/13, 2013/14, 2014/15, 2015/16, 2016/17, 2024/25, 2026/27) | 6 |
-| EFL Championship | 12/15 | — | 2016/17, 2017/18 | 13 (2012/13, 2013/14, 2014/15, 2015/16, 2018/19, 2019/20, 2020/21, 2021/22, 2022/23, 2023/24, 2024/25, 2025/26, 2026/27) | 11; differences: 2014/15 |
+| EFL Championship | 12/15 | — | 2016/17, 2017/18 | 13 (2012/13, 2013/14, 2014/15, 2015/16, 2018/19, 2019/20, 2020/21, 2021/22, 2022/23, 2023/24, 2024/25, 2025/26, 2026/27) | 12 |
 | Bundesliga | 14/15 | — | — | 14 (2012/13, 2013/14, 2014/15, 2015/16, 2017/18, 2018/19, 2019/20, 2020/21, 2021/22, 2022/23, 2023/24, 2024/25, 2025/26, 2026/27) | 13 |
 
 Wikipedia-sourced results: 571/571 confirmed cell by cell in a committed revision; the other 0 are excluded from the tables until their revision is verified.

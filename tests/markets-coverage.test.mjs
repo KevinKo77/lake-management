@@ -101,13 +101,15 @@ test('Wikipedia season tables reproduce from committed bytes; the parser reads e
   assert.deepEqual(t.teams.map(x => [x.code, x.link, x.position, x.adjust]), [['AAA', 'A F.C.', 1, -3], ['BBB', 'B', 2, 0]]);
   const g = readSportsTable('{{#invoke:Sports table|main|auto_generate_standings=y\n|name_KÖL=[[1. FC Köln]]|adjust_points_KÖL=-1\n}}');
   assert.deepEqual(g.teams.map(x => [x.code, x.position, x.adjust]), [['KÖL', null, -1]]);
+  const o = readSportsTable('{{#invoke:Sports table|main|team_order=ROT\n|name_ROT=[[R F.C.]]|startpoints_ROT=-3\n}}');   // older revisions of the module
+  assert.deepEqual(o.teams.map(x => [x.code, x.adjust, x.adjustParam]), [['ROT', -3, 'startpoints']]);
 });
 
 test('second increment: every Wikipedia-sourced result confirmed (Bundesliga 2026/27 included), deductions known independently', () => {
   const ev = J('inputs/wikipedia-results-evidence.json'); assert.equal(ev.rows.length, 571); assert.ok(ev.rows.every(r => r.agrees));
   const bl = T('de-bundesliga', '2026/27'); assert.doesNotMatch(bl.note ?? '', /excluded: provenance not confirmed/); assert.ok(bl.matchesPlayed > 36);
   // independently known deductions (official decisions), each from its verified season revision
-  for (const [c, s, n, p] of [['en-championship', '2018/19', 'Birmingham', -9], ['en-championship', '2019/20', 'Wigan', -12], ['en-championship', '2020/21', 'Sheffield Wednesday', -6], ['en-championship', '2021/22', 'Derby', -21], ['it-serie-a', '2014/15', 'Parma', -7]]) {
+  for (const [c, s, n, p] of [['en-championship', '2014/15', 'Rotherham', -3], ['en-championship', '2018/19', 'Birmingham', -9], ['en-championship', '2019/20', 'Wigan', -12], ['en-championship', '2020/21', 'Sheffield Wednesday', -6], ['en-championship', '2021/22', 'Derby', -21], ['it-serie-a', '2014/15', 'Parma', -7]]) {
     const t = T(c, s), r = row(t, n); assert.equal(r?.pointsAdjustment, p, `${c} ${s} ${n}`); assert.ok(t.provenance.evidence.adjustments.items.some(a => a.points === p));
   }
   // a club linked through an old redirect (Palermo F.C. → Palermo FC, Wikidata Q2674) is matched, not guessed

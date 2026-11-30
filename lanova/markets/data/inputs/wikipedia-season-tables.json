@@ -22,6 +22,7 @@
      "gf": 98,
      "ga": 18,
      "adjust": 0,
+     "adjustParam": null,
      "club": "FC Bayern Munich"
     },
     {
@@ -34,6 +35,7 @@
      "gf": 81,
      "ga": 42,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Borussia Dortmund"
     },
     {
@@ -46,6 +48,7 @@
      "gf": 65,
      "ga": 39,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Bayer 04 Leverkusen"
     },
     {
@@ -58,6 +61,7 @@
      "gf": 58,
      "ga": 50,
      "adjust": 0,
+     "adjustParam": null,
      "club": "FC Schalke 04"
     },
     {
@@ -70,6 +74,7 @@
      "gf": 45,
      "ga": 40,
      "adjust": 0,
+     "adjustParam": null,
      "club": "SC Freiburg"
     },
     {
@@ -82,6 +87,7 @@
      "gf": 49,
      "ga": 46,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Eintracht Frankfurt"
     },
     {
@@ -94,6 +100,7 @@
      "gf": 42,
      "ga": 53,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Hamburger SV"
     },
     {
@@ -106,6 +113,7 @@
      "gf": 45,
      "ga": 49,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Borussia Mönchengladbach"
     },
     {
@@ -118,6 +126,7 @@
      "gf": 60,
      "ga": 62,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Hannover 96"
     },
     {
@@ -130,6 +139,7 @@
      "gf": 39,
      "ga": 47,
      "adjust": 0,
+     "adjustParam": null,
      "club": "1. FC Nürnberg"
     },
     {
@@ -142,6 +152,7 @@
      "gf": 47,
      "ga": 52,
      "adjust": 0,
+     "adjustParam": null,
      "club": "VfL Wolfsburg"
     },
     {
@@ -154,6 +165,7 @@
      "gf": 37,
      "ga": 55,
      "adjust": 0,
+     "adjustParam": null,
      "club": "VfB Stuttgart"
     },
     {
@@ -166,6 +178,7 @@
      "gf": 42,
      "ga": 44,
      "adjust": 0,
+     "adjustParam": null,
      "club": "FSV Mainz 05",
      "matchedVia": "Wikidata Q105254 (enwiki \"1. FSV Mainz 05\")"
     },
@@ -179,6 +192,7 @@
      "gf": 50,
      "ga": 66,
      "adjust": 0,
+     "adjustParam": null,
      "club": "SV Werder Bremen"
     },
     {
@@ -191,6 +205,7 @@
      "gf": 33,
      "ga": 51,
      "adjust": 0,
+     "adjustParam": null,
      "club": "FC Augsburg"
     },
     {
@@ -203,6 +218,7 @@
      "gf": 42,
      "ga": 67,
      "adjust": 0,
+     "adjustParam": null,
      "club": "TSG 1899 Hoffenheim"
     },
     {
@@ -215,6 +231,7 @@
      "gf": 39,
      "ga": 57,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Fortuna Düsseldorf"
     },
     {
@@ -227,6 +244,7 @@
      "gf": 26,
      "ga": 60,
      "adjust": 0,
+     "adjustParam": null,
      "club": "SpVgg Greuther Fürth"
     }
    ],
@@ -252,6 +270,7 @@
      "gf": 94,
      "ga": 23,
      "adjust": 0,
+     "adjustParam": null,
      "club": "FC Bayern Munich"
     },
     {
@@ -264,6 +283,7 @@
      "gf": 80,
      "ga": 38,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Borussia Dortmund"
     },
     {
@@ -276,6 +296,7 @@
      "gf": 63,
      "ga": 43,
      "adjust": 0,
+     "adjustParam": null,
      "club": "FC Schalke 04"
     },
     {
@@ -288,6 +309,7 @@
      "gf": 60,
      "ga": 41,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Bayer 04 Leverkusen"
     },
     {
@@ -300,6 +322,7 @@
      "gf": 63,
      "ga": 50,
      "adjust": 0,
+     "adjustParam": null,
      "club": "VfL Wolfsburg"
     },
     {
@@ -312,6 +335,7 @@
      "gf": 59,
      "ga": 43,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Borussia Mönchengladbach"
     },
     {
@@ -324,6 +348,7 @@
      "gf": 52,
      "ga": 54,
      "adjust": 0,
+     "adjustParam": null,
      "club": "FSV Mainz 05",
      "matchedVia": "Wikidata Q105254 (enwiki \"1. FSV Mainz 05\")"
     },
@@ -337,6 +362,7 @@
      "gf": 47,
      "ga": 47,
      "adjust": 0,
+     "adjustParam": null,
      "club": "FC Augsburg"
     },
     {
@@ -349,6 +375,7 @@
      "gf": 72,
      "ga": 70,
      "adjust": 0,
+     "adjustParam": null,
      "club": "TSG 1899 Hoffenheim"
     },
     {
@@ -361,6 +388,7 @@
      "gf": 46,
      "ga": 59,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Hannover 96"
     },
     {
@@ -373,6 +401,7 @@
      "gf": 40,
      "ga": 48,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Hertha BSC"
     },
     {
@@ -385,6 +414,7 @@
      "gf": 42,
      "ga": 66,
      "adjust": 0,
+     "adjustParam": null,
      "club": "SV Werder Bremen"
     },
     {
@@ -397,6 +427,7 @@
      "gf": 40,
      "ga": 57,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Eintracht Frankfurt"
     },
     {
@@ -409,6 +440,7 @@
      "gf": 43,
      "ga": 61,
      "adjust": 0,
+     "adjustParam": null,
      "club": "SC Freiburg"
     },
     {
@@ -421,6 +453,7 @@
      "gf": 49,
      "ga": 62,
      "adjust": 0,
+     "adjustParam": null,
      "club": "VfB Stuttgart"
     },
     {
@@ -433,6 +466,7 @@
      "gf": 51,
      "ga": 75,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Hamburger SV"
     },
     {
@@ -445,6 +479,7 @@
      "gf": 37,
      "ga": 70,
      "adjust": 0,
+     "adjustParam": null,
      "club": "1. FC Nürnberg"
     },
     {
@@ -457,6 +492,7 @@
      "gf": 29,
      "ga": 60,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Eintracht Braunschweig"
     }
    ],
@@ -482,6 +518,7 @@
      "gf": 80,
      "ga": 18,
      "adjust": 0,
+     "adjustParam": null,
      "club": "FC Bayern Munich"
     },
     {
@@ -494,6 +531,7 @@
      "gf": 72,
      "ga": 38,
      "adjust": 0,
+     "adjustParam": null,
      "club": "VfL Wolfsburg"
     },
     {
@@ -506,6 +544,7 @@
      "gf": 53,
      "ga": 26,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Borussia Mönchengladbach"
     },
     {
@@ -518,6 +557,7 @@
      "gf": 62,
      "ga": 37,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Bayer 04 Leverkusen"
     },
     {
@@ -530,6 +570,7 @@
      "gf": 43,
      "ga": 43,
      "adjust": 0,
+     "adjustParam": null,
      "club": "FC Augsburg"
     },
     {
@@ -542,6 +583,7 @@
      "gf": 42,
      "ga": 40,
      "adjust": 0,
+     "adjustParam": null,
      "club": "FC Schalke 04"
     },
     {
@@ -554,6 +596,7 @@
      "gf": 47,
      "ga": 42,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Borussia Dortmund"
     },
     {
@@ -566,6 +609,7 @@
      "gf": 49,
      "ga": 55,
      "adjust": 0,
+     "adjustParam": null,
      "club": "TSG 1899 Hoffenheim"
     },
     {
@@ -578,6 +622,7 @@
      "gf": 56,
      "ga": 62,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Eintracht Frankfurt"
     },
     {
@@ -590,6 +635,7 @@
      "gf": 50,
      "ga": 65,
      "adjust": 0,
+     "adjustParam": null,
      "club": "SV Werder Bremen"
     },
     {
@@ -602,6 +648,7 @@
      "gf": 45,
      "ga": 47,
      "adjust": 0,
+     "adjustParam": null,
      "club": "FSV Mainz 05",
      "matchedVia": "Wikidata Q105254 (enwiki \"1. FSV Mainz 05\")"
     },
@@ -615,6 +662,7 @@
      "gf": 34,
      "ga": 40,
      "adjust": 0,
+     "adjustParam": null,
      "club": "1. FC Köln"
     },
     {
@@ -627,6 +675,7 @@
      "gf": 40,
      "ga": 56,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Hannover 96"
     },
     {
@@ -639,6 +688,7 @@
      "gf": 42,
      "ga": 60,
      "adjust": 0,
+     "adjustParam": null,
      "club": "VfB Stuttgart"
     },
     {
@@ -651,6 +701,7 @@
      "gf": 36,
      "ga": 52,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Hertha BSC"
     },
     {
@@ -663,6 +714,7 @@
      "gf": 25,
      "ga": 50,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Hamburger SV"
     },
     {
@@ -675,6 +727,7 @@
      "gf": 36,
      "ga": 47,
      "adjust": 0,
+     "adjustParam": null,
      "club": "SC Freiburg"
     },
     {
@@ -687,6 +740,7 @@
      "gf": 31,
      "ga": 65,
      "adjust": 0,
+     "adjustParam": null,
      "club": "SC Paderborn 07"
     }
    ],
@@ -712,6 +766,7 @@
      "gf": 80,
      "ga": 17,
      "adjust": 0,
+     "adjustParam": null,
      "club": "FC Bayern Munich"
     },
     {
@@ -724,6 +779,7 @@
      "gf": 82,
      "ga": 34,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Borussia Dortmund"
     },
     {
@@ -736,6 +792,7 @@
      "gf": 56,
      "ga": 40,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Bayer 04 Leverkusen"
     },
     {
@@ -748,6 +805,7 @@
      "gf": 67,
      "ga": 50,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Borussia Mönchengladbach"
     },
     {
@@ -760,6 +818,7 @@
      "gf": 51,
      "ga": 49,
      "adjust": 0,
+     "adjustParam": null,
      "club": "FC Schalke 04"
     },
     {
@@ -772,6 +831,7 @@
      "gf": 46,
      "ga": 42,
      "adjust": 0,
+     "adjustParam": null,
      "club": "FSV Mainz 05",
      "matchedVia": "Wikidata Q105254 (enwiki \"1. FSV Mainz 05\")"
     },
@@ -785,6 +845,7 @@
      "gf": 42,
      "ga": 42,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Hertha BSC"
     },
     {
@@ -797,6 +858,7 @@
      "gf": 47,
      "ga": 49,
      "adjust": 0,
+     "adjustParam": null,
      "club": "VfL Wolfsburg"
     },
     {
@@ -809,6 +871,7 @@
      "gf": 38,
      "ga": 42,
      "adjust": 0,
+     "adjustParam": null,
      "club": "1. FC Köln"
     },
     {
@@ -821,6 +884,7 @@
      "gf": 40,
      "ga": 46,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Hamburger SV"
     },
     {
@@ -833,6 +897,7 @@
      "gf": 33,
      "ga": 42,
      "adjust": 0,
+     "adjustParam": null,
      "club": "FC Ingolstadt 04"
     },
     {
@@ -845,6 +910,7 @@
      "gf": 42,
      "ga": 52,
      "adjust": 0,
+     "adjustParam": null,
      "club": "FC Augsburg"
     },
     {
@@ -857,6 +923,7 @@
      "gf": 50,
      "ga": 65,
      "adjust": 0,
+     "adjustParam": null,
      "club": "SV Werder Bremen"
     },
     {
@@ -869,6 +936,7 @@
      "gf": 38,
      "ga": 53,
      "adjust": 0,
+     "adjustParam": null,
      "club": "SV Darmstadt 98"
     },
     {
@@ -881,6 +949,7 @@
      "gf": 39,
      "ga": 54,
      "adjust": 0,
+     "adjustParam": null,
      "club": "TSG 1899 Hoffenheim"
     },
     {
@@ -893,6 +962,7 @@
      "gf": 34,
      "ga": 52,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Eintracht Frankfurt"
     },
     {
@@ -905,6 +975,7 @@
      "gf": 50,
      "ga": 75,
      "adjust": 0,
+     "adjustParam": null,
      "club": "VfB Stuttgart"
     },
     {
@@ -917,6 +988,7 @@
      "gf": 31,
      "ga": 62,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Hannover 96"
     }
    ],
@@ -956,6 +1028,7 @@
      "gf": 92,
      "ga": 28,
      "adjust": 0,
+     "adjustParam": null,
      "club": "FC Bayern Munich"
     },
     {
@@ -968,6 +1041,7 @@
      "gf": 53,
      "ga": 37,
      "adjust": 0,
+     "adjustParam": null,
      "club": "FC Schalke 04"
     },
     {
@@ -980,6 +1054,7 @@
      "gf": 66,
      "ga": 48,
      "adjust": 0,
+     "adjustParam": null,
      "club": "TSG 1899 Hoffenheim"
     },
     {
@@ -992,6 +1067,7 @@
      "gf": 64,
      "ga": 47,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Borussia Dortmund"
     },
     {
@@ -1004,6 +1080,7 @@
      "gf": 58,
      "ga": 44,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Bayer 04 Leverkusen"
     },
     {
@@ -1016,6 +1093,7 @@
      "gf": 57,
      "ga": 53,
      "adjust": 0,
+     "adjustParam": null,
      "club": "RB Leipzig"
     },
     {
@@ -1028,6 +1106,7 @@
      "gf": 36,
      "ga": 36,
      "adjust": 0,
+     "adjustParam": null,
      "club": "VfB Stuttgart"
     },
     {
@@ -1040,6 +1119,7 @@
      "gf": 45,
      "ga": 45,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Eintracht Frankfurt"
     },
     {
@@ -1052,6 +1132,7 @@
      "gf": 47,
      "ga": 52,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Borussia Mönchengladbach"
     },
     {
@@ -1064,6 +1145,7 @@
      "gf": 43,
      "ga": 46,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Hertha BSC"
     },
     {
@@ -1076,6 +1158,7 @@
      "gf": 37,
      "ga": 40,
      "adjust": 0,
+     "adjustParam": null,
      "club": "SV Werder Bremen"
     },
     {
@@ -1088,6 +1171,7 @@
      "gf": 43,
      "ga": 46,
      "adjust": 0,
+     "adjustParam": null,
      "club": "FC Augsburg"
     },
     {
@@ -1100,6 +1184,7 @@
      "gf": 44,
      "ga": 54,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Hannover 96"
     },
     {
@@ -1112,6 +1197,7 @@
      "gf": 38,
      "ga": 52,
      "adjust": 0,
+     "adjustParam": null,
      "club": "FSV Mainz 05",
      "matchedVia": "Wikidata Q105254 (enwiki \"1. FSV Mainz 05\")"
     },
@@ -1125,6 +1211,7 @@
      "gf": 32,
      "ga": 56,
      "adjust": 0,
+     "adjustParam": null,
      "club": "SC Freiburg"
     },
     {
@@ -1137,6 +1224,7 @@
      "gf": 36,
      "ga": 48,
      "adjust": 0,
+     "adjustParam": null,
      "club": "VfL Wolfsburg"
     },
     {
@@ -1149,6 +1237,7 @@
      "gf": 29,
      "ga": 53,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Hamburger SV"
     },
     {
@@ -1161,6 +1250,7 @@
      "gf": 35,
      "ga": 70,
      "adjust": 0,
+     "adjustParam": null,
      "club": "1. FC Köln"
     }
    ],
@@ -1186,6 +1276,7 @@
      "gf": 88,
      "ga": 32,
      "adjust": 0,
+     "adjustParam": null,
      "club": "FC Bayern Munich"
     },
     {
@@ -1198,6 +1289,7 @@
      "gf": 81,
      "ga": 44,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Borussia Dortmund"
     },
     {
@@ -1210,6 +1302,7 @@
      "gf": 63,
      "ga": 29,
      "adjust": 0,
+     "adjustParam": null,
      "club": "RB Leipzig"
     },
     {
@@ -1222,6 +1315,7 @@
      "gf": 69,
      "ga": 52,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Bayer 04 Leverkusen"
     },
     {
@@ -1234,6 +1328,7 @@
      "gf": 55,
      "ga": 42,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Borussia Mönchengladbach"
     },
     {
@@ -1246,6 +1341,7 @@
      "gf": 62,
      "ga": 50,
      "adjust": 0,
+     "adjustParam": null,
      "club": "VfL Wolfsburg"
     },
     {
@@ -1258,6 +1354,7 @@
      "gf": 60,
      "ga": 48,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Eintracht Frankfurt"
     },
     {
@@ -1270,6 +1367,7 @@
      "gf": 58,
      "ga": 49,
      "adjust": 0,
+     "adjustParam": null,
      "club": "SV Werder Bremen"
     },
     {
@@ -1282,6 +1380,7 @@
      "gf": 70,
      "ga": 52,
      "adjust": 0,
+     "adjustParam": null,
      "club": "TSG 1899 Hoffenheim"
     },
     {
@@ -1294,6 +1393,7 @@
      "gf": 49,
      "ga": 65,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Fortuna Düsseldorf"
     },
     {
@@ -1306,6 +1406,7 @@
      "gf": 49,
      "ga": 57,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Hertha BSC"
     },
     {
@@ -1318,6 +1419,7 @@
      "gf": 46,
      "ga": 57,
      "adjust": 0,
+     "adjustParam": null,
      "club": "FSV Mainz 05",
      "matchedVia": "Wikidata Q105254 (enwiki \"1. FSV Mainz 05\")"
     },
@@ -1331,6 +1433,7 @@
      "gf": 46,
      "ga": 61,
      "adjust": 0,
+     "adjustParam": null,
      "club": "SC Freiburg"
     },
     {
@@ -1343,6 +1446,7 @@
      "gf": 37,
      "ga": 55,
      "adjust": 0,
+     "adjustParam": null,
      "club": "FC Schalke 04"
     },
     {
@@ -1355,6 +1459,7 @@
      "gf": 51,
      "ga": 71,
      "adjust": 0,
+     "adjustParam": null,
      "club": "FC Augsburg"
     },
     {
@@ -1367,6 +1472,7 @@
      "gf": 32,
      "ga": 70,
      "adjust": 0,
+     "adjustParam": null,
      "club": "VfB Stuttgart"
     },
     {
@@ -1379,6 +1485,7 @@
      "gf": 31,
      "ga": 71,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Hannover 96"
     },
     {
@@ -1391,6 +1498,7 @@
      "gf": 26,
      "ga": 68,
      "adjust": 0,
+     "adjustParam": null,
      "club": "1. FC Nürnberg"
     }
    ],
@@ -1416,6 +1524,7 @@
      "gf": 100,
      "ga": 32,
      "adjust": 0,
+     "adjustParam": null,
      "club": "FC Bayern Munich"
     },
     {
@@ -1428,6 +1537,7 @@
      "gf": 84,
      "ga": 41,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Borussia Dortmund"
     },
     {
@@ -1440,6 +1550,7 @@
      "gf": 81,
      "ga": 37,
      "adjust": 0,
+     "adjustParam": null,
      "club": "RB Leipzig"
     },
     {
@@ -1452,6 +1563,7 @@
      "gf": 66,
      "ga": 40,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Borussia Mönchengladbach"
     },
     {
@@ -1464,6 +1576,7 @@
      "gf": 61,
      "ga": 44,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Bayer 04 Leverkusen"
     },
     {
@@ -1476,6 +1589,7 @@
      "gf": 53,
      "ga": 53,
      "adjust": 0,
+     "adjustParam": null,
      "club": "TSG 1899 Hoffenheim"
     },
     {
@@ -1488,6 +1602,7 @@
      "gf": 48,
      "ga": 46,
      "adjust": 0,
+     "adjustParam": null,
      "club": "VfL Wolfsburg"
     },
     {
@@ -1500,6 +1615,7 @@
      "gf": 48,
      "ga": 47,
      "adjust": 0,
+     "adjustParam": null,
      "club": "SC Freiburg"
     },
     {
@@ -1512,6 +1628,7 @@
      "gf": 59,
      "ga": 60,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Eintracht Frankfurt"
     },
     {
@@ -1524,6 +1641,7 @@
      "gf": 48,
      "ga": 59,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Hertha BSC"
     },
     {
@@ -1536,6 +1654,7 @@
      "gf": 41,
      "ga": 58,
      "adjust": 0,
+     "adjustParam": null,
      "club": "1. FC Union Berlin"
     },
     {
@@ -1548,6 +1667,7 @@
      "gf": 38,
      "ga": 58,
      "adjust": 0,
+     "adjustParam": null,
      "club": "FC Schalke 04"
     },
     {
@@ -1560,6 +1680,7 @@
      "gf": 44,
      "ga": 65,
      "adjust": 0,
+     "adjustParam": null,
      "club": "FSV Mainz 05",
      "matchedVia": "Wikidata Q105254 (enwiki \"1. FSV Mainz 05\")"
     },
@@ -1573,6 +1694,7 @@
      "gf": 51,
      "ga": 69,
      "adjust": 0,
+     "adjustParam": null,
      "club": "1. FC Köln"
     },
     {
@@ -1585,6 +1707,7 @@
      "gf": 45,
      "ga": 63,
      "adjust": 0,
+     "adjustParam": null,
      "club": "FC Augsburg"
     },
     {
@@ -1597,6 +1720,7 @@
      "gf": 42,
      "ga": 69,
      "adjust": 0,
+     "adjustParam": null,
      "club": "SV Werder Bremen"
     },
     {
@@ -1609,6 +1733,7 @@
      "gf": 36,
      "ga": 67,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Fortuna Düsseldorf"
     },
     {
@@ -1621,6 +1746,7 @@
      "gf": 37,
      "ga": 74,
      "adjust": 0,
+     "adjustParam": null,
      "club": "SC Paderborn 07"
     }
    ],
@@ -1646,6 +1772,7 @@
      "gf": 99,
      "ga": 44,
      "adjust": 0,
+     "adjustParam": null,
      "club": "FC Bayern Munich"
     },
     {
@@ -1658,6 +1785,7 @@
      "gf": 60,
      "ga": 32,
      "adjust": 0,
+     "adjustParam": null,
      "club": "RB Leipzig"
     },
     {
@@ -1670,6 +1798,7 @@
      "gf": 75,
      "ga": 46,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Borussia Dortmund"
     },
     {
@@ -1682,6 +1811,7 @@
      "gf": 61,
      "ga": 37,
      "adjust": 0,
+     "adjustParam": null,
      "club": "VfL Wolfsburg"
     },
     {
@@ -1694,6 +1824,7 @@
      "gf": 69,
      "ga": 53,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Eintracht Frankfurt"
     },
     {
@@ -1706,6 +1837,7 @@
      "gf": 53,
      "ga": 39,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Bayer 04 Leverkusen"
     },
     {
@@ -1718,6 +1850,7 @@
      "gf": 50,
      "ga": 43,
      "adjust": 0,
+     "adjustParam": null,
      "club": "1. FC Union Berlin"
     },
     {
@@ -1730,6 +1863,7 @@
      "gf": 64,
      "ga": 56,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Borussia Mönchengladbach"
     },
     {
@@ -1742,6 +1876,7 @@
      "gf": 56,
      "ga": 55,
      "adjust": 0,
+     "adjustParam": null,
      "club": "VfB Stuttgart"
     },
     {
@@ -1754,6 +1889,7 @@
      "gf": 52,
      "ga": 52,
      "adjust": 0,
+     "adjustParam": null,
      "club": "SC Freiburg"
     },
     {
@@ -1766,6 +1902,7 @@
      "gf": 52,
      "ga": 54,
      "adjust": 0,
+     "adjustParam": null,
      "club": "TSG 1899 Hoffenheim"
     },
     {
@@ -1778,6 +1915,7 @@
      "gf": 39,
      "ga": 56,
      "adjust": 0,
+     "adjustParam": null,
      "club": "FSV Mainz 05",
      "matchedVia": "Wikidata Q105254 (enwiki \"1. FSV Mainz 05\")"
     },
@@ -1791,6 +1929,7 @@
      "gf": 36,
      "ga": 54,
      "adjust": 0,
+     "adjustParam": null,
      "club": "FC Augsburg"
     },
     {
@@ -1803,6 +1942,7 @@
      "gf": 41,
      "ga": 52,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Hertha BSC"
     },
     {
@@ -1815,6 +1955,7 @@
      "gf": 26,
      "ga": 52,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Arminia Bielefeld"
     },
     {
@@ -1827,6 +1968,7 @@
      "gf": 34,
      "ga": 60,
      "adjust": 0,
+     "adjustParam": null,
      "club": "1. FC Köln"
     },
     {
@@ -1839,6 +1981,7 @@
      "gf": 36,
      "ga": 57,
      "adjust": 0,
+     "adjustParam": null,
      "club": "SV Werder Bremen"
     },
     {
@@ -1851,6 +1994,7 @@
      "gf": 25,
      "ga": 86,
      "adjust": 0,
+     "adjustParam": null,
      "club": "FC Schalke 04"
     }
    ],
@@ -1876,6 +2020,7 @@
      "gf": 97,
      "ga": 37,
      "adjust": 0,
+     "adjustParam": null,
      "club": "FC Bayern Munich"
     },
     {
@@ -1888,6 +2033,7 @@
      "gf": 85,
      "ga": 52,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Borussia Dortmund"
     },
     {
@@ -1900,6 +2046,7 @@
      "gf": 80,
      "ga": 47,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Bayer 04 Leverkusen"
     },
     {
@@ -1912,6 +2059,7 @@
      "gf": 72,
      "ga": 37,
      "adjust": 0,
+     "adjustParam": null,
      "club": "RB Leipzig"
     },
     {
@@ -1924,6 +2072,7 @@
      "gf": 50,
      "ga": 44,
      "adjust": 0,
+     "adjustParam": null,
      "club": "1. FC Union Berlin"
     },
     {
@@ -1936,6 +2085,7 @@
      "gf": 58,
      "ga": 46,
      "adjust": 0,
+     "adjustParam": null,
      "club": "SC Freiburg"
     },
     {
@@ -1948,6 +2098,7 @@
      "gf": 52,
      "ga": 49,
      "adjust": 0,
+     "adjustParam": null,
      "club": "1. FC Köln"
     },
     {
@@ -1960,6 +2111,7 @@
      "gf": 50,
      "ga": 45,
      "adjust": 0,
+     "adjustParam": null,
      "club": "FSV Mainz 05",
      "matchedVia": "Wikidata Q105254 (enwiki \"1. FSV Mainz 05\")"
     },
@@ -1973,6 +2125,7 @@
      "gf": 58,
      "ga": 60,
      "adjust": 0,
+     "adjustParam": null,
      "club": "TSG 1899 Hoffenheim"
     },
     {
@@ -1985,6 +2138,7 @@
      "gf": 54,
      "ga": 61,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Borussia Mönchengladbach"
     },
     {
@@ -1997,6 +2151,7 @@
      "gf": 45,
      "ga": 49,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Eintracht Frankfurt"
     },
     {
@@ -2009,6 +2164,7 @@
      "gf": 43,
      "ga": 54,
      "adjust": 0,
+     "adjustParam": null,
      "club": "VfL Wolfsburg"
     },
     {
@@ -2021,6 +2177,7 @@
      "gf": 38,
      "ga": 52,
      "adjust": 0,
+     "adjustParam": null,
      "club": "VfL Bochum"
     },
     {
@@ -2033,6 +2190,7 @@
      "gf": 39,
      "ga": 56,
      "adjust": 0,
+     "adjustParam": null,
      "club": "FC Augsburg"
     },
     {
@@ -2045,6 +2203,7 @@
      "gf": 41,
      "ga": 59,
      "adjust": 0,
+     "adjustParam": null,
      "club": "VfB Stuttgart"
     },
     {
@@ -2057,6 +2216,7 @@
      "gf": 37,
      "ga": 71,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Hertha BSC"
     },
     {
@@ -2069,6 +2229,7 @@
      "gf": 27,
      "ga": 53,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Arminia Bielefeld"
     },
     {
@@ -2081,6 +2242,7 @@
      "gf": 28,
      "ga": 82,
      "adjust": 0,
+     "adjustParam": null,
      "club": "SpVgg Greuther Fürth"
     }
    ],
@@ -2106,6 +2268,7 @@
      "gf": 92,
      "ga": 38,
      "adjust": 0,
+     "adjustParam": null,
      "club": "FC Bayern Munich"
     },
     {
@@ -2118,6 +2281,7 @@
      "gf": 83,
      "ga": 44,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Borussia Dortmund"
     },
     {
@@ -2130,6 +2294,7 @@
      "gf": 64,
      "ga": 41,
      "adjust": 0,
+     "adjustParam": null,
      "club": "RB Leipzig"
     },
     {
@@ -2142,6 +2307,7 @@
      "gf": 51,
      "ga": 38,
      "adjust": 0,
+     "adjustParam": null,
      "club": "1. FC Union Berlin"
     },
     {
@@ -2154,6 +2320,7 @@
      "gf": 51,
      "ga": 44,
      "adjust": 0,
+     "adjustParam": null,
      "club": "SC Freiburg"
     },
     {
@@ -2166,6 +2333,7 @@
      "gf": 57,
      "ga": 49,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Bayer 04 Leverkusen"
     },
     {
@@ -2178,6 +2346,7 @@
      "gf": 58,
      "ga": 52,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Eintracht Frankfurt"
     },
     {
@@ -2190,6 +2359,7 @@
      "gf": 57,
      "ga": 48,
      "adjust": 0,
+     "adjustParam": null,
      "club": "VfL Wolfsburg"
     },
     {
@@ -2202,6 +2372,7 @@
      "gf": 54,
      "ga": 55,
      "adjust": 0,
+     "adjustParam": null,
      "club": "FSV Mainz 05",
      "matchedVia": "Wikidata Q105254 (enwiki \"1. FSV Mainz 05\")"
     },
@@ -2215,6 +2386,7 @@
      "gf": 52,
      "ga": 55,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Borussia Mönchengladbach"
     },
     {
@@ -2227,6 +2399,7 @@
      "gf": 49,
      "ga": 54,
      "adjust": 0,
+     "adjustParam": null,
      "club": "1. FC Köln"
     },
     {
@@ -2239,6 +2412,7 @@
      "gf": 48,
      "ga": 57,
      "adjust": 0,
+     "adjustParam": null,
      "club": "TSG 1899 Hoffenheim"
     },
     {
@@ -2251,6 +2425,7 @@
      "gf": 51,
      "ga": 64,
      "adjust": 0,
+     "adjustParam": null,
      "club": "SV Werder Bremen"
     },
     {
@@ -2263,6 +2438,7 @@
      "gf": 40,
      "ga": 72,
      "adjust": 0,
+     "adjustParam": null,
      "club": "VfL Bochum"
     },
     {
@@ -2275,6 +2451,7 @@
      "gf": 42,
      "ga": 63,
      "adjust": 0,
+     "adjustParam": null,
      "club": "FC Augsburg"
     },
     {
@@ -2287,6 +2464,7 @@
      "gf": 45,
      "ga": 57,
      "adjust": 0,
+     "adjustParam": null,
      "club": "VfB Stuttgart"
     },
     {
@@ -2299,6 +2477,7 @@
      "gf": 35,
      "ga": 71,
      "adjust": 0,
+     "adjustParam": null,
      "club": "FC Schalke 04"
     },
     {
@@ -2311,6 +2490,7 @@
      "gf": 42,
      "ga": 69,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Hertha BSC"
     }
    ],
@@ -2336,6 +2516,7 @@
      "gf": 89,
      "ga": 24,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Bayer 04 Leverkusen"
     },
     {
@@ -2348,6 +2529,7 @@
      "gf": 78,
      "ga": 39,
      "adjust": 0,
+     "adjustParam": null,
      "club": "VfB Stuttgart"
     },
     {
@@ -2360,6 +2542,7 @@
      "gf": 94,
      "ga": 45,
      "adjust": 0,
+     "adjustParam": null,
      "club": "FC Bayern Munich"
     },
     {
@@ -2372,6 +2555,7 @@
      "gf": 77,
      "ga": 39,
      "adjust": 0,
+     "adjustParam": null,
      "club": "RB Leipzig"
     },
     {
@@ -2384,6 +2568,7 @@
      "gf": 68,
      "ga": 43,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Borussia Dortmund"
     },
     {
@@ -2396,6 +2581,7 @@
      "gf": 51,
      "ga": 50,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Eintracht Frankfurt"
     },
     {
@@ -2408,6 +2594,7 @@
      "gf": 66,
      "ga": 66,
      "adjust": 0,
+     "adjustParam": null,
      "club": "TSG 1899 Hoffenheim"
     },
     {
@@ -2420,6 +2607,7 @@
      "gf": 50,
      "ga": 55,
      "adjust": 0,
+     "adjustParam": null,
      "club": "1. FC Heidenheim"
     },
     {
@@ -2432,6 +2620,7 @@
      "gf": 48,
      "ga": 54,
      "adjust": 0,
+     "adjustParam": null,
      "club": "SV Werder Bremen"
     },
     {
@@ -2444,6 +2633,7 @@
      "gf": 45,
      "ga": 58,
      "adjust": 0,
+     "adjustParam": null,
      "club": "SC Freiburg"
     },
     {
@@ -2456,6 +2646,7 @@
      "gf": 50,
      "ga": 60,
      "adjust": 0,
+     "adjustParam": null,
      "club": "FC Augsburg"
     },
     {
@@ -2468,6 +2659,7 @@
      "gf": 41,
      "ga": 56,
      "adjust": 0,
+     "adjustParam": null,
      "club": "VfL Wolfsburg"
     },
     {
@@ -2480,6 +2672,7 @@
      "gf": 39,
      "ga": 51,
      "adjust": 0,
+     "adjustParam": null,
      "club": "FSV Mainz 05",
      "matchedVia": "Wikidata Q105254 (enwiki \"1. FSV Mainz 05\")"
     },
@@ -2493,6 +2686,7 @@
      "gf": 56,
      "ga": 67,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Borussia Mönchengladbach"
     },
     {
@@ -2505,6 +2699,7 @@
      "gf": 33,
      "ga": 58,
      "adjust": 0,
+     "adjustParam": null,
      "club": "1. FC Union Berlin"
     },
     {
@@ -2517,6 +2712,7 @@
      "gf": 42,
      "ga": 74,
      "adjust": 0,
+     "adjustParam": null,
      "club": "VfL Bochum"
     },
     {
@@ -2529,6 +2725,7 @@
      "gf": 28,
      "ga": 60,
      "adjust": 0,
+     "adjustParam": null,
      "club": "1. FC Köln"
     },
     {
@@ -2541,6 +2738,7 @@
      "gf": 30,
      "ga": 86,
      "adjust": 0,
+     "adjustParam": null,
      "club": "SV Darmstadt 98"
     }
    ],
@@ -2566,6 +2764,7 @@
      "gf": 99,
      "ga": 32,
      "adjust": 0,
+     "adjustParam": null,
      "club": "FC Bayern Munich"
     },
     {
@@ -2578,6 +2777,7 @@
      "gf": 72,
      "ga": 43,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Bayer 04 Leverkusen"
     },
     {
@@ -2590,6 +2790,7 @@
      "gf": 68,
      "ga": 46,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Eintracht Frankfurt"
     },
     {
@@ -2602,6 +2803,7 @@
      "gf": 71,
      "ga": 51,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Borussia Dortmund"
     },
     {
@@ -2614,6 +2816,7 @@
      "gf": 49,
      "ga": 53,
      "adjust": 0,
+     "adjustParam": null,
      "club": "SC Freiburg"
     },
     {
@@ -2626,6 +2829,7 @@
      "gf": 55,
      "ga": 43,
      "adjust": 0,
+     "adjustParam": null,
      "club": "FSV Mainz 05",
      "matchedVia": "Wikidata Q105254 (enwiki \"1. FSV Mainz 05\")"
     },
@@ -2639,6 +2843,7 @@
      "gf": 53,
      "ga": 48,
      "adjust": 0,
+     "adjustParam": null,
      "club": "RB Leipzig"
     },
     {
@@ -2651,6 +2856,7 @@
      "gf": 54,
      "ga": 57,
      "adjust": 0,
+     "adjustParam": null,
      "club": "SV Werder Bremen"
     },
     {
@@ -2663,6 +2869,7 @@
      "gf": 64,
      "ga": 53,
      "adjust": 0,
+     "adjustParam": null,
      "club": "VfB Stuttgart"
     },
     {
@@ -2675,6 +2882,7 @@
      "gf": 55,
      "ga": 57,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Borussia Mönchengladbach"
     },
     {
@@ -2687,6 +2895,7 @@
      "gf": 56,
      "ga": 54,
      "adjust": 0,
+     "adjustParam": null,
      "club": "VfL Wolfsburg"
     },
     {
@@ -2699,6 +2908,7 @@
      "gf": 35,
      "ga": 51,
      "adjust": 0,
+     "adjustParam": null,
      "club": "FC Augsburg"
     },
     {
@@ -2711,6 +2921,7 @@
      "gf": 35,
      "ga": 51,
      "adjust": 0,
+     "adjustParam": null,
      "club": "1. FC Union Berlin"
     },
     {
@@ -2723,6 +2934,7 @@
      "gf": 28,
      "ga": 41,
      "adjust": 0,
+     "adjustParam": null,
      "club": "FC St. Pauli"
     },
     {
@@ -2735,6 +2947,7 @@
      "gf": 46,
      "ga": 68,
      "adjust": 0,
+     "adjustParam": null,
      "club": "TSG 1899 Hoffenheim"
     },
     {
@@ -2747,6 +2960,7 @@
      "gf": 37,
      "ga": 64,
      "adjust": 0,
+     "adjustParam": null,
      "club": "1. FC Heidenheim"
     },
     {
@@ -2759,6 +2973,7 @@
      "gf": 49,
      "ga": 80,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Holstein Kiel"
     },
     {
@@ -2771,6 +2986,7 @@
      "gf": 33,
      "ga": 67,
      "adjust": 0,
+     "adjustParam": null,
      "club": "VfL Bochum"
     }
    ],
@@ -2796,6 +3012,7 @@
      "gf": 122,
      "ga": 36,
      "adjust": 0,
+     "adjustParam": null,
      "club": "FC Bayern Munich"
     },
     {
@@ -2808,6 +3025,7 @@
      "gf": 70,
      "ga": 34,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Borussia Dortmund"
     },
     {
@@ -2820,6 +3038,7 @@
      "gf": 66,
      "ga": 47,
      "adjust": 0,
+     "adjustParam": null,
      "club": "RB Leipzig"
     },
     {
@@ -2832,6 +3051,7 @@
      "gf": 71,
      "ga": 49,
      "adjust": 0,
+     "adjustParam": null,
      "club": "VfB Stuttgart"
     },
     {
@@ -2844,6 +3064,7 @@
      "gf": 65,
      "ga": 52,
      "adjust": 0,
+     "adjustParam": null,
      "club": "TSG 1899 Hoffenheim"
     },
     {
@@ -2856,6 +3077,7 @@
      "gf": 68,
      "ga": 47,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Bayer 04 Leverkusen"
     },
     {
@@ -2868,6 +3090,7 @@
      "gf": 51,
      "ga": 57,
      "adjust": 0,
+     "adjustParam": null,
      "club": "SC Freiburg"
     },
     {
@@ -2880,6 +3103,7 @@
      "gf": 61,
      "ga": 65,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Eintracht Frankfurt"
     },
     {
@@ -2892,6 +3116,7 @@
      "gf": 45,
      "ga": 61,
      "adjust": 0,
+     "adjustParam": null,
      "club": "FC Augsburg"
     },
     {
@@ -2904,6 +3129,7 @@
      "gf": 44,
      "ga": 53,
      "adjust": 0,
+     "adjustParam": null,
      "club": "FSV Mainz 05",
      "matchedVia": "Wikidata Q105254 (enwiki \"1. FSV Mainz 05\")"
     },
@@ -2917,6 +3143,7 @@
      "gf": 44,
      "ga": 58,
      "adjust": 0,
+     "adjustParam": null,
      "club": "1. FC Union Berlin"
     },
     {
@@ -2929,6 +3156,7 @@
      "gf": 42,
      "ga": 53,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Borussia Mönchengladbach"
     },
     {
@@ -2941,6 +3169,7 @@
      "gf": 40,
      "ga": 54,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Hamburger SV"
     },
     {
@@ -2953,6 +3182,7 @@
      "gf": 49,
      "ga": 63,
      "adjust": 0,
+     "adjustParam": null,
      "club": "1. FC Köln"
     },
     {
@@ -2965,6 +3195,7 @@
      "gf": 37,
      "ga": 60,
      "adjust": 0,
+     "adjustParam": null,
      "club": "SV Werder Bremen"
     },
     {
@@ -2977,6 +3208,7 @@
      "gf": 45,
      "ga": 69,
      "adjust": 0,
+     "adjustParam": null,
      "club": "VfL Wolfsburg"
     },
     {
@@ -2989,6 +3221,7 @@
      "gf": 41,
      "ga": 72,
      "adjust": 0,
+     "adjustParam": null,
      "club": "1. FC Heidenheim"
     },
     {
@@ -3001,6 +3234,7 @@
      "gf": 29,
      "ga": 60,
      "adjust": 0,
+     "adjustParam": null,
      "club": "FC St. Pauli"
     }
    ],
@@ -3026,6 +3260,7 @@
      "gf": null,
      "ga": null,
      "adjust": 0,
+     "adjustParam": null,
      "club": "FC Augsburg"
     },
     {
@@ -3038,6 +3273,7 @@
      "gf": null,
      "ga": null,
      "adjust": 0,
+     "adjustParam": null,
      "club": "1. FC Union Berlin"
     },
     {
@@ -3050,6 +3286,7 @@
      "gf": null,
      "ga": null,
      "adjust": 0,
+     "adjustParam": null,
      "club": "SV Werder Bremen"
     },
     {
@@ -3062,6 +3299,7 @@
      "gf": null,
      "ga": null,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Borussia Dortmund"
     },
     {
@@ -3074,6 +3312,7 @@
      "gf": null,
      "ga": null,
      "adjust": 0,
+     "adjustParam": null,
      "club": "SV Elversberg"
     },
     {
@@ -3086,6 +3325,7 @@
      "gf": null,
      "ga": null,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Eintracht Frankfurt"
     },
     {
@@ -3098,6 +3338,7 @@
      "gf": null,
      "ga": null,
      "adjust": 0,
+     "adjustParam": null,
      "club": "SC Freiburg"
     },
     {
@@ -3110,6 +3351,7 @@
      "gf": null,
      "ga": null,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Hamburger SV"
     },
     {
@@ -3122,6 +3364,7 @@
      "gf": null,
      "ga": null,
      "adjust": 0,
+     "adjustParam": null,
      "club": "TSG 1899 Hoffenheim"
     },
     {
@@ -3134,6 +3377,7 @@
      "gf": null,
      "ga": null,
      "adjust": 0,
+     "adjustParam": null,
      "club": "1. FC Köln"
     },
     {
@@ -3146,6 +3390,7 @@
      "gf": null,
      "ga": null,
      "adjust": 0,
+     "adjustParam": null,
      "club": "RB Leipzig"
     },
     {
@@ -3158,6 +3403,7 @@
      "gf": null,
      "ga": null,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Bayer 04 Leverkusen"
     },
     {
@@ -3170,6 +3416,7 @@
      "gf": null,
      "ga": null,
      "adjust": 0,
+     "adjustParam": null,
      "club": "FSV Mainz 05",
      "matchedVia": "Wikidata Q105254 (enwiki \"1. FSV Mainz 05\")"
     },
@@ -3183,6 +3430,7 @@
      "gf": null,
      "ga": null,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Borussia Mönchengladbach"
     },
     {
@@ -3195,6 +3443,7 @@
      "gf": null,
      "ga": null,
      "adjust": 0,
+     "adjustParam": null,
      "club": "FC Bayern Munich"
     },
     {
@@ -3207,6 +3456,7 @@
      "gf": null,
      "ga": null,
      "adjust": 0,
+     "adjustParam": null,
      "club": "SC Paderborn 07"
     },
     {
@@ -3219,6 +3469,7 @@
      "gf": null,
      "ga": null,
      "adjust": 0,
+     "adjustParam": null,
      "club": "FC Schalke 04"
     },
     {
@@ -3231,6 +3482,7 @@
      "gf": null,
      "ga": null,
      "adjust": 0,
+     "adjustParam": null,
      "club": "VfB Stuttgart"
     }
    ],
@@ -3256,6 +3508,7 @@
      "gf": 72,
      "ga": 45,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Cardiff City F.C."
     },
     {
@@ -3268,6 +3521,7 @@
      "gf": 61,
      "ga": 52,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Hull City A.F.C."
     },
     {
@@ -3280,6 +3534,7 @@
      "gf": 85,
      "ga": 58,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Watford F.C."
     },
     {
@@ -3292,6 +3547,7 @@
      "gf": 69,
      "ga": 43,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Brighton & Hove Albion F.C."
     },
     {
@@ -3304,6 +3560,7 @@
      "gf": 73,
      "ga": 62,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Crystal Palace F.C."
     },
     {
@@ -3316,6 +3573,7 @@
      "gf": 71,
      "ga": 48,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Leicester City F.C."
     },
     {
@@ -3328,6 +3586,7 @@
      "gf": 69,
      "ga": 61,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Bolton Wanderers F.C."
     },
     {
@@ -3340,6 +3599,7 @@
      "gf": 63,
      "ga": 59,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Nottingham Forest F.C."
     },
     {
@@ -3352,6 +3612,7 @@
      "gf": 65,
      "ga": 59,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Charlton Athletic F.C."
     },
     {
@@ -3364,6 +3625,7 @@
      "gf": 65,
      "ga": 62,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Derby County F.C."
     },
     {
@@ -3376,6 +3638,7 @@
      "gf": 62,
      "ga": 60,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Burnley F.C."
     },
     {
@@ -3388,6 +3651,7 @@
      "gf": 63,
      "ga": 69,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Birmingham City F.C."
     },
     {
@@ -3400,6 +3664,7 @@
      "gf": 57,
      "ga": 66,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Leeds United F.C."
     },
     {
@@ -3412,6 +3677,7 @@
      "gf": 48,
      "ga": 61,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Ipswich Town F.C."
     },
     {
@@ -3424,6 +3690,7 @@
      "gf": 62,
      "ga": 63,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Blackpool F.C."
     },
     {
@@ -3436,6 +3703,7 @@
      "gf": 61,
      "ga": 70,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Middlesbrough F.C."
     },
     {
@@ -3448,6 +3716,7 @@
      "gf": 55,
      "ga": 62,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Blackburn Rovers F.C."
     },
     {
@@ -3460,6 +3729,7 @@
      "gf": 53,
      "ga": 61,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Sheffield Wednesday F.C."
     },
     {
@@ -3472,6 +3742,7 @@
      "gf": 53,
      "ga": 73,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Huddersfield Town A.F.C."
     },
     {
@@ -3484,6 +3755,7 @@
      "gf": 51,
      "ga": 62,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Millwall F.C."
     },
     {
@@ -3496,6 +3768,7 @@
      "gf": 56,
      "ga": 70,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Barnsley F.C."
     },
     {
@@ -3508,6 +3781,7 @@
      "gf": 66,
      "ga": 75,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Peterborough United F.C."
     },
     {
@@ -3520,6 +3794,7 @@
      "gf": 55,
      "ga": 69,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Wolverhampton Wanderers F.C."
     },
     {
@@ -3532,6 +3807,7 @@
      "gf": 59,
      "ga": 84,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Bristol City F.C."
     }
    ],
@@ -3557,6 +3833,7 @@
      "gf": 83,
      "ga": 43,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Leicester City F.C."
     },
     {
@@ -3569,6 +3846,7 @@
      "gf": 72,
      "ga": 37,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Burnley F.C."
     },
     {
@@ -3581,6 +3859,7 @@
      "gf": 84,
      "ga": 52,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Derby County F.C."
     },
     {
@@ -3593,6 +3872,7 @@
      "gf": 60,
      "ga": 44,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Queens Park Rangers F.C."
     },
     {
@@ -3605,6 +3885,7 @@
      "gf": 61,
      "ga": 48,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Wigan Athletic F.C."
     },
     {
@@ -3617,6 +3898,7 @@
      "gf": 55,
      "ga": 40,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Brighton & Hove Albion F.C."
     },
     {
@@ -3629,6 +3911,7 @@
      "gf": 70,
      "ga": 56,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Reading F.C."
     },
     {
@@ -3641,6 +3924,7 @@
      "gf": 70,
      "ga": 62,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Blackburn Rovers F.C."
     },
     {
@@ -3653,6 +3937,7 @@
      "gf": 60,
      "ga": 54,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Ipswich Town F.C."
     },
     {
@@ -3665,6 +3950,7 @@
      "gf": 67,
      "ga": 66,
      "adjust": 0,
+     "adjustParam": null,
      "club": "AFC Bournemouth",
      "matchedVia": "Wikidata Q19568 (enwiki \"AFC Bournemouth\", same title up to punctuation as \"A.F.C. Bournemouth\")"
     },
@@ -3678,6 +3964,7 @@
      "gf": 67,
      "ga": 64,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Nottingham Forest F.C."
     },
     {
@@ -3690,6 +3977,7 @@
      "gf": 62,
      "ga": 50,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Middlesbrough F.C."
     },
     {
@@ -3702,6 +3990,7 @@
      "gf": 74,
      "ga": 64,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Watford F.C."
     },
     {
@@ -3714,6 +4003,7 @@
      "gf": 59,
      "ga": 60,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Bolton Wanderers F.C."
     },
     {
@@ -3726,6 +4016,7 @@
      "gf": 59,
      "ga": 67,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Leeds United F.C."
     },
     {
@@ -3738,6 +4029,7 @@
      "gf": 63,
      "ga": 65,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Sheffield Wednesday F.C."
     },
     {
@@ -3750,6 +4042,7 @@
      "gf": 58,
      "ga": 65,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Huddersfield Town A.F.C."
     },
     {
@@ -3762,6 +4055,7 @@
      "gf": 41,
      "ga": 61,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Charlton Athletic F.C."
     },
     {
@@ -3774,6 +4068,7 @@
      "gf": 46,
      "ga": 74,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Millwall F.C."
     },
     {
@@ -3786,6 +4081,7 @@
      "gf": 38,
      "ga": 66,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Blackpool F.C."
     },
     {
@@ -3798,6 +4094,7 @@
      "gf": 58,
      "ga": 74,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Birmingham City F.C."
     },
     {
@@ -3810,6 +4107,7 @@
      "gf": 39,
      "ga": 70,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Doncaster Rovers F.C."
     },
     {
@@ -3822,6 +4120,7 @@
      "gf": 44,
      "ga": 77,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Barnsley F.C."
     },
     {
@@ -3834,6 +4133,7 @@
      "gf": 44,
      "ga": 75,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Yeovil Town F.C."
     }
    ],
@@ -3847,7 +4147,14 @@
    "document": "wikipedia:en:2014–15 Football League Championship@1386681694",
    "file": "lanova/markets/data/sources/wikipedia/eng-ch-2014-1386681694.wikitext",
    "sha256": "c2f7df04eefc70222a82b94baa48d14ebbca5f3498f0efff0783f8a6ccdd4e4f",
-   "adjustments": [],
+   "adjustments": [
+    {
+     "club": "Rotherham United F.C.",
+     "code": "ROT",
+     "points": -3,
+     "locator": "startpoints_ROT"
+    }
+   ],
    "rows": [
     {
      "code": "BOU",
@@ -3859,6 +4166,7 @@
      "gf": 98,
      "ga": 45,
      "adjust": 0,
+     "adjustParam": null,
      "club": "AFC Bournemouth",
      "matchedVia": "Wikidata Q19568 (enwiki \"AFC Bournemouth\", same title up to punctuation as \"A.F.C. Bournemouth\")"
     },
@@ -3872,6 +4180,7 @@
      "gf": 91,
      "ga": 50,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Watford F.C."
     },
     {
@@ -3884,6 +4193,7 @@
      "gf": 88,
      "ga": 48,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Norwich City F.C."
     },
     {
@@ -3896,6 +4206,7 @@
      "gf": 68,
      "ga": 37,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Middlesbrough F.C."
     },
     {
@@ -3908,6 +4219,7 @@
      "gf": 78,
      "ga": 59,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Brentford F.C."
     },
     {
@@ -3920,6 +4232,7 @@
      "gf": 72,
      "ga": 54,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Ipswich Town F.C."
     },
     {
@@ -3932,6 +4245,7 @@
      "gf": 70,
      "ga": 56,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Wolverhampton Wanderers F.C."
     },
     {
@@ -3944,6 +4258,7 @@
      "gf": 85,
      "ga": 56,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Derby County F.C."
     },
     {
@@ -3956,6 +4271,7 @@
      "gf": 66,
      "ga": 59,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Blackburn Rovers F.C."
     },
     {
@@ -3968,6 +4284,7 @@
      "gf": 54,
      "ga": 64,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Birmingham City F.C."
     },
     {
@@ -3980,6 +4297,7 @@
      "gf": 57,
      "ga": 61,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Cardiff City F.C."
     },
     {
@@ -3992,6 +4310,7 @@
      "gf": 54,
      "ga": 60,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Charlton Athletic F.C."
     },
     {
@@ -4004,6 +4323,7 @@
      "gf": 43,
      "ga": 49,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Sheffield Wednesday F.C."
     },
     {
@@ -4016,6 +4336,7 @@
      "gf": 71,
      "ga": 69,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Nottingham Forest F.C."
     },
     {
@@ -4028,6 +4349,7 @@
      "gf": 50,
      "ga": 61,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Leeds United F.C."
     },
     {
@@ -4040,6 +4362,7 @@
      "gf": 58,
      "ga": 75,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Huddersfield Town A.F.C."
     },
     {
@@ -4052,6 +4375,7 @@
      "gf": 62,
      "ga": 83,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Fulham F.C."
     },
     {
@@ -4064,6 +4388,7 @@
      "gf": 54,
      "ga": 67,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Bolton Wanderers F.C."
     },
     {
@@ -4076,6 +4401,7 @@
      "gf": 48,
      "ga": 69,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Reading F.C."
     },
     {
@@ -4088,6 +4414,7 @@
      "gf": 44,
      "ga": 54,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Brighton & Hove Albion F.C."
     },
     {
@@ -4099,7 +4426,8 @@
      "lost": 19,
      "gf": 46,
      "ga": 67,
-     "adjust": 0,
+     "adjust": -3,
+     "adjustParam": "startpoints",
      "club": "Rotherham United F.C."
     },
     {
@@ -4112,6 +4440,7 @@
      "gf": 42,
      "ga": 76,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Millwall F.C."
     },
     {
@@ -4124,6 +4453,7 @@
      "gf": 39,
      "ga": 64,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Wigan Athletic F.C."
     },
     {
@@ -4136,6 +4466,7 @@
      "gf": 36,
      "ga": 91,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Blackpool F.C."
     }
    ],
@@ -4161,6 +4492,7 @@
      "gf": 72,
      "ga": 35,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Burnley F.C."
     },
     {
@@ -4173,6 +4505,7 @@
      "gf": 63,
      "ga": 31,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Middlesbrough F.C."
     },
     {
@@ -4185,6 +4518,7 @@
      "gf": 72,
      "ga": 42,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Brighton & Hove Albion F.C."
     },
     {
@@ -4197,6 +4531,7 @@
      "gf": 69,
      "ga": 35,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Hull City A.F.C."
     },
     {
@@ -4209,6 +4544,7 @@
      "gf": 66,
      "ga": 43,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Derby County F.C."
     },
     {
@@ -4221,6 +4557,7 @@
      "gf": 66,
      "ga": 45,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Sheffield Wednesday F.C."
     },
     {
@@ -4233,6 +4570,7 @@
      "gf": 53,
      "ga": 51,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Ipswich Town F.C."
     },
     {
@@ -4245,6 +4583,7 @@
      "gf": 56,
      "ga": 51,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Cardiff City F.C."
     },
     {
@@ -4257,6 +4596,7 @@
      "gf": 72,
      "ga": 67,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Brentford F.C."
     },
     {
@@ -4269,6 +4609,7 @@
      "gf": 53,
      "ga": 49,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Birmingham City F.C."
     },
     {
@@ -4281,6 +4622,7 @@
      "gf": 45,
      "ga": 45,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Preston North End F.C."
     },
     {
@@ -4293,6 +4635,7 @@
      "gf": 54,
      "ga": 54,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Queens Park Rangers F.C."
     },
     {
@@ -4305,6 +4648,7 @@
      "gf": 50,
      "ga": 58,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Leeds United F.C."
     },
     {
@@ -4317,6 +4661,7 @@
      "gf": 53,
      "ga": 58,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Wolverhampton Wanderers F.C."
     },
     {
@@ -4329,6 +4674,7 @@
      "gf": 46,
      "ga": 46,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Blackburn Rovers F.C."
     },
     {
@@ -4341,6 +4687,7 @@
      "gf": 43,
      "ga": 47,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Nottingham Forest F.C."
     },
     {
@@ -4353,6 +4700,7 @@
      "gf": 52,
      "ga": 59,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Reading F.C."
     },
     {
@@ -4365,6 +4713,7 @@
      "gf": 54,
      "ga": 71,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Bristol City F.C."
     },
     {
@@ -4377,6 +4726,7 @@
      "gf": 59,
      "ga": 70,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Huddersfield Town A.F.C."
     },
     {
@@ -4389,6 +4739,7 @@
      "gf": 66,
      "ga": 79,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Fulham F.C."
     },
     {
@@ -4401,6 +4752,7 @@
      "gf": 53,
      "ga": 71,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Rotherham United F.C."
     },
     {
@@ -4413,6 +4765,7 @@
      "gf": 40,
      "ga": 80,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Charlton Athletic F.C."
     },
     {
@@ -4425,6 +4778,7 @@
      "gf": 39,
      "ga": 69,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Milton Keynes Dons F.C."
     },
     {
@@ -4437,6 +4791,7 @@
      "gf": 41,
      "ga": 81,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Bolton Wanderers F.C."
     }
    ],
@@ -4462,6 +4817,7 @@
      "gf": 85,
      "ga": 40,
      "adjust": 0,
+     "adjustParam": null,
      "club": null
     },
     {
@@ -4474,6 +4830,7 @@
      "gf": 74,
      "ga": 40,
      "adjust": 0,
+     "adjustParam": null,
      "club": null
     },
     {
@@ -4486,6 +4843,7 @@
      "gf": 68,
      "ga": 64,
      "adjust": 0,
+     "adjustParam": null,
      "club": null
     },
     {
@@ -4498,6 +4856,7 @@
      "gf": 60,
      "ga": 45,
      "adjust": 0,
+     "adjustParam": null,
      "club": null
     },
     {
@@ -4510,6 +4869,7 @@
      "gf": 56,
      "ga": 58,
      "adjust": 0,
+     "adjustParam": null,
      "club": null
     },
     {
@@ -4522,6 +4882,7 @@
      "gf": 85,
      "ga": 57,
      "adjust": 0,
+     "adjustParam": null,
      "club": null
     },
     {
@@ -4534,6 +4895,7 @@
      "gf": 61,
      "ga": 47,
      "adjust": 0,
+     "adjustParam": null,
      "club": null
     },
     {
@@ -4546,6 +4908,7 @@
      "gf": 85,
      "ga": 69,
      "adjust": 0,
+     "adjustParam": null,
      "club": null
     },
     {
@@ -4558,6 +4921,7 @@
      "gf": 54,
      "ga": 50,
      "adjust": 0,
+     "adjustParam": null,
      "club": null
     },
     {
@@ -4570,6 +4934,7 @@
      "gf": 75,
      "ga": 65,
      "adjust": 0,
+     "adjustParam": null,
      "club": null
     },
     {
@@ -4582,6 +4947,7 @@
      "gf": 64,
      "ga": 63,
      "adjust": 0,
+     "adjustParam": null,
      "club": null
     },
     {
@@ -4594,6 +4960,7 @@
      "gf": 60,
      "ga": 61,
      "adjust": 0,
+     "adjustParam": null,
      "club": null
     },
     {
@@ -4606,6 +4973,7 @@
      "gf": 47,
      "ga": 48,
      "adjust": 0,
+     "adjustParam": null,
      "club": null
     },
     {
@@ -4618,6 +4986,7 @@
      "gf": 64,
      "ga": 67,
      "adjust": 0,
+     "adjustParam": null,
      "club": null
     },
     {
@@ -4630,6 +4999,7 @@
      "gf": 54,
      "ga": 58,
      "adjust": 0,
+     "adjustParam": null,
      "club": null
     },
     {
@@ -4642,6 +5012,7 @@
      "gf": 48,
      "ga": 58,
      "adjust": 0,
+     "adjustParam": null,
      "club": null
     },
     {
@@ -4654,6 +5025,7 @@
      "gf": 60,
      "ga": 66,
      "adjust": 0,
+     "adjustParam": null,
      "club": null
     },
     {
@@ -4666,6 +5038,7 @@
      "gf": 52,
      "ga": 66,
      "adjust": 0,
+     "adjustParam": null,
      "club": null
     },
     {
@@ -4678,6 +5051,7 @@
      "gf": 45,
      "ga": 64,
      "adjust": 0,
+     "adjustParam": null,
      "club": null
     },
     {
@@ -4690,6 +5064,7 @@
      "gf": 49,
      "ga": 63,
      "adjust": 0,
+     "adjustParam": null,
      "club": null
     },
     {
@@ -4702,6 +5077,7 @@
      "gf": 62,
      "ga": 72,
      "adjust": 0,
+     "adjustParam": null,
      "club": null
     },
     {
@@ -4714,6 +5090,7 @@
      "gf": 53,
      "ga": 65,
      "adjust": 0,
+     "adjustParam": null,
      "club": null
     },
     {
@@ -4726,6 +5103,7 @@
      "gf": 40,
      "ga": 57,
      "adjust": 0,
+     "adjustParam": null,
      "club": null
     },
     {
@@ -4738,6 +5116,7 @@
      "gf": 40,
      "ga": 98,
      "adjust": 0,
+     "adjustParam": null,
      "club": null
     }
    ],
@@ -4789,6 +5168,7 @@
      "gf": 82,
      "ga": 39,
      "adjust": 0,
+     "adjustParam": null,
      "club": null
     },
     {
@@ -4801,6 +5181,7 @@
      "gf": 69,
      "ga": 39,
      "adjust": 0,
+     "adjustParam": null,
      "club": null
     },
     {
@@ -4813,6 +5194,7 @@
      "gf": 79,
      "ga": 46,
      "adjust": 0,
+     "adjustParam": null,
      "club": null
     },
     {
@@ -4825,6 +5207,7 @@
      "gf": 72,
      "ga": 42,
      "adjust": 0,
+     "adjustParam": null,
      "club": null
     },
     {
@@ -4837,6 +5220,7 @@
      "gf": 67,
      "ga": 45,
      "adjust": 0,
+     "adjustParam": null,
      "club": null
     },
     {
@@ -4849,6 +5233,7 @@
      "gf": 70,
      "ga": 48,
      "adjust": 0,
+     "adjustParam": null,
      "club": null
     },
     {
@@ -4861,6 +5246,7 @@
      "gf": 57,
      "ga": 46,
      "adjust": 0,
+     "adjustParam": null,
      "club": null
     },
     {
@@ -4873,6 +5259,7 @@
      "gf": 56,
      "ga": 45,
      "adjust": 0,
+     "adjustParam": null,
      "club": null
     },
     {
@@ -4885,6 +5272,7 @@
      "gf": 62,
      "ga": 52,
      "adjust": 0,
+     "adjustParam": null,
      "club": null
     },
     {
@@ -4897,6 +5285,7 @@
      "gf": 62,
      "ga": 55,
      "adjust": 0,
+     "adjustParam": null,
      "club": null
     },
     {
@@ -4909,6 +5298,7 @@
      "gf": 67,
      "ga": 58,
      "adjust": 0,
+     "adjustParam": null,
      "club": null
     },
     {
@@ -4921,6 +5311,7 @@
      "gf": 57,
      "ga": 60,
      "adjust": 0,
+     "adjustParam": null,
      "club": null
     },
     {
@@ -4933,6 +5324,7 @@
      "gf": 59,
      "ga": 64,
      "adjust": 0,
+     "adjustParam": null,
      "club": null
     },
     {
@@ -4945,6 +5337,7 @@
      "gf": 49,
      "ga": 60,
      "adjust": 0,
+     "adjustParam": null,
      "club": null
     },
     {
@@ -4957,6 +5350,7 @@
      "gf": 59,
      "ga": 60,
      "adjust": 0,
+     "adjustParam": null,
      "club": null
     },
     {
@@ -4969,6 +5363,7 @@
      "gf": 58,
      "ga": 70,
      "adjust": 0,
+     "adjustParam": null,
      "club": null
     },
     {
@@ -4981,6 +5376,7 @@
      "gf": 51,
      "ga": 65,
      "adjust": 0,
+     "adjustParam": null,
      "club": null
     },
     {
@@ -4993,6 +5389,7 @@
      "gf": 70,
      "ga": 70,
      "adjust": 0,
+     "adjustParam": null,
      "club": null
     },
     {
@@ -5005,6 +5402,7 @@
      "gf": 38,
      "ga": 68,
      "adjust": 0,
+     "adjustParam": null,
      "club": null
     },
     {
@@ -5017,6 +5415,7 @@
      "gf": 48,
      "ga": 70,
      "adjust": 0,
+     "adjustParam": null,
      "club": null
     },
     {
@@ -5029,6 +5428,7 @@
      "gf": 39,
      "ga": 74,
      "adjust": 0,
+     "adjustParam": null,
      "club": null
     },
     {
@@ -5041,6 +5441,7 @@
      "gf": 48,
      "ga": 72,
      "adjust": 0,
+     "adjustParam": null,
      "club": null
     },
     {
@@ -5053,6 +5454,7 @@
      "gf": 38,
      "ga": 81,
      "adjust": 0,
+     "adjustParam": null,
      "club": null
     },
     {
@@ -5065,6 +5467,7 @@
      "gf": 52,
      "ga": 80,
      "adjust": 0,
+     "adjustParam": null,
      "club": null
     }
    ],
@@ -5123,6 +5526,7 @@
      "gf": 93,
      "ga": 57,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Norwich City F.C."
     },
     {
@@ -5135,6 +5539,7 @@
      "gf": 78,
      "ga": 41,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Sheffield United F.C."
     },
     {
@@ -5147,6 +5552,7 @@
      "gf": 73,
      "ga": 50,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Leeds United F.C."
     },
     {
@@ -5159,6 +5565,7 @@
      "gf": 87,
      "ga": 62,
      "adjust": 0,
+     "adjustParam": null,
      "club": "West Bromwich Albion F.C."
     },
     {
@@ -5171,6 +5578,7 @@
      "gf": 82,
      "ga": 61,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Aston Villa F.C."
     },
     {
@@ -5183,6 +5591,7 @@
      "gf": 69,
      "ga": 54,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Derby County F.C."
     },
     {
@@ -5195,6 +5604,7 @@
      "gf": 49,
      "ga": 41,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Middlesbrough F.C."
     },
     {
@@ -5207,6 +5617,7 @@
      "gf": 59,
      "ga": 53,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Bristol City F.C."
     },
     {
@@ -5219,6 +5630,7 @@
      "gf": 61,
      "ga": 54,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Nottingham Forest F.C."
     },
     {
@@ -5231,6 +5643,7 @@
      "gf": 65,
      "ga": 62,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Swansea City A.F.C."
     },
     {
@@ -5243,6 +5656,7 @@
      "gf": 73,
      "ga": 59,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Brentford F.C."
     },
     {
@@ -5255,6 +5669,7 @@
      "gf": 60,
      "ga": 62,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Sheffield Wednesday F.C."
     },
     {
@@ -5267,6 +5682,7 @@
      "gf": 66,
      "ga": 68,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Hull City A.F.C."
     },
     {
@@ -5279,6 +5695,7 @@
      "gf": 67,
      "ga": 67,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Preston North End F.C."
     },
     {
@@ -5291,6 +5708,7 @@
      "gf": 64,
      "ga": 69,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Blackburn Rovers F.C."
     },
     {
@@ -5303,6 +5721,7 @@
      "gf": 45,
      "ga": 52,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Stoke City F.C."
     },
     {
@@ -5315,6 +5734,7 @@
      "gf": 64,
      "ga": 58,
      "adjust": -9,
+     "adjustParam": "adjust_points",
      "club": "Birmingham City F.C."
     },
     {
@@ -5327,6 +5747,7 @@
      "gf": 51,
      "ga": 64,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Wigan Athletic F.C."
     },
     {
@@ -5339,6 +5760,7 @@
      "gf": 53,
      "ga": 71,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Queens Park Rangers F.C."
     },
     {
@@ -5351,6 +5773,7 @@
      "gf": 49,
      "ga": 66,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Reading F.C."
     },
     {
@@ -5363,6 +5786,7 @@
      "gf": 48,
      "ga": 64,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Millwall F.C."
     },
     {
@@ -5375,6 +5799,7 @@
      "gf": 52,
      "ga": 83,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Rotherham United F.C."
     },
     {
@@ -5387,6 +5812,7 @@
      "gf": 29,
      "ga": 78,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Bolton Wanderers F.C."
     },
     {
@@ -5399,6 +5825,7 @@
      "gf": 36,
      "ga": 77,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Ipswich Town F.C."
     }
    ],
@@ -5431,6 +5858,7 @@
      "gf": 77,
      "ga": 35,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Leeds United F.C."
     },
     {
@@ -5443,6 +5871,7 @@
      "gf": 77,
      "ga": 45,
      "adjust": 0,
+     "adjustParam": null,
      "club": "West Bromwich Albion F.C."
     },
     {
@@ -5455,6 +5884,7 @@
      "gf": 80,
      "ga": 38,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Brentford F.C."
     },
     {
@@ -5467,6 +5897,7 @@
      "gf": 64,
      "ga": 48,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Fulham F.C."
     },
     {
@@ -5479,6 +5910,7 @@
      "gf": 68,
      "ga": 58,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Cardiff City F.C."
     },
     {
@@ -5491,6 +5923,7 @@
      "gf": 62,
      "ga": 53,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Swansea City A.F.C."
     },
     {
@@ -5503,6 +5936,7 @@
      "gf": 58,
      "ga": 50,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Nottingham Forest F.C."
     },
     {
@@ -5515,6 +5949,7 @@
      "gf": 57,
      "ga": 51,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Millwall F.C."
     },
     {
@@ -5527,6 +5962,7 @@
      "gf": 59,
      "ga": 54,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Preston North End F.C."
     },
     {
@@ -5539,6 +5975,7 @@
      "gf": 62,
      "ga": 64,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Derby County F.C."
     },
     {
@@ -5551,6 +5988,7 @@
      "gf": 66,
      "ga": 63,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Blackburn Rovers F.C."
     },
     {
@@ -5563,6 +6001,7 @@
      "gf": 60,
      "ga": 65,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Bristol City F.C."
     },
     {
@@ -5575,6 +6014,7 @@
      "gf": 67,
      "ga": 76,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Queens Park Rangers F.C."
     },
     {
@@ -5587,6 +6027,7 @@
      "gf": 59,
      "ga": 58,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Reading F.C."
     },
     {
@@ -5599,6 +6040,7 @@
      "gf": 62,
      "ga": 68,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Stoke City F.C."
     },
     {
@@ -5611,6 +6053,7 @@
      "gf": 58,
      "ga": 66,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Sheffield Wednesday F.C."
     },
     {
@@ -5623,6 +6066,7 @@
      "gf": 48,
      "ga": 61,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Middlesbrough F.C."
     },
     {
@@ -5635,6 +6079,7 @@
      "gf": 52,
      "ga": 70,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Huddersfield Town A.F.C."
     },
     {
@@ -5647,6 +6092,7 @@
      "gf": 54,
      "ga": 82,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Luton Town F.C."
     },
     {
@@ -5659,6 +6105,7 @@
      "gf": 54,
      "ga": 75,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Birmingham City F.C."
     },
     {
@@ -5671,6 +6118,7 @@
      "gf": 49,
      "ga": 69,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Barnsley F.C."
     },
     {
@@ -5683,6 +6131,7 @@
      "gf": 50,
      "ga": 65,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Charlton Athletic F.C."
     },
     {
@@ -5695,6 +6144,7 @@
      "gf": 57,
      "ga": 56,
      "adjust": -12,
+     "adjustParam": "adjust_points",
      "club": "Wigan Athletic F.C."
     },
     {
@@ -5707,6 +6157,7 @@
      "gf": 57,
      "ga": 87,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Hull City A.F.C."
     }
    ],
@@ -5739,6 +6190,7 @@
      "gf": 75,
      "ga": 36,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Norwich City F.C."
     },
     {
@@ -5751,6 +6203,7 @@
      "gf": 63,
      "ga": 30,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Watford F.C."
     },
     {
@@ -5763,6 +6216,7 @@
      "gf": 79,
      "ga": 42,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Brentford F.C."
     },
     {
@@ -5775,6 +6229,7 @@
      "gf": 56,
      "ga": 39,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Swansea City A.F.C."
     },
     {
@@ -5787,6 +6242,7 @@
      "gf": 58,
      "ga": 50,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Barnsley F.C."
     },
     {
@@ -5799,6 +6255,7 @@
      "gf": 73,
      "ga": 46,
      "adjust": 0,
+     "adjustParam": null,
      "club": "AFC Bournemouth"
     },
     {
@@ -5811,6 +6268,7 @@
      "gf": 62,
      "ga": 54,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Reading F.C."
     },
     {
@@ -5823,6 +6281,7 @@
      "gf": 66,
      "ga": 49,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Cardiff City F.C."
     },
     {
@@ -5835,6 +6294,7 @@
      "gf": 57,
      "ga": 55,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Queens Park Rangers F.C."
     },
     {
@@ -5847,6 +6307,7 @@
      "gf": 55,
      "ga": 53,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Middlesbrough F.C."
     },
     {
@@ -5859,6 +6320,7 @@
      "gf": 47,
      "ga": 52,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Millwall F.C."
     },
     {
@@ -5871,6 +6333,7 @@
      "gf": 41,
      "ga": 52,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Luton Town F.C."
     },
     {
@@ -5883,6 +6346,7 @@
      "gf": 49,
      "ga": 56,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Preston North End F.C."
     },
     {
@@ -5895,6 +6359,7 @@
      "gf": 50,
      "ga": 52,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Stoke City F.C."
     },
     {
@@ -5907,6 +6372,7 @@
      "gf": 65,
      "ga": 54,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Blackburn Rovers F.C."
     },
     {
@@ -5919,6 +6385,7 @@
      "gf": 49,
      "ga": 61,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Coventry City F.C."
     },
     {
@@ -5931,6 +6398,7 @@
      "gf": 37,
      "ga": 45,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Nottingham Forest F.C."
     },
     {
@@ -5943,6 +6411,7 @@
      "gf": 37,
      "ga": 61,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Birmingham City F.C."
     },
     {
@@ -5955,6 +6424,7 @@
      "gf": 46,
      "ga": 68,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Bristol City F.C."
     },
     {
@@ -5967,6 +6437,7 @@
      "gf": 50,
      "ga": 71,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Huddersfield Town A.F.C."
     },
     {
@@ -5979,6 +6450,7 @@
      "gf": 36,
      "ga": 58,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Derby County F.C."
     },
     {
@@ -5991,6 +6463,7 @@
      "gf": 39,
      "ga": 69,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Wycombe Wanderers F.C."
     },
     {
@@ -6003,6 +6476,7 @@
      "gf": 44,
      "ga": 60,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Rotherham United F.C."
     },
     {
@@ -6015,6 +6489,7 @@
      "gf": 40,
      "ga": 61,
      "adjust": -6,
+     "adjustParam": "adjust_points",
      "club": "Sheffield Wednesday F.C."
     }
    ],
@@ -6053,6 +6528,7 @@
      "gf": 106,
      "ga": 43,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Fulham F.C."
     },
     {
@@ -6065,6 +6541,7 @@
      "gf": 74,
      "ga": 39,
      "adjust": 0,
+     "adjustParam": null,
      "club": "AFC Bournemouth"
     },
     {
@@ -6077,6 +6554,7 @@
      "gf": 64,
      "ga": 47,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Huddersfield Town A.F.C."
     },
     {
@@ -6089,6 +6567,7 @@
      "gf": 73,
      "ga": 40,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Nottingham Forest F.C."
     },
     {
@@ -6101,6 +6580,7 @@
      "gf": 63,
      "ga": 45,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Sheffield United F.C."
     },
     {
@@ -6113,6 +6593,7 @@
      "gf": 63,
      "ga": 55,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Luton Town F.C."
     },
     {
@@ -6125,6 +6606,7 @@
      "gf": 59,
      "ga": 50,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Middlesbrough F.C."
     },
     {
@@ -6137,6 +6619,7 @@
      "gf": 59,
      "ga": 50,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Blackburn Rovers F.C."
     },
     {
@@ -6149,6 +6632,7 @@
      "gf": 53,
      "ga": 45,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Millwall F.C."
     },
     {
@@ -6161,6 +6645,7 @@
      "gf": 52,
      "ga": 45,
      "adjust": 0,
+     "adjustParam": null,
      "club": "West Bromwich Albion F.C."
     },
     {
@@ -6173,6 +6658,7 @@
      "gf": 60,
      "ga": 59,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Queens Park Rangers F.C."
     },
     {
@@ -6185,6 +6671,7 @@
      "gf": 60,
      "ga": 59,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Coventry City F.C."
     },
     {
@@ -6197,6 +6684,7 @@
      "gf": 52,
      "ga": 56,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Preston North End F.C."
     },
     {
@@ -6209,6 +6697,7 @@
      "gf": 57,
      "ga": 52,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Stoke City F.C."
     },
     {
@@ -6221,6 +6710,7 @@
      "gf": 58,
      "ga": 68,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Swansea City A.F.C."
     },
     {
@@ -6233,6 +6723,7 @@
      "gf": 54,
      "ga": 58,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Blackpool F.C."
     },
     {
@@ -6245,6 +6736,7 @@
      "gf": 62,
      "ga": 77,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Bristol City F.C."
     },
     {
@@ -6257,6 +6749,7 @@
      "gf": 50,
      "ga": 68,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Cardiff City F.C."
     },
     {
@@ -6269,6 +6762,7 @@
      "gf": 41,
      "ga": 54,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Hull City A.F.C."
     },
     {
@@ -6281,6 +6775,7 @@
      "gf": 50,
      "ga": 75,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Birmingham City F.C."
     },
     {
@@ -6293,6 +6788,7 @@
      "gf": 54,
      "ga": 87,
      "adjust": -6,
+     "adjustParam": "adjust_points",
      "club": "Reading F.C."
     },
     {
@@ -6305,6 +6801,7 @@
      "gf": 43,
      "ga": 87,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Peterborough United F.C."
     },
     {
@@ -6317,6 +6814,7 @@
      "gf": 45,
      "ga": 53,
      "adjust": -21,
+     "adjustParam": "adjust_points",
      "club": "Derby County F.C."
     },
     {
@@ -6329,6 +6827,7 @@
      "gf": 33,
      "ga": 73,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Barnsley F.C."
     }
    ],
@@ -6367,6 +6866,7 @@
      "gf": 87,
      "ga": 35,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Burnley F.C."
     },
     {
@@ -6379,6 +6879,7 @@
      "gf": 73,
      "ga": 39,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Sheffield United F.C."
     },
     {
@@ -6391,6 +6892,7 @@
      "gf": 57,
      "ga": 39,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Luton Town F.C."
     },
     {
@@ -6403,6 +6905,7 @@
      "gf": 84,
      "ga": 56,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Middlesbrough F.C."
     },
     {
@@ -6415,6 +6918,7 @@
      "gf": 58,
      "ga": 46,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Coventry City F.C."
     },
     {
@@ -6427,6 +6931,7 @@
      "gf": 68,
      "ga": 55,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Sunderland A.F.C."
     },
     {
@@ -6439,6 +6944,7 @@
      "gf": 52,
      "ga": 54,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Blackburn Rovers F.C."
     },
     {
@@ -6451,6 +6957,7 @@
      "gf": 57,
      "ga": 50,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Millwall F.C."
     },
     {
@@ -6463,6 +6970,7 @@
      "gf": 59,
      "ga": 53,
      "adjust": 0,
+     "adjustParam": null,
      "club": "West Bromwich Albion F.C."
     },
     {
@@ -6475,6 +6983,7 @@
      "gf": 68,
      "ga": 64,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Swansea City A.F.C."
     },
     {
@@ -6487,6 +6996,7 @@
      "gf": 56,
      "ga": 53,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Watford F.C."
     },
     {
@@ -6499,6 +7009,7 @@
      "gf": 45,
      "ga": 59,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Preston North End F.C."
     },
     {
@@ -6511,6 +7022,7 @@
      "gf": 57,
      "ga": 54,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Norwich City F.C."
     },
     {
@@ -6523,6 +7035,7 @@
      "gf": 55,
      "ga": 56,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Bristol City F.C."
     },
     {
@@ -6535,6 +7048,7 @@
      "gf": 51,
      "ga": 61,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Hull City A.F.C."
     },
     {
@@ -6547,6 +7061,7 @@
      "gf": 55,
      "ga": 54,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Stoke City F.C."
     },
     {
@@ -6559,6 +7074,7 @@
      "gf": 47,
      "ga": 58,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Birmingham City F.C."
     },
     {
@@ -6571,6 +7087,7 @@
      "gf": 47,
      "ga": 62,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Huddersfield Town A.F.C."
     },
     {
@@ -6583,6 +7100,7 @@
      "gf": 49,
      "ga": 60,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Rotherham United F.C."
     },
     {
@@ -6595,6 +7113,7 @@
      "gf": 44,
      "ga": 71,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Queens Park Rangers F.C."
     },
     {
@@ -6607,6 +7126,7 @@
      "gf": 41,
      "ga": 58,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Cardiff City F.C."
     },
     {
@@ -6619,6 +7139,7 @@
      "gf": 46,
      "ga": 68,
      "adjust": -6,
+     "adjustParam": "adjust_points",
      "club": "Reading F.C."
     },
     {
@@ -6631,6 +7152,7 @@
      "gf": 48,
      "ga": 72,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Blackpool F.C."
     },
     {
@@ -6643,6 +7165,7 @@
      "gf": 38,
      "ga": 65,
      "adjust": -6,
+     "adjustParam": "adjust_points",
      "club": "Wigan Athletic F.C."
     }
    ],
@@ -6668,6 +7191,7 @@
      "gf": 89,
      "ga": 41,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Leicester City F.C."
     },
     {
@@ -6680,6 +7204,7 @@
      "gf": 92,
      "ga": 57,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Ipswich Town F.C."
     },
     {
@@ -6692,6 +7217,7 @@
      "gf": 81,
      "ga": 43,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Leeds United F.C."
     },
     {
@@ -6704,6 +7230,7 @@
      "gf": 87,
      "ga": 63,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Southampton F.C."
     },
     {
@@ -6716,6 +7243,7 @@
      "gf": 70,
      "ga": 47,
      "adjust": 0,
+     "adjustParam": null,
      "club": "West Bromwich Albion F.C."
     },
     {
@@ -6728,6 +7256,7 @@
      "gf": 79,
      "ga": 64,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Norwich City F.C."
     },
     {
@@ -6740,6 +7269,7 @@
      "gf": 68,
      "ga": 60,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Hull City A.F.C."
     },
     {
@@ -6752,6 +7282,7 @@
      "gf": 71,
      "ga": 62,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Middlesbrough F.C."
     },
     {
@@ -6764,6 +7295,7 @@
      "gf": 70,
      "ga": 59,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Coventry City F.C."
     },
     {
@@ -6776,6 +7308,7 @@
      "gf": 56,
      "ga": 67,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Preston North End F.C."
     },
     {
@@ -6788,6 +7321,7 @@
      "gf": 53,
      "ga": 51,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Bristol City F.C."
     },
     {
@@ -6800,6 +7334,7 @@
      "gf": 53,
      "ga": 70,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Cardiff City F.C."
     },
     {
@@ -6812,6 +7347,7 @@
      "gf": 45,
      "ga": 55,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Millwall F.C."
     },
     {
@@ -6824,6 +7360,7 @@
      "gf": 59,
      "ga": 65,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Swansea City A.F.C."
     },
     {
@@ -6836,6 +7373,7 @@
      "gf": 61,
      "ga": 61,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Watford F.C."
     },
     {
@@ -6848,6 +7386,7 @@
      "gf": 52,
      "ga": 54,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Sunderland A.F.C."
     },
     {
@@ -6860,6 +7399,7 @@
      "gf": 49,
      "ga": 60,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Stoke City F.C."
     },
     {
@@ -6872,6 +7412,7 @@
      "gf": 47,
      "ga": 58,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Queens Park Rangers F.C."
     },
     {
@@ -6884,6 +7425,7 @@
      "gf": 60,
      "ga": 74,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Blackburn Rovers F.C."
     },
     {
@@ -6896,6 +7438,7 @@
      "gf": 44,
      "ga": 68,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Sheffield Wednesday F.C."
     },
     {
@@ -6908,6 +7451,7 @@
      "gf": 59,
      "ga": 70,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Plymouth Argyle F.C."
     },
     {
@@ -6920,6 +7464,7 @@
      "gf": 50,
      "ga": 65,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Birmingham City F.C."
     },
     {
@@ -6932,6 +7477,7 @@
      "gf": 48,
      "ga": 77,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Huddersfield Town A.F.C."
     },
     {
@@ -6944,6 +7490,7 @@
      "gf": 37,
      "ga": 89,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Rotherham United F.C."
     }
    ],
@@ -6976,6 +7523,7 @@
      "gf": 95,
      "ga": 30,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Leeds United F.C."
     },
     {
@@ -6988,6 +7536,7 @@
      "gf": 69,
      "ga": 16,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Burnley F.C."
     },
     {
@@ -7000,6 +7549,7 @@
      "gf": 63,
      "ga": 36,
      "adjust": -2,
+     "adjustParam": "adjust_points",
      "club": "Sheffield United F.C."
     },
     {
@@ -7012,6 +7562,7 @@
      "gf": 58,
      "ga": 44,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Sunderland A.F.C."
     },
     {
@@ -7024,6 +7575,7 @@
      "gf": 64,
      "ga": 58,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Coventry City F.C."
     },
     {
@@ -7036,6 +7588,7 @@
      "gf": 59,
      "ga": 55,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Bristol City F.C."
     },
     {
@@ -7048,6 +7601,7 @@
      "gf": 53,
      "ga": 48,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Blackburn Rovers F.C."
     },
     {
@@ -7060,6 +7614,7 @@
      "gf": 47,
      "ga": 49,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Millwall F.C."
     },
     {
@@ -7072,6 +7627,7 @@
      "gf": 57,
      "ga": 47,
      "adjust": 0,
+     "adjustParam": null,
      "club": "West Bromwich Albion F.C."
     },
     {
@@ -7084,6 +7640,7 @@
      "gf": 64,
      "ga": 56,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Middlesbrough F.C."
     },
     {
@@ -7096,6 +7653,7 @@
      "gf": 51,
      "ga": 56,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Swansea City A.F.C."
     },
     {
@@ -7108,6 +7666,7 @@
      "gf": 60,
      "ga": 69,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Sheffield Wednesday F.C."
     },
     {
@@ -7120,6 +7679,7 @@
      "gf": 71,
      "ga": 68,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Norwich City F.C."
     },
     {
@@ -7132,6 +7692,7 @@
      "gf": 53,
      "ga": 61,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Watford F.C."
     },
     {
@@ -7144,6 +7705,7 @@
      "gf": 53,
      "ga": 63,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Queens Park Rangers F.C."
     },
     {
@@ -7156,6 +7718,7 @@
      "gf": 58,
      "ga": 71,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Portsmouth F.C."
     },
     {
@@ -7168,6 +7731,7 @@
      "gf": 49,
      "ga": 65,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Oxford United F.C."
     },
     {
@@ -7180,6 +7744,7 @@
      "gf": 45,
      "ga": 62,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Stoke City F.C."
     },
     {
@@ -7192,6 +7757,7 @@
      "gf": 48,
      "ga": 56,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Derby County F.C."
     },
     {
@@ -7204,6 +7770,7 @@
      "gf": 48,
      "ga": 59,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Preston North End F.C."
     },
     {
@@ -7216,6 +7783,7 @@
      "gf": 44,
      "ga": 54,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Hull City A.F.C."
     },
     {
@@ -7228,6 +7796,7 @@
      "gf": 45,
      "ga": 69,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Luton Town F.C."
     },
     {
@@ -7240,6 +7809,7 @@
      "gf": 51,
      "ga": 88,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Plymouth Argyle F.C."
     },
     {
@@ -7252,6 +7822,7 @@
      "gf": 48,
      "ga": 73,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Cardiff City F.C."
     }
    ],
@@ -7296,6 +7867,7 @@
      "gf": 97,
      "ga": 45,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Coventry City F.C."
     },
     {
@@ -7308,6 +7880,7 @@
      "gf": 80,
      "ga": 47,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Ipswich Town F.C."
     },
     {
@@ -7320,6 +7893,7 @@
      "gf": 64,
      "ga": 49,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Millwall F.C."
     },
     {
@@ -7332,6 +7906,7 @@
      "gf": 82,
      "ga": 56,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Southampton F.C."
     },
     {
@@ -7344,6 +7919,7 @@
      "gf": 72,
      "ga": 47,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Middlesbrough F.C."
     },
     {
@@ -7356,6 +7932,7 @@
      "gf": 70,
      "ga": 66,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Hull City A.F.C."
     },
     {
@@ -7368,6 +7945,7 @@
      "gf": 69,
      "ga": 65,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Wrexham A.F.C."
     },
     {
@@ -7380,6 +7958,7 @@
      "gf": 67,
      "ga": 59,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Derby County F.C."
     },
     {
@@ -7392,6 +7971,7 @@
      "gf": 63,
      "ga": 56,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Norwich City F.C."
     },
     {
@@ -7404,6 +7984,7 @@
      "gf": 57,
      "ga": 56,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Birmingham City F.C."
     },
     {
@@ -7416,6 +7997,7 @@
      "gf": 57,
      "ga": 59,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Swansea City A.F.C."
     },
     {
@@ -7428,6 +8010,7 @@
      "gf": 59,
      "ga": 59,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Bristol City F.C."
     },
     {
@@ -7440,6 +8023,7 @@
      "gf": 66,
      "ga": 66,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Sheffield United F.C."
     },
     {
@@ -7452,6 +8036,7 @@
      "gf": 55,
      "ga": 62,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Preston North End F.C."
     },
     {
@@ -7464,6 +8049,7 @@
      "gf": 61,
      "ga": 73,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Queens Park Rangers F.C."
     },
     {
@@ -7476,6 +8062,7 @@
      "gf": 53,
      "ga": 65,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Watford F.C."
     },
     {
@@ -7488,6 +8075,7 @@
      "gf": 51,
      "ga": 56,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Stoke City F.C."
     },
     {
@@ -7500,6 +8088,7 @@
      "gf": 49,
      "ga": 64,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Portsmouth F.C."
     },
     {
@@ -7512,6 +8101,7 @@
      "gf": 44,
      "ga": 58,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Charlton Athletic F.C."
     },
     {
@@ -7524,6 +8114,7 @@
      "gf": 42,
      "ga": 56,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Blackburn Rovers F.C."
     },
     {
@@ -7536,6 +8127,7 @@
      "gf": 48,
      "ga": 58,
      "adjust": -2,
+     "adjustParam": "adjust_points",
      "club": "West Bromwich Albion F.C."
     },
     {
@@ -7548,6 +8140,7 @@
      "gf": 45,
      "ga": 59,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Oxford United F.C."
     },
     {
@@ -7560,6 +8153,7 @@
      "gf": 58,
      "ga": 68,
      "adjust": -6,
+     "adjustParam": "adjust_points",
      "club": "Leicester City F.C."
     },
     {
@@ -7572,6 +8166,7 @@
      "gf": 29,
      "ga": 89,
      "adjust": -18,
+     "adjustParam": "adjust_points",
      "club": "Sheffield Wednesday F.C."
     }
    ],
@@ -7604,6 +8199,7 @@
      "gf": null,
      "ga": null,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Birmingham City F.C."
     },
     {
@@ -7616,6 +8212,7 @@
      "gf": null,
      "ga": null,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Blackburn Rovers F.C."
     },
     {
@@ -7628,6 +8225,7 @@
      "gf": null,
      "ga": null,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Bolton Wanderers F.C."
     },
     {
@@ -7640,6 +8238,7 @@
      "gf": null,
      "ga": null,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Bristol City F.C."
     },
     {
@@ -7652,6 +8251,7 @@
      "gf": null,
      "ga": null,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Burnley F.C."
     },
     {
@@ -7664,6 +8264,7 @@
      "gf": null,
      "ga": null,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Cardiff City F.C."
     },
     {
@@ -7676,6 +8277,7 @@
      "gf": null,
      "ga": null,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Charlton Athletic F.C."
     },
     {
@@ -7688,6 +8290,7 @@
      "gf": null,
      "ga": null,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Derby County F.C."
     },
     {
@@ -7700,6 +8303,7 @@
      "gf": null,
      "ga": null,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Lincoln City F.C."
     },
     {
@@ -7712,6 +8316,7 @@
      "gf": null,
      "ga": null,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Norwich City F.C."
     },
     {
@@ -7724,6 +8329,7 @@
      "gf": null,
      "ga": null,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Middlesbrough F.C."
     },
     {
@@ -7736,6 +8342,7 @@
      "gf": null,
      "ga": null,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Millwall F.C."
     },
     {
@@ -7748,6 +8355,7 @@
      "gf": null,
      "ga": null,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Portsmouth F.C."
     },
     {
@@ -7760,6 +8368,7 @@
      "gf": null,
      "ga": null,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Preston North End F.C."
     },
     {
@@ -7772,6 +8381,7 @@
      "gf": null,
      "ga": null,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Queens Park Rangers F.C."
     },
     {
@@ -7784,6 +8394,7 @@
      "gf": null,
      "ga": null,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Sheffield United F.C."
     },
     {
@@ -7796,6 +8407,7 @@
      "gf": null,
      "ga": null,
      "adjust": -4,
+     "adjustParam": "adjust_points",
      "club": "Southampton F.C."
     },
     {
@@ -7808,6 +8420,7 @@
      "gf": null,
      "ga": null,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Stoke City F.C."
     },
     {
@@ -7820,6 +8433,7 @@
      "gf": null,
      "ga": null,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Swansea City A.F.C."
     },
     {
@@ -7832,6 +8446,7 @@
      "gf": null,
      "ga": null,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Watford F.C."
     },
     {
@@ -7844,6 +8459,7 @@
      "gf": null,
      "ga": null,
      "adjust": 0,
+     "adjustParam": null,
      "club": "West Bromwich Albion F.C."
     },
     {
@@ -7856,6 +8472,7 @@
      "gf": null,
      "ga": null,
      "adjust": 0,
+     "adjustParam": null,
      "club": "West Ham United F.C."
     },
     {
@@ -7868,6 +8485,7 @@
      "gf": null,
      "ga": null,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Wolverhampton Wanderers F.C."
     },
     {
@@ -7880,6 +8498,7 @@
      "gf": null,
      "ga": null,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Wrexham A.F.C."
     }
    ],
@@ -7930,6 +8549,7 @@
      "gf": 71,
      "ga": 24,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Juventus FC"
     },
     {
@@ -7942,6 +8562,7 @@
      "gf": 73,
      "ga": 36,
      "adjust": 0,
+     "adjustParam": null,
      "club": "SSC Napoli",
      "matchedVia": "Wikidata Q2641 (enwiki \"SSC Napoli\", same title up to punctuation as \"S.S.C. Napoli\")"
     },
@@ -7955,6 +8576,7 @@
      "gf": 67,
      "ga": 39,
      "adjust": 0,
+     "adjustParam": null,
      "club": "AC Milan",
      "matchedVia": "Wikidata Q1543 (enwiki \"AC Milan\", same title up to punctuation as \"A.C. Milan\")"
     },
@@ -7968,6 +8590,7 @@
      "gf": 72,
      "ga": 44,
      "adjust": 0,
+     "adjustParam": null,
      "club": "ACF Fiorentina"
     },
     {
@@ -7980,6 +8603,7 @@
      "gf": 59,
      "ga": 45,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Udinese Calcio"
     },
     {
@@ -7992,6 +8616,7 @@
      "gf": 71,
      "ga": 56,
      "adjust": 0,
+     "adjustParam": null,
      "club": "AS Roma",
      "matchedVia": "Wikidata Q2739 (enwiki \"AS Roma\", same title up to punctuation as \"A.S. Roma\")"
     },
@@ -8005,6 +8630,7 @@
      "gf": 51,
      "ga": 42,
      "adjust": 0,
+     "adjustParam": null,
      "club": "SS Lazio",
      "matchedVia": "Wikidata Q2609 (enwiki \"SS Lazio\", same title up to punctuation as \"S.S. Lazio\")"
     },
@@ -8018,6 +8644,7 @@
      "gf": 50,
      "ga": 46,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Calcio Catania"
     },
     {
@@ -8030,6 +8657,7 @@
      "gf": 55,
      "ga": 57,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Inter Milan"
     },
     {
@@ -8042,6 +8670,7 @@
      "gf": 45,
      "ga": 46,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Parma FC",
      "matchedVia": "same title up to punctuation (\"Parma F.C.\")"
     },
@@ -8055,6 +8684,7 @@
      "gf": 43,
      "ga": 55,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Cagliari Calcio"
     },
     {
@@ -8067,6 +8697,7 @@
      "gf": 37,
      "ga": 52,
      "adjust": 0,
+     "adjustParam": null,
      "club": "AC ChievoVerona",
      "matchedVia": "Wikidata Q2037 (enwiki \"AC ChievoVerona\", same title up to punctuation as \"A.C. ChievoVerona\")"
     },
@@ -8080,6 +8711,7 @@
      "gf": 46,
      "ga": 52,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Bologna FC 1909",
      "matchedVia": "Wikidata Q1893 (enwiki \"Bologna FC 1909\", same title up to punctuation as \"Bologna F.C. 1909\")"
     },
@@ -8093,6 +8725,7 @@
      "gf": 43,
      "ga": 51,
      "adjust": -1,
+     "adjustParam": "adjust_points",
      "club": "UC Sampdoria",
      "matchedVia": "Wikidata Q1457 (enwiki \"UC Sampdoria\", same title up to punctuation as \"U.C. Sampdoria\")"
     },
@@ -8106,6 +8739,7 @@
      "gf": 39,
      "ga": 56,
      "adjust": -2,
+     "adjustParam": "adjust_points",
      "club": "Atalanta BC",
      "matchedVia": "Wikidata Q1886 (enwiki \"Atalanta BC\", same title up to punctuation as \"Atalanta B.C.\")"
     },
@@ -8119,6 +8753,7 @@
      "gf": 46,
      "ga": 55,
      "adjust": -1,
+     "adjustParam": "adjust_points",
      "club": "Torino F.C."
     },
     {
@@ -8131,6 +8766,7 @@
      "gf": 38,
      "ga": 52,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Genoa CFC",
      "matchedVia": "Wikidata Q2074 (enwiki \"Genoa CFC\", same title up to punctuation as \"Genoa C.F.C.\")"
     },
@@ -8144,6 +8780,7 @@
      "gf": 34,
      "ga": 54,
      "adjust": 0,
+     "adjustParam": null,
      "club": "US Città di Palermo",
      "matchedVia": "same title up to punctuation (\"U.S. Città di Palermo\")"
     },
@@ -8157,6 +8794,7 @@
      "gf": 36,
      "ga": 57,
      "adjust": -6,
+     "adjustParam": "adjust_points",
      "club": "S.S. Robur Siena"
     },
     {
@@ -8169,6 +8807,7 @@
      "gf": 27,
      "ga": 84,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Delfino Pescara 1936"
     }
    ],
@@ -8194,6 +8833,7 @@
      "gf": 80,
      "ga": 23,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Juventus FC"
     },
     {
@@ -8206,6 +8846,7 @@
      "gf": 72,
      "ga": 25,
      "adjust": 0,
+     "adjustParam": null,
      "club": "AS Roma",
      "matchedVia": "Wikidata Q2739 (enwiki \"AS Roma\", same title up to punctuation as \"A.S. Roma\")"
     },
@@ -8219,6 +8860,7 @@
      "gf": 77,
      "ga": 39,
      "adjust": 0,
+     "adjustParam": null,
      "club": "SSC Napoli",
      "matchedVia": "Wikidata Q2641 (enwiki \"SSC Napoli\", same title up to punctuation as \"S.S.C. Napoli\")"
     },
@@ -8232,6 +8874,7 @@
      "gf": 65,
      "ga": 44,
      "adjust": 0,
+     "adjustParam": null,
      "club": "ACF Fiorentina"
     },
     {
@@ -8244,6 +8887,7 @@
      "gf": 62,
      "ga": 39,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Inter Milan"
     },
     {
@@ -8256,6 +8900,7 @@
      "gf": 58,
      "ga": 46,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Parma FC",
      "matchedVia": "Wikidata Q2693 (enwiki \"Parma Calcio 1913\")"
     },
@@ -8269,6 +8914,7 @@
      "gf": 58,
      "ga": 48,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Torino F.C."
     },
     {
@@ -8281,6 +8927,7 @@
      "gf": 57,
      "ga": 49,
      "adjust": 0,
+     "adjustParam": null,
      "club": "AC Milan",
      "matchedVia": "Wikidata Q1543 (enwiki \"AC Milan\", same title up to punctuation as \"A.C. Milan\")"
     },
@@ -8294,6 +8941,7 @@
      "gf": 54,
      "ga": 54,
      "adjust": 0,
+     "adjustParam": null,
      "club": "SS Lazio",
      "matchedVia": "Wikidata Q2609 (enwiki \"SS Lazio\", same title up to punctuation as \"S.S. Lazio\")"
     },
@@ -8307,6 +8955,7 @@
      "gf": 62,
      "ga": 68,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Hellas Verona F.C."
     },
     {
@@ -8319,6 +8968,7 @@
      "gf": 43,
      "ga": 51,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Atalanta BC",
      "matchedVia": "Wikidata Q1886 (enwiki \"Atalanta BC\", same title up to punctuation as \"Atalanta B.C.\")"
     },
@@ -8332,6 +8982,7 @@
      "gf": 48,
      "ga": 62,
      "adjust": 0,
+     "adjustParam": null,
      "club": "UC Sampdoria",
      "matchedVia": "Wikidata Q1457 (enwiki \"UC Sampdoria\", same title up to punctuation as \"U.C. Sampdoria\")"
     },
@@ -8345,6 +8996,7 @@
      "gf": 46,
      "ga": 57,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Udinese Calcio"
     },
     {
@@ -8357,6 +9009,7 @@
      "gf": 41,
      "ga": 50,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Genoa CFC",
      "matchedVia": "Wikidata Q2074 (enwiki \"Genoa CFC\", same title up to punctuation as \"Genoa C.F.C.\")"
     },
@@ -8370,6 +9023,7 @@
      "gf": 34,
      "ga": 53,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Cagliari Calcio"
     },
     {
@@ -8382,6 +9036,7 @@
      "gf": 34,
      "ga": 54,
      "adjust": 0,
+     "adjustParam": null,
      "club": "AC ChievoVerona",
      "matchedVia": "Wikidata Q2037 (enwiki \"AC ChievoVerona\", same title up to punctuation as \"A.C. ChievoVerona\")"
     },
@@ -8395,6 +9050,7 @@
      "gf": 43,
      "ga": 72,
      "adjust": 0,
+     "adjustParam": null,
      "club": "U.S. Sassuolo Calcio"
     },
     {
@@ -8407,6 +9063,7 @@
      "gf": 34,
      "ga": 66,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Calcio Catania"
     },
     {
@@ -8419,6 +9076,7 @@
      "gf": 28,
      "ga": 58,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Bologna FC 1909",
      "matchedVia": "Wikidata Q1893 (enwiki \"Bologna FC 1909\", same title up to punctuation as \"Bologna F.C. 1909\")"
     },
@@ -8432,6 +9090,7 @@
      "gf": 39,
      "ga": 77,
      "adjust": 0,
+     "adjustParam": null,
      "club": "U.S. Livorno 1915"
     }
    ],
@@ -8464,6 +9123,7 @@
      "gf": 72,
      "ga": 24,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Juventus FC"
     },
     {
@@ -8476,6 +9136,7 @@
      "gf": 54,
      "ga": 31,
      "adjust": 0,
+     "adjustParam": null,
      "club": "AS Roma",
      "matchedVia": "Wikidata Q2739 (enwiki \"AS Roma\", same title up to punctuation as \"A.S. Roma\")"
     },
@@ -8489,6 +9150,7 @@
      "gf": 71,
      "ga": 38,
      "adjust": 0,
+     "adjustParam": null,
      "club": "SS Lazio",
      "matchedVia": "Wikidata Q2609 (enwiki \"SS Lazio\", same title up to punctuation as \"S.S. Lazio\")"
     },
@@ -8502,6 +9164,7 @@
      "gf": 61,
      "ga": 46,
      "adjust": 0,
+     "adjustParam": null,
      "club": "ACF Fiorentina"
     },
     {
@@ -8514,6 +9177,7 @@
      "gf": 70,
      "ga": 54,
      "adjust": 0,
+     "adjustParam": null,
      "club": "SSC Napoli",
      "matchedVia": "Wikidata Q2641 (enwiki \"SSC Napoli\", same title up to punctuation as \"S.S.C. Napoli\")"
     },
@@ -8527,6 +9191,7 @@
      "gf": 62,
      "ga": 47,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Genoa CFC",
      "matchedVia": "Wikidata Q2074 (enwiki \"Genoa CFC\", same title up to punctuation as \"Genoa C.F.C.\")"
     },
@@ -8540,6 +9205,7 @@
      "gf": 48,
      "ga": 42,
      "adjust": 0,
+     "adjustParam": null,
      "club": "UC Sampdoria",
      "matchedVia": "Wikidata Q1457 (enwiki \"UC Sampdoria\", same title up to punctuation as \"U.C. Sampdoria\")"
     },
@@ -8553,6 +9219,7 @@
      "gf": 59,
      "ga": 48,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Inter Milan"
     },
     {
@@ -8565,6 +9232,7 @@
      "gf": 48,
      "ga": 45,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Torino F.C."
     },
     {
@@ -8577,6 +9245,7 @@
      "gf": 56,
      "ga": 50,
      "adjust": 0,
+     "adjustParam": null,
      "club": "AC Milan",
      "matchedVia": "Wikidata Q1543 (enwiki \"AC Milan\", same title up to punctuation as \"A.C. Milan\")"
     },
@@ -8590,6 +9259,7 @@
      "gf": 53,
      "ga": 55,
      "adjust": 0,
+     "adjustParam": null,
      "club": "US Città di Palermo",
      "matchedVia": "same title up to punctuation (\"U.S. Città di Palermo\")"
     },
@@ -8603,6 +9273,7 @@
      "gf": 49,
      "ga": 57,
      "adjust": 0,
+     "adjustParam": null,
      "club": "U.S. Sassuolo Calcio"
     },
     {
@@ -8615,6 +9286,7 @@
      "gf": 49,
      "ga": 65,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Hellas Verona F.C."
     },
     {
@@ -8627,6 +9299,7 @@
      "gf": 28,
      "ga": 41,
      "adjust": 0,
+     "adjustParam": null,
      "club": "AC ChievoVerona",
      "matchedVia": "Wikidata Q2037 (enwiki \"AC ChievoVerona\", same title up to punctuation as \"A.C. ChievoVerona\")"
     },
@@ -8640,6 +9313,7 @@
      "gf": 46,
      "ga": 52,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Empoli F.C."
     },
     {
@@ -8652,6 +9326,7 @@
      "gf": 43,
      "ga": 56,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Udinese Calcio"
     },
     {
@@ -8664,6 +9339,7 @@
      "gf": 38,
      "ga": 57,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Atalanta BC",
      "matchedVia": "Wikidata Q1886 (enwiki \"Atalanta BC\", same title up to punctuation as \"Atalanta B.C.\")"
     },
@@ -8677,6 +9353,7 @@
      "gf": 48,
      "ga": 68,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Cagliari Calcio"
     },
     {
@@ -8689,6 +9366,7 @@
      "gf": 36,
      "ga": 73,
      "adjust": 0,
+     "adjustParam": null,
      "club": "AC Cesena",
      "matchedVia": "Wikidata Q6664 (enwiki \"AC Cesena\", same title up to punctuation as \"A.C. Cesena\")"
     },
@@ -8702,6 +9380,7 @@
      "gf": 33,
      "ga": 75,
      "adjust": -7,
+     "adjustParam": "adjust_points",
      "club": "Parma FC",
      "matchedVia": "same title up to punctuation (\"Parma F.C.\")"
     }
@@ -8728,6 +9407,7 @@
      "gf": 75,
      "ga": 20,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Juventus FC"
     },
     {
@@ -8740,6 +9420,7 @@
      "gf": 80,
      "ga": 32,
      "adjust": 0,
+     "adjustParam": null,
      "club": "SSC Napoli",
      "matchedVia": "Wikidata Q2641 (enwiki \"SSC Napoli\", same title up to punctuation as \"S.S.C. Napoli\")"
     },
@@ -8753,6 +9434,7 @@
      "gf": 83,
      "ga": 41,
      "adjust": 0,
+     "adjustParam": null,
      "club": "AS Roma",
      "matchedVia": "Wikidata Q2739 (enwiki \"AS Roma\", same title up to punctuation as \"A.S. Roma\")"
     },
@@ -8766,6 +9448,7 @@
      "gf": 50,
      "ga": 38,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Inter Milan"
     },
     {
@@ -8778,6 +9461,7 @@
      "gf": 60,
      "ga": 42,
      "adjust": 0,
+     "adjustParam": null,
      "club": "ACF Fiorentina"
     },
     {
@@ -8790,6 +9474,7 @@
      "gf": 49,
      "ga": 40,
      "adjust": 0,
+     "adjustParam": null,
      "club": "U.S. Sassuolo Calcio"
     },
     {
@@ -8802,6 +9487,7 @@
      "gf": 49,
      "ga": 43,
      "adjust": 0,
+     "adjustParam": null,
      "club": "AC Milan",
      "matchedVia": "Wikidata Q1543 (enwiki \"AC Milan\", same title up to punctuation as \"A.C. Milan\")"
     },
@@ -8815,6 +9501,7 @@
      "gf": 52,
      "ga": 52,
      "adjust": 0,
+     "adjustParam": null,
      "club": "SS Lazio",
      "matchedVia": "Wikidata Q2609 (enwiki \"SS Lazio\", same title up to punctuation as \"S.S. Lazio\")"
     },
@@ -8828,6 +9515,7 @@
      "gf": 43,
      "ga": 45,
      "adjust": 0,
+     "adjustParam": null,
      "club": "AC ChievoVerona",
      "matchedVia": "Wikidata Q2037 (enwiki \"AC ChievoVerona\", same title up to punctuation as \"A.C. ChievoVerona\")"
     },
@@ -8841,6 +9529,7 @@
      "gf": 40,
      "ga": 49,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Empoli F.C."
     },
     {
@@ -8853,6 +9542,7 @@
      "gf": 45,
      "ga": 48,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Genoa CFC",
      "matchedVia": "Wikidata Q2074 (enwiki \"Genoa CFC\", same title up to punctuation as \"Genoa C.F.C.\")"
     },
@@ -8866,6 +9556,7 @@
      "gf": 52,
      "ga": 55,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Torino F.C."
     },
     {
@@ -8878,6 +9569,7 @@
      "gf": 41,
      "ga": 47,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Atalanta BC",
      "matchedVia": "Wikidata Q1886 (enwiki \"Atalanta BC\", same title up to punctuation as \"Atalanta B.C.\")"
     },
@@ -8891,6 +9583,7 @@
      "gf": 33,
      "ga": 45,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Bologna FC 1909",
      "matchedVia": "Wikidata Q1893 (enwiki \"Bologna FC 1909\", same title up to punctuation as \"Bologna F.C. 1909\")"
     },
@@ -8904,6 +9597,7 @@
      "gf": 48,
      "ga": 61,
      "adjust": 0,
+     "adjustParam": null,
      "club": "UC Sampdoria",
      "matchedVia": "Wikidata Q1457 (enwiki \"UC Sampdoria\", same title up to punctuation as \"U.C. Sampdoria\")"
     },
@@ -8917,6 +9611,7 @@
      "gf": 38,
      "ga": 65,
      "adjust": 0,
+     "adjustParam": null,
      "club": "US Città di Palermo",
      "matchedVia": "same title up to punctuation (\"U.S. Città di Palermo\")"
     },
@@ -8930,6 +9625,7 @@
      "gf": 35,
      "ga": 60,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Udinese Calcio"
     },
     {
@@ -8942,6 +9638,7 @@
      "gf": 37,
      "ga": 57,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Carpi F.C. 1909"
     },
     {
@@ -8954,6 +9651,7 @@
      "gf": 35,
      "ga": 76,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Frosinone Calcio"
     },
     {
@@ -8966,6 +9664,7 @@
      "gf": 34,
      "ga": 63,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Hellas Verona F.C."
     }
    ],
@@ -8991,6 +9690,7 @@
      "gf": 77,
      "ga": 27,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Juventus FC"
     },
     {
@@ -9003,6 +9703,7 @@
      "gf": 90,
      "ga": 38,
      "adjust": 0,
+     "adjustParam": null,
      "club": "AS Roma",
      "matchedVia": "Wikidata Q2739 (enwiki \"AS Roma\", same title up to punctuation as \"A.S. Roma\")"
     },
@@ -9016,6 +9717,7 @@
      "gf": 94,
      "ga": 39,
      "adjust": 0,
+     "adjustParam": null,
      "club": "SSC Napoli",
      "matchedVia": "Wikidata Q2641 (enwiki \"SSC Napoli\", same title up to punctuation as \"S.S.C. Napoli\")"
     },
@@ -9029,6 +9731,7 @@
      "gf": 62,
      "ga": 41,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Atalanta BC",
      "matchedVia": "Wikidata Q1886 (enwiki \"Atalanta BC\", same title up to punctuation as \"Atalanta B.C.\")"
     },
@@ -9042,6 +9745,7 @@
      "gf": 74,
      "ga": 51,
      "adjust": 0,
+     "adjustParam": null,
      "club": "SS Lazio",
      "matchedVia": "Wikidata Q2609 (enwiki \"SS Lazio\", same title up to punctuation as \"S.S. Lazio\")"
     },
@@ -9055,6 +9759,7 @@
      "gf": 57,
      "ga": 45,
      "adjust": 0,
+     "adjustParam": null,
      "club": "AC Milan",
      "matchedVia": "Wikidata Q1543 (enwiki \"AC Milan\", same title up to punctuation as \"A.C. Milan\")"
     },
@@ -9068,6 +9773,7 @@
      "gf": 72,
      "ga": 49,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Inter Milan"
     },
     {
@@ -9080,6 +9786,7 @@
      "gf": 63,
      "ga": 57,
      "adjust": 0,
+     "adjustParam": null,
      "club": "ACF Fiorentina"
     },
     {
@@ -9092,6 +9799,7 @@
      "gf": 71,
      "ga": 66,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Torino F.C."
     },
     {
@@ -9104,6 +9812,7 @@
      "gf": 49,
      "ga": 55,
      "adjust": 0,
+     "adjustParam": null,
      "club": "UC Sampdoria",
      "matchedVia": "Wikidata Q1457 (enwiki \"UC Sampdoria\", same title up to punctuation as \"U.C. Sampdoria\")"
     },
@@ -9117,6 +9826,7 @@
      "gf": 55,
      "ga": 76,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Cagliari Calcio"
     },
     {
@@ -9129,6 +9839,7 @@
      "gf": 58,
      "ga": 63,
      "adjust": 0,
+     "adjustParam": null,
      "club": "U.S. Sassuolo Calcio"
     },
     {
@@ -9141,6 +9852,7 @@
      "gf": 47,
      "ga": 56,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Udinese Calcio"
     },
     {
@@ -9153,6 +9865,7 @@
      "gf": 43,
      "ga": 61,
      "adjust": 0,
+     "adjustParam": null,
      "club": "AC ChievoVerona",
      "matchedVia": "Wikidata Q2037 (enwiki \"AC ChievoVerona\", same title up to punctuation as \"A.C. ChievoVerona\")"
     },
@@ -9166,6 +9879,7 @@
      "gf": 40,
      "ga": 58,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Bologna FC 1909",
      "matchedVia": "Wikidata Q1893 (enwiki \"Bologna FC 1909\", same title up to punctuation as \"Bologna F.C. 1909\")"
     },
@@ -9179,6 +9893,7 @@
      "gf": 38,
      "ga": 64,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Genoa CFC",
      "matchedVia": "Wikidata Q2074 (enwiki \"Genoa CFC\", same title up to punctuation as \"Genoa C.F.C.\")"
     },
@@ -9192,6 +9907,7 @@
      "gf": 34,
      "ga": 58,
      "adjust": 0,
+     "adjustParam": null,
      "club": "F.C. Crotone"
     },
     {
@@ -9204,6 +9920,7 @@
      "gf": 29,
      "ga": 61,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Empoli F.C."
     },
     {
@@ -9216,6 +9933,7 @@
      "gf": 33,
      "ga": 77,
      "adjust": 0,
+     "adjustParam": null,
      "club": "US Città di Palermo",
      "matchedVia": "Wikidata Q2674 (enwiki \"Palermo FC\", same title up to punctuation as \"Palermo F.C.\")"
     },
@@ -9229,6 +9947,7 @@
      "gf": 37,
      "ga": 81,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Delfino Pescara 1936"
     }
    ],
@@ -9352,6 +10071,7 @@
      "gf": 59,
      "ga": 27,
      "adjust": 0,
+     "adjustParam": null,
      "club": "SSC Napoli"
     },
     {
@@ -9364,6 +10084,7 @@
      "gf": 79,
      "ga": 35,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Inter Milan"
     },
     {
@@ -9376,6 +10097,7 @@
      "gf": 78,
      "ga": 37,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Atalanta BC"
     },
     {
@@ -9388,6 +10110,7 @@
      "gf": 58,
      "ga": 35,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Juventus FC"
     },
     {
@@ -9400,6 +10123,7 @@
      "gf": 56,
      "ga": 35,
      "adjust": 0,
+     "adjustParam": null,
      "club": "AS Roma"
     },
     {
@@ -9412,6 +10136,7 @@
      "gf": 60,
      "ga": 41,
      "adjust": 0,
+     "adjustParam": null,
      "club": "ACF Fiorentina"
     },
     {
@@ -9424,6 +10149,7 @@
      "gf": 61,
      "ga": 49,
      "adjust": 0,
+     "adjustParam": null,
      "club": "SS Lazio"
     },
     {
@@ -9436,6 +10162,7 @@
      "gf": 61,
      "ga": 43,
      "adjust": 0,
+     "adjustParam": null,
      "club": "AC Milan"
     },
     {
@@ -9448,6 +10175,7 @@
      "gf": 57,
      "ga": 47,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Bologna FC 1909"
     },
     {
@@ -9460,6 +10188,7 @@
      "gf": 49,
      "ga": 52,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Como 1907"
     },
     {
@@ -9472,6 +10201,7 @@
      "gf": 39,
      "ga": 45,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Torino F.C.",
      "matchedVia": "Wikidata Q2768 (enwiki \"Torino FC\")"
     },
@@ -9485,6 +10215,7 @@
      "gf": 41,
      "ga": 56,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Udinese Calcio"
     },
     {
@@ -9497,6 +10228,7 @@
      "gf": 37,
      "ga": 49,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Genoa CFC"
     },
     {
@@ -9509,6 +10241,7 @@
      "gf": 34,
      "ga": 66,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Hellas Verona F.C.",
      "matchedVia": "Wikidata Q8639 (enwiki \"Hellas Verona FC\")"
     },
@@ -9522,6 +10255,7 @@
      "gf": 40,
      "ga": 56,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Cagliari Calcio"
     },
     {
@@ -9534,6 +10268,7 @@
      "gf": 44,
      "ga": 58,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Parma FC",
      "matchedVia": "Wikidata Q2693 (enwiki \"Parma Calcio 1913\")"
     },
@@ -9547,6 +10282,7 @@
      "gf": 27,
      "ga": 58,
      "adjust": 0,
+     "adjustParam": null,
      "club": "US Lecce"
     },
     {
@@ -9559,6 +10295,7 @@
      "gf": 33,
      "ga": 59,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Empoli F.C.",
      "matchedVia": "Wikidata Q6703 (enwiki \"Empoli FC\")"
     },
@@ -9572,6 +10309,7 @@
      "gf": 32,
      "ga": 56,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Venezia F.C.",
      "matchedVia": "Wikidata Q501245 (enwiki \"Venezia FC\")"
     },
@@ -9585,6 +10323,7 @@
      "gf": 28,
      "ga": 69,
      "adjust": 0,
+     "adjustParam": null,
      "club": "A.C. Monza",
      "matchedVia": "Wikidata Q289482 (enwiki \"AC Monza\")"
     }
@@ -9625,6 +10364,7 @@
      "gf": null,
      "ga": null,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Atalanta BC"
     },
     {
@@ -9637,6 +10377,7 @@
      "gf": null,
      "ga": null,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Bologna FC 1909"
     },
     {
@@ -9649,6 +10390,7 @@
      "gf": null,
      "ga": null,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Cagliari Calcio"
     },
     {
@@ -9661,6 +10403,7 @@
      "gf": null,
      "ga": null,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Como 1907"
     },
     {
@@ -9673,6 +10416,7 @@
      "gf": null,
      "ga": null,
      "adjust": 0,
+     "adjustParam": null,
      "club": "ACF Fiorentina"
     },
     {
@@ -9685,6 +10429,7 @@
      "gf": null,
      "ga": null,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Frosinone Calcio"
     },
     {
@@ -9697,6 +10442,7 @@
      "gf": null,
      "ga": null,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Genoa CFC"
     },
     {
@@ -9709,6 +10455,7 @@
      "gf": null,
      "ga": null,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Inter Milan"
     },
     {
@@ -9721,6 +10468,7 @@
      "gf": null,
      "ga": null,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Juventus FC"
     },
     {
@@ -9733,6 +10481,7 @@
      "gf": null,
      "ga": null,
      "adjust": 0,
+     "adjustParam": null,
      "club": "SS Lazio"
     },
     {
@@ -9745,6 +10494,7 @@
      "gf": null,
      "ga": null,
      "adjust": 0,
+     "adjustParam": null,
      "club": "US Lecce"
     },
     {
@@ -9757,6 +10507,7 @@
      "gf": null,
      "ga": null,
      "adjust": 0,
+     "adjustParam": null,
      "club": "AC Milan"
     },
     {
@@ -9769,6 +10520,7 @@
      "gf": null,
      "ga": null,
      "adjust": 0,
+     "adjustParam": null,
      "club": "A.C. Monza",
      "matchedVia": "Wikidata Q289482 (enwiki \"AC Monza\")"
     },
@@ -9782,6 +10534,7 @@
      "gf": null,
      "ga": null,
      "adjust": 0,
+     "adjustParam": null,
      "club": "SSC Napoli"
     },
     {
@@ -9794,6 +10547,7 @@
      "gf": null,
      "ga": null,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Parma FC",
      "matchedVia": "Wikidata Q2693 (enwiki \"Parma Calcio 1913\")"
     },
@@ -9807,6 +10561,7 @@
      "gf": null,
      "ga": null,
      "adjust": 0,
+     "adjustParam": null,
      "club": "AS Roma"
     },
     {
@@ -9819,6 +10574,7 @@
      "gf": null,
      "ga": null,
      "adjust": 0,
+     "adjustParam": null,
      "club": "U.S. Sassuolo Calcio",
      "matchedVia": "Wikidata Q8603 (enwiki \"US Sassuolo Calcio\")"
     },
@@ -9832,6 +10588,7 @@
      "gf": null,
      "ga": null,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Torino F.C.",
      "matchedVia": "Wikidata Q2768 (enwiki \"Torino FC\")"
     },
@@ -9845,6 +10602,7 @@
      "gf": null,
      "ga": null,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Udinese Calcio"
     },
     {
@@ -9857,6 +10615,7 @@
      "gf": null,
      "ga": null,
      "adjust": 0,
+     "adjustParam": null,
      "club": "Venezia F.C.",
      "matchedVia": "Wikidata Q501245 (enwiki \"Venezia FC\")"
     }

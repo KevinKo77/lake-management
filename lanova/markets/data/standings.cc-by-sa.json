@@ -30482,7 +30482,7 @@
       "document": {
        "id": "markets-input:wikipedia-season-tables",
        "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
-       "sha256": "9ba0bffa94ddd2f69b536efa6ad6afc87c3e611e3c5325e40e7782d621d622ea"
+       "sha256": "969f27cf33064d9b63cf805aa2f97373cdef61ead3be4148bb2e73e60dd35cd4"
       },
       "page": "wikipedia:en:2012–13 Serie A@1385103416",
       "items": [
@@ -31245,7 +31245,7 @@
       "document": {
        "id": "markets-input:wikipedia-season-tables",
        "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
-       "sha256": "9ba0bffa94ddd2f69b536efa6ad6afc87c3e611e3c5325e40e7782d621d622ea"
+       "sha256": "969f27cf33064d9b63cf805aa2f97373cdef61ead3be4148bb2e73e60dd35cd4"
       },
       "page": "wikipedia:en:2013–14 Serie A@1385154650",
       "items": []
@@ -32027,7 +32027,7 @@
       "document": {
        "id": "markets-input:wikipedia-season-tables",
        "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
-       "sha256": "9ba0bffa94ddd2f69b536efa6ad6afc87c3e611e3c5325e40e7782d621d622ea"
+       "sha256": "969f27cf33064d9b63cf805aa2f97373cdef61ead3be4148bb2e73e60dd35cd4"
       },
       "page": "wikipedia:en:2014–15 Serie A@1386682194",
       "items": [
@@ -32816,7 +32816,7 @@
       "document": {
        "id": "markets-input:wikipedia-season-tables",
        "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
-       "sha256": "9ba0bffa94ddd2f69b536efa6ad6afc87c3e611e3c5325e40e7782d621d622ea"
+       "sha256": "969f27cf33064d9b63cf805aa2f97373cdef61ead3be4148bb2e73e60dd35cd4"
       },
       "page": "wikipedia:en:2015–16 Serie A@1386693705",
       "items": []
@@ -33598,7 +33598,7 @@
       "document": {
        "id": "markets-input:wikipedia-season-tables",
        "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
-       "sha256": "9ba0bffa94ddd2f69b536efa6ad6afc87c3e611e3c5325e40e7782d621d622ea"
+       "sha256": "969f27cf33064d9b63cf805aa2f97373cdef61ead3be4148bb2e73e60dd35cd4"
       },
       "page": "wikipedia:en:2016–17 Serie A@1385004598",
       "items": []
@@ -39814,7 +39814,7 @@
       "document": {
        "id": "markets-input:wikipedia-season-tables",
        "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
-       "sha256": "9ba0bffa94ddd2f69b536efa6ad6afc87c3e611e3c5325e40e7782d621d622ea"
+       "sha256": "969f27cf33064d9b63cf805aa2f97373cdef61ead3be4148bb2e73e60dd35cd4"
       },
       "page": "wikipedia:en:Template:2024–25 Serie A table@1385843231",
       "items": []
@@ -41143,7 +41143,7 @@
       "document": {
        "id": "markets-input:wikipedia-season-tables",
        "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
-       "sha256": "9ba0bffa94ddd2f69b536efa6ad6afc87c3e611e3c5325e40e7782d621d622ea"
+       "sha256": "969f27cf33064d9b63cf805aa2f97373cdef61ead3be4148bb2e73e60dd35cd4"
       },
       "page": "wikipedia:en:2026–27 Serie A@1387224122",
       "items": []
@@ -42095,7 +42095,7 @@
       "document": {
        "id": "markets-input:wikipedia-season-tables",
        "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
-       "sha256": "9ba0bffa94ddd2f69b536efa6ad6afc87c3e611e3c5325e40e7782d621d622ea"
+       "sha256": "969f27cf33064d9b63cf805aa2f97373cdef61ead3be4148bb2e73e60dd35cd4"
       },
       "page": "wikipedia:en:2012–13 Football League Championship@1374527595",
       "items": []
@@ -43061,7 +43061,7 @@
       "document": {
        "id": "markets-input:wikipedia-season-tables",
        "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
-       "sha256": "9ba0bffa94ddd2f69b536efa6ad6afc87c3e611e3c5325e40e7782d621d622ea"
+       "sha256": "969f27cf33064d9b63cf805aa2f97373cdef61ead3be4148bb2e73e60dd35cd4"
       },
       "page": "wikipedia:en:2013–14 Football League Championship@1386679670",
       "items": []
@@ -43511,7 +43511,7 @@
     "wikipedia": 0
    },
    "licence": "CC0 1.0",
-   "note": "no points adjustment in wikipedia:en:2014–15 Football League Championship@1386681694",
+   "note": "points adjustments applied: Rotherham United F.C. -3 (wikipedia:en:2014–15 Football League Championship@1386681694)",
    "provenance": {
     "metric": "league table",
     "value": "552 results",
@@ -44107,12 +44107,18 @@
       "document": {
        "id": "markets-input:wikipedia-season-tables",
        "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
-       "sha256": "9ba0bffa94ddd2f69b536efa6ad6afc87c3e611e3c5325e40e7782d621d622ea"
+       "sha256": "969f27cf33064d9b63cf805aa2f97373cdef61ead3be4148bb2e73e60dd35cd4"
       },
       "page": "wikipedia:en:2014–15 Football League Championship@1386681694",
-      "items": []
+      "items": [
+       {
+        "club": "Rotherham United F.C.",
+        "points": -3,
+        "locator": "startpoints_ROT"
+       }
+      ]
      },
-     "transformation": "league table: points, goal difference, goals scored; clubs still level share positions (head-to-head and play-off not applied) (lanova/markets/standings.js, rule \"points-gd-gf\") over the listed results"
+     "transformation": "league table: points, goal difference, goals scored; clubs still level share positions (head-to-head and play-off not applied) (lanova/markets/standings.js, rule \"points-gd-gf\") over the listed results, with the listed points adjustments"
     }
    },
    "unresolved": [],
@@ -44384,23 +44390,9 @@
      "points": 50
     },
     {
-     "club": null,
-     "name": "Rotherham United F.C.",
-     "position": 20,
-     "sharedPositions": null,
-     "played": 46,
-     "won": 11,
-     "drawn": 16,
-     "lost": 19,
-     "goalsFor": 46,
-     "goalsAgainst": 67,
-     "goalDifference": -21,
-     "points": 49
-    },
-    {
      "club": "en-brighton-hove-albion",
      "name": "Brighton & Hove Albion",
-     "position": 21,
+     "position": 20,
      "sharedPositions": null,
      "played": 46,
      "won": 10,
@@ -44410,6 +44402,21 @@
      "goalsAgainst": 54,
      "goalDifference": -10,
      "points": 47
+    },
+    {
+     "club": null,
+     "name": "Rotherham United F.C.",
+     "position": 21,
+     "sharedPositions": null,
+     "played": 46,
+     "won": 11,
+     "drawn": 16,
+     "lost": 19,
+     "goalsFor": 46,
+     "goalsAgainst": 67,
+     "goalDifference": -21,
+     "points": 46,
+     "pointsAdjustment": -3
     },
     {
      "club": "en-millwall",
@@ -44455,24 +44462,11 @@
     }
    ],
    "crossCheck": {
-    "status": "differences",
+    "status": "agrees",
     "document": "wikipedia:en:2014–15 Football League Championship@1386681694",
     "rowsCompared": 24,
-    "rowsAgree": 22,
-    "mismatches": [
-     {
-      "club": "Brighton & Hove Albion F.C.",
-      "field": "position",
-      "published": 20,
-      "computed": 21
-     },
-     {
-      "club": "Rotherham United F.C.",
-      "field": "position",
-      "published": 21,
-      "computed": 20
-     }
-    ]
+    "rowsAgree": 24,
+    "mismatches": []
    },
    "movements": {
     "status": "derived",
@@ -45166,7 +45160,7 @@
       "document": {
        "id": "markets-input:wikipedia-season-tables",
        "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
-       "sha256": "9ba0bffa94ddd2f69b536efa6ad6afc87c3e611e3c5325e40e7782d621d622ea"
+       "sha256": "969f27cf33064d9b63cf805aa2f97373cdef61ead3be4148bb2e73e60dd35cd4"
       },
       "page": "wikipedia:en:2015–16 Football League Championship@1383808343",
       "items": []
@@ -46264,7 +46258,7 @@
       "document": {
        "id": "markets-input:wikipedia-season-tables",
        "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
-       "sha256": "9ba0bffa94ddd2f69b536efa6ad6afc87c3e611e3c5325e40e7782d621d622ea"
+       "sha256": "969f27cf33064d9b63cf805aa2f97373cdef61ead3be4148bb2e73e60dd35cd4"
       },
       "page": "wikipedia:en:2018–19 EFL Championship@1372863678",
       "items": [
@@ -47241,7 +47235,7 @@
       "document": {
        "id": "markets-input:wikipedia-season-tables",
        "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
-       "sha256": "9ba0bffa94ddd2f69b536efa6ad6afc87c3e611e3c5325e40e7782d621d622ea"
+       "sha256": "969f27cf33064d9b63cf805aa2f97373cdef61ead3be4148bb2e73e60dd35cd4"
       },
       "page": "wikipedia:en:2019–20 EFL Championship@1383879356",
       "items": [
@@ -48294,7 +48288,7 @@
       "document": {
        "id": "markets-input:wikipedia-season-tables",
        "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
-       "sha256": "9ba0bffa94ddd2f69b536efa6ad6afc87c3e611e3c5325e40e7782d621d622ea"
+       "sha256": "969f27cf33064d9b63cf805aa2f97373cdef61ead3be4148bb2e73e60dd35cd4"
       },
       "page": "wikipedia:en:2020–21 EFL Championship@1358361717",
       "items": [
@@ -49347,7 +49341,7 @@
       "document": {
        "id": "markets-input:wikipedia-season-tables",
        "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
-       "sha256": "9ba0bffa94ddd2f69b536efa6ad6afc87c3e611e3c5325e40e7782d621d622ea"
+       "sha256": "969f27cf33064d9b63cf805aa2f97373cdef61ead3be4148bb2e73e60dd35cd4"
       },
       "page": "wikipedia:en:2021–22 EFL Championship@1358361756",
       "items": [
@@ -50406,7 +50400,7 @@
       "document": {
        "id": "markets-input:wikipedia-season-tables",
        "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
-       "sha256": "9ba0bffa94ddd2f69b536efa6ad6afc87c3e611e3c5325e40e7782d621d622ea"
+       "sha256": "969f27cf33064d9b63cf805aa2f97373cdef61ead3be4148bb2e73e60dd35cd4"
       },
       "page": "wikipedia:en:2022–23 EFL Championship@1385429981",
       "items": [
@@ -51465,7 +51459,7 @@
       "document": {
        "id": "markets-input:wikipedia-season-tables",
        "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
-       "sha256": "9ba0bffa94ddd2f69b536efa6ad6afc87c3e611e3c5325e40e7782d621d622ea"
+       "sha256": "969f27cf33064d9b63cf805aa2f97373cdef61ead3be4148bb2e73e60dd35cd4"
       },
       "page": "wikipedia:en:2023–24 EFL Championship@1374030992",
       "items": []
@@ -52511,7 +52505,7 @@
       "document": {
        "id": "markets-input:wikipedia-season-tables",
        "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
-       "sha256": "9ba0bffa94ddd2f69b536efa6ad6afc87c3e611e3c5325e40e7782d621d622ea"
+       "sha256": "969f27cf33064d9b63cf805aa2f97373cdef61ead3be4148bb2e73e60dd35cd4"
       },
       "page": "wikipedia:en:2024–25 EFL Championship@1373970605",
       "items": [
@@ -53564,7 +53558,7 @@
       "document": {
        "id": "markets-input:wikipedia-season-tables",
        "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
-       "sha256": "9ba0bffa94ddd2f69b536efa6ad6afc87c3e611e3c5325e40e7782d621d622ea"
+       "sha256": "969f27cf33064d9b63cf805aa2f97373cdef61ead3be4148bb2e73e60dd35cd4"
       },
       "page": "wikipedia:en:2025–26 EFL Championship@1386365119",
       "items": [
@@ -54172,7 +54166,7 @@
       "document": {
        "id": "markets-input:wikipedia-season-tables",
        "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
-       "sha256": "9ba0bffa94ddd2f69b536efa6ad6afc87c3e611e3c5325e40e7782d621d622ea"
+       "sha256": "969f27cf33064d9b63cf805aa2f97373cdef61ead3be4148bb2e73e60dd35cd4"
       },
       "page": "wikipedia:en:2026–27 EFL Championship@1387321595",
       "items": [
@@ -54977,7 +54971,7 @@
       "document": {
        "id": "markets-input:wikipedia-season-tables",
        "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
-       "sha256": "9ba0bffa94ddd2f69b536efa6ad6afc87c3e611e3c5325e40e7782d621d622ea"
+       "sha256": "969f27cf33064d9b63cf805aa2f97373cdef61ead3be4148bb2e73e60dd35cd4"
       },
       "page": "wikipedia:en:2012–13 Bundesliga@1381749588",
       "items": []
@@ -55613,7 +55607,7 @@
       "document": {
        "id": "markets-input:wikipedia-season-tables",
        "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
-       "sha256": "9ba0bffa94ddd2f69b536efa6ad6afc87c3e611e3c5325e40e7782d621d622ea"
+       "sha256": "969f27cf33064d9b63cf805aa2f97373cdef61ead3be4148bb2e73e60dd35cd4"
       },
       "page": "wikipedia:en:2013–14 Bundesliga@1381749602",
       "items": []
@@ -56281,7 +56275,7 @@
       "document": {
        "id": "markets-input:wikipedia-season-tables",
        "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
-       "sha256": "9ba0bffa94ddd2f69b536efa6ad6afc87c3e611e3c5325e40e7782d621d622ea"
+       "sha256": "969f27cf33064d9b63cf805aa2f97373cdef61ead3be4148bb2e73e60dd35cd4"
       },
       "page": "wikipedia:en:2014–15 Bundesliga@1381750089",
       "items": []
@@ -56949,7 +56943,7 @@
       "document": {
        "id": "markets-input:wikipedia-season-tables",
        "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
-       "sha256": "9ba0bffa94ddd2f69b536efa6ad6afc87c3e611e3c5325e40e7782d621d622ea"
+       "sha256": "969f27cf33064d9b63cf805aa2f97373cdef61ead3be4148bb2e73e60dd35cd4"
       },
       "page": "wikipedia:en:2015–16 Bundesliga@1381750120",
       "items": []
@@ -58274,7 +58268,7 @@
       "document": {
        "id": "markets-input:wikipedia-season-tables",
        "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
-       "sha256": "9ba0bffa94ddd2f69b536efa6ad6afc87c3e611e3c5325e40e7782d621d622ea"
+       "sha256": "969f27cf33064d9b63cf805aa2f97373cdef61ead3be4148bb2e73e60dd35cd4"
       },
       "page": "wikipedia:en:Template:2017–18 Bundesliga table@1206881439",
       "items": []
@@ -58942,7 +58936,7 @@
       "document": {
        "id": "markets-input:wikipedia-season-tables",
        "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
-       "sha256": "9ba0bffa94ddd2f69b536efa6ad6afc87c3e611e3c5325e40e7782d621d622ea"
+       "sha256": "969f27cf33064d9b63cf805aa2f97373cdef61ead3be4148bb2e73e60dd35cd4"
       },
       "page": "wikipedia:en:Template:2018–19 Bundesliga table@1206975941",
       "items": []
@@ -59610,7 +59604,7 @@
       "document": {
        "id": "markets-input:wikipedia-season-tables",
        "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
-       "sha256": "9ba0bffa94ddd2f69b536efa6ad6afc87c3e611e3c5325e40e7782d621d622ea"
+       "sha256": "969f27cf33064d9b63cf805aa2f97373cdef61ead3be4148bb2e73e60dd35cd4"
       },
       "page": "wikipedia:en:Template:2019–20 Bundesliga table@1206986608",
       "items": []
@@ -60290,7 +60284,7 @@
       "document": {
        "id": "markets-input:wikipedia-season-tables",
        "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
-       "sha256": "9ba0bffa94ddd2f69b536efa6ad6afc87c3e611e3c5325e40e7782d621d622ea"
+       "sha256": "969f27cf33064d9b63cf805aa2f97373cdef61ead3be4148bb2e73e60dd35cd4"
       },
       "page": "wikipedia:en:Template:2020–21 Bundesliga table@1206648331",
       "items": []
@@ -60958,7 +60952,7 @@
       "document": {
        "id": "markets-input:wikipedia-season-tables",
        "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
-       "sha256": "9ba0bffa94ddd2f69b536efa6ad6afc87c3e611e3c5325e40e7782d621d622ea"
+       "sha256": "969f27cf33064d9b63cf805aa2f97373cdef61ead3be4148bb2e73e60dd35cd4"
       },
       "page": "wikipedia:en:Template:2021–22 Bundesliga table@1268562825",
       "items": []
@@ -61626,7 +61620,7 @@
       "document": {
        "id": "markets-input:wikipedia-season-tables",
        "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
-       "sha256": "9ba0bffa94ddd2f69b536efa6ad6afc87c3e611e3c5325e40e7782d621d622ea"
+       "sha256": "969f27cf33064d9b63cf805aa2f97373cdef61ead3be4148bb2e73e60dd35cd4"
       },
       "page": "wikipedia:en:Template:2022–23 Bundesliga table@1268563662",
       "items": []
@@ -62294,7 +62288,7 @@
       "document": {
        "id": "markets-input:wikipedia-season-tables",
        "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
-       "sha256": "9ba0bffa94ddd2f69b536efa6ad6afc87c3e611e3c5325e40e7782d621d622ea"
+       "sha256": "969f27cf33064d9b63cf805aa2f97373cdef61ead3be4148bb2e73e60dd35cd4"
       },
       "page": "wikipedia:en:Template:2023–24 Bundesliga table@1251954388",
       "items": []
@@ -62962,7 +62956,7 @@
       "document": {
        "id": "markets-input:wikipedia-season-tables",
        "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
-       "sha256": "9ba0bffa94ddd2f69b536efa6ad6afc87c3e611e3c5325e40e7782d621d622ea"
+       "sha256": "969f27cf33064d9b63cf805aa2f97373cdef61ead3be4148bb2e73e60dd35cd4"
       },
       "page": "wikipedia:en:Template:2024–25 Bundesliga table@1367274159",
       "items": []
@@ -63630,7 +63624,7 @@
       "document": {
        "id": "markets-input:wikipedia-season-tables",
        "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
-       "sha256": "9ba0bffa94ddd2f69b536efa6ad6afc87c3e611e3c5325e40e7782d621d622ea"
+       "sha256": "969f27cf33064d9b63cf805aa2f97373cdef61ead3be4148bb2e73e60dd35cd4"
       },
       "page": "wikipedia:en:Template:2025–26 Bundesliga table@1356116444",
       "items": []
@@ -64108,7 +64102,7 @@
       "document": {
        "id": "markets-input:wikipedia-season-tables",
        "path": "lanova/markets/data/inputs/wikipedia-season-tables.json",
-       "sha256": "9ba0bffa94ddd2f69b536efa6ad6afc87c3e611e3c5325e40e7782d621d622ea"
+       "sha256": "969f27cf33064d9b63cf805aa2f97373cdef61ead3be4148bb2e73e60dd35cd4"
       },
       "page": "wikipedia:en:Template:2026–27 Bundesliga table@1387131906",
       "items": []

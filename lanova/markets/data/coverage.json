@@ -230,6 +230,11 @@
     "seasonsNotVerified": [],
     "applied": [
      {
+      "season": "2014/15",
+      "club": "Rotherham United F.C.",
+      "points": -3
+     },
+     {
       "season": "2018/19",
       "club": "Birmingham City F.C.",
       "points": -9
@@ -292,10 +297,8 @@
     ]
    },
    "externalCheck": {
-    "complete": 11,
-    "withDifferences": [
-     "2014/15"
-    ],
+    "complete": 12,
+    "withDifferences": [],
     "notCompared": []
    }
   },
