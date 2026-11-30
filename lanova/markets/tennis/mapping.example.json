@@ -1,0 +1,7 @@
+{
+ "note": "Column mapping for scripts/markets/tennis/ingest.mjs. Replace the column names with those of the input file; a field without a column yields unavailable values (never a default).",
+ "tour": "ATP",
+ "columns": {"tourId": "atp_id", "name": "player", "birthDate": "birth_date", "nationality": "sporting_nationality", "rank": "rank", "points": "points", "prizeYtd": "prize_money_2026_ytd_usd", "prizeCareer": "prize_money_career_usd", "wikidataQid": null},
+ "prizeCurrency": "USD",
+ "prizeYear": 2026
+}

@@ -1,0 +1,39 @@
+{
+ "schema": "lanova-market-source-registry-v1",
+ "note": "Tennis sources. A value is published only from a source whose rights.status is \"verified\" with permitted use \"public-display\", and only when the tennis publication manifest approves it. Evaluating historical data providers is a separate mission (GPT Work); providers are added here only after that review.",
+ "sources": [
+  {
+   "id": "gpt-work-atp-top300-research-2026",
+   "name": "ATP Top 300 research dataset (GPT Work, 2026)",
+   "provider": "GPT Work (LANOVA research mission), compiled from ATP Tour public pages",
+   "licence": null,
+   "accessedOn": "2026-11-30",
+   "content": "300 player identities with ATP ids, singles rank and ranking points, birth dates and ages, 2026 year-to-date and career prize money, 291 confirmed sporting nationalities",
+   "rights": {
+    "status": "pending-review",
+    "permittedUses": ["internal-development"],
+    "conditions": "Commercial publication rights unresolved: the dataset is not committed to any public repository and no value from it is published or displayed. Ingest only with an output outside the repository or under the git-ignored .private/ folder (scripts/markets/tennis/ingest.mjs enforces it).",
+    "evidence": "Founder instruction of 2026-11-30: commercial publication rights remain unresolved",
+    "reviewedOn": "2026-11-30"
+   },
+   "limits": "Not in this repository. Single source; ages are derived from birth dates; prize money is gross official prize money, not income."
+  },
+  {
+   "id": "atp-tour-official",
+   "name": "ATP Tour official rankings, results and prize money",
+   "provider": "ATP Tour",
+   "url": "https://www.atptour.com/",
+   "licence": null,
+   "accessedOn": "2026-11-30",
+   "content": "Official singles rankings, tournament results and prize money (the primary source behind the research dataset)",
+   "rights": {
+    "status": "pending-review",
+    "permittedUses": [],
+    "conditions": "No licence for commercial reuse has been obtained; no automated collection (no scraping) and no publication until a licence or written permission is in place.",
+    "evidence": "Not reviewed: licensing is a founder decision",
+    "reviewedOn": "2026-11-30"
+   },
+   "limits": "Not used."
+  }
+ ]
+}

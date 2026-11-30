@@ -1,0 +1,15 @@
+{
+ "schema": "lanova-tennis-dataset-v1",
+ "asOf": null,
+ "players": [],
+ "tournaments": [],
+ "rankings": [],
+ "matches": [],
+ "matchesProvenance": null,
+ "status": "no tennis data published",
+ "reason": "No tennis source has verified publication rights yet: the ATP Top 300 research dataset (commercial rights unresolved) is kept out of this repository. Profiles, rankings, results and prize money appear here only once a source is verified and approved.",
+ "pendingSources": [
+  "gpt-work-atp-top300-research-2026",
+  "atp-tour-official"
+ ]
+}

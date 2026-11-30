@@ -1,0 +1,4212 @@
+{
+ "schema": "lanova-tennis-dataset-v1",
+ "fixture": true,
+ "notice": "FICTIONAL TEST DATA — invented players, tournaments, results, rankings and amounts",
+ "asOf": "2026-11-16",
+ "sources": [
+  "lanova-tennis-fixtures",
+  "fixture-restricted-source"
+ ],
+ "players": [
+  {
+   "id": "tn-atp-za10",
+   "tour": "ATP",
+   "tourId": "ZA10",
+   "name": "Aurel Fixture",
+   "wikidataQid": null,
+   "identity": {
+    "metric": "identity",
+    "value": "ATP:ZA10",
+    "unit": null,
+    "currency": null,
+    "nature": "OBSERVED",
+    "quality": "SINGLE_SOURCE",
+    "period": {
+     "label": "as of 2026-11-16",
+     "end": "2026-11-16"
+    },
+    "updated": {
+     "read": "2026-11-30"
+    },
+    "source": {
+     "id": "lanova-tennis-fixtures",
+     "ref": "fictional fixture tn-atp-za10 identity"
+    },
+    "evidence": {
+     "document": {
+      "id": "fixture:tennis:v1",
+      "path": "tests/fixtures/tennis/make-fixtures.mjs",
+      "sha256": "786799ab4d11ef104a57c0d9bcb04ee7de35e2b933df912081aead2ce717daee"
+     },
+     "locator": {
+      "fixture": "tn-atp-za10 identity"
+     },
+     "transformation": "generated (fictional)"
+    }
+   },
+   "birthDate": {
+    "metric": "birthDate",
+    "value": "1994-01-03",
+    "unit": null,
+    "currency": null,
+    "nature": "OBSERVED",
+    "quality": "SINGLE_SOURCE",
+    "period": {
+     "label": "as of 2026-11-16",
+     "end": "2026-11-16"
+    },
+    "updated": {
+     "read": "2026-11-30"
+    },
+    "source": {
+     "id": "lanova-tennis-fixtures",
+     "ref": "fictional fixture tn-atp-za10 birthDate"
+    },
+    "evidence": {
+     "document": {
+      "id": "fixture:tennis:v1",
+      "path": "tests/fixtures/tennis/make-fixtures.mjs",
+      "sha256": "786799ab4d11ef104a57c0d9bcb04ee7de35e2b933df912081aead2ce717daee"
+     },
+     "locator": {
+      "fixture": "tn-atp-za10 birthDate"
+     },
+     "transformation": "generated (fictional)"
+    }
+   },
+   "nationality": {
+    "metric": "nationality",
+    "value": "AAA",
+    "unit": null,
+    "currency": null,
+    "nature": "OBSERVED",
+    "quality": "SINGLE_SOURCE",
+    "period": {
+     "label": "as of 2026-11-16",
+     "end": "2026-11-16"
+    },
+    "updated": {
+     "read": "2026-11-30"
+    },
+    "source": {
+     "id": "lanova-tennis-fixtures",
+     "ref": "fictional fixture tn-atp-za10 nationality"
+    },
+    "evidence": {
+     "document": {
+      "id": "fixture:tennis:v1",
+      "path": "tests/fixtures/tennis/make-fixtures.mjs",
+      "sha256": "786799ab4d11ef104a57c0d9bcb04ee7de35e2b933df912081aead2ce717daee"
+     },
+     "locator": {
+      "fixture": "tn-atp-za10 nationality"
+     },
+     "transformation": "generated (fictional)"
+    }
+   },
+   "prizeMoney": {
+    "ytd": {
+     "metric": "prizeMoneyYtd",
+     "value": 3200000,
+     "unit": "money",
+     "currency": "USD",
+     "accountingBasis": "fictional: gross prize money as a tour would publish it",
+     "nature": "REPORTED",
+     "quality": "SINGLE_SOURCE",
+     "period": {
+      "label": "2026 year to date (as of 2026-11-16)",
+      "start": "2026-01-01",
+      "end": "2026-11-16"
+     },
+     "updated": {
+      "read": "2026-11-30"
+     },
+     "source": {
+      "id": "lanova-tennis-fixtures",
+      "ref": "fictional fixture tn-atp-za10 prize ytd"
+     },
+     "evidence": {
+      "document": {
+       "id": "fixture:tennis:v1",
+       "path": "tests/fixtures/tennis/make-fixtures.mjs",
+       "sha256": "786799ab4d11ef104a57c0d9bcb04ee7de35e2b933df912081aead2ce717daee"
+      },
+      "locator": {
+       "fixture": "tn-atp-za10 prize ytd"
+      },
+      "transformation": "generated (fictional)"
+     }
+    },
+    "career": {
+     "metric": "prizeMoneyCareer",
+     "value": 4681000,
+     "unit": "money",
+     "currency": "USD",
+     "accountingBasis": "fictional: gross prize money as a tour would publish it",
+     "nature": "REPORTED",
+     "quality": "SINGLE_SOURCE",
+     "period": {
+      "label": "career to 2026-11-16",
+      "end": "2026-11-16"
+     },
+     "updated": {
+      "read": "2026-11-30"
+     },
+     "source": {
+      "id": "lanova-tennis-fixtures",
+      "ref": "fictional fixture tn-atp-za10 prize career"
+     },
+     "evidence": {
+      "document": {
+       "id": "fixture:tennis:v1",
+       "path": "tests/fixtures/tennis/make-fixtures.mjs",
+       "sha256": "786799ab4d11ef104a57c0d9bcb04ee7de35e2b933df912081aead2ce717daee"
+      },
+      "locator": {
+       "fixture": "tn-atp-za10 prize career"
+      },
+      "transformation": "generated (fictional)"
+     }
+    }
+   }
+  },
+  {
+   "id": "tn-atp-zb11",
+   "tour": "ATP",
+   "tourId": "ZB11",
+   "name": "Bastian Sample",
+   "wikidataQid": null,
+   "identity": {
+    "metric": "identity",
+    "value": "ATP:ZB11",
+    "unit": null,
+    "currency": null,
+    "nature": "OBSERVED",
+    "quality": "SINGLE_SOURCE",
+    "period": {
+     "label": "as of 2026-11-16",
+     "end": "2026-11-16"
+    },
+    "updated": {
+     "read": "2026-11-30"
+    },
+    "source": {
+     "id": "lanova-tennis-fixtures",
+     "ref": "fictional fixture tn-atp-zb11 identity"
+    },
+    "evidence": {
+     "document": {
+      "id": "fixture:tennis:v1",
+      "path": "tests/fixtures/tennis/make-fixtures.mjs",
+      "sha256": "786799ab4d11ef104a57c0d9bcb04ee7de35e2b933df912081aead2ce717daee"
+     },
+     "locator": {
+      "fixture": "tn-atp-zb11 identity"
+     },
+     "transformation": "generated (fictional)"
+    }
+   },
+   "birthDate": {
+    "metric": "birthDate",
+    "value": "1995-06-05",
+    "unit": null,
+    "currency": null,
+    "nature": "OBSERVED",
+    "quality": "SINGLE_SOURCE",
+    "period": {
+     "label": "as of 2026-11-16",
+     "end": "2026-11-16"
+    },
+    "updated": {
+     "read": "2026-11-30"
+    },
+    "source": {
+     "id": "lanova-tennis-fixtures",
+     "ref": "fictional fixture tn-atp-zb11 birthDate"
+    },
+    "evidence": {
+     "document": {
+      "id": "fixture:tennis:v1",
+      "path": "tests/fixtures/tennis/make-fixtures.mjs",
+      "sha256": "786799ab4d11ef104a57c0d9bcb04ee7de35e2b933df912081aead2ce717daee"
+     },
+     "locator": {
+      "fixture": "tn-atp-zb11 birthDate"
+     },
+     "transformation": "generated (fictional)"
+    }
+   },
+   "nationality": {
+    "metric": "nationality",
+    "value": "BBB",
+    "unit": null,
+    "currency": null,
+    "nature": "OBSERVED",
+    "quality": "SINGLE_SOURCE",
+    "period": {
+     "label": "as of 2026-11-16",
+     "end": "2026-11-16"
+    },
+    "updated": {
+     "read": "2026-11-30"
+    },
+    "source": {
+     "id": "lanova-tennis-fixtures",
+     "ref": "fictional fixture tn-atp-zb11 nationality"
+    },
+    "evidence": {
+     "document": {
+      "id": "fixture:tennis:v1",
+      "path": "tests/fixtures/tennis/make-fixtures.mjs",
+      "sha256": "786799ab4d11ef104a57c0d9bcb04ee7de35e2b933df912081aead2ce717daee"
+     },
+     "locator": {
+      "fixture": "tn-atp-zb11 nationality"
+     },
+     "transformation": "generated (fictional)"
+    }
+   },
+   "prizeMoney": {
+    "ytd": {
+     "metric": "prizeMoneyYtd",
+     "value": 3202000,
+     "unit": "money",
+     "currency": "USD",
+     "accountingBasis": "fictional: gross prize money as a tour would publish it",
+     "nature": "REPORTED",
+     "quality": "SINGLE_SOURCE",
+     "period": {
+      "label": "2026 year to date (as of 2026-11-16)",
+      "start": "2026-01-01",
+      "end": "2026-11-16"
+     },
+     "updated": {
+      "read": "2026-11-30"
+     },
+     "source": {
+      "id": "lanova-tennis-fixtures",
+      "ref": "fictional fixture tn-atp-zb11 prize ytd"
+     },
+     "evidence": {
+      "document": {
+       "id": "fixture:tennis:v1",
+       "path": "tests/fixtures/tennis/make-fixtures.mjs",
+       "sha256": "786799ab4d11ef104a57c0d9bcb04ee7de35e2b933df912081aead2ce717daee"
+      },
+      "locator": {
+       "fixture": "tn-atp-zb11 prize ytd"
+      },
+      "transformation": "generated (fictional)"
+     }
+    },
+    "career": {
+     "metric": "prizeMoneyCareer",
+     "value": 11815000,
+     "unit": "money",
+     "currency": "USD",
+     "accountingBasis": "fictional: gross prize money as a tour would publish it",
+     "nature": "REPORTED",
+     "quality": "SINGLE_SOURCE",
+     "period": {
+      "label": "career to 2026-11-16",
+      "end": "2026-11-16"
+     },
+     "updated": {
+      "read": "2026-11-30"
+     },
+     "source": {
+      "id": "lanova-tennis-fixtures",
+      "ref": "fictional fixture tn-atp-zb11 prize career"
+     },
+     "evidence": {
+      "document": {
+       "id": "fixture:tennis:v1",
+       "path": "tests/fixtures/tennis/make-fixtures.mjs",
+       "sha256": "786799ab4d11ef104a57c0d9bcb04ee7de35e2b933df912081aead2ce717daee"
+      },
+      "locator": {
+       "fixture": "tn-atp-zb11 prize career"
+      },
+      "transformation": "generated (fictional)"
+     }
+    }
+   }
+  },
+  {
+   "id": "tn-atp-zc12",
+   "tour": "ATP",
+   "tourId": "ZC12",
+   "name": "Cyril Mock",
+   "wikidataQid": null,
+   "identity": {
+    "metric": "identity",
+    "value": "ATP:ZC12",
+    "unit": null,
+    "currency": null,
+    "nature": "OBSERVED",
+    "quality": "SINGLE_SOURCE",
+    "period": {
+     "label": "as of 2026-11-16",
+     "end": "2026-11-16"
+    },
+    "updated": {
+     "read": "2026-11-30"
+    },
+    "source": {
+     "id": "lanova-tennis-fixtures",
+     "ref": "fictional fixture tn-atp-zc12 identity"
+    },
+    "evidence": {
+     "document": {
+      "id": "fixture:tennis:v1",
+      "path": "tests/fixtures/tennis/make-fixtures.mjs",
+      "sha256": "786799ab4d11ef104a57c0d9bcb04ee7de35e2b933df912081aead2ce717daee"
+     },
+     "locator": {
+      "fixture": "tn-atp-zc12 identity"
+     },
+     "transformation": "generated (fictional)"
+    }
+   },
+   "birthDate": {
+    "metric": "birthDate",
+    "value": "1996-11-07",
+    "unit": null,
+    "currency": null,
+    "nature": "OBSERVED",
+    "quality": "SINGLE_SOURCE",
+    "period": {
+     "label": "as of 2026-11-16",
+     "end": "2026-11-16"
+    },
+    "updated": {
+     "read": "2026-11-30"
+    },
+    "source": {
+     "id": "lanova-tennis-fixtures",
+     "ref": "fictional fixture tn-atp-zc12 birthDate"
+    },
+    "evidence": {
+     "document": {
+      "id": "fixture:tennis:v1",
+      "path": "tests/fixtures/tennis/make-fixtures.mjs",
+      "sha256": "786799ab4d11ef104a57c0d9bcb04ee7de35e2b933df912081aead2ce717daee"
+     },
+     "locator": {
+      "fixture": "tn-atp-zc12 birthDate"
+     },
+     "transformation": "generated (fictional)"
+    }
+   },
+   "nationality": {
+    "metric": "nationality",
+    "value": "CCC",
+    "unit": null,
+    "currency": null,
+    "nature": "OBSERVED",
+    "quality": "SINGLE_SOURCE",
+    "period": {
+     "label": "as of 2026-11-16",
+     "end": "2026-11-16"
+    },
+    "updated": {
+     "read": "2026-11-30"
+    },
+    "source": {
+     "id": "lanova-tennis-fixtures",
+     "ref": "fictional fixture tn-atp-zc12 nationality"
+    },
+    "evidence": {
+     "document": {
+      "id": "fixture:tennis:v1",
+      "path": "tests/fixtures/tennis/make-fixtures.mjs",
+      "sha256": "786799ab4d11ef104a57c0d9bcb04ee7de35e2b933df912081aead2ce717daee"
+     },
+     "locator": {
+      "fixture": "tn-atp-zc12 nationality"
+     },
+     "transformation": "generated (fictional)"
+    }
+   },
+   "prizeMoney": {
+    "ytd": {
+     "metric": "prizeMoneyYtd",
+     "value": 2320000,
+     "unit": "money",
+     "currency": "USD",
+     "accountingBasis": "fictional: gross prize money as a tour would publish it",
+     "nature": "REPORTED",
+     "quality": "SINGLE_SOURCE",
+     "period": {
+      "label": "2026 year to date (as of 2026-11-16)",
+      "start": "2026-01-01",
+      "end": "2026-11-16"
+     },
+     "updated": {
+      "read": "2026-11-30"
+     },
+     "source": {
+      "id": "lanova-tennis-fixtures",
+      "ref": "fictional fixture tn-atp-zc12 prize ytd"
+     },
+     "evidence": {
+      "document": {
+       "id": "fixture:tennis:v1",
+       "path": "tests/fixtures/tennis/make-fixtures.mjs",
+       "sha256": "786799ab4d11ef104a57c0d9bcb04ee7de35e2b933df912081aead2ce717daee"
+      },
+      "locator": {
+       "fixture": "tn-atp-zc12 prize ytd"
+      },
+      "transformation": "generated (fictional)"
+     }
+    },
+    "career": {
+     "metric": "prizeMoneyCareer",
+     "value": 19227000,
+     "unit": "money",
+     "currency": "USD",
+     "accountingBasis": "fictional: gross prize money as a tour would publish it",
+     "nature": "REPORTED",
+     "quality": "SINGLE_SOURCE",
+     "period": {
+      "label": "career to 2026-11-16",
+      "end": "2026-11-16"
+     },
+     "updated": {
+      "read": "2026-11-30"
+     },
+     "source": {
+      "id": "lanova-tennis-fixtures",
+      "ref": "fictional fixture tn-atp-zc12 prize career"
+     },
+     "evidence": {
+      "document": {
+       "id": "fixture:tennis:v1",
+       "path": "tests/fixtures/tennis/make-fixtures.mjs",
+       "sha256": "786799ab4d11ef104a57c0d9bcb04ee7de35e2b933df912081aead2ce717daee"
+      },
+      "locator": {
+       "fixture": "tn-atp-zc12 prize career"
+      },
+      "transformation": "generated (fictional)"
+     }
+    }
+   }
+  },
+  {
+   "id": "tn-atp-zd13",
+   "tour": "ATP",
+   "tourId": "ZD13",
+   "name": "Dario Testcase",
+   "wikidataQid": null,
+   "identity": {
+    "metric": "identity",
+    "value": "ATP:ZD13",
+    "unit": null,
+    "currency": null,
+    "nature": "OBSERVED",
+    "quality": "SINGLE_SOURCE",
+    "period": {
+     "label": "as of 2026-11-16",
+     "end": "2026-11-16"
+    },
+    "updated": {
+     "read": "2026-11-30"
+    },
+    "source": {
+     "id": "lanova-tennis-fixtures",
+     "ref": "fictional fixture tn-atp-zd13 identity"
+    },
+    "evidence": {
+     "document": {
+      "id": "fixture:tennis:v1",
+      "path": "tests/fixtures/tennis/make-fixtures.mjs",
+      "sha256": "786799ab4d11ef104a57c0d9bcb04ee7de35e2b933df912081aead2ce717daee"
+     },
+     "locator": {
+      "fixture": "tn-atp-zd13 identity"
+     },
+     "transformation": "generated (fictional)"
+    }
+   },
+   "birthDate": {
+    "metric": "birthDate",
+    "value": "1997-04-09",
+    "unit": null,
+    "currency": null,
+    "nature": "OBSERVED",
+    "quality": "SINGLE_SOURCE",
+    "period": {
+     "label": "as of 2026-11-16",
+     "end": "2026-11-16"
+    },
+    "updated": {
+     "read": "2026-11-30"
+    },
+    "source": {
+     "id": "lanova-tennis-fixtures",
+     "ref": "fictional fixture tn-atp-zd13 birthDate"
+    },
+    "evidence": {
+     "document": {
+      "id": "fixture:tennis:v1",
+      "path": "tests/fixtures/tennis/make-fixtures.mjs",
+      "sha256": "786799ab4d11ef104a57c0d9bcb04ee7de35e2b933df912081aead2ce717daee"
+     },
+     "locator": {
+      "fixture": "tn-atp-zd13 birthDate"
+     },
+     "transformation": "generated (fictional)"
+    }
+   },
+   "nationality": {
+    "metric": "nationality",
+    "value": "AAA",
+    "unit": null,
+    "currency": null,
+    "nature": "OBSERVED",
+    "quality": "SINGLE_SOURCE",
+    "period": {
+     "label": "as of 2026-11-16",
+     "end": "2026-11-16"
+    },
+    "updated": {
+     "read": "2026-11-30"
+    },
+    "source": {
+     "id": "lanova-tennis-fixtures",
+     "ref": "fictional fixture tn-atp-zd13 nationality"
+    },
+    "evidence": {
+     "document": {
+      "id": "fixture:tennis:v1",
+      "path": "tests/fixtures/tennis/make-fixtures.mjs",
+      "sha256": "786799ab4d11ef104a57c0d9bcb04ee7de35e2b933df912081aead2ce717daee"
+     },
+     "locator": {
+      "fixture": "tn-atp-zd13 nationality"
+     },
+     "transformation": "generated (fictional)"
+    }
+   },
+   "prizeMoney": {
+    "ytd": {
+     "metric": "prizeMoneyYtd",
+     "value": 2069000,
+     "unit": "money",
+     "currency": "USD",
+     "accountingBasis": "fictional: gross prize money as a tour would publish it",
+     "nature": "REPORTED",
+     "quality": "SINGLE_SOURCE",
+     "period": {
+      "label": "2026 year to date (as of 2026-11-16)",
+      "start": "2026-01-01",
+      "end": "2026-11-16"
+     },
+     "updated": {
+      "read": "2026-11-30"
+     },
+     "source": {
+      "id": "lanova-tennis-fixtures",
+      "ref": "fictional fixture tn-atp-zd13 prize ytd"
+     },
+     "evidence": {
+      "document": {
+       "id": "fixture:tennis:v1",
+       "path": "tests/fixtures/tennis/make-fixtures.mjs",
+       "sha256": "786799ab4d11ef104a57c0d9bcb04ee7de35e2b933df912081aead2ce717daee"
+      },
+      "locator": {
+       "fixture": "tn-atp-zd13 prize ytd"
+      },
+      "transformation": "generated (fictional)"
+     }
+    },
+    "career": {
+     "metric": "prizeMoneyCareer",
+     "value": 13451000,
+     "unit": "money",
+     "currency": "USD",
+     "accountingBasis": "fictional: gross prize money as a tour would publish it",
+     "nature": "REPORTED",
+     "quality": "SINGLE_SOURCE",
+     "period": {
+      "label": "career to 2026-11-16",
+      "end": "2026-11-16"
+     },
+     "updated": {
+      "read": "2026-11-30"
+     },
+     "source": {
+      "id": "lanova-tennis-fixtures",
+      "ref": "fictional fixture tn-atp-zd13 prize career"
+     },
+     "evidence": {
+      "document": {
+       "id": "fixture:tennis:v1",
+       "path": "tests/fixtures/tennis/make-fixtures.mjs",
+       "sha256": "786799ab4d11ef104a57c0d9bcb04ee7de35e2b933df912081aead2ce717daee"
+      },
+      "locator": {
+       "fixture": "tn-atp-zd13 prize career"
+      },
+      "transformation": "generated (fictional)"
+     }
+    }
+   }
+  },
+  {
+   "id": "tn-atp-ze14",
+   "tour": "ATP",
+   "tourId": "ZE14",
+   "name": "Emil Placeholder",
+   "wikidataQid": null,
+   "identity": {
+    "metric": "identity",
+    "value": "ATP:ZE14",
+    "unit": null,
+    "currency": null,
+    "nature": "OBSERVED",
+    "quality": "SINGLE_SOURCE",
+    "period": {
+     "label": "as of 2026-11-16",
+     "end": "2026-11-16"
+    },
+    "updated": {
+     "read": "2026-11-30"
+    },
+    "source": {
+     "id": "lanova-tennis-fixtures",
+     "ref": "fictional fixture tn-atp-ze14 identity"
+    },
+    "evidence": {
+     "document": {
+      "id": "fixture:tennis:v1",
+      "path": "tests/fixtures/tennis/make-fixtures.mjs",
+      "sha256": "786799ab4d11ef104a57c0d9bcb04ee7de35e2b933df912081aead2ce717daee"
+     },
+     "locator": {
+      "fixture": "tn-atp-ze14 identity"
+     },
+     "transformation": "generated (fictional)"
+    }
+   },
+   "birthDate": {
+    "metric": "birthDate",
+    "value": "1998-09-11",
+    "unit": null,
+    "currency": null,
+    "nature": "OBSERVED",
+    "quality": "SINGLE_SOURCE",
+    "period": {
+     "label": "as of 2026-11-16",
+     "end": "2026-11-16"
+    },
+    "updated": {
+     "read": "2026-11-30"
+    },
+    "source": {
+     "id": "lanova-tennis-fixtures",
+     "ref": "fictional fixture tn-atp-ze14 birthDate"
+    },
+    "evidence": {
+     "document": {
+      "id": "fixture:tennis:v1",
+      "path": "tests/fixtures/tennis/make-fixtures.mjs",
+      "sha256": "786799ab4d11ef104a57c0d9bcb04ee7de35e2b933df912081aead2ce717daee"
+     },
+     "locator": {
+      "fixture": "tn-atp-ze14 birthDate"
+     },
+     "transformation": "generated (fictional)"
+    }
+   },
+   "nationality": {
+    "metric": "nationality",
+    "value": "DDD",
+    "unit": null,
+    "currency": null,
+    "nature": "OBSERVED",
+    "quality": "SINGLE_SOURCE",
+    "period": {
+     "label": "as of 2026-11-16",
+     "end": "2026-11-16"
+    },
+    "updated": {
+     "read": "2026-11-30"
+    },
+    "source": {
+     "id": "fixture-restricted-source",
+     "ref": "fictional fixture tn-atp-ze14 nationality"
+    },
+    "evidence": {
+     "document": {
+      "id": "fixture:tennis:v1",
+      "path": "tests/fixtures/tennis/make-fixtures.mjs",
+      "sha256": "786799ab4d11ef104a57c0d9bcb04ee7de35e2b933df912081aead2ce717daee"
+     },
+     "locator": {
+      "fixture": "tn-atp-ze14 nationality"
+     },
+     "transformation": "generated (fictional)"
+    }
+   },
+   "prizeMoney": {
+    "ytd": {
+     "metric": "prizeMoneyYtd",
+     "value": 2899000,
+     "unit": "money",
+     "currency": "USD",
+     "accountingBasis": "fictional: gross prize money as a tour would publish it",
+     "nature": "REPORTED",
+     "quality": "SINGLE_SOURCE",
+     "period": {
+      "label": "2026 year to date (as of 2026-11-16)",
+      "start": "2026-01-01",
+      "end": "2026-11-16"
+     },
+     "updated": {
+      "read": "2026-11-30"
+     },
+     "source": {
+      "id": "lanova-tennis-fixtures",
+      "ref": "fictional fixture tn-atp-ze14 prize ytd"
+     },
+     "evidence": {
+      "document": {
+       "id": "fixture:tennis:v1",
+       "path": "tests/fixtures/tennis/make-fixtures.mjs",
+       "sha256": "786799ab4d11ef104a57c0d9bcb04ee7de35e2b933df912081aead2ce717daee"
+      },
+      "locator": {
+       "fixture": "tn-atp-ze14 prize ytd"
+      },
+      "transformation": "generated (fictional)"
+     }
+    },
+    "career": {
+     "metric": "prizeMoneyCareer",
+     "value": 4512000,
+     "unit": "money",
+     "currency": "USD",
+     "accountingBasis": "fictional: gross prize money as a tour would publish it",
+     "nature": "REPORTED",
+     "quality": "SINGLE_SOURCE",
+     "period": {
+      "label": "career to 2026-11-16",
+      "end": "2026-11-16"
+     },
+     "updated": {
+      "read": "2026-11-30"
+     },
+     "source": {
+      "id": "lanova-tennis-fixtures",
+      "ref": "fictional fixture tn-atp-ze14 prize career"
+     },
+     "evidence": {
+      "document": {
+       "id": "fixture:tennis:v1",
+       "path": "tests/fixtures/tennis/make-fixtures.mjs",
+       "sha256": "786799ab4d11ef104a57c0d9bcb04ee7de35e2b933df912081aead2ce717daee"
+      },
+      "locator": {
+       "fixture": "tn-atp-ze14 prize career"
+      },
+      "transformation": "generated (fictional)"
+     }
+    }
+   }
+  },
+  {
+   "id": "tn-atp-zf15",
+   "tour": "ATP",
+   "tourId": "ZF15",
+   "name": "Felix Dummy",
+   "wikidataQid": null,
+   "identity": {
+    "metric": "identity",
+    "value": "ATP:ZF15",
+    "unit": null,
+    "currency": null,
+    "nature": "OBSERVED",
+    "quality": "SINGLE_SOURCE",
+    "period": {
+     "label": "as of 2026-11-16",
+     "end": "2026-11-16"
+    },
+    "updated": {
+     "read": "2026-11-30"
+    },
+    "source": {
+     "id": "lanova-tennis-fixtures",
+     "ref": "fictional fixture tn-atp-zf15 identity"
+    },
+    "evidence": {
+     "document": {
+      "id": "fixture:tennis:v1",
+      "path": "tests/fixtures/tennis/make-fixtures.mjs",
+      "sha256": "786799ab4d11ef104a57c0d9bcb04ee7de35e2b933df912081aead2ce717daee"
+     },
+     "locator": {
+      "fixture": "tn-atp-zf15 identity"
+     },
+     "transformation": "generated (fictional)"
+    }
+   },
+   "birthDate": {
+    "metric": "birthDate",
+    "value": "1999-02-13",
+    "unit": null,
+    "currency": null,
+    "nature": "OBSERVED",
+    "quality": "SINGLE_SOURCE",
+    "period": {
+     "label": "as of 2026-11-16",
+     "end": "2026-11-16"
+    },
+    "updated": {
+     "read": "2026-11-30"
+    },
+    "source": {
+     "id": "lanova-tennis-fixtures",
+     "ref": "fictional fixture tn-atp-zf15 birthDate"
+    },
+    "evidence": {
+     "document": {
+      "id": "fixture:tennis:v1",
+      "path": "tests/fixtures/tennis/make-fixtures.mjs",
+      "sha256": "786799ab4d11ef104a57c0d9bcb04ee7de35e2b933df912081aead2ce717daee"
+     },
+     "locator": {
+      "fixture": "tn-atp-zf15 birthDate"
+     },
+     "transformation": "generated (fictional)"
+    }
+   },
+   "nationality": {
+    "metric": "nationality",
+    "value": "BBB",
+    "unit": null,
+    "currency": null,
+    "nature": "OBSERVED",
+    "quality": "SINGLE_SOURCE",
+    "period": {
+     "label": "as of 2026-11-16",
+     "end": "2026-11-16"
+    },
+    "updated": {
+     "read": "2026-11-30"
+    },
+    "source": {
+     "id": "lanova-tennis-fixtures",
+     "ref": "fictional fixture tn-atp-zf15 nationality"
+    },
+    "evidence": {
+     "document": {
+      "id": "fixture:tennis:v1",
+      "path": "tests/fixtures/tennis/make-fixtures.mjs",
+      "sha256": "786799ab4d11ef104a57c0d9bcb04ee7de35e2b933df912081aead2ce717daee"
+     },
+     "locator": {
+      "fixture": "tn-atp-zf15 nationality"
+     },
+     "transformation": "generated (fictional)"
+    }
+   },
+   "prizeMoney": {
+    "ytd": {
+     "metric": "prizeMoneyYtd",
+     "value": 1835000,
+     "unit": "money",
+     "currency": "USD",
+     "accountingBasis": "fictional: gross prize money as a tour would publish it",
+     "nature": "REPORTED",
+     "quality": "SINGLE_SOURCE",
+     "period": {
+      "label": "2026 year to date (as of 2026-11-16)",
+      "start": "2026-01-01",
+      "end": "2026-11-16"
+     },
+     "updated": {
+      "read": "2026-11-30"
+     },
+     "source": {
+      "id": "lanova-tennis-fixtures",
+      "ref": "fictional fixture tn-atp-zf15 prize ytd"
+     },
+     "evidence": {
+      "document": {
+       "id": "fixture:tennis:v1",
+       "path": "tests/fixtures/tennis/make-fixtures.mjs",
+       "sha256": "786799ab4d11ef104a57c0d9bcb04ee7de35e2b933df912081aead2ce717daee"
+      },
+      "locator": {
+       "fixture": "tn-atp-zf15 prize ytd"
+      },
+      "transformation": "generated (fictional)"
+     }
+    },
+    "career": {
+     "metric": "prizeMoneyCareer",
+     "value": 5219000,
+     "unit": "money",
+     "currency": "USD",
+     "accountingBasis": "fictional: gross prize money as a tour would publish it",
+     "nature": "REPORTED",
+     "quality": "SINGLE_SOURCE",
+     "period": {
+      "label": "career to 2026-11-16",
+      "end": "2026-11-16"
+     },
+     "updated": {
+      "read": "2026-11-30"
+     },
+     "source": {
+      "id": "lanova-tennis-fixtures",
+      "ref": "fictional fixture tn-atp-zf15 prize career"
+     },
+     "evidence": {
+      "document": {
+       "id": "fixture:tennis:v1",
+       "path": "tests/fixtures/tennis/make-fixtures.mjs",
+       "sha256": "786799ab4d11ef104a57c0d9bcb04ee7de35e2b933df912081aead2ce717daee"
+      },
+      "locator": {
+       "fixture": "tn-atp-zf15 prize career"
+      },
+      "transformation": "generated (fictional)"
+     }
+    }
+   }
+  },
+  {
+   "id": "tn-atp-zg16",
+   "tour": "ATP",
+   "tourId": "ZG16",
+   "name": "Gaspar Stub",
+   "wikidataQid": null,
+   "identity": {
+    "metric": "identity",
+    "value": "ATP:ZG16",
+    "unit": null,
+    "currency": null,
+    "nature": "OBSERVED",
+    "quality": "SINGLE_SOURCE",
+    "period": {
+     "label": "as of 2026-11-16",
+     "end": "2026-11-16"
+    },
+    "updated": {
+     "read": "2026-11-30"
+    },
+    "source": {
+     "id": "lanova-tennis-fixtures",
+     "ref": "fictional fixture tn-atp-zg16 identity"
+    },
+    "evidence": {
+     "document": {
+      "id": "fixture:tennis:v1",
+      "path": "tests/fixtures/tennis/make-fixtures.mjs",
+      "sha256": "786799ab4d11ef104a57c0d9bcb04ee7de35e2b933df912081aead2ce717daee"
+     },
+     "locator": {
+      "fixture": "tn-atp-zg16 identity"
+     },
+     "transformation": "generated (fictional)"
+    }
+   },
+   "birthDate": {
+    "metric": "birthDate",
+    "value": "2000-07-15",
+    "unit": null,
+    "currency": null,
+    "nature": "OBSERVED",
+    "quality": "SINGLE_SOURCE",
+    "period": {
+     "label": "as of 2026-11-16",
+     "end": "2026-11-16"
+    },
+    "updated": {
+     "read": "2026-11-30"
+    },
+    "source": {
+     "id": "lanova-tennis-fixtures",
+     "ref": "fictional fixture tn-atp-zg16 birthDate"
+    },
+    "evidence": {
+     "document": {
+      "id": "fixture:tennis:v1",
+      "path": "tests/fixtures/tennis/make-fixtures.mjs",
+      "sha256": "786799ab4d11ef104a57c0d9bcb04ee7de35e2b933df912081aead2ce717daee"
+     },
+     "locator": {
+      "fixture": "tn-atp-zg16 birthDate"
+     },
+     "transformation": "generated (fictional)"
+    }
+   },
+   "nationality": {
+    "metric": "nationality",
+    "value": "EEE",
+    "unit": null,
+    "currency": null,
+    "nature": "OBSERVED",
+    "quality": "SINGLE_SOURCE",
+    "period": {
+     "label": "as of 2026-11-16",
+     "end": "2026-11-16"
+    },
+    "updated": {
+     "read": "2026-11-30"
+    },
+    "source": {
+     "id": "lanova-tennis-fixtures",
+     "ref": "fictional fixture tn-atp-zg16 nationality"
+    },
+    "evidence": {
+     "document": {
+      "id": "fixture:tennis:v1",
+      "path": "tests/fixtures/tennis/make-fixtures.mjs",
+      "sha256": "786799ab4d11ef104a57c0d9bcb04ee7de35e2b933df912081aead2ce717daee"
+     },
+     "locator": {
+      "fixture": "tn-atp-zg16 nationality"
+     },
+     "transformation": "generated (fictional)"
+    }
+   },
+   "prizeMoney": {
+    "ytd": {
+     "metric": "prizeMoneyYtd",
+     "value": 1580000,
+     "unit": "money",
+     "currency": "USD",
+     "accountingBasis": "fictional: gross prize money as a tour would publish it",
+     "nature": "REPORTED",
+     "quality": "SINGLE_SOURCE",
+     "period": {
+      "label": "2026 year to date (as of 2026-11-16)",
+      "start": "2026-01-01",
+      "end": "2026-11-16"
+     },
+     "updated": {
+      "read": "2026-11-30"
+     },
+     "source": {
+      "id": "lanova-tennis-fixtures",
+      "ref": "fictional fixture tn-atp-zg16 prize ytd"
+     },
+     "evidence": {
+      "document": {
+       "id": "fixture:tennis:v1",
+       "path": "tests/fixtures/tennis/make-fixtures.mjs",
+       "sha256": "786799ab4d11ef104a57c0d9bcb04ee7de35e2b933df912081aead2ce717daee"
+      },
+      "locator": {
+       "fixture": "tn-atp-zg16 prize ytd"
+      },
+      "transformation": "generated (fictional)"
+     }
+    },
+    "career": {
+     "metric": "prizeMoneyCareer",
+     "value": 2804000,
+     "unit": "money",
+     "currency": "USD",
+     "accountingBasis": "fictional: gross prize money as a tour would publish it",
+     "nature": "REPORTED",
+     "quality": "SINGLE_SOURCE",
+     "period": {
+      "label": "career to 2026-11-16",
+      "end": "2026-11-16"
+     },
+     "updated": {
+      "read": "2026-11-30"
+     },
+     "source": {
+      "id": "lanova-tennis-fixtures",
+      "ref": "fictional fixture tn-atp-zg16 prize career"
+     },
+     "evidence": {
+      "document": {
+       "id": "fixture:tennis:v1",
+       "path": "tests/fixtures/tennis/make-fixtures.mjs",
+       "sha256": "786799ab4d11ef104a57c0d9bcb04ee7de35e2b933df912081aead2ce717daee"
+      },
+      "locator": {
+       "fixture": "tn-atp-zg16 prize career"
+      },
+      "transformation": "generated (fictional)"
+     }
+    }
+   }
+  },
+  {
+   "id": "tn-atp-zh17",
+   "tour": "ATP",
+   "tourId": "ZH17",
+   "name": "Hugo Synthetic",
+   "wikidataQid": null,
+   "identity": {
+    "metric": "identity",
+    "value": "ATP:ZH17",
+    "unit": null,
+    "currency": null,
+    "nature": "OBSERVED",
+    "quality": "SINGLE_SOURCE",
+    "period": {
+     "label": "as of 2026-11-16",
+     "end": "2026-11-16"
+    },
+    "updated": {
+     "read": "2026-11-30"
+    },
+    "source": {
+     "id": "lanova-tennis-fixtures",
+     "ref": "fictional fixture tn-atp-zh17 identity"
+    },
+    "evidence": {
+     "document": {
+      "id": "fixture:tennis:v1",
+      "path": "tests/fixtures/tennis/make-fixtures.mjs",
+      "sha256": "786799ab4d11ef104a57c0d9bcb04ee7de35e2b933df912081aead2ce717daee"
+     },
+     "locator": {
+      "fixture": "tn-atp-zh17 identity"
+     },
+     "transformation": "generated (fictional)"
+    }
+   },
+   "birthDate": {
+    "metric": "birthDate",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "nature": "UNAVAILABLE",
+    "quality": "UNAVAILABLE",
+    "period": {
+     "label": "as of 2026-11-16"
+    },
+    "updated": {
+     "read": "2026-11-30"
+    },
+    "reason": "not in the fixture source (tests the unavailable state)",
+    "pendingSources": []
+   },
+   "nationality": {
+    "metric": "nationality",
+    "value": "CCC",
+    "unit": null,
+    "currency": null,
+    "nature": "OBSERVED",
+    "quality": "SINGLE_SOURCE",
+    "period": {
+     "label": "as of 2026-11-16",
+     "end": "2026-11-16"
+    },
+    "updated": {
+     "read": "2026-11-30"
+    },
+    "source": {
+     "id": "lanova-tennis-fixtures",
+     "ref": "fictional fixture tn-atp-zh17 nationality"
+    },
+    "evidence": {
+     "document": {
+      "id": "fixture:tennis:v1",
+      "path": "tests/fixtures/tennis/make-fixtures.mjs",
+      "sha256": "786799ab4d11ef104a57c0d9bcb04ee7de35e2b933df912081aead2ce717daee"
+     },
+     "locator": {
+      "fixture": "tn-atp-zh17 nationality"
+     },
+     "transformation": "generated (fictional)"
+    }
+   },
+   "prizeMoney": {
+    "ytd": {
+     "metric": "prizeMoneyYtd",
+     "value": 2078000,
+     "unit": "money",
+     "currency": "USD",
+     "accountingBasis": "fictional: gross prize money as a tour would publish it",
+     "nature": "REPORTED",
+     "quality": "SINGLE_SOURCE",
+     "period": {
+      "label": "2026 year to date (as of 2026-11-16)",
+      "start": "2026-01-01",
+      "end": "2026-11-16"
+     },
+     "updated": {
+      "read": "2026-11-30"
+     },
+     "source": {
+      "id": "lanova-tennis-fixtures",
+      "ref": "fictional fixture tn-atp-zh17 prize ytd"
+     },
+     "evidence": {
+      "document": {
+       "id": "fixture:tennis:v1",
+       "path": "tests/fixtures/tennis/make-fixtures.mjs",
+       "sha256": "786799ab4d11ef104a57c0d9bcb04ee7de35e2b933df912081aead2ce717daee"
+      },
+      "locator": {
+       "fixture": "tn-atp-zh17 prize ytd"
+      },
+      "transformation": "generated (fictional)"
+     }
+    },
+    "career": {
+     "metric": "prizeMoneyCareer",
+     "value": 13771000,
+     "unit": "money",
+     "currency": "USD",
+     "accountingBasis": "fictional: gross prize money as a tour would publish it",
+     "nature": "REPORTED",
+     "quality": "SINGLE_SOURCE",
+     "period": {
+      "label": "career to 2026-11-16",
+      "end": "2026-11-16"
+     },
+     "updated": {
+      "read": "2026-11-30"
+     },
+     "source": {
+      "id": "lanova-tennis-fixtures",
+      "ref": "fictional fixture tn-atp-zh17 prize career"
+     },
+     "evidence": {
+      "document": {
+       "id": "fixture:tennis:v1",
+       "path": "tests/fixtures/tennis/make-fixtures.mjs",
+       "sha256": "786799ab4d11ef104a57c0d9bcb04ee7de35e2b933df912081aead2ce717daee"
+      },
+      "locator": {
+       "fixture": "tn-atp-zh17 prize career"
+      },
+      "transformation": "generated (fictional)"
+     }
+    }
+   }
+  },
+  {
+   "id": "tn-atp-zi18",
+   "tour": "ATP",
+   "tourId": "ZI18",
+   "name": "Ivo Example",
+   "wikidataQid": null,
+   "identity": {
+    "metric": "identity",
+    "value": "ATP:ZI18",
+    "unit": null,
+    "currency": null,
+    "nature": "OBSERVED",
+    "quality": "SINGLE_SOURCE",
+    "period": {
+     "label": "as of 2026-11-16",
+     "end": "2026-11-16"
+    },
+    "updated": {
+     "read": "2026-11-30"
+    },
+    "source": {
+     "id": "lanova-tennis-fixtures",
+     "ref": "fictional fixture tn-atp-zi18 identity"
+    },
+    "evidence": {
+     "document": {
+      "id": "fixture:tennis:v1",
+      "path": "tests/fixtures/tennis/make-fixtures.mjs",
+      "sha256": "786799ab4d11ef104a57c0d9bcb04ee7de35e2b933df912081aead2ce717daee"
+     },
+     "locator": {
+      "fixture": "tn-atp-zi18 identity"
+     },
+     "transformation": "generated (fictional)"
+    }
+   },
+   "birthDate": {
+    "metric": "birthDate",
+    "value": "2002-05-19",
+    "unit": null,
+    "currency": null,
+    "nature": "OBSERVED",
+    "quality": "SINGLE_SOURCE",
+    "period": {
+     "label": "as of 2026-11-16",
+     "end": "2026-11-16"
+    },
+    "updated": {
+     "read": "2026-11-30"
+    },
+    "source": {
+     "id": "lanova-tennis-fixtures",
+     "ref": "fictional fixture tn-atp-zi18 birthDate"
+    },
+    "evidence": {
+     "document": {
+      "id": "fixture:tennis:v1",
+      "path": "tests/fixtures/tennis/make-fixtures.mjs",
+      "sha256": "786799ab4d11ef104a57c0d9bcb04ee7de35e2b933df912081aead2ce717daee"
+     },
+     "locator": {
+      "fixture": "tn-atp-zi18 birthDate"
+     },
+     "transformation": "generated (fictional)"
+    }
+   },
+   "nationality": {
+    "metric": "nationality",
+    "value": "FFF",
+    "unit": null,
+    "currency": null,
+    "nature": "OBSERVED",
+    "quality": "SINGLE_SOURCE",
+    "period": {
+     "label": "as of 2026-11-16",
+     "end": "2026-11-16"
+    },
+    "updated": {
+     "read": "2026-11-30"
+    },
+    "source": {
+     "id": "lanova-tennis-fixtures",
+     "ref": "fictional fixture tn-atp-zi18 nationality"
+    },
+    "evidence": {
+     "document": {
+      "id": "fixture:tennis:v1",
+      "path": "tests/fixtures/tennis/make-fixtures.mjs",
+      "sha256": "786799ab4d11ef104a57c0d9bcb04ee7de35e2b933df912081aead2ce717daee"
+     },
+     "locator": {
+      "fixture": "tn-atp-zi18 nationality"
+     },
+     "transformation": "generated (fictional)"
+    }
+   },
+   "prizeMoney": {
+    "ytd": {
+     "metric": "prizeMoneyYtd",
+     "value": 1693000,
+     "unit": "money",
+     "currency": "USD",
+     "accountingBasis": "fictional: gross prize money as a tour would publish it",
+     "nature": "REPORTED",
+     "quality": "SINGLE_SOURCE",
+     "period": {
+      "label": "2026 year to date (as of 2026-11-16)",
+      "start": "2026-01-01",
+      "end": "2026-11-16"
+     },
+     "updated": {
+      "read": "2026-11-30"
+     },
+     "source": {
+      "id": "lanova-tennis-fixtures",
+      "ref": "fictional fixture tn-atp-zi18 prize ytd"
+     },
+     "evidence": {
+      "document": {
+       "id": "fixture:tennis:v1",
+       "path": "tests/fixtures/tennis/make-fixtures.mjs",
+       "sha256": "786799ab4d11ef104a57c0d9bcb04ee7de35e2b933df912081aead2ce717daee"
+      },
+      "locator": {
+       "fixture": "tn-atp-zi18 prize ytd"
+      },
+      "transformation": "generated (fictional)"
+     }
+    },
+    "career": {
+     "metric": "prizeMoneyCareer",
+     "value": 4870000,
+     "unit": "money",
+     "currency": "USD",
+     "accountingBasis": "fictional: gross prize money as a tour would publish it",
+     "nature": "REPORTED",
+     "quality": "SINGLE_SOURCE",
+     "period": {
+      "label": "career to 2026-11-16",
+      "end": "2026-11-16"
+     },
+     "updated": {
+      "read": "2026-11-30"
+     },
+     "source": {
+      "id": "lanova-tennis-fixtures",
+      "ref": "fictional fixture tn-atp-zi18 prize career"
+     },
+     "evidence": {
+      "document": {
+       "id": "fixture:tennis:v1",
+       "path": "tests/fixtures/tennis/make-fixtures.mjs",
+       "sha256": "786799ab4d11ef104a57c0d9bcb04ee7de35e2b933df912081aead2ce717daee"
+      },
+      "locator": {
+       "fixture": "tn-atp-zi18 prize career"
+      },
+      "transformation": "generated (fictional)"
+     }
+    }
+   }
+  },
+  {
+   "id": "tn-atp-zj19",
+   "tour": "ATP",
+   "tourId": "ZJ19",
+   "name": "Jonas Fictive",
+   "wikidataQid": null,
+   "identity": {
+    "metric": "identity",
+    "value": "ATP:ZJ19",
+    "unit": null,
+    "currency": null,
+    "nature": "OBSERVED",
+    "quality": "SINGLE_SOURCE",
+    "period": {
+     "label": "as of 2026-11-16",
+     "end": "2026-11-16"
+    },
+    "updated": {
+     "read": "2026-11-30"
+    },
+    "source": {
+     "id": "fixture-restricted-source",
+     "ref": "fictional fixture tn-atp-zj19 identity"
+    },
+    "evidence": {
+     "document": {
+      "id": "fixture:tennis:v1",
+      "path": "tests/fixtures/tennis/make-fixtures.mjs",
+      "sha256": "786799ab4d11ef104a57c0d9bcb04ee7de35e2b933df912081aead2ce717daee"
+     },
+     "locator": {
+      "fixture": "tn-atp-zj19 identity"
+     },
+     "transformation": "generated (fictional)"
+    }
+   },
+   "birthDate": {
+    "metric": "birthDate",
+    "value": "1994-10-21",
+    "unit": null,
+    "currency": null,
+    "nature": "OBSERVED",
+    "quality": "SINGLE_SOURCE",
+    "period": {
+     "label": "as of 2026-11-16",
+     "end": "2026-11-16"
+    },
+    "updated": {
+     "read": "2026-11-30"
+    },
+    "source": {
+     "id": "lanova-tennis-fixtures",
+     "ref": "fictional fixture tn-atp-zj19 birthDate"
+    },
+    "evidence": {
+     "document": {
+      "id": "fixture:tennis:v1",
+      "path": "tests/fixtures/tennis/make-fixtures.mjs",
+      "sha256": "786799ab4d11ef104a57c0d9bcb04ee7de35e2b933df912081aead2ce717daee"
+     },
+     "locator": {
+      "fixture": "tn-atp-zj19 birthDate"
+     },
+     "transformation": "generated (fictional)"
+    }
+   },
+   "nationality": {
+    "metric": "nationality",
+    "value": "DDD",
+    "unit": null,
+    "currency": null,
+    "nature": "OBSERVED",
+    "quality": "SINGLE_SOURCE",
+    "period": {
+     "label": "as of 2026-11-16",
+     "end": "2026-11-16"
+    },
+    "updated": {
+     "read": "2026-11-30"
+    },
+    "source": {
+     "id": "lanova-tennis-fixtures",
+     "ref": "fictional fixture tn-atp-zj19 nationality"
+    },
+    "evidence": {
+     "document": {
+      "id": "fixture:tennis:v1",
+      "path": "tests/fixtures/tennis/make-fixtures.mjs",
+      "sha256": "786799ab4d11ef104a57c0d9bcb04ee7de35e2b933df912081aead2ce717daee"
+     },
+     "locator": {
+      "fixture": "tn-atp-zj19 nationality"
+     },
+     "transformation": "generated (fictional)"
+    }
+   },
+   "prizeMoney": {
+    "ytd": {
+     "metric": "prizeMoneyYtd",
+     "value": 2342000,
+     "unit": "money",
+     "currency": "USD",
+     "accountingBasis": "fictional: gross prize money as a tour would publish it",
+     "nature": "REPORTED",
+     "quality": "SINGLE_SOURCE",
+     "period": {
+      "label": "2026 year to date (as of 2026-11-16)",
+      "start": "2026-01-01",
+      "end": "2026-11-16"
+     },
+     "updated": {
+      "read": "2026-11-30"
+     },
+     "source": {
+      "id": "fixture-restricted-source",
+      "ref": "fictional fixture tn-atp-zj19 prize ytd"
+     },
+     "evidence": {
+      "document": {
+       "id": "fixture:tennis:v1",
+       "path": "tests/fixtures/tennis/make-fixtures.mjs",
+       "sha256": "786799ab4d11ef104a57c0d9bcb04ee7de35e2b933df912081aead2ce717daee"
+      },
+      "locator": {
+       "fixture": "tn-atp-zj19 prize ytd"
+      },
+      "transformation": "generated (fictional)"
+     }
+    },
+    "career": {
+     "metric": "prizeMoneyCareer",
+     "value": 1821000,
+     "unit": "money",
+     "currency": "USD",
+     "accountingBasis": "fictional: gross prize money as a tour would publish it",
+     "nature": "REPORTED",
+     "quality": "SINGLE_SOURCE",
+     "period": {
+      "label": "career to 2026-11-16",
+      "end": "2026-11-16"
+     },
+     "updated": {
+      "read": "2026-11-30"
+     },
+     "source": {
+      "id": "fixture-restricted-source",
+      "ref": "fictional fixture tn-atp-zj19 prize career"
+     },
+     "evidence": {
+      "document": {
+       "id": "fixture:tennis:v1",
+       "path": "tests/fixtures/tennis/make-fixtures.mjs",
+       "sha256": "786799ab4d11ef104a57c0d9bcb04ee7de35e2b933df912081aead2ce717daee"
+      },
+      "locator": {
+       "fixture": "tn-atp-zj19 prize career"
+      },
+      "transformation": "generated (fictional)"
+     }
+    }
+   }
+  }
+ ],
+ "tournaments": [
+  {
+   "id": "fixture-harbour-open",
+   "name": "Fixture Harbour Open",
+   "category": "250",
+   "city": "Fictional City A",
+   "country": "AAA",
+   "editions": [
+    {
+     "id": "fixture-harbour-open-2025",
+     "season": 2025,
+     "start": "2025-02-10",
+     "end": "2025-02-16",
+     "surface": "hard",
+     "indoor": false,
+     "bestOf": 3,
+     "finalSetTieBreak": 7,
+     "drawSize": 8,
+     "prizeMoney": {
+      "metric": "editionPrizeMoney",
+      "value": 700000,
+      "unit": "money",
+      "currency": "USD",
+      "accountingBasis": "fictional: total prize money of the edition",
+      "nature": "REPORTED",
+      "quality": "SINGLE_SOURCE",
+      "period": {
+       "label": "2025 edition",
+       "start": "2025-02-10",
+       "end": "2025-02-16"
+      },
+      "updated": {
+       "read": "2026-11-30"
+      },
+      "source": {
+       "id": "lanova-tennis-fixtures",
+       "ref": "fictional fixture fixture-harbour-open-2025 prize money"
+      },
+      "evidence": {
+       "document": {
+        "id": "fixture:tennis:v1",
+        "path": "tests/fixtures/tennis/make-fixtures.mjs",
+        "sha256": "786799ab4d11ef104a57c0d9bcb04ee7de35e2b933df912081aead2ce717daee"
+       },
+       "locator": {
+        "fixture": "fixture-harbour-open-2025 prize money"
+       },
+       "transformation": "generated (fictional)"
+      }
+     }
+    },
+    {
+     "id": "fixture-harbour-open-2026",
+     "season": 2026,
+     "start": "2026-02-10",
+     "end": "2026-02-16",
+     "surface": "hard",
+     "indoor": false,
+     "bestOf": 3,
+     "finalSetTieBreak": 7,
+     "drawSize": 8,
+     "prizeMoney": {
+      "metric": "editionPrizeMoney",
+      "value": 700000,
+      "unit": "money",
+      "currency": "USD",
+      "accountingBasis": "fictional: total prize money of the edition",
+      "nature": "REPORTED",
+      "quality": "SINGLE_SOURCE",
+      "period": {
+       "label": "2026 edition",
+       "start": "2026-02-10",
+       "end": "2026-02-16"
+      },
+      "updated": {
+       "read": "2026-11-30"
+      },
+      "source": {
+       "id": "lanova-tennis-fixtures",
+       "ref": "fictional fixture fixture-harbour-open-2026 prize money"
+      },
+      "evidence": {
+       "document": {
+        "id": "fixture:tennis:v1",
+        "path": "tests/fixtures/tennis/make-fixtures.mjs",
+        "sha256": "786799ab4d11ef104a57c0d9bcb04ee7de35e2b933df912081aead2ce717daee"
+       },
+       "locator": {
+        "fixture": "fixture-harbour-open-2026 prize money"
+       },
+       "transformation": "generated (fictional)"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "fixture-red-clay-masters",
+   "name": "Fixture Red Clay Masters",
+   "category": "masters-1000",
+   "city": "Fictional City B",
+   "country": "BBB",
+   "editions": [
+    {
+     "id": "fixture-red-clay-masters-2025",
+     "season": 2025,
+     "start": "2025-05-10",
+     "end": "2025-05-16",
+     "surface": "clay",
+     "indoor": false,
+     "bestOf": 3,
+     "finalSetTieBreak": 7,
+     "drawSize": 8,
+     "prizeMoney": {
+      "metric": "editionPrizeMoney",
+      "value": 8000000,
+      "unit": "money",
+      "currency": "USD",
+      "accountingBasis": "fictional: total prize money of the edition",
+      "nature": "REPORTED",
+      "quality": "SINGLE_SOURCE",
+      "period": {
+       "label": "2025 edition",
+       "start": "2025-05-10",
+       "end": "2025-05-16"
+      },
+      "updated": {
+       "read": "2026-11-30"
+      },
+      "source": {
+       "id": "lanova-tennis-fixtures",
+       "ref": "fictional fixture fixture-red-clay-masters-2025 prize money"
+      },
+      "evidence": {
+       "document": {
+        "id": "fixture:tennis:v1",
+        "path": "tests/fixtures/tennis/make-fixtures.mjs",
+        "sha256": "786799ab4d11ef104a57c0d9bcb04ee7de35e2b933df912081aead2ce717daee"
+       },
+       "locator": {
+        "fixture": "fixture-red-clay-masters-2025 prize money"
+       },
+       "transformation": "generated (fictional)"
+      }
+     }
+    },
+    {
+     "id": "fixture-red-clay-masters-2026",
+     "season": 2026,
+     "start": "2026-05-10",
+     "end": "2026-05-16",
+     "surface": "clay",
+     "indoor": false,
+     "bestOf": 3,
+     "finalSetTieBreak": 7,
+     "drawSize": 8,
+     "prizeMoney": {
+      "metric": "editionPrizeMoney",
+      "value": 8000000,
+      "unit": "money",
+      "currency": "USD",
+      "accountingBasis": "fictional: total prize money of the edition",
+      "nature": "REPORTED",
+      "quality": "SINGLE_SOURCE",
+      "period": {
+       "label": "2026 edition",
+       "start": "2026-05-10",
+       "end": "2026-05-16"
+      },
+      "updated": {
+       "read": "2026-11-30"
+      },
+      "source": {
+       "id": "lanova-tennis-fixtures",
+       "ref": "fictional fixture fixture-red-clay-masters-2026 prize money"
+      },
+      "evidence": {
+       "document": {
+        "id": "fixture:tennis:v1",
+        "path": "tests/fixtures/tennis/make-fixtures.mjs",
+        "sha256": "786799ab4d11ef104a57c0d9bcb04ee7de35e2b933df912081aead2ce717daee"
+       },
+       "locator": {
+        "fixture": "fixture-red-clay-masters-2026 prize money"
+       },
+       "transformation": "generated (fictional)"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "fixture-lawn-major",
+   "name": "Fixture Lawn Major",
+   "category": "grand-slam",
+   "city": "Fictional City C",
+   "country": "CCC",
+   "editions": [
+    {
+     "id": "fixture-lawn-major-2025",
+     "season": 2025,
+     "start": "2025-07-10",
+     "end": "2025-07-16",
+     "surface": "grass",
+     "indoor": false,
+     "bestOf": 5,
+     "finalSetTieBreak": 10,
+     "drawSize": 8,
+     "prizeMoney": {
+      "metric": "editionPrizeMoney",
+      "value": 50000000,
+      "unit": "money",
+      "currency": "USD",
+      "accountingBasis": "fictional: total prize money of the edition",
+      "nature": "REPORTED",
+      "quality": "SINGLE_SOURCE",
+      "period": {
+       "label": "2025 edition",
+       "start": "2025-07-10",
+       "end": "2025-07-16"
+      },
+      "updated": {
+       "read": "2026-11-30"
+      },
+      "source": {
+       "id": "lanova-tennis-fixtures",
+       "ref": "fictional fixture fixture-lawn-major-2025 prize money"
+      },
+      "evidence": {
+       "document": {
+        "id": "fixture:tennis:v1",
+        "path": "tests/fixtures/tennis/make-fixtures.mjs",
+        "sha256": "786799ab4d11ef104a57c0d9bcb04ee7de35e2b933df912081aead2ce717daee"
+       },
+       "locator": {
+        "fixture": "fixture-lawn-major-2025 prize money"
+       },
+       "transformation": "generated (fictional)"
+      }
+     }
+    },
+    {
+     "id": "fixture-lawn-major-2026",
+     "season": 2026,
+     "start": "2026-07-10",
+     "end": "2026-07-16",
+     "surface": "grass",
+     "indoor": false,
+     "bestOf": 5,
+     "finalSetTieBreak": 10,
+     "drawSize": 8,
+     "prizeMoney": {
+      "metric": "editionPrizeMoney",
+      "value": 50000000,
+      "unit": "money",
+      "currency": "USD",
+      "accountingBasis": "fictional: total prize money of the edition",
+      "nature": "REPORTED",
+      "quality": "SINGLE_SOURCE",
+      "period": {
+       "label": "2026 edition",
+       "start": "2026-07-10",
+       "end": "2026-07-16"
+      },
+      "updated": {
+       "read": "2026-11-30"
+      },
+      "source": {
+       "id": "lanova-tennis-fixtures",
+       "ref": "fictional fixture fixture-lawn-major-2026 prize money"
+      },
+      "evidence": {
+       "document": {
+        "id": "fixture:tennis:v1",
+        "path": "tests/fixtures/tennis/make-fixtures.mjs",
+        "sha256": "786799ab4d11ef104a57c0d9bcb04ee7de35e2b933df912081aead2ce717daee"
+       },
+       "locator": {
+        "fixture": "fixture-lawn-major-2026 prize money"
+       },
+       "transformation": "generated (fictional)"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "fixture-indoor-cup",
+   "name": "Fixture Indoor Cup",
+   "category": "500",
+   "city": "Fictional City D",
+   "country": "DDD",
+   "editions": [
+    {
+     "id": "fixture-indoor-cup-2025",
+     "season": 2025,
+     "start": "2025-10-10",
+     "end": "2025-10-16",
+     "surface": "hard",
+     "indoor": true,
+     "bestOf": 3,
+     "finalSetTieBreak": 7,
+     "drawSize": 8,
+     "prizeMoney": {
+      "metric": "editionPrizeMoney",
+      "value": 2100000,
+      "unit": "money",
+      "currency": "USD",
+      "accountingBasis": "fictional: total prize money of the edition",
+      "nature": "REPORTED",
+      "quality": "SINGLE_SOURCE",
+      "period": {
+       "label": "2025 edition",
+       "start": "2025-10-10",
+       "end": "2025-10-16"
+      },
+      "updated": {
+       "read": "2026-11-30"
+      },
+      "source": {
+       "id": "lanova-tennis-fixtures",
+       "ref": "fictional fixture fixture-indoor-cup-2025 prize money"
+      },
+      "evidence": {
+       "document": {
+        "id": "fixture:tennis:v1",
+        "path": "tests/fixtures/tennis/make-fixtures.mjs",
+        "sha256": "786799ab4d11ef104a57c0d9bcb04ee7de35e2b933df912081aead2ce717daee"
+       },
+       "locator": {
+        "fixture": "fixture-indoor-cup-2025 prize money"
+       },
+       "transformation": "generated (fictional)"
+      }
+     }
+    },
+    {
+     "id": "fixture-indoor-cup-2026",
+     "season": 2026,
+     "start": "2026-10-10",
+     "end": "2026-10-16",
+     "surface": "hard",
+     "indoor": true,
+     "bestOf": 3,
+     "finalSetTieBreak": 7,
+     "drawSize": 8,
+     "prizeMoney": {
+      "metric": "editionPrizeMoney",
+      "value": 2100000,
+      "unit": "money",
+      "currency": "USD",
+      "accountingBasis": "fictional: total prize money of the edition",
+      "nature": "REPORTED",
+      "quality": "SINGLE_SOURCE",
+      "period": {
+       "label": "2026 edition",
+       "start": "2026-10-10",
+       "end": "2026-10-16"
+      },
+      "updated": {
+       "read": "2026-11-30"
+      },
+      "source": {
+       "id": "lanova-tennis-fixtures",
+       "ref": "fictional fixture fixture-indoor-cup-2026 prize money"
+      },
+      "evidence": {
+       "document": {
+        "id": "fixture:tennis:v1",
+        "path": "tests/fixtures/tennis/make-fixtures.mjs",
+        "sha256": "786799ab4d11ef104a57c0d9bcb04ee7de35e2b933df912081aead2ce717daee"
+       },
+       "locator": {
+        "fixture": "fixture-indoor-cup-2026 prize money"
+       },
+       "transformation": "generated (fictional)"
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "rankings": [
+  {
+   "tour": "ATP",
+   "date": "2025-01-06",
+   "entries": [
+    {
+     "player": "tn-atp-za10",
+     "rank": 1,
+     "points": 6949
+    },
+    {
+     "player": "tn-atp-zb11",
+     "rank": 2,
+     "points": 6075
+    },
+    {
+     "player": "tn-atp-zd13",
+     "rank": 3,
+     "points": 4788
+    },
+    {
+     "player": "tn-atp-zc12",
+     "rank": 4,
+     "points": 4747
+    },
+    {
+     "player": "tn-atp-zf15",
+     "rank": 12,
+     "points": 4329
+    },
+    {
+     "player": "tn-atp-zh17",
+     "rank": 13,
+     "points": 4239
+    },
+    {
+     "player": "tn-atp-ze14",
+     "rank": 14,
+     "points": 4200
+    },
+    {
+     "player": "tn-atp-zg16",
+     "rank": 15,
+     "points": 3779
+    },
+    {
+     "player": "tn-atp-zi18",
+     "rank": 16,
+     "points": 3408
+    },
+    {
+     "player": "tn-atp-zj19",
+     "rank": 17,
+     "points": 2800
+    }
+   ],
+   "provenance": {
+    "metric": "ranking",
+    "value": "ATP ranking 2025-01-06 (fictional)",
+    "unit": null,
+    "currency": null,
+    "nature": "OBSERVED",
+    "quality": "SINGLE_SOURCE",
+    "period": {
+     "label": "2025-01-06",
+     "end": "2025-01-06"
+    },
+    "updated": {
+     "read": "2026-11-30"
+    },
+    "source": {
+     "id": "lanova-tennis-fixtures",
+     "ref": "fictional fixture ranking 2025-01-06"
+    },
+    "evidence": {
+     "document": {
+      "id": "fixture:tennis:v1",
+      "path": "tests/fixtures/tennis/make-fixtures.mjs",
+      "sha256": "786799ab4d11ef104a57c0d9bcb04ee7de35e2b933df912081aead2ce717daee"
+     },
+     "locator": {
+      "fixture": "ranking 2025-01-06"
+     },
+     "transformation": "generated (fictional)"
+    }
+   }
+  },
+  {
+   "tour": "ATP",
+   "date": "2025-04-07",
+   "entries": [
+    {
+     "player": "tn-atp-za10",
+     "rank": 1,
+     "points": 6963
+    },
+    {
+     "player": "tn-atp-zb11",
+     "rank": 2,
+     "points": 6321
+    },
+    {
+     "player": "tn-atp-zc12",
+     "rank": 3,
+     "points": 5582
+    },
+    {
+     "player": "tn-atp-zd13",
+     "rank": 4,
+     "points": 5110
+    },
+    {
+     "player": "tn-atp-ze14",
+     "rank": 12,
+     "points": 4617
+    },
+    {
+     "player": "tn-atp-zg16",
+     "rank": 13,
+     "points": 3996
+    },
+    {
+     "player": "tn-atp-zh17",
+     "rank": 14,
+     "points": 3887
+    },
+    {
+     "player": "tn-atp-zf15",
+     "rank": 15,
+     "points": 3564
+    },
+    {
+     "player": "tn-atp-zj19",
+     "rank": 16,
+     "points": 3325
+    },
+    {
+     "player": "tn-atp-zi18",
+     "rank": 17,
+     "points": 3063
+    }
+   ],
+   "provenance": {
+    "metric": "ranking",
+    "value": "ATP ranking 2025-04-07 (fictional)",
+    "unit": null,
+    "currency": null,
+    "nature": "OBSERVED",
+    "quality": "SINGLE_SOURCE",
+    "period": {
+     "label": "2025-04-07",
+     "end": "2025-04-07"
+    },
+    "updated": {
+     "read": "2026-11-30"
+    },
+    "source": {
+     "id": "lanova-tennis-fixtures",
+     "ref": "fictional fixture ranking 2025-04-07"
+    },
+    "evidence": {
+     "document": {
+      "id": "fixture:tennis:v1",
+      "path": "tests/fixtures/tennis/make-fixtures.mjs",
+      "sha256": "786799ab4d11ef104a57c0d9bcb04ee7de35e2b933df912081aead2ce717daee"
+     },
+     "locator": {
+      "fixture": "ranking 2025-04-07"
+     },
+     "transformation": "generated (fictional)"
+    }
+   }
+  },
+  {
+   "tour": "ATP",
+   "date": "2025-07-07",
+   "entries": [
+    {
+     "player": "tn-atp-za10",
+     "rank": 1,
+     "points": 7277
+    },
+    {
+     "player": "tn-atp-zb11",
+     "rank": 2,
+     "points": 6194
+    },
+    {
+     "player": "tn-atp-zc12",
+     "rank": 3,
+     "points": 5954
+    },
+    {
+     "player": "tn-atp-zd13",
+     "rank": 4,
+     "points": 5819
+    },
+    {
+     "player": "tn-atp-zg16",
+     "rank": 12,
+     "points": 4543
+    },
+    {
+     "player": "tn-atp-ze14",
+     "rank": 13,
+     "points": 4522
+    },
+    {
+     "player": "tn-atp-zf15",
+     "rank": 14,
+     "points": 4280
+    },
+    {
+     "player": "tn-atp-zh17",
+     "rank": 15,
+     "points": 3565
+    },
+    {
+     "player": "tn-atp-zj19",
+     "rank": 16,
+     "points": 3503
+    },
+    {
+     "player": "tn-atp-zi18",
+     "rank": 17,
+     "points": 3282
+    }
+   ],
+   "provenance": {
+    "metric": "ranking",
+    "value": "ATP ranking 2025-07-07 (fictional)",
+    "unit": null,
+    "currency": null,
+    "nature": "OBSERVED",
+    "quality": "SINGLE_SOURCE",
+    "period": {
+     "label": "2025-07-07",
+     "end": "2025-07-07"
+    },
+    "updated": {
+     "read": "2026-11-30"
+    },
+    "source": {
+     "id": "lanova-tennis-fixtures",
+     "ref": "fictional fixture ranking 2025-07-07"
+    },
+    "evidence": {
+     "document": {
+      "id": "fixture:tennis:v1",
+      "path": "tests/fixtures/tennis/make-fixtures.mjs",
+      "sha256": "786799ab4d11ef104a57c0d9bcb04ee7de35e2b933df912081aead2ce717daee"
+     },
+     "locator": {
+      "fixture": "ranking 2025-07-07"
+     },
+     "transformation": "generated (fictional)"
+    }
+   }
+  },
+  {
+   "tour": "ATP",
+   "date": "2025-10-06",
+   "entries": [
+    {
+     "player": "tn-atp-za10",
+     "rank": 1,
+     "points": 7402
+    },
+    {
+     "player": "tn-atp-zb11",
+     "rank": 2,
+     "points": 6496
+    },
+    {
+     "player": "tn-atp-zd13",
+     "rank": 3,
+     "points": 5676
+    },
+    {
+     "player": "tn-atp-zc12",
+     "rank": 4,
+     "points": 5412
+    },
+    {
+     "player": "tn-atp-ze14",
+     "rank": 12,
+     "points": 5214
+    },
+    {
+     "player": "tn-atp-zf15",
+     "rank": 13,
+     "points": 4256
+    },
+    {
+     "player": "tn-atp-zg16",
+     "rank": 14,
+     "points": 3861
+    },
+    {
+     "player": "tn-atp-zh17",
+     "rank": 15,
+     "points": 3521
+    },
+    {
+     "player": "tn-atp-zi18",
+     "rank": 16,
+     "points": 3342
+    },
+    {
+     "player": "tn-atp-zj19",
+     "rank": 17,
+     "points": 3033
+    }
+   ],
+   "provenance": {
+    "metric": "ranking",
+    "value": "ATP ranking 2025-10-06 (fictional)",
+    "unit": null,
+    "currency": null,
+    "nature": "OBSERVED",
+    "quality": "SINGLE_SOURCE",
+    "period": {
+     "label": "2025-10-06",
+     "end": "2025-10-06"
+    },
+    "updated": {
+     "read": "2026-11-30"
+    },
+    "source": {
+     "id": "lanova-tennis-fixtures",
+     "ref": "fictional fixture ranking 2025-10-06"
+    },
+    "evidence": {
+     "document": {
+      "id": "fixture:tennis:v1",
+      "path": "tests/fixtures/tennis/make-fixtures.mjs",
+      "sha256": "786799ab4d11ef104a57c0d9bcb04ee7de35e2b933df912081aead2ce717daee"
+     },
+     "locator": {
+      "fixture": "ranking 2025-10-06"
+     },
+     "transformation": "generated (fictional)"
+    }
+   }
+  },
+  {
+   "tour": "ATP",
+   "date": "2026-01-05",
+   "entries": [
+    {
+     "player": "tn-atp-za10",
+     "rank": 1,
+     "points": 7360
+    },
+    {
+     "player": "tn-atp-zb11",
+     "rank": 2,
+     "points": 6304
+    },
+    {
+     "player": "tn-atp-zc12",
+     "rank": 3,
+     "points": 5970
+    },
+    {
+     "player": "tn-atp-zd13",
+     "rank": 4,
+     "points": 5379
+    },
+    {
+     "player": "tn-atp-ze14",
+     "rank": 12,
+     "points": 5210
+    },
+    {
+     "player": "tn-atp-zf15",
+     "rank": 13,
+     "points": 4141
+    },
+    {
+     "player": "tn-atp-zg16",
+     "rank": 14,
+     "points": 3651
+    },
+    {
+     "player": "tn-atp-zh17",
+     "rank": 15,
+     "points": 3326
+    },
+    {
+     "player": "tn-atp-zi18",
+     "rank": 16,
+     "points": 3131
+    },
+    {
+     "player": "tn-atp-zj19",
+     "rank": 17,
+     "points": 3117
+    }
+   ],
+   "provenance": {
+    "metric": "ranking",
+    "value": "ATP ranking 2026-01-05 (fictional)",
+    "unit": null,
+    "currency": null,
+    "nature": "OBSERVED",
+    "quality": "SINGLE_SOURCE",
+    "period": {
+     "label": "2026-01-05",
+     "end": "2026-01-05"
+    },
+    "updated": {
+     "read": "2026-11-30"
+    },
+    "source": {
+     "id": "lanova-tennis-fixtures",
+     "ref": "fictional fixture ranking 2026-01-05"
+    },
+    "evidence": {
+     "document": {
+      "id": "fixture:tennis:v1",
+      "path": "tests/fixtures/tennis/make-fixtures.mjs",
+      "sha256": "786799ab4d11ef104a57c0d9bcb04ee7de35e2b933df912081aead2ce717daee"
+     },
+     "locator": {
+      "fixture": "ranking 2026-01-05"
+     },
+     "transformation": "generated (fictional)"
+    }
+   }
+  },
+  {
+   "tour": "ATP",
+   "date": "2026-04-06",
+   "entries": [
+    {
+     "player": "tn-atp-za10",
+     "rank": 1,
+     "points": 6938
+    },
+    {
+     "player": "tn-atp-zc12",
+     "rank": 2,
+     "points": 6014
+    },
+    {
+     "player": "tn-atp-zb11",
+     "rank": 3,
+     "points": 5781
+    },
+    {
+     "player": "tn-atp-zd13",
+     "rank": 4,
+     "points": 5319
+    },
+    {
+     "player": "tn-atp-zg16",
+     "rank": 12,
+     "points": 4575
+    },
+    {
+     "player": "tn-atp-ze14",
+     "rank": 13,
+     "points": 4503
+    },
+    {
+     "player": "tn-atp-zh17",
+     "rank": 14,
+     "points": 4186
+    },
+    {
+     "player": "tn-atp-zi18",
+     "rank": 15,
+     "points": 4010
+    },
+    {
+     "player": "tn-atp-zf15",
+     "rank": 16,
+     "points": 3866
+    },
+    {
+     "player": "tn-atp-zj19",
+     "rank": 17,
+     "points": 3645
+    }
+   ],
+   "provenance": {
+    "metric": "ranking",
+    "value": "ATP ranking 2026-04-06 (fictional)",
+    "unit": null,
+    "currency": null,
+    "nature": "OBSERVED",
+    "quality": "SINGLE_SOURCE",
+    "period": {
+     "label": "2026-04-06",
+     "end": "2026-04-06"
+    },
+    "updated": {
+     "read": "2026-11-30"
+    },
+    "source": {
+     "id": "lanova-tennis-fixtures",
+     "ref": "fictional fixture ranking 2026-04-06"
+    },
+    "evidence": {
+     "document": {
+      "id": "fixture:tennis:v1",
+      "path": "tests/fixtures/tennis/make-fixtures.mjs",
+      "sha256": "786799ab4d11ef104a57c0d9bcb04ee7de35e2b933df912081aead2ce717daee"
+     },
+     "locator": {
+      "fixture": "ranking 2026-04-06"
+     },
+     "transformation": "generated (fictional)"
+    }
+   }
+  },
+  {
+   "tour": "ATP",
+   "date": "2026-07-06",
+   "entries": [
+    {
+     "player": "tn-atp-za10",
+     "rank": 1,
+     "points": 7168
+    },
+    {
+     "player": "tn-atp-zb11",
+     "rank": 2,
+     "points": 6422
+    },
+    {
+     "player": "tn-atp-zc12",
+     "rank": 3,
+     "points": 5522
+    },
+    {
+     "player": "tn-atp-zd13",
+     "rank": 4,
+     "points": 5388
+    },
+    {
+     "player": "tn-atp-ze14",
+     "rank": 12,
+     "points": 4856
+    },
+    {
+     "player": "tn-atp-zg16",
+     "rank": 13,
+     "points": 4588
+    },
+    {
+     "player": "tn-atp-zf15",
+     "rank": 14,
+     "points": 4013
+    },
+    {
+     "player": "tn-atp-zj19",
+     "rank": 15,
+     "points": 3830
+    },
+    {
+     "player": "tn-atp-zh17",
+     "rank": 16,
+     "points": 3744
+    },
+    {
+     "player": "tn-atp-zi18",
+     "rank": 17,
+     "points": 3077
+    }
+   ],
+   "provenance": {
+    "metric": "ranking",
+    "value": "ATP ranking 2026-07-06 (fictional)",
+    "unit": null,
+    "currency": null,
+    "nature": "OBSERVED",
+    "quality": "SINGLE_SOURCE",
+    "period": {
+     "label": "2026-07-06",
+     "end": "2026-07-06"
+    },
+    "updated": {
+     "read": "2026-11-30"
+    },
+    "source": {
+     "id": "lanova-tennis-fixtures",
+     "ref": "fictional fixture ranking 2026-07-06"
+    },
+    "evidence": {
+     "document": {
+      "id": "fixture:tennis:v1",
+      "path": "tests/fixtures/tennis/make-fixtures.mjs",
+      "sha256": "786799ab4d11ef104a57c0d9bcb04ee7de35e2b933df912081aead2ce717daee"
+     },
+     "locator": {
+      "fixture": "ranking 2026-07-06"
+     },
+     "transformation": "generated (fictional)"
+    }
+   }
+  },
+  {
+   "tour": "ATP",
+   "date": "2026-11-16",
+   "entries": [
+    {
+     "player": "tn-atp-za10",
+     "rank": 1,
+     "points": 6996
+    },
+    {
+     "player": "tn-atp-zb11",
+     "rank": 2,
+     "points": 6348
+    },
+    {
+     "player": "tn-atp-zd13",
+     "rank": 3,
+     "points": 5665
+    },
+    {
+     "player": "tn-atp-ze14",
+     "rank": 4,
+     "points": 5277
+    },
+    {
+     "player": "tn-atp-zc12",
+     "rank": 12,
+     "points": 5115
+    },
+    {
+     "player": "tn-atp-zg16",
+     "rank": 13,
+     "points": 4250
+    },
+    {
+     "player": "tn-atp-zh17",
+     "rank": 14,
+     "points": 3825
+    },
+    {
+     "player": "tn-atp-zf15",
+     "rank": 15,
+     "points": 3655
+    },
+    {
+     "player": "tn-atp-zi18",
+     "rank": 16,
+     "points": 3314
+    },
+    {
+     "player": "tn-atp-zj19",
+     "rank": 17,
+     "points": 3039
+    }
+   ],
+   "provenance": {
+    "metric": "ranking",
+    "value": "ATP ranking 2026-11-16 (fictional)",
+    "unit": null,
+    "currency": null,
+    "nature": "OBSERVED",
+    "quality": "SINGLE_SOURCE",
+    "period": {
+     "label": "2026-11-16",
+     "end": "2026-11-16"
+    },
+    "updated": {
+     "read": "2026-11-30"
+    },
+    "source": {
+     "id": "lanova-tennis-fixtures",
+     "ref": "fictional fixture ranking 2026-11-16"
+    },
+    "evidence": {
+     "document": {
+      "id": "fixture:tennis:v1",
+      "path": "tests/fixtures/tennis/make-fixtures.mjs",
+      "sha256": "786799ab4d11ef104a57c0d9bcb04ee7de35e2b933df912081aead2ce717daee"
+     },
+     "locator": {
+      "fixture": "ranking 2026-11-16"
+     },
+     "transformation": "generated (fictional)"
+    }
+   }
+  }
+ ],
+ "matches": [
+  {
+   "id": "fixture-harbour-open-2025-qf-1",
+   "edition": "fixture-harbour-open-2025",
+   "round": "QF",
+   "date": "2025-02-10",
+   "surface": "hard",
+   "bestOf": 3,
+   "finalSetTieBreak": 7,
+   "winner": "tn-atp-zg16",
+   "loser": "tn-atp-zd13",
+   "score": [
+    [
+     6,
+     4
+    ],
+    [
+     6,
+     4
+    ]
+   ],
+   "completion": "completed"
+  },
+  {
+   "id": "fixture-harbour-open-2025-qf-2",
+   "edition": "fixture-harbour-open-2025",
+   "round": "QF",
+   "date": "2025-02-10",
+   "surface": "hard",
+   "bestOf": 3,
+   "finalSetTieBreak": 7,
+   "winner": "tn-atp-ze14",
+   "loser": "tn-atp-zh17",
+   "score": [
+    [
+     6,
+     7,
+     [
+      5,
+      7
+     ]
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     6,
+     1
+    ]
+   ],
+   "completion": "completed"
+  },
+  {
+   "id": "fixture-harbour-open-2025-qf-3",
+   "edition": "fixture-harbour-open-2025",
+   "round": "QF",
+   "date": "2025-02-10",
+   "surface": "hard",
+   "bestOf": 3,
+   "finalSetTieBreak": 7,
+   "winner": "tn-atp-zj19",
+   "loser": "tn-atp-zf15",
+   "score": [
+    [
+     6,
+     2
+    ],
+    [
+     6,
+     0
+    ]
+   ],
+   "completion": "completed"
+  },
+  {
+   "id": "fixture-harbour-open-2025-qf-4",
+   "edition": "fixture-harbour-open-2025",
+   "round": "QF",
+   "date": "2025-02-10",
+   "surface": "hard",
+   "bestOf": 3,
+   "finalSetTieBreak": 7,
+   "winner": "tn-atp-za10",
+   "loser": "tn-atp-zi18",
+   "score": [
+    [
+     7,
+     6,
+     [
+      7,
+      5
+     ]
+    ],
+    [
+     6,
+     4
+    ]
+   ],
+   "completion": "completed"
+  },
+  {
+   "id": "fixture-harbour-open-2025-sf-1",
+   "edition": "fixture-harbour-open-2025",
+   "round": "SF",
+   "date": "2025-02-13",
+   "surface": "hard",
+   "bestOf": 3,
+   "finalSetTieBreak": 7,
+   "winner": "tn-atp-zg16",
+   "loser": "tn-atp-ze14",
+   "score": [
+    [
+     4,
+     6
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     6,
+     1
+    ]
+   ],
+   "completion": "completed"
+  },
+  {
+   "id": "fixture-harbour-open-2025-sf-2",
+   "edition": "fixture-harbour-open-2025",
+   "round": "SF",
+   "date": "2025-02-13",
+   "surface": "hard",
+   "bestOf": 3,
+   "finalSetTieBreak": 7,
+   "winner": "tn-atp-za10",
+   "loser": "tn-atp-zj19",
+   "score": [
+    [
+     6,
+     2
+    ],
+    [
+     6,
+     2
+    ]
+   ],
+   "completion": "completed"
+  },
+  {
+   "id": "fixture-harbour-open-2025-f-1",
+   "edition": "fixture-harbour-open-2025",
+   "round": "F",
+   "date": "2025-02-16",
+   "surface": "hard",
+   "bestOf": 3,
+   "finalSetTieBreak": 7,
+   "winner": "tn-atp-za10",
+   "loser": "tn-atp-zg16",
+   "score": [
+    [
+     6,
+     2
+    ],
+    [
+     6,
+     3
+    ]
+   ],
+   "completion": "completed"
+  },
+  {
+   "id": "fixture-red-clay-masters-2025-qf-1",
+   "edition": "fixture-red-clay-masters-2025",
+   "round": "QF",
+   "date": "2025-05-10",
+   "surface": "clay",
+   "bestOf": 3,
+   "finalSetTieBreak": 7,
+   "winner": "tn-atp-zg16",
+   "loser": "tn-atp-zf15",
+   "score": [
+    [
+     6,
+     4
+    ],
+    [
+     0,
+     6
+    ],
+    [
+     6,
+     4
+    ]
+   ],
+   "completion": "completed"
+  },
+  {
+   "id": "fixture-red-clay-masters-2025-qf-2",
+   "edition": "fixture-red-clay-masters-2025",
+   "round": "QF",
+   "date": "2025-05-10",
+   "surface": "clay",
+   "bestOf": 3,
+   "finalSetTieBreak": 7,
+   "winner": "tn-atp-zd13",
+   "loser": "tn-atp-zi18",
+   "score": [
+    [
+     3,
+     6
+    ],
+    [
+     7,
+     5
+    ],
+    [
+     7,
+     5
+    ]
+   ],
+   "completion": "completed"
+  },
+  {
+   "id": "fixture-red-clay-masters-2025-qf-3",
+   "edition": "fixture-red-clay-masters-2025",
+   "round": "QF",
+   "date": "2025-05-10",
+   "surface": "clay",
+   "bestOf": 3,
+   "finalSetTieBreak": 7,
+   "winner": "tn-atp-za10",
+   "loser": "tn-atp-zb11",
+   "score": [
+    [
+     6,
+     1
+    ],
+    [
+     5,
+     4
+    ]
+   ],
+   "completion": "retired"
+  },
+  {
+   "id": "fixture-red-clay-masters-2025-qf-4",
+   "edition": "fixture-red-clay-masters-2025",
+   "round": "QF",
+   "date": "2025-05-10",
+   "surface": "clay",
+   "bestOf": 3,
+   "finalSetTieBreak": 7,
+   "winner": "tn-atp-zh17",
+   "loser": "tn-atp-zj19",
+   "score": [
+    [
+     6,
+     3
+    ],
+    [
+     0,
+     6
+    ],
+    [
+     6,
+     4
+    ]
+   ],
+   "completion": "completed"
+  },
+  {
+   "id": "fixture-red-clay-masters-2025-sf-1",
+   "edition": "fixture-red-clay-masters-2025",
+   "round": "SF",
+   "date": "2025-05-13",
+   "surface": "clay",
+   "bestOf": 3,
+   "finalSetTieBreak": 7,
+   "winner": "tn-atp-zd13",
+   "loser": "tn-atp-zg16",
+   "score": [
+    [
+     6,
+     3
+    ],
+    [
+     6,
+     1
+    ]
+   ],
+   "completion": "completed"
+  },
+  {
+   "id": "fixture-red-clay-masters-2025-sf-2",
+   "edition": "fixture-red-clay-masters-2025",
+   "round": "SF",
+   "date": "2025-05-13",
+   "surface": "clay",
+   "bestOf": 3,
+   "finalSetTieBreak": 7,
+   "winner": "tn-atp-zh17",
+   "loser": "tn-atp-za10",
+   "score": [
+    [
+     7,
+     6,
+     [
+      7,
+      0
+     ]
+    ],
+    [
+     6,
+     0
+    ]
+   ],
+   "completion": "completed"
+  },
+  {
+   "id": "fixture-red-clay-masters-2025-f-1",
+   "edition": "fixture-red-clay-masters-2025",
+   "round": "F",
+   "date": "2025-05-16",
+   "surface": "clay",
+   "bestOf": 3,
+   "finalSetTieBreak": 7,
+   "winner": "tn-atp-zh17",
+   "loser": "tn-atp-zd13",
+   "score": [
+    [
+     6,
+     0
+    ],
+    [
+     6,
+     0
+    ]
+   ],
+   "completion": "completed"
+  },
+  {
+   "id": "fixture-lawn-major-2025-qf-1",
+   "edition": "fixture-lawn-major-2025",
+   "round": "QF",
+   "date": "2025-07-10",
+   "surface": "grass",
+   "bestOf": 5,
+   "finalSetTieBreak": 10,
+   "winner": "tn-atp-zg16",
+   "loser": "tn-atp-zf15",
+   "score": [
+    [
+     6,
+     0
+    ],
+    [
+     0,
+     6
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     6,
+     1
+    ]
+   ],
+   "completion": "completed"
+  },
+  {
+   "id": "fixture-lawn-major-2025-qf-2",
+   "edition": "fixture-lawn-major-2025",
+   "round": "QF",
+   "date": "2025-07-10",
+   "surface": "grass",
+   "bestOf": 5,
+   "finalSetTieBreak": 10,
+   "winner": "tn-atp-zj19",
+   "loser": "tn-atp-za10",
+   "score": [
+    [
+     6,
+     3
+    ],
+    [
+     7,
+     5
+    ],
+    [
+     7,
+     6,
+     [
+      7,
+      4
+     ]
+    ]
+   ],
+   "completion": "completed"
+  },
+  {
+   "id": "fixture-lawn-major-2025-qf-3",
+   "edition": "fixture-lawn-major-2025",
+   "round": "QF",
+   "date": "2025-07-10",
+   "surface": "grass",
+   "bestOf": 5,
+   "finalSetTieBreak": 10,
+   "winner": "tn-atp-zb11",
+   "loser": "tn-atp-zi18",
+   "score": [
+    [
+     6,
+     2
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     6,
+     7,
+     [
+      0,
+      7
+     ]
+    ],
+    [
+     7,
+     6,
+     [
+      7,
+      5
+     ]
+    ]
+   ],
+   "completion": "completed"
+  },
+  {
+   "id": "fixture-lawn-major-2025-qf-4",
+   "edition": "fixture-lawn-major-2025",
+   "round": "QF",
+   "date": "2025-07-10",
+   "surface": "grass",
+   "bestOf": 5,
+   "finalSetTieBreak": 10,
+   "winner": "tn-atp-zh17",
+   "loser": "tn-atp-zd13",
+   "score": [
+    [
+     6,
+     1
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     6,
+     3
+    ]
+   ],
+   "completion": "completed"
+  },
+  {
+   "id": "fixture-lawn-major-2025-sf-1",
+   "edition": "fixture-lawn-major-2025",
+   "round": "SF",
+   "date": "2025-07-13",
+   "surface": "grass",
+   "bestOf": 5,
+   "finalSetTieBreak": 10,
+   "winner": "tn-atp-zj19",
+   "loser": "tn-atp-zg16",
+   "score": [
+    [
+     6,
+     4
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     6,
+     0
+    ]
+   ],
+   "completion": "completed"
+  },
+  {
+   "id": "fixture-lawn-major-2025-sf-2",
+   "edition": "fixture-lawn-major-2025",
+   "round": "SF",
+   "date": "2025-07-13",
+   "surface": "grass",
+   "bestOf": 5,
+   "finalSetTieBreak": 10,
+   "winner": "tn-atp-zb11",
+   "loser": "tn-atp-zh17",
+   "score": [
+    [
+     0,
+     6
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     7,
+     6,
+     [
+      7,
+      5
+     ]
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     6,
+     3
+    ]
+   ],
+   "completion": "completed"
+  },
+  {
+   "id": "fixture-lawn-major-2025-f-1",
+   "edition": "fixture-lawn-major-2025",
+   "round": "F",
+   "date": "2025-07-16",
+   "surface": "grass",
+   "bestOf": 5,
+   "finalSetTieBreak": 10,
+   "winner": "tn-atp-zj19",
+   "loser": "tn-atp-zb11",
+   "score": [
+    [
+     2,
+     6
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     6,
+     4
+    ],
+    [
+     7,
+     5
+    ],
+    [
+     7,
+     6,
+     [
+      10,
+      5
+     ]
+    ]
+   ],
+   "completion": "completed"
+  },
+  {
+   "id": "fixture-indoor-cup-2025-qf-1",
+   "edition": "fixture-indoor-cup-2025",
+   "round": "QF",
+   "date": "2025-10-10",
+   "surface": "hard",
+   "bestOf": 3,
+   "finalSetTieBreak": 7,
+   "winner": "tn-atp-zf15",
+   "loser": "tn-atp-zd13",
+   "score": [
+    [
+     0,
+     6
+    ],
+    [
+     6,
+     4
+    ],
+    [
+     5,
+     3
+    ]
+   ],
+   "completion": "retired"
+  },
+  {
+   "id": "fixture-indoor-cup-2025-qf-2",
+   "edition": "fixture-indoor-cup-2025",
+   "round": "QF",
+   "date": "2025-10-10",
+   "surface": "hard",
+   "bestOf": 3,
+   "finalSetTieBreak": 7,
+   "winner": "tn-atp-zb11",
+   "loser": "tn-atp-za10",
+   "score": [
+    [
+     6,
+     7,
+     [
+      3,
+      7
+     ]
+    ],
+    [
+     7,
+     5
+    ],
+    [
+     6,
+     0
+    ]
+   ],
+   "completion": "completed"
+  },
+  {
+   "id": "fixture-indoor-cup-2025-qf-3",
+   "edition": "fixture-indoor-cup-2025",
+   "round": "QF",
+   "date": "2025-10-10",
+   "surface": "hard",
+   "bestOf": 3,
+   "finalSetTieBreak": 7,
+   "winner": "tn-atp-zc12",
+   "loser": "tn-atp-zj19",
+   "score": [
+    [
+     6,
+     4
+    ],
+    [
+     6,
+     4
+    ]
+   ],
+   "completion": "completed"
+  },
+  {
+   "id": "fixture-indoor-cup-2025-qf-4",
+   "edition": "fixture-indoor-cup-2025",
+   "round": "QF",
+   "date": "2025-10-10",
+   "surface": "hard",
+   "bestOf": 3,
+   "finalSetTieBreak": 7,
+   "winner": "tn-atp-zi18",
+   "loser": "tn-atp-zg16",
+   "score": [
+    [
+     2,
+     6
+    ],
+    [
+     7,
+     6,
+     [
+      7,
+      2
+     ]
+    ],
+    [
+     6,
+     3
+    ]
+   ],
+   "completion": "completed"
+  },
+  {
+   "id": "fixture-indoor-cup-2025-sf-1",
+   "edition": "fixture-indoor-cup-2025",
+   "round": "SF",
+   "date": "2025-10-13",
+   "surface": "hard",
+   "bestOf": 3,
+   "finalSetTieBreak": 7,
+   "winner": "tn-atp-zb11",
+   "loser": "tn-atp-zf15",
+   "score": [
+    [
+     6,
+     4
+    ],
+    [
+     7,
+     5
+    ]
+   ],
+   "completion": "completed"
+  },
+  {
+   "id": "fixture-indoor-cup-2025-sf-2",
+   "edition": "fixture-indoor-cup-2025",
+   "round": "SF",
+   "date": "2025-10-13",
+   "surface": "hard",
+   "bestOf": 3,
+   "finalSetTieBreak": 7,
+   "winner": "tn-atp-zc12",
+   "loser": "tn-atp-zi18",
+   "score": [
+    [
+     6,
+     0
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     6,
+     1
+    ]
+   ],
+   "completion": "completed"
+  },
+  {
+   "id": "fixture-indoor-cup-2025-f-1",
+   "edition": "fixture-indoor-cup-2025",
+   "round": "F",
+   "date": "2025-10-16",
+   "surface": "hard",
+   "bestOf": 3,
+   "finalSetTieBreak": 7,
+   "winner": "tn-atp-zc12",
+   "loser": "tn-atp-zb11",
+   "score": [
+    [
+     6,
+     2
+    ],
+    [
+     6,
+     4
+    ]
+   ],
+   "completion": "completed"
+  },
+  {
+   "id": "fixture-harbour-open-2026-qf-1",
+   "edition": "fixture-harbour-open-2026",
+   "round": "QF",
+   "date": "2026-02-10",
+   "surface": "hard",
+   "bestOf": 3,
+   "finalSetTieBreak": 7,
+   "winner": "tn-atp-za10",
+   "loser": "tn-atp-zd13",
+   "score": [
+    [
+     6,
+     0
+    ],
+    [
+     5,
+     7
+    ],
+    [
+     5,
+     0
+    ]
+   ],
+   "completion": "retired"
+  },
+  {
+   "id": "fixture-harbour-open-2026-qf-2",
+   "edition": "fixture-harbour-open-2026",
+   "round": "QF",
+   "date": "2026-02-10",
+   "surface": "hard",
+   "bestOf": 3,
+   "finalSetTieBreak": 7,
+   "winner": "tn-atp-zf15",
+   "loser": "tn-atp-zb11",
+   "score": [
+    [
+     6,
+     7,
+     [
+      3,
+      7
+     ]
+    ],
+    [
+     7,
+     5
+    ],
+    [
+     7,
+     5
+    ]
+   ],
+   "completion": "completed"
+  },
+  {
+   "id": "fixture-harbour-open-2026-qf-3",
+   "edition": "fixture-harbour-open-2026",
+   "round": "QF",
+   "date": "2026-02-10",
+   "surface": "hard",
+   "bestOf": 3,
+   "finalSetTieBreak": 7,
+   "winner": "tn-atp-zh17",
+   "loser": "tn-atp-ze14",
+   "score": [
+    [
+     2,
+     6
+    ],
+    [
+     6,
+     4
+    ],
+    [
+     5,
+     1
+    ]
+   ],
+   "completion": "retired"
+  },
+  {
+   "id": "fixture-harbour-open-2026-qf-4",
+   "edition": "fixture-harbour-open-2026",
+   "round": "QF",
+   "date": "2026-02-10",
+   "surface": "hard",
+   "bestOf": 3,
+   "finalSetTieBreak": 7,
+   "winner": "tn-atp-zc12",
+   "loser": "tn-atp-zi18",
+   "score": [],
+   "completion": "walkover"
+  },
+  {
+   "id": "fixture-harbour-open-2026-sf-1",
+   "edition": "fixture-harbour-open-2026",
+   "round": "SF",
+   "date": "2026-02-13",
+   "surface": "hard",
+   "bestOf": 3,
+   "finalSetTieBreak": 7,
+   "winner": "tn-atp-za10",
+   "loser": "tn-atp-zf15",
+   "score": [
+    [
+     5,
+     7
+    ],
+    [
+     7,
+     5
+    ],
+    [
+     6,
+     1
+    ]
+   ],
+   "completion": "completed"
+  },
+  {
+   "id": "fixture-harbour-open-2026-sf-2",
+   "edition": "fixture-harbour-open-2026",
+   "round": "SF",
+   "date": "2026-02-13",
+   "surface": "hard",
+   "bestOf": 3,
+   "finalSetTieBreak": 7,
+   "winner": "tn-atp-zc12",
+   "loser": "tn-atp-zh17",
+   "score": [
+    [
+     4,
+     6
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     6,
+     4
+    ]
+   ],
+   "completion": "completed"
+  },
+  {
+   "id": "fixture-harbour-open-2026-f-1",
+   "edition": "fixture-harbour-open-2026",
+   "round": "F",
+   "date": "2026-02-16",
+   "surface": "hard",
+   "bestOf": 3,
+   "finalSetTieBreak": 7,
+   "winner": "tn-atp-zc12",
+   "loser": "tn-atp-za10",
+   "score": [
+    [
+     4,
+     6
+    ],
+    [
+     7,
+     5
+    ],
+    [
+     6,
+     2
+    ]
+   ],
+   "completion": "completed"
+  },
+  {
+   "id": "fixture-red-clay-masters-2026-qf-1",
+   "edition": "fixture-red-clay-masters-2026",
+   "round": "QF",
+   "date": "2026-05-10",
+   "surface": "clay",
+   "bestOf": 3,
+   "finalSetTieBreak": 7,
+   "winner": "tn-atp-zf15",
+   "loser": "tn-atp-ze14",
+   "score": [
+    [
+     6,
+     0
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     6,
+     4
+    ]
+   ],
+   "completion": "completed"
+  },
+  {
+   "id": "fixture-red-clay-masters-2026-qf-2",
+   "edition": "fixture-red-clay-masters-2026",
+   "round": "QF",
+   "date": "2026-05-10",
+   "surface": "clay",
+   "bestOf": 3,
+   "finalSetTieBreak": 7,
+   "winner": "tn-atp-zi18",
+   "loser": "tn-atp-zh17",
+   "score": [
+    [
+     5,
+     7
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     7,
+     5
+    ]
+   ],
+   "completion": "completed"
+  },
+  {
+   "id": "fixture-red-clay-masters-2026-qf-3",
+   "edition": "fixture-red-clay-masters-2026",
+   "round": "QF",
+   "date": "2026-05-10",
+   "surface": "clay",
+   "bestOf": 3,
+   "finalSetTieBreak": 7,
+   "winner": "tn-atp-zj19",
+   "loser": "tn-atp-za10",
+   "score": [
+    [
+     0,
+     6
+    ],
+    [
+     7,
+     6,
+     [
+      7,
+      2
+     ]
+    ],
+    [
+     6,
+     3
+    ]
+   ],
+   "completion": "completed"
+  },
+  {
+   "id": "fixture-red-clay-masters-2026-qf-4",
+   "edition": "fixture-red-clay-masters-2026",
+   "round": "QF",
+   "date": "2026-05-10",
+   "surface": "clay",
+   "bestOf": 3,
+   "finalSetTieBreak": 7,
+   "winner": "tn-atp-zd13",
+   "loser": "tn-atp-zg16",
+   "score": [],
+   "completion": "walkover"
+  },
+  {
+   "id": "fixture-red-clay-masters-2026-sf-1",
+   "edition": "fixture-red-clay-masters-2026",
+   "round": "SF",
+   "date": "2026-05-13",
+   "surface": "clay",
+   "bestOf": 3,
+   "finalSetTieBreak": 7,
+   "winner": "tn-atp-zf15",
+   "loser": "tn-atp-zi18",
+   "score": [
+    [
+     5,
+     7
+    ],
+    [
+     6,
+     4
+    ],
+    [
+     6,
+     4
+    ]
+   ],
+   "completion": "completed"
+  },
+  {
+   "id": "fixture-red-clay-masters-2026-sf-2",
+   "edition": "fixture-red-clay-masters-2026",
+   "round": "SF",
+   "date": "2026-05-13",
+   "surface": "clay",
+   "bestOf": 3,
+   "finalSetTieBreak": 7,
+   "winner": "tn-atp-zd13",
+   "loser": "tn-atp-zj19",
+   "score": [
+    [
+     7,
+     5
+    ],
+    [
+     6,
+     1
+    ]
+   ],
+   "completion": "completed"
+  },
+  {
+   "id": "fixture-red-clay-masters-2026-f-1",
+   "edition": "fixture-red-clay-masters-2026",
+   "round": "F",
+   "date": "2026-05-16",
+   "surface": "clay",
+   "bestOf": 3,
+   "finalSetTieBreak": 7,
+   "winner": "tn-atp-zd13",
+   "loser": "tn-atp-zf15",
+   "score": [
+    [
+     2,
+     6
+    ],
+    [
+     7,
+     5
+    ],
+    [
+     6,
+     3
+    ]
+   ],
+   "completion": "completed"
+  },
+  {
+   "id": "fixture-lawn-major-2026-qf-1",
+   "edition": "fixture-lawn-major-2026",
+   "round": "QF",
+   "date": "2026-07-10",
+   "surface": "grass",
+   "bestOf": 5,
+   "finalSetTieBreak": 10,
+   "winner": "tn-atp-zg16",
+   "loser": "tn-atp-zd13",
+   "score": [
+    [
+     6,
+     3
+    ],
+    [
+     7,
+     5
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     6,
+     2
+    ]
+   ],
+   "completion": "completed"
+  },
+  {
+   "id": "fixture-lawn-major-2026-qf-2",
+   "edition": "fixture-lawn-major-2026",
+   "round": "QF",
+   "date": "2026-07-10",
+   "surface": "grass",
+   "bestOf": 5,
+   "finalSetTieBreak": 10,
+   "winner": "tn-atp-ze14",
+   "loser": "tn-atp-za10",
+   "score": [
+    [
+     6,
+     3
+    ],
+    [
+     6,
+     7,
+     [
+      2,
+      7
+     ]
+    ],
+    [
+     7,
+     5
+    ],
+    [
+     6,
+     0
+    ]
+   ],
+   "completion": "completed"
+  },
+  {
+   "id": "fixture-lawn-major-2026-qf-3",
+   "edition": "fixture-lawn-major-2026",
+   "round": "QF",
+   "date": "2026-07-10",
+   "surface": "grass",
+   "bestOf": 5,
+   "finalSetTieBreak": 10,
+   "winner": "tn-atp-zc12",
+   "loser": "tn-atp-zj19",
+   "score": [
+    [
+     2,
+     6
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     6,
+     4
+    ],
+    [
+     5,
+     3
+    ]
+   ],
+   "completion": "retired"
+  },
+  {
+   "id": "fixture-lawn-major-2026-qf-4",
+   "edition": "fixture-lawn-major-2026",
+   "round": "QF",
+   "date": "2026-07-10",
+   "surface": "grass",
+   "bestOf": 5,
+   "finalSetTieBreak": 10,
+   "winner": "tn-atp-zi18",
+   "loser": "tn-atp-zh17",
+   "score": [
+    [
+     6,
+     1
+    ],
+    [
+     7,
+     5
+    ],
+    [
+     7,
+     5
+    ]
+   ],
+   "completion": "completed"
+  },
+  {
+   "id": "fixture-lawn-major-2026-sf-1",
+   "edition": "fixture-lawn-major-2026",
+   "round": "SF",
+   "date": "2026-07-13",
+   "surface": "grass",
+   "bestOf": 5,
+   "finalSetTieBreak": 10,
+   "winner": "tn-atp-ze14",
+   "loser": "tn-atp-zg16",
+   "score": [
+    [
+     6,
+     0
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     7,
+     5
+    ]
+   ],
+   "completion": "completed"
+  },
+  {
+   "id": "fixture-lawn-major-2026-sf-2",
+   "edition": "fixture-lawn-major-2026",
+   "round": "SF",
+   "date": "2026-07-13",
+   "surface": "grass",
+   "bestOf": 5,
+   "finalSetTieBreak": 10,
+   "winner": "tn-atp-zc12",
+   "loser": "tn-atp-zi18",
+   "score": [
+    [
+     6,
+     4
+    ],
+    [
+     6,
+     7,
+     [
+      5,
+      7
+     ]
+    ],
+    [
+     6,
+     4
+    ],
+    [
+     5,
+     7
+    ],
+    [
+     6,
+     2
+    ]
+   ],
+   "completion": "completed"
+  },
+  {
+   "id": "fixture-lawn-major-2026-f-1",
+   "edition": "fixture-lawn-major-2026",
+   "round": "F",
+   "date": "2026-07-16",
+   "surface": "grass",
+   "bestOf": 5,
+   "finalSetTieBreak": 10,
+   "winner": "tn-atp-ze14",
+   "loser": "tn-atp-zc12",
+   "score": [
+    [
+     3,
+     6
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     6,
+     4
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     6,
+     0
+    ]
+   ],
+   "completion": "completed"
+  },
+  {
+   "id": "fixture-indoor-cup-2026-qf-1",
+   "edition": "fixture-indoor-cup-2026",
+   "round": "QF",
+   "date": "2026-10-10",
+   "surface": "hard",
+   "bestOf": 3,
+   "finalSetTieBreak": 7,
+   "winner": "tn-atp-zf15",
+   "loser": "tn-atp-zc12",
+   "score": [
+    [
+     1,
+     6
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     6,
+     0
+    ]
+   ],
+   "completion": "completed"
+  },
+  {
+   "id": "fixture-indoor-cup-2026-qf-2",
+   "edition": "fixture-indoor-cup-2026",
+   "round": "QF",
+   "date": "2026-10-10",
+   "surface": "hard",
+   "bestOf": 3,
+   "finalSetTieBreak": 7,
+   "winner": "tn-atp-zh17",
+   "loser": "tn-atp-zj19",
+   "score": [
+    [
+     1,
+     6
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     6,
+     0
+    ]
+   ],
+   "completion": "completed"
+  },
+  {
+   "id": "fixture-indoor-cup-2026-qf-3",
+   "edition": "fixture-indoor-cup-2026",
+   "round": "QF",
+   "date": "2026-10-10",
+   "surface": "hard",
+   "bestOf": 3,
+   "finalSetTieBreak": 7,
+   "winner": "tn-atp-zb11",
+   "loser": "tn-atp-zd13",
+   "score": [
+    [
+     5,
+     7
+    ],
+    [
+     7,
+     6,
+     [
+      7,
+      4
+     ]
+    ],
+    [
+     6,
+     1
+    ]
+   ],
+   "completion": "completed"
+  },
+  {
+   "id": "fixture-indoor-cup-2026-qf-4",
+   "edition": "fixture-indoor-cup-2026",
+   "round": "QF",
+   "date": "2026-10-10",
+   "surface": "hard",
+   "bestOf": 3,
+   "finalSetTieBreak": 7,
+   "winner": "tn-atp-zg16",
+   "loser": "tn-atp-ze14",
+   "score": [
+    [
+     6,
+     4
+    ],
+    [
+     6,
+     4
+    ]
+   ],
+   "completion": "completed"
+  },
+  {
+   "id": "fixture-indoor-cup-2026-sf-1",
+   "edition": "fixture-indoor-cup-2026",
+   "round": "SF",
+   "date": "2026-10-13",
+   "surface": "hard",
+   "bestOf": 3,
+   "finalSetTieBreak": 7,
+   "winner": "tn-atp-zf15",
+   "loser": "tn-atp-zh17",
+   "score": [
+    [
+     0,
+     6
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     6,
+     1
+    ]
+   ],
+   "completion": "completed"
+  },
+  {
+   "id": "fixture-indoor-cup-2026-sf-2",
+   "edition": "fixture-indoor-cup-2026",
+   "round": "SF",
+   "date": "2026-10-13",
+   "surface": "hard",
+   "bestOf": 3,
+   "finalSetTieBreak": 7,
+   "winner": "tn-atp-zb11",
+   "loser": "tn-atp-zg16",
+   "score": [
+    [
+     6,
+     4
+    ],
+    [
+     6,
+     4
+    ]
+   ],
+   "completion": "completed"
+  },
+  {
+   "id": "fixture-indoor-cup-2026-f-1",
+   "edition": "fixture-indoor-cup-2026",
+   "round": "F",
+   "date": "2026-10-16",
+   "surface": "hard",
+   "bestOf": 3,
+   "finalSetTieBreak": 7,
+   "winner": "tn-atp-zb11",
+   "loser": "tn-atp-zf15",
+   "score": [
+    [
+     6,
+     4
+    ],
+    [
+     5,
+     1
+    ]
+   ],
+   "completion": "retired"
+  }
+ ],
+ "matchesProvenance": {
+  "metric": "matches",
+  "value": "56 fictional results",
+  "unit": null,
+  "currency": null,
+  "nature": "OBSERVED",
+  "quality": "SINGLE_SOURCE",
+  "period": {
+   "label": "as of 2026-11-16",
+   "end": "2026-11-16"
+  },
+  "updated": {
+   "read": "2026-11-30"
+  },
+  "source": {
+   "id": "lanova-tennis-fixtures",
+   "ref": "fictional fixture matches"
+  },
+  "evidence": {
+   "document": {
+    "id": "fixture:tennis:v1",
+    "path": "tests/fixtures/tennis/make-fixtures.mjs",
+    "sha256": "786799ab4d11ef104a57c0d9bcb04ee7de35e2b933df912081aead2ce717daee"
+   },
+   "locator": {
+    "fixture": "matches"
+   },
+   "transformation": "generated (fictional)"
+  }
+ }
+}

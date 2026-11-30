@@ -5,7 +5,7 @@ name: LANOVA V3 validation
 
 on:
   pull_request:
-    branches: [main, development/lanova-advantage-v1-20261124, development/lanova-winter-transfer-intelligence-20261124, development/lanova-player-intelligence-v1-20261124]
+    branches: [main, development/lanova-advantage-v1-20261124, development/lanova-winter-transfer-intelligence-20261124, development/lanova-player-intelligence-v1-20261124, development/lanova-market-intelligence-v1-20261130]
   workflow_dispatch:
 
 permissions:
@@ -18,7 +18,7 @@ concurrency:
 jobs:
   suite:
     # Targeted at the candidate branches; a manual run validates the branch it is started on.
-    if: github.event_name == 'workflow_dispatch' || github.event.pull_request.head.ref == 'claude/lanova-v3-integrated' || github.event.pull_request.head.ref == 'development/lanova-advantage-v1-20261124' || github.event.pull_request.head.ref == 'development/lanova-winter-transfer-intelligence-20261124' || github.event.pull_request.head.ref == 'development/lanova-spain-real-data-v1-20261124' || github.event.pull_request.head.ref == 'development/lanova-player-intelligence-v1-20261124' || github.event.pull_request.head.ref == 'development/lanova-market-intelligence-v1-20261130'
+    if: github.event_name == 'workflow_dispatch' || github.event.pull_request.head.ref == 'claude/lanova-v3-integrated' || github.event.pull_request.head.ref == 'development/lanova-advantage-v1-20261124' || github.event.pull_request.head.ref == 'development/lanova-winter-transfer-intelligence-20261124' || github.event.pull_request.head.ref == 'development/lanova-spain-real-data-v1-20261124' || github.event.pull_request.head.ref == 'development/lanova-player-intelligence-v1-20261124' || github.event.pull_request.head.ref == 'development/lanova-market-intelligence-v1-20261130' || github.event.pull_request.head.ref == 'development/lanova-tennis-readiness-v1-20261130'
     name: ${{ matrix.name }}
     runs-on: ubuntu-24.04
     timeout-minutes: 20
@@ -37,6 +37,8 @@ jobs:
           - {id: spain-clubs, name: 'Browser · Spanish clubs & squads (desktop + iPhone 13)', cmd: 'node tests/spain-clubs-e2e.mjs ci-out/spain-clubs', browser: true}
           - {id: markets-check, name: 'Markets publication check (fail closed)', cmd: 'node scripts/markets/check_markets.mjs', browser: false}
           - {id: markets, name: 'Browser · Markets V1 (desktop + iPhone 13)', cmd: 'node tests/markets-e2e.mjs ci-out/markets', browser: true}
+          - {id: tennis-check, name: 'Tennis publication gate (fail closed)', cmd: 'node scripts/markets/tennis/check_tennis.mjs && node scripts/markets/tennis/build_tennis.mjs --check && node scripts/markets/tennis/propose_manifest.mjs --check && node tests/fixtures/tennis/make-fixtures.mjs --check', browser: false}
+          - {id: tennis, name: 'Browser · Markets Tennis (desktop + iPhone 13)', cmd: 'node tests/tennis-e2e.mjs ci-out/tennis', browser: true}
           - {id: pi-publication-gate, name: 'Publication gate · Player Intelligence (fail closed)', cmd: 'node scripts/player-intelligence/publication_gate.mjs', browser: false}
           - {id: player-intelligence, name: 'Browser · Player Intelligence V1 (desktop + iPhone 13)', cmd: 'node tests/player-intelligence-e2e.mjs ci-out/player-intelligence', browser: true}
           - {id: validation-v2, name: 'Reproducibility · forecast validation v2 (byte for byte)', cmd: 'node scripts/forecast-validation-v2.mjs --check', browser: false}
