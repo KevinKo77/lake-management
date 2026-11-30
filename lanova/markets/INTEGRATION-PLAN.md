@@ -9,7 +9,7 @@ conflicts and the checks. Merging remains the founder's decision, after independ
 |---|---|---|---|---|
 | 1 | #31 Player Intelligence V1 | `development/lanova-player-intelligence-v1-20261124` | `8af95e3` | `main` (`3655968`) |
 | 2 | #32 Market Intelligence V1 | `development/lanova-market-intelligence-v1-20261130` | `ae0c88f` | #31 |
-| 3 | #33 Football coverage expansion | `development/lanova-football-coverage-v1-20261130` | `2028561` | #32 |
+| 3 | #33 Football coverage expansion | `development/lanova-football-coverage-v1-20261130` | `ac2c4f7` | #32 |
 | 4 | #34 Tennis readiness V1 | `development/lanova-tennis-readiness-v1-20261130` | `f4581ba` | #32 |
 | 5 | Tennis decision workspace (this PR) | `development/lanova-tennis-decision-workspace-v1-20261130` | see PR | #34 |
 
