@@ -1,0 +1,62 @@
+# Markets publication approval (see lanova/markets/PUBLICATION-AND-ACCESS.md).
+# A pull request that changes the Markets publication policy, any file it pins, or a publication-control file (this
+# workflow, the validation workflow, CODEOWNERS, the approval and publication scripts) needs an APPROVED GitHub review on
+# its exact head commit, by an approver listed on the BASE branch, other than the author. Enforced for pull requests to
+# main (the published branch); reported for other bases.
+#
+# This file holds ONLY the authoritative job, on pull_request_target only. It must stay alone: a job with the same name
+# that is merely skipped in a pull_request run would report "skipped", which branch protection counts as satisfied.
+# The informative copy is markets-publication-approval-report.yml, under another name.
+#   approval — AUTHORITATIVE. Runs on pull_request_target, so GitHub takes this workflow and the script from the BASE
+#              branch: a pull request cannot edit or skip the check that judges it. The pull request's commits are
+#              fetched and read as data only (git diff / git show); nothing from the pull request is executed.
+#              Because it runs from the base branch, it exists only once this file is on the base (integration
+#              sequence in lanova/markets/INTEGRATION.md). After a review is submitted, re-run this job.
+# Read-only: the only credential is the read-only GITHUB_TOKEN (contents, pull-requests: read); no write, no deployment.
+# Effective only if "Markets publication approval (independent review)" is a REQUIRED check on main.
+name: Markets publication approval
+
+on:
+  pull_request_target:
+    types: [opened, synchronize, reopened, ready_for_review]
+
+permissions:
+  contents: read
+  pull-requests: read
+
+concurrency:
+  group: markets-approval-target-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  approval:
+    name: Markets publication approval (independent review)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Check out the BASE branch (trusted code only)
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          persist-credentials: false
+          fetch-depth: 0
+      - name: Fetch the pull request head as data (never executed)
+        env:
+          PR: ${{ github.event.pull_request.number }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          git fetch --no-tags origin "+refs/pull/${PR}/head:refs/remotes/pr/head"
+          test "$(git rev-parse refs/remotes/pr/head)" = "$HEAD_SHA"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check publication approval (base-branch script)
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          BASE: ${{ github.event.pull_request.base.ref }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          set -o pipefail
+          node scripts/markets/publication_approval.mjs --base "$BASE" --head "$HEAD_SHA" 2>&1 | tee approval.log
+          { echo '### Markets publication approval (authoritative)'; echo '```'; cat approval.log; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+

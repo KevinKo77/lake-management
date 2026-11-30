@@ -1,0 +1,108 @@
+{
+ "schema": "lanova-wikipedia-retrievals-v1",
+ "note": "Observed facts of each retrieval of the two Wikipedia revisions used as evidence (30 Nov 2026). Values are copied from the HTTP responses (status, Last-Modified) and from hashes computed on the bytes received; nothing is inferred. The committed .wikitext files are the bytes received. Content: Wikipedia contributors, CC BY-SA 4.0 (see attribution); redistributed unchanged as evidence.",
+ "revisions": [
+  {
+   "key": "epl2627",
+   "lang": "en",
+   "page": "2026–27 Premier League",
+   "pageid": 82491768,
+   "revid": 1387135459,
+   "parentid": 1387135345,
+   "timestamp": "2026-11-22T18:52:30Z",
+   "size": 76201,
+   "mediawikiSha1": "189360730c9c5c8cdbb6c994b367e5add14cf636",
+   "file": "lanova/markets/data/sources/wikipedia/en-2026-27-premier-league-1387135459.wikitext",
+   "selection": {
+    "rule": "latest revision at or before 2026-11-23T13:49:13Z (generation time of OpenFootballBase data-1.24.6)",
+    "query": "https://en.wikipedia.org/w/api.php?action=query&titles=2026%E2%80%9327%20Premier%20League&prop=revisions&rvlimit=1&rvstart=2026-11-23T13:49:13Z&rvdir=older&rvprop=ids%7Ctimestamp%7Csha1%7Csize&format=json&formatversion=2",
+    "answeredAt": "2026-11-30T14:48:04Z",
+    "answer": {
+     "revid": 1387135459,
+     "sha1": "189360730c9c5c8cdbb6c994b367e5add14cf636",
+     "size": 76201
+    }
+   },
+   "retrievals": [
+    {
+     "route": "MediaWiki Action API (action=query, rvprop=content|sha1)",
+     "url": "https://en.wikipedia.org/w/api.php?action=query&revids=1387135459&prop=revisions&rvprop=ids%7Ctimestamp%7Csha1%7Ccontent&rvslots=main&format=json&formatversion=2",
+     "retrievedAt": "2026-11-30T14:48:24Z",
+     "httpStatus": 200,
+     "reportedSha1": "189360730c9c5c8cdbb6c994b367e5add14cf636",
+     "sha1": "189360730c9c5c8cdbb6c994b367e5add14cf636",
+     "sha256": "c50aca302d50e1060468b9d56037be5dab139e5d56c136fc70e48cd2354c2e09",
+     "bytes": 76201
+    },
+    {
+     "route": "index.php raw (action=raw&oldid)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1387135459&action=raw",
+     "retrievedAt": "2026-11-30T16:14:50Z",
+     "httpStatus": 200,
+     "lastModified": "Sun, 22 Nov 2026 18:52:30 GMT",
+     "sha1": "189360730c9c5c8cdbb6c994b367e5add14cf636",
+     "sha256": "c50aca302d50e1060468b9d56037be5dab139e5d56c136fc70e48cd2354c2e09",
+     "bytes": 76201
+    }
+   ],
+   "licence": "CC BY-SA 4.0",
+   "attribution": "Wikipedia contributors, \"2026–27 Premier League\", revision 1387135459 (2026-11-22T18:52:30Z), https://en.wikipedia.org/w/index.php?oldid=1387135459 — CC BY-SA 4.0"
+  },
+  {
+   "key": "ll2425",
+   "lang": "en",
+   "page": "2024–25 La Liga",
+   "pageid": 75038668,
+   "revid": 1378085900,
+   "parentid": 1370260271,
+   "timestamp": "2026-10-02T22:06:25Z",
+   "size": 88680,
+   "mediawikiSha1": "d23d93f335c03038d3866b44800f01d795464698",
+   "file": "lanova/markets/data/sources/wikipedia/en-2024-25-la-liga-1378085900.wikitext",
+   "selection": {
+    "rule": "latest revision at or before 2026-11-23T13:49:13Z (generation time of OpenFootballBase data-1.24.6)",
+    "query": "https://en.wikipedia.org/w/api.php?action=query&titles=2024%E2%80%9325%20La%20Liga&prop=revisions&rvlimit=1&rvstart=2026-11-23T13:49:13Z&rvdir=older&rvprop=ids%7Ctimestamp%7Csha1%7Csize&format=json&formatversion=2",
+    "answeredAt": "2026-11-30T14:56:27Z",
+    "answer": {
+     "revid": 1378085900,
+     "sha1": "d23d93f335c03038d3866b44800f01d795464698",
+     "size": 88680
+    }
+   },
+   "retrievals": [
+    {
+     "route": "index.php raw (action=raw&oldid)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1378085900&action=raw",
+     "retrievedAt": "2026-11-30T15:04:59Z",
+     "httpStatus": 200,
+     "sha1": "d23d93f335c03038d3866b44800f01d795464698",
+     "sha256": "d4ea94783f531f8d379dc7e4be21f1b16381f5c82c24093c2df8440b11de4af3",
+     "bytes": 88680
+    },
+    {
+     "route": "index.php raw (action=raw&oldid), second retrieval",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1378085900&action=raw",
+     "retrievedAt": "2026-11-30T16:14:59Z",
+     "httpStatus": 200,
+     "lastModified": "Fri, 02 Oct 2026 22:06:25 GMT",
+     "sha1": "d23d93f335c03038d3866b44800f01d795464698",
+     "sha256": "d4ea94783f531f8d379dc7e4be21f1b16381f5c82c24093c2df8440b11de4af3",
+     "bytes": 88680
+    },
+    {
+     "route": "MediaWiki Action API (action=query, rvprop=content|sha1)",
+     "url": "https://en.wikipedia.org/w/api.php?action=query&revids=1378085900&prop=revisions&rvprop=ids%7Ctimestamp%7Csha1%7Ccontent&rvslots=main&format=json&formatversion=2",
+     "retrievedAt": "2026-11-30T16:20:41Z",
+     "httpStatus": 200,
+     "reportedSha1": "d23d93f335c03038d3866b44800f01d795464698",
+     "sha1": "d23d93f335c03038d3866b44800f01d795464698",
+     "sha256": "d4ea94783f531f8d379dc7e4be21f1b16381f5c82c24093c2df8440b11de4af3",
+     "bytes": 88680
+    }
+   ],
+   "licence": "CC BY-SA 4.0",
+   "attribution": "Wikipedia contributors, \"2024–25 La Liga\", revision 1378085900 (2026-10-02T22:06:25Z), https://en.wikipedia.org/w/index.php?oldid=1378085900 — CC BY-SA 4.0",
+   "note": "Action API content requests were refused with HTTP 429 from 14:57 to 16:15 UTC; the request at 16:20:41 UTC succeeded."
+  }
+ ]
+}

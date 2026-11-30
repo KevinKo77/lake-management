@@ -1,0 +1,32 @@
+{
+ "schema": "lanova-market-feed-v1",
+ "updated": "2026-11-30",
+ "items": [],
+ "status": "No item yet: no news or transaction source with verified publication rights. LANOVA does not scrape news sites or transfer databases.",
+ "itemSchema": {
+  "id": "stable id",
+  "type": "financial-report | transaction | regulatory | ownership | news",
+  "date": "ISO date of the event",
+  "published": "ISO date of the source",
+  "clubs": [
+   "club ids"
+  ],
+  "headline": "written by LANOVA (no copied text)",
+  "summary": "written by LANOVA",
+  "figures": [
+   "lanova-market-datapoint-v1 objects (validated)"
+  ],
+  "source": {
+   "id": "registry id (rights verified)",
+   "url": "link to the original",
+   "ref": "page, document"
+  },
+  "nature": "REPORTED | OBSERVED | ESTIMATED"
+ },
+ "admission": [
+  "the source is in the registry with rights.status \"verified\" and permitted use \"public-display\"",
+  "headline and summary are written by LANOVA; quotations stay within the source licence",
+  "every figure is a validated data point (currency, period, accounting basis)",
+  "transfer fees are shown only as REPORTED by a party to the transaction or ESTIMATED with the estimator named — never as fact"
+ ]
+}

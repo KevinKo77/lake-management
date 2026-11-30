@@ -1,0 +1,48 @@
+# Markets publication approval — REPORT ONLY (not authoritative; never blocks; must not be made a required check).
+# Runs on pull_request / pull_request_review from the pull request's copy, using the base-branch script when it exists,
+# so reviewers see the classification and the review status. The authoritative check is
+# markets-publication-approval.yml (pull_request_target, base-branch code only).
+name: Markets publication approval (report)
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, ready_for_review]
+  pull_request_review:
+    types: [submitted, dismissed, edited]
+
+permissions:
+  contents: read
+  pull-requests: read
+
+concurrency:
+  group: markets-approval-report-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  report:
+    name: Markets publication approval (report — not authoritative)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Report publication approval (script from the base branch when it exists)
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          BASE: ${{ github.event.pull_request.base.ref }}
+        run: |
+          set -o pipefail
+          if git show "origin/$BASE:scripts/markets/publication_approval.mjs" > "$RUNNER_TEMP/publication_approval.mjs" 2>/dev/null; then
+            echo "Using the base-branch copy of publication_approval.mjs ($BASE)"
+          else
+            echo "BOOTSTRAP: the base branch has no publication_approval.mjs; using the pull request's copy"
+            cp scripts/markets/publication_approval.mjs "$RUNNER_TEMP/publication_approval.mjs"
+          fi
+          node "$RUNNER_TEMP/publication_approval.mjs" --base "$BASE" --report-only 2>&1 | tee approval.log
+          { echo '### Markets publication approval (report — not authoritative)'; echo '```'; cat approval.log; echo '```'; } >> "$GITHUB_STEP_SUMMARY"

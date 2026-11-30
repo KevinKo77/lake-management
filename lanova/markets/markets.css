@@ -1,0 +1,47 @@
+/* LANOVA Markets V1 — on top of v3.css and the case-study styles. */
+.mk-tabs { display: flex; gap: 4px; overflow-x: auto; -webkit-overflow-scrolling: touch; padding: 10px 0; margin-bottom: 12px; border-bottom: 1px solid var(--line); }
+.mk-tabs a { flex: 0 0 auto; font: 600 14px/1 var(--sans); padding: 10px 14px; border-radius: 999px; color: var(--ink); text-decoration: none; border: 1px solid transparent; }
+.mk-tabs a[aria-current="page"] { background: var(--ink); color: #fff; }
+.mk-tabs a:not([aria-current]):hover { border-color: var(--line-2); }
+.mk-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+.mk-card { border: 1px solid var(--line); border-radius: var(--r-sm, 12px); background: var(--surface); padding: 16px; min-width: 0; }
+.mk-card h3 { margin: 0 0 4px; font-size: 1.05rem; }
+.mk-kpis { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin: 10px 0; }
+.mk-kpis div { background: var(--surface-2); border-radius: 8px; padding: 8px 10px; }
+.mk-kpis span { display: block; font: 600 10.5px/1.3 var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.mk-kpis b { font: 700 20px/1.2 var(--display); }
+.na { color: var(--muted); font-style: italic; }
+.tag-n { display: inline-block; font: 600 10px/1.2 var(--mono); letter-spacing: .04em; padding: 2px 6px; border-radius: 999px; border: 1px solid var(--line-2); color: var(--muted); white-space: nowrap; vertical-align: 1px; }
+.tag-n.REPORTED, .tag-n.OBSERVED { color: #0b6b4e; background: #e2f0e9; border-color: #b9dccb; }
+.tag-n.DERIVED { color: #2346a3; background: #e6ecfb; border-color: #c3d0f1; }
+.tag-n.UNAVAILABLE { color: #5b6573; background: #eef0f3; }
+.tag-n.status-complete { color: #0b6b4e; border-color: #b9dccb; } .tag-n.status-in-progress { color: #2346a3; border-color: #c3d0f1; } .tag-n.status-incomplete-source, .tag-n.status-unavailable { color: #9a4a06; border-color: #ecd2a8; }
+.mk-filters { display: flex; flex-wrap: wrap; gap: 10px; align-items: end; margin-bottom: 10px; }
+.mk-filters label { display: grid; gap: 4px; font-size: 13px; min-width: 0; flex: 1 1 180px; }
+.mk-filters input, .mk-filters select { font: inherit; padding: 8px 10px; border: 1px solid var(--line-2); border-radius: 8px; background: #fff; width: 100%; min-width: 0; }
+.chart { width: 100%; height: auto; display: block; }
+.chart .grid line { stroke: var(--line); }
+.chart text { font: 11px var(--sans); fill: var(--muted); }
+.chart .series path { fill: none; stroke-width: 2.25; }
+.chart .series circle { stroke: #fff; stroke-width: 1.5; }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 13px; margin: 6px 0; }
+.legend i { display: inline-block; width: 12px; height: 3px; border-radius: 2px; vertical-align: middle; margin-right: 6px; }
+.prov { font-size: 12.5px; color: var(--ink-2, #3b4654); }
+.mk-fin td.na-cell { color: var(--muted); }
+.mk-compare-pick { display: flex; flex-wrap: wrap; gap: 8px; }
+.mk-compare-pick select { flex: 1 1 200px; min-width: 0; font: inherit; padding: 8px 10px; border: 1px solid var(--line-2); border-radius: 8px; }
+.linklike { background: none; border: 0; padding: 0; font: inherit; color: var(--accent, #0b6b4e); text-decoration: underline; cursor: pointer; text-align: left; }
+@media (max-width: 900px) { .mk-grid { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 720px) {
+  .mk-dir thead { display: none; } .mk-dir, .mk-dir tbody { display: block; }
+  .mk-dir tr { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 10px; padding: 10px 0; border-bottom: 1px solid var(--line); }
+  .mk-dir td { border: 0; padding: 0; } .mk-dir td:first-child { grid-column: 1 / 3; font-weight: 600; } .mk-dir td.n { text-align: left; }
+}
+#mk { scroll-margin-top: 84px; }
+@media (max-width: 720px) {
+  .mk-hero { padding-top: 28px; padding-bottom: 12px; }
+  .mk-hero h1 { font-size: clamp(1.9rem, 8vw, 2.4rem); }
+  .mk-hero .lead { font-size: 1rem; }
+}
+.mk-gap { margin-top: 14px; }
+.legend i.c0 { background: #2346a3; } .legend i.c1 { background: #0b6b4e; } .legend i.c2 { background: #b3541e; } .legend i.c3 { background: #7a3fb0; }

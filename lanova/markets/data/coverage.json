@@ -1,0 +1,130 @@
+{
+ "schema": "lanova-market-coverage-v1",
+ "updated": "2026-11-30",
+ "competitions": [
+  {
+   "competition": "en-premier-league",
+   "name": "Premier League",
+   "clubs": 20,
+   "seasons": 15,
+   "completeSeasons": 14,
+   "incompleteSeasons": [],
+   "unavailableSeasons": [],
+   "current": {
+    "season": "2026/27",
+    "status": "in-progress",
+    "matchesPlayed": 109,
+    "matchesExpected": 380,
+    "lastResult": "2026-11-21"
+   },
+   "financialCoverage": {
+    "clubsWithReportedFigures": 0,
+    "clubs": 20,
+    "pendingSources": [
+     "companies-house-uk"
+    ]
+   }
+  },
+  {
+   "competition": "es-laliga",
+   "name": "LaLiga (Primera División)",
+   "clubs": 20,
+   "seasons": 15,
+   "completeSeasons": 14,
+   "incompleteSeasons": [],
+   "unavailableSeasons": [],
+   "current": {
+    "season": "2026/27",
+    "status": "in-progress",
+    "matchesPlayed": 129,
+    "matchesExpected": 380,
+    "lastResult": "2026-11-23"
+   },
+   "financialCoverage": {
+    "clubsWithReportedFigures": 0,
+    "clubs": 20,
+    "pendingSources": [
+     "es-club-annual-accounts",
+     "laliga-economic-reports"
+    ]
+   }
+  },
+  {
+   "competition": "es-laliga-2",
+   "name": "LaLiga 2 (Segunda División)",
+   "clubs": 22,
+   "seasons": 15,
+   "completeSeasons": 7,
+   "incompleteSeasons": [
+    "2014/15",
+    "2015/16",
+    "2024/25",
+    "2025/26"
+   ],
+   "unavailableSeasons": [
+    "2021/22",
+    "2022/23",
+    "2023/24",
+    "2026/27"
+   ],
+   "current": {
+    "season": "2026/27",
+    "status": "unavailable",
+    "matchesPlayed": 0,
+    "matchesExpected": 462,
+    "lastResult": null
+   },
+   "financialCoverage": {
+    "clubsWithReportedFigures": 0,
+    "clubs": 22,
+    "pendingSources": [
+     "es-club-annual-accounts",
+     "laliga-economic-reports"
+    ]
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "ofb-data-1.24.6",
+   "status": "verified"
+  },
+  {
+   "id": "lanova-spain-data-v1",
+   "status": "verified"
+  },
+  {
+   "id": "wikidata",
+   "status": "verified"
+  },
+  {
+   "id": "companies-house-uk",
+   "status": "pending-review"
+  },
+  {
+   "id": "es-club-annual-accounts",
+   "status": "pending-review"
+  },
+  {
+   "id": "laliga-economic-reports",
+   "status": "pending-review"
+  },
+  {
+   "id": "openfootball-espana-2025-26-full",
+   "status": "blocked"
+  },
+  {
+   "id": "deloitte-money-league",
+   "status": "excluded"
+  },
+  {
+   "id": "transfermarkt",
+   "status": "excluded"
+  },
+  {
+   "id": "api-football",
+   "status": "excluded"
+  }
+ ],
+ "feedItems": 0
+}

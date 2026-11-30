@@ -1,0 +1,119 @@
+{
+ "schema": "lanova-market-source-registry-v1",
+ "updated": "2026-11-30",
+ "note": "Every source LANOVA Markets uses or has assessed. A value is published only from a source whose rights.status is 'verified'. Pending, blocked and excluded sources are listed so that the gaps are explicit.",
+ "sources": [
+  {
+   "id": "ofb-data-1.24.6",
+   "name": "OpenFootballBase-Data release data-1.24.6",
+   "url": "https://github.com/florentfougeres/OpenFootballBase-Data/releases/tag/data-1.24.6",
+   "provider": "OpenFootballBase (community dataset)",
+   "licence": "CC BY-SA 4.0 (Wikipedia-derived parts); CC0 1.0 (openfootball results, Wikidata identifiers)",
+   "accessedOn": "2026-11-24",
+   "content": "League results 2012/13–2026/27 (ENG-PL, ESP-LL, ESP-SD), club identities and infobox facts",
+   "integrity": "archive SHA-256 16539db3ce2b28ef3c0e4500ac31c24d90995a02eafab57daf4cef8b6b8680f9; 91/91 manifest hashes checked by scripts/spain/verify_ofb_archive.py",
+   "rights": {"status": "verified", "permittedUses": ["public-display", "derived-datasets", "commercial-display-with-attribution"], "conditions": "attribution; share-alike for derived files (CC BY-SA 4.0)", "evidence": "lanova/cases/spain-data/source-feasibility.json (source A: accepted under CC BY-SA 4.0 with conditions)", "reviewedOn": "2026-11-24"},
+   "limits": "Results single-sourced unless cross-checked; club facts read from Wikipedia infoboxes, unverified; no financial data. Results the release took from Wikipedia results matrices name only the openfootball fixture file in the release; their page, revision and cell are restored in lanova/markets/data/inputs/wikipedia-results-evidence.json, and a result whose cell does not confirm it is not used. Wikipedia attribution: per revision, in that file (CC BY-SA 4.0)."
+  },
+  {
+   "id": "lanova-spain-data-v1",
+   "name": "LANOVA Spain Real Football Data V1 (merged PR #30)",
+   "url": "lanova/cases/spain-data/",
+   "provider": "LANOVA (derived from OpenFootballBase, Wikidata, openfootball and official LaLiga pages)",
+   "licence": "CC BY-SA 4.0 (registry, squads, results); CC0 1.0 (Wikidata facts)",
+   "accessedOn": "2026-11-24",
+   "content": "42-club registry 2026/27 (LaLiga and LaLiga 2); LaLiga 2026/27 results with official corrections (129 completed, 1 suspended)",
+   "integrity": "reproduced byte for byte by scripts/spain/build_spain_data.py --check",
+   "rights": {"status": "verified", "permittedUses": ["public-display", "derived-datasets", "commercial-display-with-attribution"], "conditions": "attribution; share-alike", "evidence": "PR #30 reviewed and merged into main (3655968); lanova/cases/spain-data/README.md", "reviewedOn": "2026-11-25"},
+   "limits": "Squads are public listings, not registrations; LaLiga 2 2026/27 results unavailable."
+  },
+  {
+   "id": "wikidata",
+   "name": "Wikidata",
+   "url": "https://www.wikidata.org/",
+   "provider": "Wikimedia Foundation",
+   "licence": "CC0 1.0",
+   "accessedOn": "2026-11-30",
+   "content": "Club identifiers (QIDs)",
+   "rights": {"status": "verified", "permittedUses": ["public-display", "derived-datasets", "commercial-display"], "conditions": "none (CC0)", "evidence": "https://www.wikidata.org/wiki/Wikidata:Licensing", "reviewedOn": "2026-11-24"},
+   "limits": "Community-edited; only identifiers are used."
+  },
+  {
+   "id": "companies-house-uk",
+   "name": "Companies House (UK) — filed annual accounts of club operating companies",
+   "url": "https://find-and-update.company-information.service.gov.uk/",
+   "provider": "UK Companies House",
+   "licence": "to be confirmed (public register; reuse terms of filed documents not yet reviewed)",
+   "accessedOn": "2026-11-30",
+   "content": "Statutory annual accounts of Premier League clubs' operating companies (revenue, staff costs, result, net debt)",
+   "rights": {"status": "pending-review", "permittedUses": [], "conditions": "review the reuse terms of the register and of filed documents; identify the reporting entity of each club", "evidence": null, "reviewedOn": null},
+   "limits": "Not reachable from the build environment; no figure imported."
+  },
+  {
+   "id": "es-club-annual-accounts",
+   "name": "Spanish clubs' published annual accounts (cuentas anuales, transparency sections of club websites)",
+   "url": null,
+   "provider": "Each club (SAD)",
+   "licence": "to be confirmed club by club",
+   "accessedOn": "2026-11-30",
+   "content": "Audited annual accounts of LaLiga and LaLiga 2 clubs",
+   "rights": {"status": "pending-review", "permittedUses": [], "conditions": "confirm reuse terms per club; record the audited document, fiscal year (usually July–June), standard (Spanish GAAP, PGC) and entity", "evidence": null, "reviewedOn": null},
+   "limits": "No figure imported."
+  },
+  {
+   "id": "laliga-economic-reports",
+   "name": "LaLiga — Informe económico-financiero del fútbol profesional",
+   "url": "https://www.laliga.com/",
+   "provider": "LaLiga",
+   "licence": "not established (the site's legal notice could not be located on 2026-11-24)",
+   "accessedOn": "2026-11-30",
+   "content": "Aggregated economic indicators of LaLiga and LaLiga 2",
+   "rights": {"status": "pending-review", "permittedUses": [], "conditions": "locate and review the legal notice, or obtain permission", "evidence": null, "reviewedOn": null},
+   "limits": "No figure imported."
+  },
+  {
+   "id": "openfootball-espana-2025-26-full",
+   "name": "openfootball/espana 2025-26/1-liga-full.txt (line-ups)",
+   "url": "https://github.com/openfootball/espana",
+   "provider": "openfootball (generated from third-party sites)",
+   "licence": "CC0 declared; upstream rights not established",
+   "accessedOn": "2026-11-24",
+   "content": "Line-ups, substitutions, goals, cards",
+   "rights": {"status": "blocked", "permittedUses": [], "conditions": "see lanova/player-intelligence/SOURCE-RIGHTS.md", "evidence": "lanova/player-intelligence/publication-policy.json (blocked list)", "reviewedOn": "2026-11-24"},
+   "limits": "Not used by Markets."
+  },
+  {
+   "id": "deloitte-money-league",
+   "name": "Deloitte Football Money League",
+   "url": "https://www.deloitte.com/",
+   "provider": "Deloitte",
+   "licence": "proprietary publication",
+   "accessedOn": "2026-11-30",
+   "content": "Club revenue rankings",
+   "rights": {"status": "excluded", "permittedUses": [], "conditions": "copyrighted publication; no reuse licence", "evidence": null, "reviewedOn": "2026-11-30"},
+   "limits": "Not used."
+  },
+  {
+   "id": "transfermarkt",
+   "name": "Transfermarkt",
+   "url": "https://www.transfermarkt.com/",
+   "provider": "Transfermarkt GmbH",
+   "licence": "proprietary; automated extraction not permitted",
+   "accessedOn": "2026-11-30",
+   "content": "Market values, transfers",
+   "rights": {"status": "excluded", "permittedUses": [], "conditions": "no scraping; no licence", "evidence": null, "reviewedOn": "2026-11-30"},
+   "limits": "Not used. Market values are a third party's opinion, not reported data."
+  },
+  {
+   "id": "api-football",
+   "name": "API-Football (api-sports.io)",
+   "url": "https://www.api-football.com/",
+   "provider": "API-Sports",
+   "licence": "commercial terms; no general publication licence",
+   "accessedOn": "2026-11-30",
+   "content": "Fixtures, statistics, transfers",
+   "rights": {"status": "excluded", "permittedUses": [], "conditions": "paid / contractual; budget €0 and no contract", "evidence": "lake-intelligence data-hub design (branch codex/lanova-data-hub-segunda-20261105)", "reviewedOn": "2026-11-05"},
+   "limits": "Not used."
+  }
+ ]
+}
