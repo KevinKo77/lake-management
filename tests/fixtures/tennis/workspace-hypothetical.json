@@ -1,0 +1,1364 @@
+{
+ "schema": "lanova-tennis-workspace-v1",
+ "contractVersion": "1.0.0",
+ "classification": "hypothetical",
+ "notice": "HYPOTHETICAL DEMONSTRATION — invented player, rules, tournaments and figures. Not a recommendation.",
+ "asOf": "2026-11-30",
+ "currency": "EUR",
+ "player": {
+  "ref": "HYP-001",
+  "tour": "ATP",
+  "displayName": "Hypothetical player",
+  "currentRanking": {
+   "rank": {
+    "value": 142,
+    "kind": "observed",
+    "source": "HYPOTHETICAL demonstration input",
+    "asOf": "2026-11-30"
+   },
+   "points": {
+    "value": 520,
+    "kind": "observed",
+    "source": "HYPOTHETICAL demonstration input",
+    "asOf": "2026-11-30"
+   }
+  },
+  "protectedRanking": {
+   "status": "approved",
+   "rank": {
+    "value": 58,
+    "kind": "observed",
+    "source": "HYPOTHETICAL demonstration input",
+    "asOf": "2026-11-30"
+   },
+   "usesTotal": {
+    "value": 9,
+    "kind": "observed",
+    "source": "HYPOTHETICAL demonstration input",
+    "asOf": "2026-11-30"
+   },
+   "usesRemaining": {
+    "value": 6,
+    "kind": "observed",
+    "source": "HYPOTHETICAL demonstration input",
+    "asOf": "2026-11-30"
+   },
+   "validUntil": {
+    "value": "2027-06-30",
+    "kind": "observed",
+    "source": "HYPOTHETICAL demonstration input",
+    "asOf": "2026-11-30"
+   },
+   "regulation": "hypothetical-tour-rules@0.1",
+   "approval": {
+    "reference": "HYP-PR-0001",
+    "approvedOn": "2026-10-15",
+    "verified": false,
+    "source": "HYPOTHETICAL demonstration input"
+   }
+  }
+ },
+ "regulations": [
+  {
+   "id": "hypothetical-tour-rules",
+   "version": "0.1",
+   "title": "Hypothetical tour rules (not a real rulebook)",
+   "source": "HYPOTHETICAL demonstration input",
+   "effectiveFrom": "2026-01-01",
+   "verified": false,
+   "parameters": {
+    "protectedRanking": {
+     "eligibleCategories": [
+      "250",
+      "500",
+      "challenger",
+      "grand-slam"
+     ]
+    }
+   }
+  }
+ ],
+ "window": {
+  "startWeek": "2027-01-04",
+  "weeks": 6
+ },
+ "calendar": [
+  {
+   "id": "hyp-coastal-250",
+   "name": "Hypothetical Coastal 250",
+   "category": "250",
+   "surface": "hard",
+   "indoor": false,
+   "country": "AAA",
+   "weekStart": "2027-01-04",
+   "deadlines": {
+    "mainDraw": {
+     "value": "2026-11-24",
+     "kind": "observed",
+     "source": "HYPOTHETICAL demonstration input",
+     "asOf": "2026-11-30",
+     "note": "hypothetical"
+    },
+    "qualifying": {
+     "value": "2026-12-31",
+     "kind": "observed",
+     "source": "HYPOTHETICAL demonstration input",
+     "asOf": "2026-11-30"
+    }
+   },
+   "cutoffs": {
+    "mainDraw": {
+     "value": 85,
+     "kind": "projection",
+     "source": "HYPOTHETICAL demonstration input",
+     "asOf": "2026-11-30",
+     "uncertainty": {
+      "low": 70,
+      "high": 95,
+      "basis": "hypothetical range of past entry lists"
+     }
+    },
+    "qualifying": {
+     "value": 210,
+     "kind": "projection",
+     "source": "HYPOTHETICAL demonstration input",
+     "asOf": "2026-11-30",
+     "uncertainty": {
+      "low": 190,
+      "high": 230,
+      "basis": "hypothetical range"
+     }
+    }
+   },
+   "pointsTable": {
+    "regulation": "hypothetical-tour-rules@0.1",
+    "points": {
+     "R32": 0,
+     "R16": 25,
+     "QF": 50,
+     "SF": 100,
+     "F": 165,
+     "W": 250
+    }
+   },
+   "expenses": [
+    {
+     "id": "travel",
+     "label": "Flights and transfers",
+     "category": "travel",
+     "amount": {
+      "value": 3800,
+      "kind": "assumption",
+      "source": "HYPOTHETICAL demonstration input",
+      "asOf": "2026-11-30"
+     }
+    },
+    {
+     "id": "hotel",
+     "label": "Hotel (player and coach)",
+     "category": "accommodation",
+     "amount": {
+      "value": 1100,
+      "kind": "assumption",
+      "source": "HYPOTHETICAL demonstration input",
+      "asOf": "2026-11-30"
+     }
+    },
+    {
+     "id": "coach-travel",
+     "label": "Coach travel days",
+     "category": "coach",
+     "amount": {
+      "value": 900,
+      "kind": "assumption",
+      "source": "HYPOTHETICAL demonstration input",
+      "asOf": "2026-11-30"
+     }
+    },
+    {
+     "id": "strings",
+     "label": "Stringing",
+     "category": "stringing",
+     "amount": {
+      "value": 180,
+      "kind": "assumption",
+      "source": "HYPOTHETICAL demonstration input",
+      "asOf": "2026-11-30"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hyp-coastal-challenger",
+   "name": "Hypothetical Coastal Challenger",
+   "category": "challenger",
+   "surface": "hard",
+   "indoor": false,
+   "country": "AAA",
+   "weekStart": "2027-01-04",
+   "deadlines": {
+    "mainDraw": {
+     "value": "2026-12-10",
+     "kind": "observed",
+     "source": "HYPOTHETICAL demonstration input",
+     "asOf": "2026-11-30",
+     "note": "hypothetical"
+    },
+    "qualifying": {
+     "value": "2026-12-31",
+     "kind": "observed",
+     "source": "HYPOTHETICAL demonstration input",
+     "asOf": "2026-11-30"
+    }
+   },
+   "cutoffs": {
+    "mainDraw": {
+     "value": 180,
+     "kind": "projection",
+     "source": "HYPOTHETICAL demonstration input",
+     "asOf": "2026-11-30",
+     "uncertainty": {
+      "low": 160,
+      "high": 200,
+      "basis": "hypothetical range of past entry lists"
+     }
+    },
+    "qualifying": {
+     "value": 320,
+     "kind": "projection",
+     "source": "HYPOTHETICAL demonstration input",
+     "asOf": "2026-11-30",
+     "uncertainty": {
+      "low": 300,
+      "high": 340,
+      "basis": "hypothetical range"
+     }
+    }
+   },
+   "pointsTable": {
+    "regulation": "hypothetical-tour-rules@0.1",
+    "points": {
+     "R32": 0,
+     "R16": 8,
+     "QF": 16,
+     "SF": 35,
+     "F": 64,
+     "W": 100
+    }
+   },
+   "expenses": [
+    {
+     "id": "travel",
+     "label": "Flights and transfers",
+     "category": "travel",
+     "amount": {
+      "value": 3800,
+      "kind": "assumption",
+      "source": "HYPOTHETICAL demonstration input",
+      "asOf": "2026-11-30"
+     }
+    },
+    {
+     "id": "hotel",
+     "label": "Hotel (player and coach)",
+     "category": "accommodation",
+     "amount": {
+      "value": 700,
+      "kind": "assumption",
+      "source": "HYPOTHETICAL demonstration input",
+      "asOf": "2026-11-30"
+     }
+    },
+    {
+     "id": "coach-travel",
+     "label": "Coach travel days",
+     "category": "coach",
+     "amount": {
+      "value": 900,
+      "kind": "assumption",
+      "source": "HYPOTHETICAL demonstration input",
+      "asOf": "2026-11-30"
+     }
+    },
+    {
+     "id": "strings",
+     "label": "Stringing",
+     "category": "stringing",
+     "amount": {
+      "value": 180,
+      "kind": "assumption",
+      "source": "HYPOTHETICAL demonstration input",
+      "asOf": "2026-11-30"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hyp-harbour-500",
+   "name": "Hypothetical Harbour 500",
+   "category": "500",
+   "surface": "hard",
+   "indoor": false,
+   "country": "BBB",
+   "weekStart": "2027-01-11",
+   "deadlines": {
+    "mainDraw": {
+     "value": "2026-12-17",
+     "kind": "observed",
+     "source": "HYPOTHETICAL demonstration input",
+     "asOf": "2026-11-30",
+     "note": "hypothetical"
+    },
+    "qualifying": {
+     "value": "2027-01-07",
+     "kind": "observed",
+     "source": "HYPOTHETICAL demonstration input",
+     "asOf": "2026-11-30"
+    }
+   },
+   "cutoffs": {
+    "mainDraw": {
+     "value": 45,
+     "kind": "projection",
+     "source": "HYPOTHETICAL demonstration input",
+     "asOf": "2026-11-30",
+     "uncertainty": {
+      "low": 38,
+      "high": 52,
+      "basis": "hypothetical range of past entry lists"
+     }
+    },
+    "qualifying": {
+     "value": 110,
+     "kind": "projection",
+     "source": "HYPOTHETICAL demonstration input",
+     "asOf": "2026-11-30",
+     "uncertainty": {
+      "low": 100,
+      "high": 120,
+      "basis": "hypothetical range"
+     }
+    }
+   },
+   "pointsTable": {
+    "regulation": "hypothetical-tour-rules@0.1",
+    "points": {
+     "R32": 0,
+     "R16": 50,
+     "QF": 100,
+     "SF": 200,
+     "F": 330,
+     "W": 500
+    }
+   },
+   "expenses": [
+    {
+     "id": "travel",
+     "label": "Flights and transfers",
+     "category": "travel",
+     "amount": {
+      "value": 2600,
+      "kind": "assumption",
+      "source": "HYPOTHETICAL demonstration input",
+      "asOf": "2026-11-30"
+     }
+    },
+    {
+     "id": "hotel",
+     "label": "Hotel (player and coach)",
+     "category": "accommodation",
+     "amount": {
+      "value": 1100,
+      "kind": "assumption",
+      "source": "HYPOTHETICAL demonstration input",
+      "asOf": "2026-11-30"
+     }
+    },
+    {
+     "id": "coach-travel",
+     "label": "Coach travel days",
+     "category": "coach",
+     "amount": {
+      "value": 900,
+      "kind": "assumption",
+      "source": "HYPOTHETICAL demonstration input",
+      "asOf": "2026-11-30"
+     }
+    },
+    {
+     "id": "strings",
+     "label": "Stringing",
+     "category": "stringing",
+     "amount": {
+      "value": 180,
+      "kind": "assumption",
+      "source": "HYPOTHETICAL demonstration input",
+      "asOf": "2026-11-30"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hyp-harbour-challenger",
+   "name": "Hypothetical Harbour Challenger",
+   "category": "challenger",
+   "surface": "hard",
+   "indoor": false,
+   "country": "BBB",
+   "weekStart": "2027-01-11",
+   "deadlines": {
+    "mainDraw": {
+     "value": "2026-12-17",
+     "kind": "observed",
+     "source": "HYPOTHETICAL demonstration input",
+     "asOf": "2026-11-30",
+     "note": "hypothetical"
+    },
+    "qualifying": {
+     "value": "2027-01-07",
+     "kind": "observed",
+     "source": "HYPOTHETICAL demonstration input",
+     "asOf": "2026-11-30"
+    }
+   },
+   "cutoffs": {
+    "mainDraw": {
+     "value": 175,
+     "kind": "projection",
+     "source": "HYPOTHETICAL demonstration input",
+     "asOf": "2026-11-30",
+     "uncertainty": {
+      "low": 150,
+      "high": 190,
+      "basis": "hypothetical range of past entry lists"
+     }
+    },
+    "qualifying": {
+     "value": 300,
+     "kind": "projection",
+     "source": "HYPOTHETICAL demonstration input",
+     "asOf": "2026-11-30",
+     "uncertainty": {
+      "low": 280,
+      "high": 330,
+      "basis": "hypothetical range"
+     }
+    }
+   },
+   "pointsTable": {
+    "regulation": "hypothetical-tour-rules@0.1",
+    "points": {
+     "R32": 0,
+     "R16": 8,
+     "QF": 16,
+     "SF": 35,
+     "F": 64,
+     "W": 100
+    }
+   },
+   "expenses": [
+    {
+     "id": "travel",
+     "label": "Flights and transfers",
+     "category": "travel",
+     "amount": {
+      "value": 2600,
+      "kind": "assumption",
+      "source": "HYPOTHETICAL demonstration input",
+      "asOf": "2026-11-30"
+     }
+    },
+    {
+     "id": "hotel",
+     "label": "Hotel (player and coach)",
+     "category": "accommodation",
+     "amount": {
+      "value": 700,
+      "kind": "assumption",
+      "source": "HYPOTHETICAL demonstration input",
+      "asOf": "2026-11-30"
+     }
+    },
+    {
+     "id": "coach-travel",
+     "label": "Coach travel days",
+     "category": "coach",
+     "amount": {
+      "value": 900,
+      "kind": "assumption",
+      "source": "HYPOTHETICAL demonstration input",
+      "asOf": "2026-11-30"
+     }
+    },
+    {
+     "id": "strings",
+     "label": "Stringing",
+     "category": "stringing",
+     "amount": {
+      "value": 180,
+      "kind": "assumption",
+      "source": "HYPOTHETICAL demonstration input",
+      "asOf": "2026-11-30"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hyp-major",
+   "name": "Hypothetical Major",
+   "category": "grand-slam",
+   "surface": "hard",
+   "indoor": false,
+   "country": "BBB",
+   "weekStart": "2027-01-18",
+   "deadlines": {
+    "mainDraw": {
+     "value": "2026-12-24",
+     "kind": "observed",
+     "source": "HYPOTHETICAL demonstration input",
+     "asOf": "2026-11-30",
+     "note": "hypothetical"
+    },
+    "qualifying": {
+     "value": "2027-01-14",
+     "kind": "observed",
+     "source": "HYPOTHETICAL demonstration input",
+     "asOf": "2026-11-30"
+    }
+   },
+   "cutoffs": {
+    "mainDraw": {
+     "value": 104,
+     "kind": "projection",
+     "source": "HYPOTHETICAL demonstration input",
+     "asOf": "2026-11-30",
+     "uncertainty": {
+      "low": 100,
+      "high": 108,
+      "basis": "hypothetical range of past entry lists"
+     }
+    },
+    "qualifying": {
+     "value": 235,
+     "kind": "projection",
+     "source": "HYPOTHETICAL demonstration input",
+     "asOf": "2026-11-30",
+     "uncertainty": {
+      "low": 230,
+      "high": 240,
+      "basis": "hypothetical range"
+     }
+    }
+   },
+   "pointsTable": {
+    "regulation": "hypothetical-tour-rules@0.1",
+    "points": {
+     "R128": 10,
+     "R64": 50,
+     "R32": 100,
+     "R16": 200,
+     "QF": 400,
+     "SF": 800,
+     "F": 1300,
+     "W": 2000
+    }
+   },
+   "expenses": [
+    {
+     "id": "travel",
+     "label": "Flights and transfers",
+     "category": "travel",
+     "amount": {
+      "value": 1800,
+      "kind": "assumption",
+      "source": "HYPOTHETICAL demonstration input",
+      "asOf": "2026-11-30"
+     }
+    },
+    {
+     "id": "hotel",
+     "label": "Hotel (player and coach)",
+     "category": "accommodation",
+     "amount": {
+      "value": 1100,
+      "kind": "assumption",
+      "source": "HYPOTHETICAL demonstration input",
+      "asOf": "2026-11-30"
+     }
+    },
+    {
+     "id": "coach-travel",
+     "label": "Coach travel days",
+     "category": "coach",
+     "amount": {
+      "value": 900,
+      "kind": "assumption",
+      "source": "HYPOTHETICAL demonstration input",
+      "asOf": "2026-11-30"
+     }
+    },
+    {
+     "id": "strings",
+     "label": "Stringing",
+     "category": "stringing",
+     "amount": {
+      "value": 180,
+      "kind": "assumption",
+      "source": "HYPOTHETICAL demonstration input",
+      "asOf": "2026-11-30"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hyp-indoor-250",
+   "name": "Hypothetical Indoor 250",
+   "category": "250",
+   "surface": "hard",
+   "indoor": true,
+   "country": "CCC",
+   "weekStart": "2027-02-01",
+   "deadlines": {
+    "mainDraw": {
+     "value": "2027-01-07",
+     "kind": "observed",
+     "source": "HYPOTHETICAL demonstration input",
+     "asOf": "2026-11-30",
+     "note": "hypothetical"
+    },
+    "qualifying": {
+     "value": "2027-01-28",
+     "kind": "observed",
+     "source": "HYPOTHETICAL demonstration input",
+     "asOf": "2026-11-30"
+    }
+   },
+   "cutoffs": {
+    "mainDraw": {
+     "value": 90,
+     "kind": "projection",
+     "source": "HYPOTHETICAL demonstration input",
+     "asOf": "2026-11-30",
+     "uncertainty": {
+      "low": 80,
+      "high": 100,
+      "basis": "hypothetical range of past entry lists"
+     }
+    },
+    "qualifying": {
+     "value": 220,
+     "kind": "projection",
+     "source": "HYPOTHETICAL demonstration input",
+     "asOf": "2026-11-30",
+     "uncertainty": {
+      "low": 200,
+      "high": 240,
+      "basis": "hypothetical range"
+     }
+    }
+   },
+   "pointsTable": {
+    "regulation": "hypothetical-tour-rules@0.1",
+    "points": {
+     "R32": 0,
+     "R16": 25,
+     "QF": 50,
+     "SF": 100,
+     "F": 165,
+     "W": 250
+    }
+   },
+   "expenses": [
+    {
+     "id": "travel",
+     "label": "Flights and transfers",
+     "category": "travel",
+     "amount": {
+      "value": 3100,
+      "kind": "assumption",
+      "source": "HYPOTHETICAL demonstration input",
+      "asOf": "2026-11-30"
+     }
+    },
+    {
+     "id": "hotel",
+     "label": "Hotel (player and coach)",
+     "category": "accommodation",
+     "amount": {
+      "value": 1100,
+      "kind": "assumption",
+      "source": "HYPOTHETICAL demonstration input",
+      "asOf": "2026-11-30"
+     }
+    },
+    {
+     "id": "coach-travel",
+     "label": "Coach travel days",
+     "category": "coach",
+     "amount": {
+      "value": 900,
+      "kind": "assumption",
+      "source": "HYPOTHETICAL demonstration input",
+      "asOf": "2026-11-30"
+     }
+    },
+    {
+     "id": "strings",
+     "label": "Stringing",
+     "category": "stringing",
+     "amount": {
+      "value": 180,
+      "kind": "assumption",
+      "source": "HYPOTHETICAL demonstration input",
+      "asOf": "2026-11-30"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hyp-indoor-challenger",
+   "name": "Hypothetical Indoor Challenger",
+   "category": "challenger",
+   "surface": "hard",
+   "indoor": true,
+   "country": "CCC",
+   "weekStart": "2027-02-01",
+   "deadlines": {
+    "mainDraw": {
+     "value": "2027-01-07",
+     "kind": "observed",
+     "source": "HYPOTHETICAL demonstration input",
+     "asOf": "2026-11-30",
+     "note": "hypothetical"
+    },
+    "qualifying": {
+     "value": "2027-01-28",
+     "kind": "observed",
+     "source": "HYPOTHETICAL demonstration input",
+     "asOf": "2026-11-30"
+    }
+   },
+   "cutoffs": {
+    "mainDraw": {
+     "value": 185,
+     "kind": "projection",
+     "source": "HYPOTHETICAL demonstration input",
+     "asOf": "2026-11-30",
+     "uncertainty": {
+      "low": 170,
+      "high": 200,
+      "basis": "hypothetical range of past entry lists"
+     }
+    },
+    "qualifying": {
+     "value": 330,
+     "kind": "projection",
+     "source": "HYPOTHETICAL demonstration input",
+     "asOf": "2026-11-30",
+     "uncertainty": {
+      "low": 300,
+      "high": 350,
+      "basis": "hypothetical range"
+     }
+    }
+   },
+   "pointsTable": {
+    "regulation": "hypothetical-tour-rules@0.1",
+    "points": {
+     "R32": 0,
+     "R16": 8,
+     "QF": 16,
+     "SF": 35,
+     "F": 64,
+     "W": 100
+    }
+   },
+   "expenses": [
+    {
+     "id": "travel",
+     "label": "Flights and transfers",
+     "category": "travel",
+     "amount": {
+      "value": 3100,
+      "kind": "assumption",
+      "source": "HYPOTHETICAL demonstration input",
+      "asOf": "2026-11-30"
+     }
+    },
+    {
+     "id": "hotel",
+     "label": "Hotel (player and coach)",
+     "category": "accommodation",
+     "amount": {
+      "value": 700,
+      "kind": "assumption",
+      "source": "HYPOTHETICAL demonstration input",
+      "asOf": "2026-11-30"
+     }
+    },
+    {
+     "id": "coach-travel",
+     "label": "Coach travel days",
+     "category": "coach",
+     "amount": {
+      "value": 900,
+      "kind": "assumption",
+      "source": "HYPOTHETICAL demonstration input",
+      "asOf": "2026-11-30"
+     }
+    },
+    {
+     "id": "strings",
+     "label": "Stringing",
+     "category": "stringing",
+     "amount": {
+      "value": 180,
+      "kind": "assumption",
+      "source": "HYPOTHETICAL demonstration input",
+      "asOf": "2026-11-30"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hyp-clay-250",
+   "name": "Hypothetical Clay 250",
+   "category": "250",
+   "surface": "clay",
+   "indoor": false,
+   "country": "DDD",
+   "weekStart": "2027-02-08",
+   "deadlines": {
+    "mainDraw": {
+     "value": "2027-01-14",
+     "kind": "observed",
+     "source": "HYPOTHETICAL demonstration input",
+     "asOf": "2026-11-30",
+     "note": "hypothetical"
+    },
+    "qualifying": {
+     "value": "2027-02-04",
+     "kind": "observed",
+     "source": "HYPOTHETICAL demonstration input",
+     "asOf": "2026-11-30"
+    }
+   },
+   "cutoffs": {
+    "mainDraw": {
+     "value": 95,
+     "kind": "projection",
+     "source": "HYPOTHETICAL demonstration input",
+     "asOf": "2026-11-30",
+     "uncertainty": {
+      "low": 85,
+      "high": 110,
+      "basis": "hypothetical range of past entry lists"
+     }
+    },
+    "qualifying": {
+     "value": 230,
+     "kind": "projection",
+     "source": "HYPOTHETICAL demonstration input",
+     "asOf": "2026-11-30",
+     "uncertainty": {
+      "low": 210,
+      "high": 250,
+      "basis": "hypothetical range"
+     }
+    }
+   },
+   "pointsTable": {
+    "regulation": "hypothetical-tour-rules@0.1",
+    "points": {
+     "R32": 0,
+     "R16": 25,
+     "QF": 50,
+     "SF": 100,
+     "F": 165,
+     "W": 250
+    }
+   },
+   "expenses": [
+    {
+     "id": "travel",
+     "label": "Flights and transfers",
+     "category": "travel",
+     "amount": {
+      "value": 2900,
+      "kind": "assumption",
+      "source": "HYPOTHETICAL demonstration input",
+      "asOf": "2026-11-30"
+     }
+    },
+    {
+     "id": "hotel",
+     "label": "Hotel (player and coach)",
+     "category": "accommodation",
+     "amount": {
+      "value": 1100,
+      "kind": "assumption",
+      "source": "HYPOTHETICAL demonstration input",
+      "asOf": "2026-11-30"
+     }
+    },
+    {
+     "id": "coach-travel",
+     "label": "Coach travel days",
+     "category": "coach",
+     "amount": {
+      "value": 900,
+      "kind": "assumption",
+      "source": "HYPOTHETICAL demonstration input",
+      "asOf": "2026-11-30"
+     }
+    },
+    {
+     "id": "strings",
+     "label": "Stringing",
+     "category": "stringing",
+     "amount": {
+      "value": 180,
+      "kind": "assumption",
+      "source": "HYPOTHETICAL demonstration input",
+      "asOf": "2026-11-30"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hyp-clay-challenger",
+   "name": "Hypothetical Clay Challenger",
+   "category": "challenger",
+   "surface": "clay",
+   "indoor": false,
+   "country": "DDD",
+   "weekStart": "2027-02-08",
+   "deadlines": {
+    "mainDraw": {
+     "value": "2027-01-14",
+     "kind": "observed",
+     "source": "HYPOTHETICAL demonstration input",
+     "asOf": "2026-11-30",
+     "note": "hypothetical"
+    },
+    "qualifying": {
+     "value": "2027-02-04",
+     "kind": "observed",
+     "source": "HYPOTHETICAL demonstration input",
+     "asOf": "2026-11-30"
+    }
+   },
+   "cutoffs": {
+    "mainDraw": {
+     "value": 190,
+     "kind": "projection",
+     "source": "HYPOTHETICAL demonstration input",
+     "asOf": "2026-11-30",
+     "uncertainty": {
+      "low": 170,
+      "high": 210,
+      "basis": "hypothetical range of past entry lists"
+     }
+    },
+    "qualifying": {
+     "value": 340,
+     "kind": "projection",
+     "source": "HYPOTHETICAL demonstration input",
+     "asOf": "2026-11-30",
+     "uncertainty": {
+      "low": 310,
+      "high": 360,
+      "basis": "hypothetical range"
+     }
+    }
+   },
+   "pointsTable": {
+    "regulation": "hypothetical-tour-rules@0.1",
+    "points": {
+     "R32": 0,
+     "R16": 8,
+     "QF": 16,
+     "SF": 35,
+     "F": 64,
+     "W": 100
+    }
+   },
+   "expenses": [
+    {
+     "id": "travel",
+     "label": "Flights and transfers",
+     "category": "travel",
+     "amount": {
+      "value": 2900,
+      "kind": "assumption",
+      "source": "HYPOTHETICAL demonstration input",
+      "asOf": "2026-11-30"
+     }
+    },
+    {
+     "id": "hotel",
+     "label": "Hotel (player and coach)",
+     "category": "accommodation",
+     "amount": {
+      "value": 700,
+      "kind": "assumption",
+      "source": "HYPOTHETICAL demonstration input",
+      "asOf": "2026-11-30"
+     }
+    },
+    {
+     "id": "coach-travel",
+     "label": "Coach travel days",
+     "category": "coach",
+     "amount": {
+      "value": 900,
+      "kind": "assumption",
+      "source": "HYPOTHETICAL demonstration input",
+      "asOf": "2026-11-30"
+     }
+    },
+    {
+     "id": "strings",
+     "label": "Stringing",
+     "category": "stringing",
+     "amount": {
+      "value": 180,
+      "kind": "assumption",
+      "source": "HYPOTHETICAL demonstration input",
+      "asOf": "2026-11-30"
+     }
+    }
+   ]
+  }
+ ],
+ "pointsLedger": [
+  {
+   "id": "l1",
+   "event": "Hypothetical event 1",
+   "earnedOn": "2026-01-12",
+   "points": 90,
+   "source": "HYPOTHETICAL demonstration input",
+   "expiresOn": {
+    "value": "2027-01-11",
+    "kind": "observed",
+    "source": "HYPOTHETICAL demonstration input",
+    "asOf": "2026-11-30"
+   }
+  },
+  {
+   "id": "l2",
+   "event": "Hypothetical event 2",
+   "earnedOn": "2026-01-19",
+   "points": 45,
+   "source": "HYPOTHETICAL demonstration input",
+   "expiresOn": {
+    "value": "2027-01-18",
+    "kind": "observed",
+    "source": "HYPOTHETICAL demonstration input",
+    "asOf": "2026-11-30"
+   }
+  },
+  {
+   "id": "l3",
+   "event": "Hypothetical event 3",
+   "earnedOn": "2026-02-02",
+   "points": 100,
+   "source": "HYPOTHETICAL demonstration input",
+   "expiresOn": {
+    "value": "2027-02-01",
+    "kind": "observed",
+    "source": "HYPOTHETICAL demonstration input",
+    "asOf": "2026-11-30"
+   }
+  },
+  {
+   "id": "l4",
+   "event": "Hypothetical event 4",
+   "earnedOn": "2026-03-02",
+   "points": 35,
+   "source": "HYPOTHETICAL demonstration input",
+   "expiresOn": {
+    "value": "2027-03-01",
+    "kind": "observed",
+    "source": "HYPOTHETICAL demonstration input",
+    "asOf": "2026-11-30"
+   }
+  },
+  {
+   "id": "l5",
+   "event": "Hypothetical event 5",
+   "earnedOn": "2026-05-04",
+   "points": 125,
+   "source": "HYPOTHETICAL demonstration input",
+   "expiresOn": {
+    "value": "2027-05-03",
+    "kind": "observed",
+    "source": "HYPOTHETICAL demonstration input",
+    "asOf": "2026-11-30"
+   }
+  },
+  {
+   "id": "l6",
+   "event": "Hypothetical event 6",
+   "earnedOn": "2026-08-03",
+   "points": 125,
+   "source": "HYPOTHETICAL demonstration input",
+   "expiresOn": {
+    "value": null,
+    "missingReason": "not stated in the hypothetical ledger"
+   }
+  }
+ ],
+ "budget": {
+  "startMonth": "2027-01",
+  "openingCash": {
+   "value": 42000,
+   "kind": "observed",
+   "source": "HYPOTHETICAL demonstration input",
+   "asOf": "2026-11-30"
+  },
+  "minimumReserve": {
+   "value": 15000,
+   "kind": "assumption",
+   "source": "HYPOTHETICAL demonstration input",
+   "asOf": "2026-11-30"
+  },
+  "allocations": {
+   "travel": {
+    "value": 12000,
+    "kind": "assumption",
+    "source": "HYPOTHETICAL demonstration input",
+    "asOf": "2026-11-30"
+   },
+   "accommodation": {
+    "value": 5000,
+    "kind": "assumption",
+    "source": "HYPOTHETICAL demonstration input",
+    "asOf": "2026-11-30"
+   },
+   "coach": {
+    "value": 4000,
+    "kind": "assumption",
+    "source": "HYPOTHETICAL demonstration input",
+    "asOf": "2026-11-30"
+   },
+   "stringing": {
+    "value": 1000,
+    "kind": "assumption",
+    "source": "HYPOTHETICAL demonstration input",
+    "asOf": "2026-11-30"
+   }
+  },
+  "baseLines": [
+   {
+    "id": "coach-retainer",
+    "label": "Coach retainer",
+    "category": "payroll",
+    "values": [
+     4500,
+     4500,
+     4500,
+     4500,
+     4500,
+     4500,
+     4500,
+     4500,
+     4500,
+     4500,
+     4500,
+     4500
+    ],
+    "cashLagMonths": 0,
+    "kind": "assumption",
+    "source": "HYPOTHETICAL demonstration input",
+    "asOf": "2026-11-30"
+   },
+   {
+    "id": "fitness-physio",
+    "label": "Fitness and physio",
+    "category": "operating",
+    "values": [
+     1600,
+     1600,
+     1600,
+     1600,
+     1600,
+     1600,
+     1600,
+     1600,
+     1600,
+     1600,
+     1600,
+     1600
+    ],
+    "cashLagMonths": 0,
+    "kind": "assumption",
+    "source": "HYPOTHETICAL demonstration input",
+    "asOf": "2026-11-30"
+   },
+   {
+    "id": "sponsor",
+    "label": "Racket and apparel sponsorship (contracted)",
+    "category": "sponsorship",
+    "values": [
+     5000,
+     5000,
+     5000,
+     5000,
+     5000,
+     5000,
+     5000,
+     5000,
+     5000,
+     5000,
+     5000,
+     5000
+    ],
+    "cashLagMonths": 0,
+    "kind": "observed",
+    "source": "HYPOTHETICAL demonstration input",
+    "asOf": "2026-11-30"
+   }
+  ]
+ },
+ "constraints": {
+  "maxTournaments": {
+   "value": 4,
+   "kind": "assumption",
+   "source": "HYPOTHETICAL demonstration input",
+   "asOf": "2026-11-30"
+  },
+  "maxConsecutiveTournamentWeeks": {
+   "value": 3,
+   "kind": "assumption",
+   "source": "HYPOTHETICAL demonstration input",
+   "asOf": "2026-11-30"
+  },
+  "minRestWeeks": {
+   "value": 2,
+   "kind": "assumption",
+   "source": "HYPOTHETICAL demonstration input",
+   "asOf": "2026-11-30"
+  },
+  "maxCountryChanges": {
+   "value": 3,
+   "kind": "assumption",
+   "source": "HYPOTHETICAL demonstration input",
+   "asOf": "2026-11-30"
+  },
+  "unavailableWeeks": [
+   "2027-01-25"
+  ]
+ },
+ "scenarios": [
+  {
+   "id": "a-ordinary",
+   "label": "A · Ordinary entries",
+   "weeks": [
+    {
+     "week": 1,
+     "tournament": "hyp-coastal-challenger",
+     "route": "main-draw-direct"
+    },
+    {
+     "week": 2,
+     "tournament": "hyp-harbour-challenger",
+     "route": "main-draw-direct"
+    },
+    {
+     "week": 3,
+     "tournament": "hyp-major",
+     "route": "qualifying"
+    },
+    {
+     "week": 4,
+     "tournament": null,
+     "route": null
+    },
+    {
+     "week": 5,
+     "tournament": "hyp-indoor-challenger",
+     "route": "main-draw-direct"
+    },
+    {
+     "week": 6,
+     "tournament": null,
+     "route": null
+    }
+   ]
+  },
+  {
+   "id": "b-protected",
+   "label": "B · Protected ranking at tour level",
+   "weeks": [
+    {
+     "week": 1,
+     "tournament": "hyp-coastal-250",
+     "route": "protected-ranking"
+    },
+    {
+     "week": 2,
+     "tournament": "hyp-harbour-500",
+     "route": "protected-ranking"
+    },
+    {
+     "week": 3,
+     "tournament": "hyp-major",
+     "route": "protected-ranking"
+    },
+    {
+     "week": 4,
+     "tournament": null,
+     "route": null
+    },
+    {
+     "week": 5,
+     "tournament": null,
+     "route": null
+    },
+    {
+     "week": 6,
+     "tournament": "hyp-clay-250",
+     "route": "protected-ranking"
+    }
+   ]
+  },
+  {
+   "id": "c-light",
+   "label": "C · Lighter schedule",
+   "weeks": [
+    {
+     "week": 1,
+     "tournament": null,
+     "route": null
+    },
+    {
+     "week": 2,
+     "tournament": "hyp-harbour-challenger",
+     "route": "main-draw-direct"
+    },
+    {
+     "week": 3,
+     "tournament": "hyp-major",
+     "route": "qualifying"
+    },
+    {
+     "week": 4,
+     "tournament": null,
+     "route": null
+    },
+    {
+     "week": 5,
+     "tournament": null,
+     "route": null
+    },
+    {
+     "week": 6,
+     "tournament": "hyp-clay-challenger",
+     "route": "main-draw-direct"
+    }
+   ]
+  }
+ ],
+ "history": []
+}

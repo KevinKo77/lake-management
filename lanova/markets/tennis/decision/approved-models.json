@@ -1,0 +1,5 @@
+{
+ "schema": "lanova-tennis-approved-models-v1",
+ "note": "Quantitative models allowed to produce outputs in the tennis decision workspace. Empty: no model has a reviewed specification and validation report yet (GPT Work's quantitative methodology). An entry is added only by a pull request approved by an independent code owner, with the specification, the validation report, the regulation versions it was validated for and its output kinds.",
+ "models": []
+}

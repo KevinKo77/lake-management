@@ -6,7 +6,10 @@
  *   3. no tracked file outside the public file and the fictional fixtures holds a tennis dataset; fixtures are marked
  *      fictional; no tracked file carries a value from a source whose rights are not verified (restricted data such as
  *      the ATP research dataset can never be committed);
- *   4. .private/ (where restricted datasets may be written locally) is git-ignored.
+ *   4. .private/ (where restricted datasets may be written locally) is git-ignored;
+ *   5. decision workspaces: no tracked file holds a PRIVATE workspace (a real player's ranking, protected-ranking or
+ *      financial data); only hypothetical workspaces, permanently labelled, under the fixtures; the approved-model
+ *      registry is valid (no model output can be shown without an approved model).
  * Usage (repo root): node scripts/markets/tennis/check_tennis.mjs
  */
 import {readFileSync} from 'node:fs';
@@ -17,6 +20,8 @@ import {checkRegistry} from '../../../lanova/markets/schema.js';
 import {TENNIS_SCHEMA, validateDataset} from '../../../lanova/markets/tennis/contracts.js';
 import {publicationProblems} from '../../../lanova/markets/tennis/rights.js';
 import {build, OUT, MANIFEST, T} from './build_tennis.mjs';
+import {WORKSPACE_SCHEMA, validateWorkspace} from '../../../lanova/markets/tennis/decision/contracts.js';
+import {registryProblems} from '../../../lanova/markets/tennis/decision/engine-interface.js';
 
 export const FIXTURES = 'tests/fixtures/tennis/';
 export function checkTennis({read = p => readFileSync(p), tracked = () => execFileSync('git', ['ls-files', '-z']).toString().split('\0').filter(Boolean), ignored = p => { try { execFileSync('git', ['check-ignore', '-q', '--no-index', p]); return true; } catch { return false; } }} = {}) {
@@ -41,10 +46,20 @@ export function checkTennis({read = p => readFileSync(p), tracked = () => execFi
         else if (o.fixture) problems.push(`${f}: fixture data in the public tennis data`);
       }
     }
+    if (t.includes(WORKSPACE_SCHEMA) && /\.json$/i.test(f)) {
+      let o = null; try { o = JSON.parse(t); } catch {}
+      if (o?.schema === WORKSPACE_SCHEMA) {
+        if (o.classification !== 'hypothetical') problems.push(`${f}: a ${o.classification ?? 'unclassified'} decision workspace may never be committed (player data stays on the player's device)`);
+        else if (!f.startsWith(FIXTURES)) problems.push(`${f}: hypothetical workspaces live under ${FIXTURES} only`);
+        else problems.push(...validateWorkspace(o).map(x => `${f}: ${x}`));
+      }
+    }
+    if (/"classification"\s*:\s*"private"/.test(t) && !/\.(mjs|js)$/i.test(f)) problems.push(`${f}: carries a private classification`);
     if (f.startsWith(FIXTURES) || f === `${T}/source-registry.json`) continue;
     for (const id of restricted) if (new RegExp(`"id"\\s*:\\s*"${id}"`).test(t) && /"value"\s*:\s*(?!null)/.test(t)) problems.push(`${f}: carries values attributed to restricted source ${id}`);
   }
   if (!ignored('.private/x.json')) problems.push('.private/ is not git-ignored');
+  try { problems.push(...registryProblems(JSON.parse(txt(`${T}/decision/approved-models.json`))).map(x => `approved models: ${x}`)); } catch (e) { problems.push(`approved models: ${e.message}`); }
   return {problems, players: pub.players.length, status: pub.status};
 }
 if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
