@@ -1,0 +1,1550 @@
+{
+  "schemaVersion": "lanova.pr35.validation.v1",
+  "currency": "USD",
+  "absoluteTolerance": 1e-08,
+  "modes": [
+    "walkthrough",
+    "explorer",
+    "policy",
+    "hold",
+    "invalid",
+    "intake"
+  ],
+  "explorerBaseline": {
+    "ranking": 245,
+    "protectedRank": 95,
+    "uses": 3,
+    "start": "2027-01-04",
+    "expiry": "2027-02-14",
+    "budget": 8500,
+    "reserve": 2400,
+    "matches": 4,
+    "streak": 2,
+    "travel": 8,
+    "surface": "any",
+    "region": "any",
+    "tier": "any",
+    "rests": [
+      3
+    ],
+    "roundWin": 0.35
+  },
+  "cases": [
+    {
+      "id": "walkthrough-base",
+      "target": "walkthrough",
+      "input": {
+        "reserve": 1500
+      },
+      "expected": {
+        "early": {
+          "summary": {
+            "points": 9,
+            "prize": 1650,
+            "expense": 1850,
+            "uses": 0.75,
+            "cash": 3900,
+            "net": -200,
+            "pending": 0,
+            "cashP10": 2700,
+            "cashP90": 5700,
+            "netP10": -1400,
+            "netP90": 1600,
+            "reserveBreach": 0,
+            "worstCash": 1700,
+            "totalMass": 1,
+            "minRemaining": 0
+          },
+          "paths": [
+            {
+              "weight": 0.25,
+              "points": 0,
+              "prize": 0,
+              "expense": 200,
+              "uses": 0,
+              "cashLow": 3900,
+              "pending": 0,
+              "net": -200,
+              "cash": 3900,
+              "belowReserve": 0
+            },
+            {
+              "weight": 0.45,
+              "points": 0,
+              "prize": 1000,
+              "expense": 2400,
+              "uses": 1,
+              "cashLow": 1700,
+              "pending": 0,
+              "net": -1400,
+              "cash": 2700,
+              "belowReserve": 0
+            },
+            {
+              "weight": 0.3,
+              "points": 30,
+              "prize": 4000,
+              "expense": 2400,
+              "uses": 1,
+              "cashLow": 1700,
+              "pending": 0,
+              "net": 1600,
+              "cash": 5700,
+              "belowReserve": 0
+            }
+          ],
+          "lateAttempt": 0
+        },
+        "preserve": {
+          "summary": {
+            "points": 11.2,
+            "prize": 1776,
+            "expense": 1620,
+            "uses": 0.32,
+            "cash": 4256,
+            "net": 156,
+            "pending": 0,
+            "cashP10": 3600,
+            "cashP90": 7100,
+            "netP10": -500,
+            "netP90": 3000,
+            "reserveBreach": 0,
+            "worstCash": 2600,
+            "totalMass": 1,
+            "minRemaining": 0
+          },
+          "paths": [
+            {
+              "weight": 0.6,
+              "points": 0,
+              "prize": 400,
+              "expense": 900,
+              "uses": 0,
+              "cashLow": 3200,
+              "pending": 0,
+              "net": -500,
+              "cash": 3600,
+              "belowReserve": 0
+            },
+            {
+              "weight": 0.08,
+              "points": 12,
+              "prize": 1600,
+              "expense": 1100,
+              "uses": 0,
+              "cashLow": 3200,
+              "pending": 0,
+              "net": 500,
+              "cash": 4600,
+              "belowReserve": 0
+            },
+            {
+              "weight": 0.16,
+              "points": 12,
+              "prize": 2700,
+              "expense": 3100,
+              "uses": 1,
+              "cashLow": 2600,
+              "pending": 0,
+              "net": -400,
+              "cash": 3700,
+              "belowReserve": 0
+            },
+            {
+              "weight": 0.16,
+              "points": 52,
+              "prize": 6100,
+              "expense": 3100,
+              "uses": 1,
+              "cashLow": 2600,
+              "pending": 0,
+              "net": 3000,
+              "cash": 7100,
+              "belowReserve": 0
+            }
+          ],
+          "lateAttempt": 0.4
+        }
+      }
+    },
+    {
+      "id": "walkthrough-tight",
+      "target": "walkthrough",
+      "input": {
+        "reserve": 2000
+      },
+      "expected": {
+        "early": {
+          "summary": {
+            "points": 0,
+            "prize": 0,
+            "expense": 0,
+            "uses": 0,
+            "cash": 4100,
+            "net": 0,
+            "pending": 0,
+            "cashP10": 4100,
+            "cashP90": 4100,
+            "netP10": 0,
+            "netP90": 0,
+            "reserveBreach": 0,
+            "worstCash": 4100,
+            "totalMass": 1,
+            "minRemaining": 1
+          },
+          "paths": [
+            {
+              "weight": 1,
+              "points": 0,
+              "prize": 0,
+              "expense": 0,
+              "uses": 0,
+              "cashLow": 4100,
+              "pending": 0,
+              "net": 0,
+              "cash": 4100,
+              "belowReserve": 0
+            }
+          ],
+          "lateAttempt": 0
+        },
+        "preserve": {
+          "summary": {
+            "points": 11.2,
+            "prize": 1776,
+            "expense": 1620,
+            "uses": 0.32,
+            "cash": 4256,
+            "net": 156,
+            "pending": 0,
+            "cashP10": 3600,
+            "cashP90": 7100,
+            "netP10": -500,
+            "netP90": 3000,
+            "reserveBreach": 0,
+            "worstCash": 2600,
+            "totalMass": 1,
+            "minRemaining": 0
+          },
+          "paths": [
+            {
+              "weight": 0.6,
+              "points": 0,
+              "prize": 400,
+              "expense": 900,
+              "uses": 0,
+              "cashLow": 3200,
+              "pending": 0,
+              "net": -500,
+              "cash": 3600,
+              "belowReserve": 0
+            },
+            {
+              "weight": 0.08,
+              "points": 12,
+              "prize": 1600,
+              "expense": 1100,
+              "uses": 0,
+              "cashLow": 3200,
+              "pending": 0,
+              "net": 500,
+              "cash": 4600,
+              "belowReserve": 0
+            },
+            {
+              "weight": 0.16,
+              "points": 12,
+              "prize": 2700,
+              "expense": 3100,
+              "uses": 1,
+              "cashLow": 2600,
+              "pending": 0,
+              "net": -400,
+              "cash": 3700,
+              "belowReserve": 0
+            },
+            {
+              "weight": 0.16,
+              "points": 52,
+              "prize": 6100,
+              "expense": 3100,
+              "uses": 1,
+              "cashLow": 2600,
+              "pending": 0,
+              "net": 3000,
+              "cash": 7100,
+              "belowReserve": 0
+            }
+          ],
+          "lateAttempt": 0.4
+        }
+      }
+    },
+    {
+      "id": "week1-exact-reserve",
+      "target": "explorer",
+      "input": {
+        "overrides": {
+          "budget": 6025,
+          "reserve": 2400,
+          "uses": 1,
+          "rests": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "expiry": "2027-01-10"
+        },
+        "policy": "immediate",
+        "scenario": "base"
+      },
+      "expected": {
+        "summary": {
+          "points": 6.7914,
+          "prize": 2990.6415,
+          "expense": 2142.2735,
+          "uses": 0.6468,
+          "cash": 6873.368,
+          "net": 848.368,
+          "pending": 0,
+          "cashP10": 5735,
+          "cashP90": 9900,
+          "netP10": -290,
+          "netP90": 3875,
+          "reserveBreach": 0,
+          "worstCash": 2400,
+          "totalMass": 1,
+          "minRemaining": 0
+        },
+        "calendar": [
+          {
+            "week": 1,
+            "cash": 3882.7265,
+            "points": 6.7914,
+            "prize": 2990.6415,
+            "expense": 2142.2735,
+            "use": 0.6468,
+            "remaining": 0.3532
+          },
+          {
+            "week": 2,
+            "cash": 6873.368,
+            "points": 0,
+            "prize": 0,
+            "expense": 0,
+            "use": 0,
+            "remaining": 0.3532
+          },
+          {
+            "week": 3,
+            "cash": 6873.368,
+            "points": 0,
+            "prize": 0,
+            "expense": 0,
+            "use": 0,
+            "remaining": 0.3532
+          },
+          {
+            "week": 4,
+            "cash": 6873.368,
+            "points": 0,
+            "prize": 0,
+            "expense": 0,
+            "use": 0,
+            "remaining": 0.3532
+          },
+          {
+            "week": 5,
+            "cash": 6873.368,
+            "points": 0,
+            "prize": 0,
+            "expense": 0,
+            "use": 0,
+            "remaining": 0.3532
+          },
+          {
+            "week": 6,
+            "cash": 6873.368,
+            "points": 0,
+            "prize": 0,
+            "expense": 0,
+            "use": 0,
+            "remaining": 0.3532
+          }
+        ],
+        "branches": [
+          {
+            "weight": 0.3532,
+            "points": 0,
+            "prize": 0,
+            "expense": 290,
+            "uses": 0,
+            "cashLow": 5735,
+            "pending": 0,
+            "net": -290,
+            "cash": 5735,
+            "belowReserve": 0
+          },
+          {
+            "weight": 0.42042,
+            "points": 0,
+            "prize": 3075,
+            "expense": 2900,
+            "uses": 1,
+            "cashLow": 3125,
+            "pending": 0,
+            "net": 175,
+            "cash": 6200,
+            "belowReserve": 0
+          },
+          {
+            "weight": 0.22638,
+            "points": 30,
+            "prize": 7500,
+            "expense": 3625,
+            "uses": 1,
+            "cashLow": 2400,
+            "pending": 0,
+            "net": 3875,
+            "cash": 9900,
+            "belowReserve": 0
+          }
+        ],
+        "selectedWeek": 1,
+        "selectedFixture": "demo-2",
+        "selectedRoute": "protected",
+        "admission": 0.6468
+      }
+    },
+    {
+      "id": "week1-cost-stress",
+      "target": "explorer",
+      "input": {
+        "overrides": {
+          "budget": 6025,
+          "reserve": 2400,
+          "uses": 1,
+          "rests": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "expiry": "2027-01-10"
+        },
+        "policy": "immediate",
+        "scenario": "stress"
+      },
+      "expected": {
+        "summary": {
+          "points": 3.3108075,
+          "prize": 1980.02660625,
+          "expense": 2045.3825865,
+          "uses": 0.4851,
+          "cash": 5959.64401975,
+          "net": -65.35598025,
+          "pending": 0,
+          "cashP10": 5475,
+          "cashP90": 8994,
+          "netP10": -550,
+          "netP90": 2969,
+          "reserveBreach": 0.11036025,
+          "worstCash": 1494,
+          "totalMass": 1,
+          "minRemaining": 0
+        },
+        "calendar": [
+          {
+            "week": 1,
+            "cash": 3979.6174135,
+            "points": 3.3108075,
+            "prize": 1980.02660625,
+            "expense": 2045.3825865,
+            "use": 0.4851,
+            "remaining": 0.5149
+          },
+          {
+            "week": 2,
+            "cash": 3979.6174135,
+            "points": 0,
+            "prize": 0,
+            "expense": 0,
+            "use": 0,
+            "remaining": 0.5149
+          },
+          {
+            "week": 3,
+            "cash": 5959.64401975,
+            "points": 0,
+            "prize": 0,
+            "expense": 0,
+            "use": 0,
+            "remaining": 0.5149
+          },
+          {
+            "week": 4,
+            "cash": 5959.64401975,
+            "points": 0,
+            "prize": 0,
+            "expense": 0,
+            "use": 0,
+            "remaining": 0.5149
+          },
+          {
+            "week": 5,
+            "cash": 5959.64401975,
+            "points": 0,
+            "prize": 0,
+            "expense": 0,
+            "use": 0,
+            "remaining": 0.5149
+          },
+          {
+            "week": 6,
+            "cash": 5959.64401975,
+            "points": 0,
+            "prize": 0,
+            "expense": 0,
+            "use": 0,
+            "remaining": 0.5149
+          }
+        ],
+        "branches": [
+          {
+            "weight": 0.5149,
+            "points": 0,
+            "prize": 0,
+            "expense": 363,
+            "uses": 0,
+            "cashLow": 5662,
+            "pending": 0,
+            "net": -363,
+            "cash": 5662,
+            "belowReserve": 0
+          },
+          {
+            "weight": 0.37473975,
+            "points": 0,
+            "prize": 3075,
+            "expense": 3625,
+            "uses": 1,
+            "cashLow": 2400,
+            "pending": 0,
+            "net": -550,
+            "cash": 5475,
+            "belowReserve": 0
+          },
+          {
+            "weight": 0.11036025,
+            "points": 30,
+            "prize": 7500,
+            "expense": 4531,
+            "uses": 1,
+            "cashLow": 1494,
+            "pending": 0,
+            "net": 2969,
+            "cash": 8994,
+            "belowReserve": 1
+          }
+        ],
+        "selectedWeek": 1,
+        "selectedFixture": "demo-2",
+        "selectedRoute": "protected",
+        "admission": 0.4851
+      }
+    },
+    {
+      "id": "week1-same-week-payment",
+      "target": "explorer",
+      "input": {
+        "overrides": {
+          "budget": 6025,
+          "reserve": 2400,
+          "uses": 1,
+          "rests": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "expiry": "2027-01-10"
+        },
+        "policy": "immediate",
+        "scenario": "favorable"
+      },
+      "expected": {
+        "summary": {
+          "points": 8.964648,
+          "prize": 3510.08658,
+          "expense": 2127.3970248,
+          "uses": 0.71148,
+          "cash": 7407.6895552,
+          "net": 1382.6895552,
+          "pending": 0,
+          "cashP10": 5764,
+          "cashP90": 10262,
+          "netP10": -261,
+          "netP90": 4237,
+          "reserveBreach": 0,
+          "worstCash": 2762,
+          "totalMass": 1,
+          "minRemaining": 0
+        },
+        "calendar": [
+          {
+            "week": 1,
+            "cash": 7407.6895552,
+            "points": 8.964648,
+            "prize": 3510.08658,
+            "expense": 2127.3970248,
+            "use": 0.71148,
+            "remaining": 0.28852
+          },
+          {
+            "week": 2,
+            "cash": 7407.6895552,
+            "points": 0,
+            "prize": 0,
+            "expense": 0,
+            "use": 0,
+            "remaining": 0.28852
+          },
+          {
+            "week": 3,
+            "cash": 7407.6895552,
+            "points": 0,
+            "prize": 0,
+            "expense": 0,
+            "use": 0,
+            "remaining": 0.28852
+          },
+          {
+            "week": 4,
+            "cash": 7407.6895552,
+            "points": 0,
+            "prize": 0,
+            "expense": 0,
+            "use": 0,
+            "remaining": 0.28852
+          },
+          {
+            "week": 5,
+            "cash": 7407.6895552,
+            "points": 0,
+            "prize": 0,
+            "expense": 0,
+            "use": 0,
+            "remaining": 0.28852
+          },
+          {
+            "week": 6,
+            "cash": 7407.6895552,
+            "points": 0,
+            "prize": 0,
+            "expense": 0,
+            "use": 0,
+            "remaining": 0.28852
+          }
+        ],
+        "branches": [
+          {
+            "weight": 0.28852,
+            "points": 0,
+            "prize": 0,
+            "expense": 261,
+            "uses": 0,
+            "cashLow": 5764,
+            "pending": 0,
+            "net": -261,
+            "cash": 5764,
+            "belowReserve": 0
+          },
+          {
+            "weight": 0.4126584,
+            "points": 0,
+            "prize": 3075,
+            "expense": 2610,
+            "uses": 1,
+            "cashLow": 3415,
+            "pending": 0,
+            "net": 465,
+            "cash": 6490,
+            "belowReserve": 0
+          },
+          {
+            "weight": 0.2988216,
+            "points": 30,
+            "prize": 7500,
+            "expense": 3263,
+            "uses": 1,
+            "cashLow": 2762,
+            "pending": 0,
+            "net": 4237,
+            "cash": 10262,
+            "belowReserve": 0
+          }
+        ],
+        "selectedWeek": 1,
+        "selectedFixture": "demo-2",
+        "selectedRoute": "protected",
+        "admission": 0.71148
+      }
+    },
+    {
+      "id": "week6-unpaid",
+      "target": "explorer",
+      "input": {
+        "overrides": {
+          "budget": 8500,
+          "reserve": 2400,
+          "uses": 1,
+          "rests": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        "policy": "preserve",
+        "scenario": "base"
+      },
+      "expected": {
+        "summary": {
+          "points": 7.348923076923077,
+          "prize": 2912.5356923076924,
+          "expense": 2056.982615384615,
+          "uses": 0.6561538461538462,
+          "cash": 6443.017384615385,
+          "net": 855.5530769230769,
+          "pending": 2912.5356923076924,
+          "cashP10": 5062,
+          "cashP90": 8225,
+          "netP10": -275,
+          "netP90": 3762,
+          "reserveBreach": 0,
+          "worstCash": 5062,
+          "totalMass": 1,
+          "minRemaining": 0
+        },
+        "calendar": [
+          {
+            "week": 1,
+            "cash": 8500,
+            "points": 0,
+            "prize": 0,
+            "expense": 0,
+            "use": 0,
+            "remaining": 1
+          },
+          {
+            "week": 2,
+            "cash": 8500,
+            "points": 0,
+            "prize": 0,
+            "expense": 0,
+            "use": 0,
+            "remaining": 1
+          },
+          {
+            "week": 3,
+            "cash": 8500,
+            "points": 0,
+            "prize": 0,
+            "expense": 0,
+            "use": 0,
+            "remaining": 1
+          },
+          {
+            "week": 4,
+            "cash": 8500,
+            "points": 0,
+            "prize": 0,
+            "expense": 0,
+            "use": 0,
+            "remaining": 1
+          },
+          {
+            "week": 5,
+            "cash": 8500,
+            "points": 0,
+            "prize": 0,
+            "expense": 0,
+            "use": 0,
+            "remaining": 1
+          },
+          {
+            "week": 6,
+            "cash": 6443.017384615385,
+            "points": 7.348923076923077,
+            "prize": 2912.5356923076924,
+            "expense": 2056.982615384615,
+            "use": 0.6561538461538462,
+            "remaining": 0.34384615384615386
+          }
+        ],
+        "branches": [
+          {
+            "weight": 0.34384615384615386,
+            "points": 0,
+            "prize": 0,
+            "expense": 275,
+            "uses": 0,
+            "cashLow": 8225,
+            "pending": 0,
+            "net": -275,
+            "cash": 8225,
+            "belowReserve": 0
+          },
+          {
+            "weight": 0.4265,
+            "points": 0,
+            "prize": 2952,
+            "expense": 2750,
+            "uses": 1,
+            "cashLow": 5750,
+            "pending": 2952,
+            "net": 202,
+            "cash": 5750,
+            "belowReserve": 0
+          },
+          {
+            "weight": 0.22965384615384615,
+            "points": 32,
+            "prize": 7200,
+            "expense": 3438,
+            "uses": 1,
+            "cashLow": 5062,
+            "pending": 7200,
+            "net": 3762,
+            "cash": 5062,
+            "belowReserve": 0
+          }
+        ],
+        "selectedWeek": 6,
+        "selectedFixture": "demo-12",
+        "selectedRoute": "protected",
+        "admission": 0.6561538461538462
+      }
+    },
+    {
+      "id": "week1-expiry-fallback",
+      "target": "explorer",
+      "input": {
+        "overrides": {
+          "budget": 6025,
+          "reserve": 2400,
+          "uses": 1,
+          "rests": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "expiry": "2027-01-09"
+        },
+        "policy": "immediate",
+        "scenario": "base"
+      },
+      "expected": {
+        "summary": {
+          "points": 3.3658333333333332,
+          "prize": 988.1125,
+          "expense": 703.7733333333333,
+          "uses": 0,
+          "cash": 6309.339166666667,
+          "net": 284.33916666666664,
+          "pending": 0,
+          "cashP10": 5929,
+          "cashP90": 7325,
+          "netP10": -96,
+          "netP90": 1300,
+          "reserveBreach": 0,
+          "worstCash": 4825,
+          "totalMass": 1,
+          "minRemaining": 1
+        },
+        "calendar": [
+          {
+            "week": 1,
+            "cash": 5321.2266666666665,
+            "points": 3.3658333333333332,
+            "prize": 988.1125,
+            "expense": 703.7733333333333,
+            "use": 0,
+            "remaining": 1
+          },
+          {
+            "week": 2,
+            "cash": 6309.339166666667,
+            "points": 0,
+            "prize": 0,
+            "expense": 0,
+            "use": 0,
+            "remaining": 1
+          },
+          {
+            "week": 3,
+            "cash": 6309.339166666667,
+            "points": 0,
+            "prize": 0,
+            "expense": 0,
+            "use": 0,
+            "remaining": 1
+          },
+          {
+            "week": 4,
+            "cash": 6309.339166666667,
+            "points": 0,
+            "prize": 0,
+            "expense": 0,
+            "use": 0,
+            "remaining": 1
+          },
+          {
+            "week": 5,
+            "cash": 6309.339166666667,
+            "points": 0,
+            "prize": 0,
+            "expense": 0,
+            "use": 0,
+            "remaining": 1
+          },
+          {
+            "week": 6,
+            "cash": 6309.339166666667,
+            "points": 0,
+            "prize": 0,
+            "expense": 0,
+            "use": 0,
+            "remaining": 1
+          }
+        ],
+        "branches": [
+          {
+            "weight": 0.35888888888888887,
+            "points": 0,
+            "prize": 0,
+            "expense": 96,
+            "uses": 0,
+            "cashLow": 5929,
+            "pending": 0,
+            "net": -96,
+            "cash": 5929,
+            "belowReserve": 0
+          },
+          {
+            "weight": 0.4167222222222222,
+            "points": 0,
+            "prize": 1025,
+            "expense": 960,
+            "uses": 0,
+            "cashLow": 5065,
+            "pending": 0,
+            "net": 65,
+            "cash": 6090,
+            "belowReserve": 0
+          },
+          {
+            "weight": 0.2243888888888889,
+            "points": 15,
+            "prize": 2500,
+            "expense": 1200,
+            "uses": 0,
+            "cashLow": 4825,
+            "pending": 0,
+            "net": 1300,
+            "cash": 7325,
+            "belowReserve": 0
+          }
+        ],
+        "selectedWeek": 1,
+        "selectedFixture": "demo-1",
+        "selectedRoute": "ordinary",
+        "admission": 0.6411111111111111
+      }
+    },
+    {
+      "id": "week1-budget-fallback",
+      "target": "explorer",
+      "input": {
+        "overrides": {
+          "budget": 6024,
+          "reserve": 2400,
+          "uses": 1,
+          "rests": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        "policy": "immediate",
+        "scenario": "base"
+      },
+      "expected": {
+        "summary": {
+          "points": 3.3658333333333332,
+          "prize": 988.1125,
+          "expense": 703.7733333333333,
+          "uses": 0,
+          "cash": 6308.339166666667,
+          "net": 284.33916666666664,
+          "pending": 0,
+          "cashP10": 5928,
+          "cashP90": 7324,
+          "netP10": -96,
+          "netP90": 1300,
+          "reserveBreach": 0,
+          "worstCash": 4824,
+          "totalMass": 1,
+          "minRemaining": 1
+        },
+        "calendar": [
+          {
+            "week": 1,
+            "cash": 5320.2266666666665,
+            "points": 3.3658333333333332,
+            "prize": 988.1125,
+            "expense": 703.7733333333333,
+            "use": 0,
+            "remaining": 1
+          },
+          {
+            "week": 2,
+            "cash": 6308.339166666667,
+            "points": 0,
+            "prize": 0,
+            "expense": 0,
+            "use": 0,
+            "remaining": 1
+          },
+          {
+            "week": 3,
+            "cash": 6308.339166666667,
+            "points": 0,
+            "prize": 0,
+            "expense": 0,
+            "use": 0,
+            "remaining": 1
+          },
+          {
+            "week": 4,
+            "cash": 6308.339166666667,
+            "points": 0,
+            "prize": 0,
+            "expense": 0,
+            "use": 0,
+            "remaining": 1
+          },
+          {
+            "week": 5,
+            "cash": 6308.339166666667,
+            "points": 0,
+            "prize": 0,
+            "expense": 0,
+            "use": 0,
+            "remaining": 1
+          },
+          {
+            "week": 6,
+            "cash": 6308.339166666667,
+            "points": 0,
+            "prize": 0,
+            "expense": 0,
+            "use": 0,
+            "remaining": 1
+          }
+        ],
+        "branches": [
+          {
+            "weight": 0.35888888888888887,
+            "points": 0,
+            "prize": 0,
+            "expense": 96,
+            "uses": 0,
+            "cashLow": 5928,
+            "pending": 0,
+            "net": -96,
+            "cash": 5928,
+            "belowReserve": 0
+          },
+          {
+            "weight": 0.4167222222222222,
+            "points": 0,
+            "prize": 1025,
+            "expense": 960,
+            "uses": 0,
+            "cashLow": 5064,
+            "pending": 0,
+            "net": 65,
+            "cash": 6089,
+            "belowReserve": 0
+          },
+          {
+            "weight": 0.2243888888888889,
+            "points": 15,
+            "prize": 2500,
+            "expense": 1200,
+            "uses": 0,
+            "cashLow": 4824,
+            "pending": 0,
+            "net": 1300,
+            "cash": 7324,
+            "belowReserve": 0
+          }
+        ],
+        "selectedWeek": 1,
+        "selectedFixture": "demo-1",
+        "selectedRoute": "ordinary",
+        "admission": 0.6411111111111111
+      }
+    },
+    {
+      "id": "two-week-single-use",
+      "target": "policy",
+      "input": {
+        "overrides": {
+          "budget": 10000,
+          "ranking": 4999,
+          "uses": 1,
+          "rests": [
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        "policy": "immediate",
+        "scenario": "base"
+      },
+      "expected": {
+        "summary": {
+          "points": 9.314526827586207,
+          "prize": 4012.8322671931032,
+          "expense": 2878.331490862069,
+          "uses": 0.8870977931034483,
+          "cash": 11134.500776331035,
+          "net": 1134.5007763310346,
+          "pending": 0,
+          "cashP10": 9440,
+          "cashP90": 13875,
+          "netP10": -560,
+          "netP90": 3875,
+          "reserveBreach": 0,
+          "worstCash": 6335,
+          "totalMass": 1,
+          "minRemaining": 0
+        },
+        "branches": [
+          {
+            "weight": 0.42042,
+            "points": 0,
+            "prize": 3075,
+            "expense": 2900,
+            "uses": 1,
+            "cashLow": 7100,
+            "pending": 0,
+            "net": 175,
+            "cash": 10175,
+            "belowReserve": 0
+          },
+          {
+            "weight": 0.22638,
+            "points": 30,
+            "prize": 7500,
+            "expense": 3625,
+            "uses": 1,
+            "cashLow": 6375,
+            "pending": 0,
+            "net": 3875,
+            "cash": 13875,
+            "belowReserve": 0
+          },
+          {
+            "weight": 0.11290220689655173,
+            "points": 0,
+            "prize": 0,
+            "expense": 560,
+            "uses": 0,
+            "cashLow": 9440,
+            "pending": 0,
+            "net": -560,
+            "cash": 9440,
+            "belowReserve": 0
+          },
+          {
+            "weight": 0.15619356551724137,
+            "points": 0,
+            "prize": 2829,
+            "expense": 2990,
+            "uses": 1,
+            "cashLow": 7010,
+            "pending": 0,
+            "net": -161,
+            "cash": 9839,
+            "belowReserve": 0
+          },
+          {
+            "weight": 0.08410422758620689,
+            "points": 30,
+            "prize": 6900,
+            "expense": 3665,
+            "uses": 1,
+            "cashLow": 6335,
+            "pending": 0,
+            "net": 3235,
+            "cash": 13235,
+            "belowReserve": 0
+          }
+        ],
+        "week2ProtectedAttempt": 0.3532,
+        "week1Uses": 0.6468,
+        "week2Uses": 0.2402977931034483
+      }
+    },
+    {
+      "id": "all-unavailable",
+      "target": "hold",
+      "input": {
+        "overrides": {
+          "rests": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        "policy": "immediate"
+      },
+      "expected": {
+        "cash": 8500,
+        "points": 0,
+        "prize": 0,
+        "expense": 0,
+        "uses": 0,
+        "weeksHeld": 6
+      }
+    },
+    {
+      "id": "travel-cap-hold",
+      "target": "hold",
+      "input": {
+        "overrides": {
+          "travel": 1
+        },
+        "policy": "immediate"
+      },
+      "expected": {
+        "cash": 8500,
+        "points": 0,
+        "prize": 0,
+        "expense": 0,
+        "uses": 0,
+        "weeksHeld": 6
+      }
+    },
+    {
+      "id": "match-cap-hold",
+      "target": "hold",
+      "input": {
+        "overrides": {
+          "matches": 2
+        },
+        "policy": "immediate"
+      },
+      "expected": {
+        "cash": 8500,
+        "points": 0,
+        "prize": 0,
+        "expense": 0,
+        "uses": 0,
+        "weeksHeld": 6
+      }
+    },
+    {
+      "id": "combined-preference-hold",
+      "target": "hold",
+      "input": {
+        "overrides": {
+          "surface": "clay",
+          "region": "North"
+        },
+        "policy": "immediate"
+      },
+      "expected": {
+        "cash": 8500,
+        "points": 0,
+        "prize": 0,
+        "expense": 0,
+        "uses": 0,
+        "weeksHeld": 6
+      }
+    },
+    {
+      "id": "zero-uses-no-ordinary-route",
+      "target": "hold",
+      "input": {
+        "overrides": {
+          "ranking": 4999,
+          "uses": 0
+        },
+        "policy": "immediate"
+      },
+      "expected": {
+        "cash": 8500,
+        "points": 0,
+        "prize": 0,
+        "expense": 0,
+        "uses": 0,
+        "weeksHeld": 6
+      }
+    },
+    {
+      "id": "preserve-no-early-use",
+      "target": "hold",
+      "input": {
+        "overrides": {
+          "ranking": 4999,
+          "rests": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        "policy": "preserve"
+      },
+      "expected": {
+        "cash": 8500,
+        "points": 0,
+        "prize": 0,
+        "expense": 0,
+        "uses": 0,
+        "weeksHeld": 6
+      }
+    },
+    {
+      "id": "hybrid-keeps-last-use",
+      "target": "hold",
+      "input": {
+        "overrides": {
+          "ranking": 4999,
+          "uses": 1,
+          "rests": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        "policy": "hybrid"
+      },
+      "expected": {
+        "cash": 8500,
+        "points": 0,
+        "prize": 0,
+        "expense": 0,
+        "uses": 0,
+        "weeksHeld": 6
+      }
+    },
+    {
+      "id": "missing-protected-rank",
+      "target": "invalid",
+      "input": {
+        "overrides": {
+          "protectedRank": null
+        }
+      },
+      "expected": {
+        "actionable": false,
+        "badIncludes": "protectedRank",
+        "resultsAbsent": true
+      }
+    },
+    {
+      "id": "invalid-expiry-date",
+      "target": "invalid",
+      "input": {
+        "overrides": {
+          "expiry": "2027-02-30"
+        }
+      },
+      "expected": {
+        "actionable": false,
+        "badIncludes": "protected expiry",
+        "resultsAbsent": true
+      }
+    },
+    {
+      "id": "unknown-round-weight",
+      "target": "invalid",
+      "input": {
+        "overrides": {
+          "roundWin": null
+        }
+      },
+      "expected": {
+        "actionable": false,
+        "badIncludes": "deeper-run probability",
+        "resultsAbsent": true
+      }
+    },
+    {
+      "id": "excess-reserve",
+      "target": "invalid",
+      "input": {
+        "overrides": {
+          "reserve": 8501
+        }
+      },
+      "expected": {
+        "actionable": false,
+        "badIncludes": "reserve exceeds starting cash",
+        "resultsAbsent": true
+      }
+    },
+    {
+      "id": "intake-complete-unverified",
+      "target": "intake",
+      "input": {
+        "overrides": {}
+      },
+      "expected": {
+        "actionable": false,
+        "weeksHeld": 6,
+        "alternatives": null,
+        "metrics": null,
+        "resultsAbsent": true
+      }
+    },
+    {
+      "id": "intake-missing-rank",
+      "target": "intake",
+      "input": {
+        "overrides": {
+          "ranking": null
+        }
+      },
+      "expected": {
+        "actionable": false,
+        "weeksHeld": 6,
+        "alternatives": null,
+        "metrics": null,
+        "resultsAbsent": true
+      }
+    }
+  ],
+  "integratedGateContract": [
+    {
+      "id": "no-effective-regulations",
+      "input": {
+        "missingOrInvalid": "applicableRuleVersion"
+      },
+      "expected": {
+        "actionable": false,
+        "recommendations": [],
+        "reasonRequired": true
+      }
+    },
+    {
+      "id": "no-event-timezone-deadline",
+      "input": {
+        "missingOrInvalid": "datedEntryAndWithdrawalEvidence"
+      },
+      "expected": {
+        "actionable": false,
+        "recommendations": [],
+        "reasonRequired": true
+      }
+    },
+    {
+      "id": "unreconciled-use-count",
+      "input": {
+        "missingOrInvalid": "reconciledProtectedUseLedger"
+      },
+      "expected": {
+        "actionable": false,
+        "recommendations": [],
+        "reasonRequired": true
+      }
+    },
+    {
+      "id": "unverified-personal-expiry",
+      "input": {
+        "missingOrInvalid": "officialProtectedWindow"
+      },
+      "expected": {
+        "actionable": false,
+        "recommendations": [],
+        "reasonRequired": true
+      }
+    },
+    {
+      "id": "missing-official-ranking-snapshot",
+      "input": {
+        "missingOrInvalid": "datedOfficialRanking"
+      },
+      "expected": {
+        "actionable": false,
+        "recommendations": [],
+        "reasonRequired": true
+      }
+    },
+    {
+      "id": "unknown-debit-mechanics",
+      "input": {
+        "missingOrInvalid": "applicableEventDebitRule"
+      },
+      "expected": {
+        "actionable": false,
+        "recommendations": [],
+        "reasonRequired": true
+      }
+    },
+    {
+      "id": "conflicting-evidence",
+      "input": {
+        "missingOrInvalid": "unresolvedSourceConflict"
+      },
+      "expected": {
+        "actionable": false,
+        "recommendations": [],
+        "reasonRequired": true
+      }
+    },
+    {
+      "id": "unknown-enum-rejected",
+      "input": {
+        "missingOrInvalid": "recognizedPreferenceValues"
+      },
+      "expected": {
+        "actionable": false,
+        "recommendations": [],
+        "reasonRequired": true
+      }
+    },
+    {
+      "id": "out-of-range-horizon-rejected",
+      "input": {
+        "missingOrInvalid": "supportedCalendarHorizon"
+      },
+      "expected": {
+        "actionable": false,
+        "recommendations": [],
+        "reasonRequired": true
+      }
+    }
+  ]
+}

@@ -22,6 +22,7 @@ const server = http.createServer((req, res) => {
 await new Promise(r => server.listen(0, '127.0.0.1', r));
 import {compareScenarios} from '../lanova/markets/tennis/decision/planning.js';
 import {calendarOptions} from '../lanova/markets/tennis/decision/eligibility.js';
+import {evaluateWalkthrough, evaluateExplorer, Pilot} from '../lanova/markets/tennis/decision/pilot/engine.js';
 const BASE = `http://127.0.0.1:${server.address().port}`, URL0 = `${BASE}/lanova/markets/tennis/workspace/`;
 const WS = JSON.parse(readFileSync('tests/fixtures/tennis/workspace-hypothetical.json', 'utf8')), CMP = compareScenarios(WS), OPT = calendarOptions(WS);
 const checks = [], errors = [], requests = [];
@@ -98,6 +99,40 @@ await t('8 · phone (iPhone 13): no horizontal overflow on any view', async () =
   const {page: ph, c} = await open({...devices['iPhone 13']}, '?demo=1'); await ph.waitForSelector('[data-player]');
   for (const v of ['overview', 'calendar', 'scenarios', 'budget', 'points', 'engine', 'history']) { await tab(ph, v); const over = await ph.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth); assert.ok(over <= 1, `${v}: ${over}px`); }
   await tab(ph, 'scenarios'); await ph.screenshot({path: join(out, 'workspace_scenarios_phone.png')}); await c.close();
+});
+
+const usd = v => `$${Math.round(v).toLocaleString('en-GB')}`;
+const num = x => new RegExp(x.toFixed(1).replace('.', '\\.'));
+await t('10 · walkthrough (GPT Work pilot, integrated): figures equal the reconciled ledger via the Finance engine; reserve $2,000 holds the early plan', async () => {
+  const {page: p, c} = await open(DESK); await p.click('[data-open-walkthrough]'); await p.waitForSelector('[data-walkthrough]');
+  assert.match(await p.innerText('#ws-mode'), /HYPOTHETICAL DEMONSTRATION/);
+  for (const r of [1500, 2000]) {
+    if (r === 2000) { await p.click('input[data-reserve][value="2000"]'); await p.waitForFunction(() => document.querySelector('input[data-reserve][value="2000"]').checked); }
+    const w = evaluateWalkthrough(r);
+    for (const k of ['early', 'preserve']) {
+      const card = p.locator(`[data-plan="${k}"]`), e = w.plans[k];
+      assert.equal(await card.locator('[data-low]').innerText(), usd(e.lowestCashAtCheck)); assert.equal(await card.locator('[data-cash]').innerText(), usd(e.expected.closingCash)); assert.equal(await card.locator('[data-points]').innerText(), e.expected.points.toFixed(1));
+    }
+  }
+  assert.equal(await p.locator('[data-plan="early"] [data-cash]').innerText(), '$4,100'); assert.equal(await p.locator('[data-plan="preserve"] [data-cash]').innerText(), '$4,256');
+  await p.click('[data-breakdown] summary'); assert.equal(await p.locator('[data-paths="preserve"] tbody tr').count(), 5);
+  assert.match(await p.innerText('[data-breakdown]'), /LANOVA Finance engine \(finance-1\.1\)/);
+  await p.screenshot({path: join(out, 'pilot_walkthrough_desktop.png'), fullPage: true});
+  await p.click('[data-wtab="explorer"]'); await p.waitForSelector('[data-explorer-table]');
+  const ex = evaluateExplorer(Pilot.demo).result; assert.equal(await p.locator('[data-explorer-table] tbody tr').count(), 9);
+  assert.match(await p.innerText('[data-row="preserve-base"]'), num(ex.preserve.base.summary.points));
+  await p.selectOption('[data-ex="surface"]', 'clay'); await p.waitForSelector('[data-explorer-table]');
+  assert.match(await p.innerText('[data-row="immediate-base"]'), num(evaluateExplorer({...Pilot.demo, surface: 'clay'}).result.immediate.base.summary.points));
+  await p.fill('[data-ex="reserve"]', '99999'); await p.press('[data-ex="reserve"]', 'Tab'); await p.waitForSelector('[data-ex-error]'); assert.match(await p.innerText('[data-ex-error]'), /reserve/);
+  await p.click('[data-wtab="real"]'); await p.waitForSelector('[data-held]'); assert.equal(await p.locator('[data-held] tbody tr').count(), 6);
+  assert.match(await p.innerText('[data-required]'), /reconciledProtectedUseLedger/); assert.match(await p.innerText('[data-real]'), /Eligibility hold for real player decisions/);
+  await c.close();
+});
+
+await t('11 · walkthrough on iPhone 13: no horizontal overflow on the three pilot views', async () => {
+  const {page: ph, c} = await open({...devices['iPhone 13']}, '?walkthrough=1'); await ph.waitForSelector('[data-walkthrough]');
+  for (const v of ['walkthrough', 'explorer', 'real']) { await tab(ph, v); const over = await ph.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth); assert.ok(over <= 1, `${v}: ${over}px`); }
+  await tab(ph, 'walkthrough'); await ph.screenshot({path: join(out, 'pilot_walkthrough_phone.png')}); await c.close();
 });
 
 await t('9 · tennis page links to the workspace; no page error; no request to another site', async () => {

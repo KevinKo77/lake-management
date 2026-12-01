@@ -12,12 +12,17 @@
   "scripts/markets/tennis/build_tennis.mjs": "f6f8173947b8a73e81b8a3758399762ddd029fd36362d62ccabd24e6f4197088",
   "scripts/markets/tennis/check_tennis.mjs": "c58283096734989e5a461df8e824bc4b5af8134c966c4862d4059c7dd15e0ea0",
   "scripts/markets/tennis/ingest.mjs": "4f0417d3cd0897410e34dd23cc0f7c0880bb1e27be01498be0f25facee82f534",
-  "scripts/markets/tennis/propose_manifest.mjs": "248eff0b7df68c3a4146b588399f7d0daa36941e8a434b2e0e88d317dd3c93a4",
+  "scripts/markets/tennis/propose_manifest.mjs": "659633d3d3ccb4d3428d66e197fb37f8bfe2979e33fef57caa6147e33bf1a6ed",
   ".gitignore": "00b741be54741c8b74869a671fddd898e5b7da9ecaa851a7eb93c344e74b17b6",
   "lanova/markets/tennis/decision/contracts.js": "ecfd0dc8a62f33261a16f5edbe382500cb0c658cbac0393d47cb44c5363dcae8",
   "lanova/markets/tennis/decision/engine-interface.js": "ca4bedff5e8e97a392bf0b10a8ef5b27cc1402c129862551f470d627c9b202ae",
   "lanova/markets/tennis/decision/approved-models.json": "1824854fea0caae9a2fc5bc3062cf9dd86ce2e6474982b93435fd6a7830488c3",
-  "lanova/markets/tennis/decision/hash.js": "0bf96be0defcc666dc13c8a4d16c07adeb0c57e9e7cff9ad759eb8d48bccd30d"
+  "lanova/markets/tennis/decision/hash.js": "0bf96be0defcc666dc13c8a4d16c07adeb0c57e9e7cff9ad759eb8d48bccd30d",
+  "lanova/markets/tennis/decision/pilot/engine.js": "2e1602cb9654b1d04e83cb87eded37a910042d7dc88834bd07a4cb2b21e82272",
+  "lanova/markets/tennis/decision/pilot/gate.js": "23d9c06a8bda5f9c33d3fc0b8c70076e63cefc641963c60d65ab9da35996455e",
+  "lanova/markets/tennis/decision/pilot/MANIFEST.json": "9c1453a0da562792e99e3a2e3a131cfe5512d2534675b80c354d87f48bf1d8e6",
+  "lanova/markets/tennis/decision/pilot/vendor/model.js": "ce3f3e8de57cfeed26921e263c661c7b77b88aedb8e46e6884b089037a3bf552",
+  "lanova/markets/tennis/decision/pilot/vendor/walkthrough.js": "92b2dcdf6bbf5bc5b84f052d8a8be193067ecf5e733282cd63a192a99dc3dd2a"
  },
  "approval": {
   "status": "PENDING_INDEPENDENT_REVIEW",

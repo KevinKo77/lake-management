@@ -61,3 +61,7 @@ optimisation formula.** Those arrive only as validated models, through the engin
 - Probabilities, forecasts, projections, optimisation, tennis quantitative research and provider evaluation: these are GPT Work's missions.
 - Real player data, real protected-ranking parameters, and regulatory texts.
 - Server storage, accounts, deployment and Railway.
+
+## GPT Work pilot (consolidated)
+
+The decision pilot handed over by GPT Work (fictional walkthrough, six-week explorer, 22 reference cases, 9 gate cases) is integrated under `pilot/`. See [pilot/README.md](pilot/README.md) for the reconciliation findings, the two validation fixes, the use of the LANOVA Finance engine and the real-decision gate.

@@ -11,6 +11,8 @@ import {compareScenarios} from '../decision/planning.js';
 import {expirySchedule, pointsAtStake} from '../decision/ledger.js';
 import {appendDecision, verifyHistory} from '../decision/history.js';
 import {ENGINE_INTERFACE, registryProblems} from '../decision/engine-interface.js';
+import {evaluateWalkthrough, evaluateExplorer, allowedPreferences, Pilot, Walkthrough, CLASSIFICATION} from '../decision/pilot/engine.js';
+import {intakeHold, REQUIRED_EVIDENCE, HOLD_REASON} from '../decision/pilot/gate.js';
 
 const root = document.getElementById('ws'), banner = document.getElementById('ws-mode');
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
@@ -18,6 +20,7 @@ const S = {ws: null, models: null, view: 'overview', problems: []};
 const money = v => (v === null || v === undefined ? '<span class="na">not computed</span>' : `${esc(S.ws.currency)} ${Math.round(v).toLocaleString('en-GB')}`);
 const fact = f => (!f ? '<span class="na">missing</span>' : f.value === null ? `<span class="na">missing — ${esc(f.missingReason)}</span>` : `${esc(f.value)} <span class="small muted">(${esc(f.kind)}${f.uncertainty ? ` · range ${f.uncertainty.low}–${f.uncertainty.high}` : ''}${f.verified ? ' · verified' : ''})</span>`);
 const st = s => `<span class="tag-n st-${esc(s)}" data-status="${esc(s)}">${esc(s)}</span>`;
+const PILOT_TABS = [['walkthrough', 'Walkthrough'], ['explorer', 'Six-week explorer'], ['real', 'Real decision']];
 const TABS = [['overview', 'Player & rules'], ['calendar', 'Calendar & entries'], ['scenarios', 'Scenarios'], ['budget', 'Budget & cash'], ['points', 'Points'], ['engine', 'Quantitative engine'], ['history', 'Decisions']];
 
 function overview() {
@@ -99,9 +102,61 @@ function history() {
 }
 
 const VIEWS = {overview, calendar, scenarios, budget, points, engine, history};
+
+/* ------------------------------------------------------------------ GPT Work pilot (fictional), integrated */
+const usd = v => `$${Math.round(v).toLocaleString('en-GB')}`;
+const cls = k => `<span class="tag-n cls-${esc(k)}" data-class="${esc(k)}" title="${esc(CLASSIFICATION[k])}">${esc(k.replaceAll('-', ' '))}</span>`;
+const legend = () => `<details class="small"><summary>What each label means</summary><ul>${Object.entries(CLASSIFICATION).map(([k, v]) => `<li>${cls(k)} ${esc(v)}</li>`).join('')}</ul></details>`;
+function walkthrough() {
+  const w = evaluateWalkthrough(S.reserve), step = s => `${esc(s.ref)}: ${esc(s.outcome)}${s.outcome === 'held' ? ' (cash check failed)' : ''}`;
+  const card = (id, p) => `<article class="mk-card" data-plan="${id}"><h3>${esc(p.label)}</h3>
+    ${id === 'early' ? '<p class="small">Enter the early away event now with the one protected entry; skip the later event.</p>' : '<p class="small">Play the local event (ordinary entry); attempt the later away event with the protected entry only if cash allows.</p>'}
+    <div class="mk-kpis"><div><span>Lowest cash at the check</span><b data-low>${usd(p.lowestCashAtCheck)}</b></div><div><span>Reserve</span><b>${p.lowestCashAtCheck >= S.reserve ? 'kept' : 'crossed'}</b></div>
+      <div><span>Expected closing cash</span><b data-cash>${usd(p.expected.closingCash)}</b></div><div><span>Expected points</span><b data-points>${p.expected.points.toFixed(1)}</b></div></div>
+    <p class="small muted">${id === 'early' && p.expected.expense === 0 ? 'Held: committing the entry would take cash below the reserve before any prize could settle.' : id === 'preserve' ? `Late attempt on ${(p.lateAttempt * 100).toFixed(0)}% of path weight (only after a deeper local run).` : ''}</p></article>`;
+  return `<section class="case-section" data-walkthrough><header class="sec-head"><div><span class="kind est">Hypothetical</span><h2>One decision, six weeks</h2>
+      <p class="muted">Fictional player with $${Walkthrough.startingCash.toLocaleString('en-GB')} and one protected entry. Use it now, or preserve it for a later event? Costs are paid before prizes settle; cash is checked before each commitment.</p></div></header>
+    <form class="mk-filters" onsubmit="return false"><fieldset class="small"><legend>Minimum cash reserve</legend>${[Walkthrough.baseReserve, Walkthrough.tighterReserve].map(r => `<label><input type="radio" name="reserve" value="${r}" ${r === S.reserve ? 'checked' : ''} data-reserve> ${usd(r)}</label>`).join(' ')}</fieldset></form>
+    <div class="mk-grid">${card('early', w.plans.early)}${card('preserve', w.plans.preserve)}</div>
+    <details data-breakdown><summary>Breakdown: weights, prize, cost and cash per path</summary>
+      ${['early', 'preserve'].map(k => `<h4>${esc(w.plans[k].label)}</h4><div class="table-wrap"><table data-paths="${k}"><thead><tr><th>Path</th><th class="n">Weight</th><th class="n">Points</th><th class="n">Gross prize</th><th class="n">Cost</th><th class="n">Uses</th><th class="n">Closing cash</th><th class="n">Low at check</th><th class="n">Month-end low</th><th class="n">If prizes slipped</th></tr></thead><tbody>
+        ${w.plans[k].paths.map(p => `<tr><td class="small">${p.steps.map(step).join(' → ')}</td><td class="n">${(p.weight * 100).toFixed(0)}%</td><td class="n">${p.points}</td><td class="n">${usd(p.prize)}</td><td class="n">${usd(p.expense)}</td><td class="n">${p.uses}</td><td class="n">${usd(p.finance.closingCash)}</td><td class="n">${usd(p.weeklyLowBeforePayout)}</td><td class="n">${usd(p.finance.lowestMonthEndCash)}</td><td class="n">${usd(p.finance.prudentIntraMonthBound)}</td></tr>`).join('')}
+        <tr><td><b>Weighted</b></td><td class="n">100%</td><td class="n">${w.plans[k].expected.points.toFixed(1)}</td><td class="n">${usd(w.plans[k].expected.prize)}</td><td class="n">${usd(w.plans[k].expected.expense)}</td><td class="n">${w.plans[k].expected.uses.toFixed(2)}</td><td class="n">${usd(w.plans[k].expected.closingCash)}</td><td></td><td></td><td></td></tr></tbody></table></div>`).join('')}
+      <p class="small">Closing cash, month-end low and the prudent bound come from the LANOVA Finance engine (${esc(w.plans.early.paths[0].finance.engine)}); "low at check" is the pilot's weekly check before a payout. "If prizes slipped" is the Finance engine's prudent intra-month bound: had the local prize not settled before the later commitment, cash would fall below the reserve — the late attempt would then be blocked.</p>
+      <p class="small">Classes: weights and events ${cls(w.classification.weightsAndEvents)} · ledger and expectations ${cls(w.classification.ledgerAndExpectations)} · real decision ${cls(w.classification.realDecision)}. Expected uses are averages over paths, not uses that can be spent.</p></details>
+    ${legend()}</section>`;
+}
+function explorer() {
+  const p = S.ex, r = evaluateExplorer(p), allowed = allowedPreferences();
+  const sel = k => `<label>${k}<select data-ex="${k}">${allowed[k].map(v => `<option ${v === p[k] ? 'selected' : ''}>${esc(v)}</option>`).join('')}</select></label>`;
+  const form = `<form class="mk-filters" onsubmit="return false">${sel('surface')}${sel('region')}${sel('tier')}<label>Reserve (USD)<input type="number" data-ex="reserve" value="${p.reserve}" min="0" step="100"></label></form>`;
+  if (!r.result) return `<section class="case-section" data-explorer><h2>Six-week explorer</h2>${form}<p class="notice warn" role="alert" data-ex-error>Input refused: ${esc((r.errors ?? []).map(e => `${e.field}: ${e.error}`).concat((r.bad ?? []).filter(b => !(r.errors ?? []).some(e => e.field === b))).join('; '))}</p></section>`;
+  const rows = Object.entries(r.result).flatMap(([pol, v]) => ['base', 'stress', 'favorable'].map(sc => ({pol, label: v.label, sc, s: v[sc].summary})));
+  return `<section class="case-section" data-explorer><header class="sec-head"><div><span class="kind est">Hypothetical</span><h2>Six-week explorer</h2><p class="muted">Fictional twelve-event calendar, fictional player (ranking ${p.ranking}, protected rank ${p.protectedRank}, ${p.uses} uses, budget ${usd(p.budget)}). Early, preserved and hybrid use of the protected ranking under base, stress and favourable assumptions.</p></div></header>
+    ${form}
+    <div class="table-wrap"><table data-explorer-table><thead><tr><th>Policy</th><th>Scenario</th><th class="n">Points</th><th class="n">Gross prize</th><th class="n">Expenses</th><th class="n">Cash</th><th class="n">Cash P10–P90</th><th class="n">Uses</th><th class="n">Reserve-breach weight</th></tr></thead><tbody>
+      ${rows.map(x => `<tr data-row="${x.pol}-${x.sc}"><td>${esc(x.label)}</td><td>${esc(x.sc)}</td><td class="n">${x.s.points.toFixed(1)}</td><td class="n">${usd(x.s.prize)}</td><td class="n">${usd(x.s.expense)}</td><td class="n">${usd(x.s.cash)}</td><td class="n">${usd(x.s.cashP10)}–${usd(x.s.cashP90)}</td><td class="n">${x.s.uses.toFixed(2)}</td><td class="n">${(x.s.reserveBreach * 100).toFixed(1)}%</td></tr>`).join('')}</tbody></table></div>
+    <p class="small">Admission and deeper-run figures ${cls('uncalibrated-model')}; weights, events and debit rules ${cls('hypothetical-assumption')}; sums, quantiles and cash identity ${cls('deterministic-calculation')}. Choices are path-weighted attempts, not admission frequencies. The stress scenario can cross the reserve because plans are checked against base costs.</p>${legend()}</section>`;
+}
+function real() {
+  const h = intakeHold({}, S.models);
+  return `<section class="case-section" data-real><header class="sec-head"><div><span class="kind obs">Held</span><h2>Real decision: held</h2><p class="muted">A real player's decision stays on hold. No route, score or recommendation is produced until every fact below is verified and a calibrated model is approved.</p></div></header>
+    <div class="table-wrap"><table data-held><thead><tr><th>Week</th><th>Status</th></tr></thead><tbody>${h.weeks.map(w => `<tr><td>${w.week}</td><td>${st('blocked')} Held</td></tr>`).join('')}</tbody></table></div>
+    <h3>Evidence required</h3><ul class="small" data-required>${Object.entries(REQUIRED_EVIDENCE).map(([k, v]) => `<li><span class="mono">${esc(k)}</span> — ${esc(v)}</li>`).join('')}<li>no unresolved source conflict · recognised preference values · a six-week interval within the supported horizon</li></ul>
+    <p class="small">Even then, only eligibility becomes visible to an authorised reviewer. ${esc(HOLD_REASON)}.</p>
+    <details class="small"><summary>Why this intake is held now (${h.reasons.length})</summary><ul>${h.reasons.map(r => `<li>${esc(r)}</li>`).join('')}</ul></details></section>`;
+}
+const PILOT_VIEWS = {walkthrough, explorer, real};
+function openPilot(view = 'walkthrough') {
+  S.pilot = true; S.ws = null; S.view = view; S.reserve ??= Walkthrough.baseReserve; S.ex ??= {...Pilot.demo};
+  banner.hidden = false; banner.dataset.classification = 'hypothetical';
+  banner.textContent = 'HYPOTHETICAL DEMONSTRATION — fictional player, events, weights and protected-use rules. Not a forecast and not advice.';
+  setTabs(PILOT_TABS); render();
+}
+function setTabs(list) { const n = document.getElementById('ws-tabs'); n.innerHTML = list.map(([id, l]) => `<a href="#${id}" data-wtab="${id}">${l}</a>`).join(''); n.hidden = false; }
 function render() {
   document.querySelectorAll('[data-wtab]').forEach(a => { if (a.dataset.wtab === S.view) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
-  root.innerHTML = !S.ws ? start() : VIEWS[S.view]();
+  root.innerHTML = S.pilot ? PILOT_VIEWS[S.view]() : !S.ws ? start() : VIEWS[S.view]();
   if (S.ws && S.view === 'history' && S.chain === undefined) verifyHistory(S.ws).then(p => { S.chain = p; if (S.view === 'history') render(); });
 }
 function start() {
@@ -109,22 +164,26 @@ function start() {
     <p>Choose a player's workspace file (<span class="mono">lanova-tennis-workspace-v1</span>). <b>It is read in this browser only: nothing is uploaded, stored or sent.</b></p>
     <p><label class="btn btn-ghost small">Open a private workspace file<input type="file" id="file" accept="application/json,.json" hidden></label>
       <button class="btn btn-ghost small" type="button" data-demo>Open the hypothetical demonstration</button></p>
+    <p><button class="btn btn-ghost small" type="button" data-open-walkthrough>Five-minute walkthrough (fictional)</button> <span class="small muted">One protected-ranking decision, cash checked with the LANOVA Finance engine.</span></p>
     ${S.problems.length ? `<p class="notice warn" role="alert" data-load-error>Workspace refused: ${S.problems.slice(0, 6).map(esc).join('; ')}</p>` : ''}</section>`;
 }
 function load(ws) {
   const p = validateWorkspace(ws); S.problems = p; S.chain = undefined;
   if (p.length) { S.ws = null; render(); return; }
-  S.ws = ws; S.draft = structuredClone(ws.scenarios[0]); S.view = 'overview';
+  S.pilot = false; S.ws = ws; S.draft = structuredClone(ws.scenarios[0]); S.view = 'overview';
   banner.hidden = false; banner.dataset.classification = ws.classification;
   banner.textContent = ws.classification === 'hypothetical' ? ws.notice : 'PRIVATE workspace — held in this browser tab only. Close the tab to discard it; save it to keep it.';
-  document.getElementById('ws-tabs').hidden = false; render();
+  setTabs(TABS); render();
 }
 root.addEventListener('change', async e => {
   if (e.target.id === 'file' && e.target.files[0]) { try { load(JSON.parse(await e.target.files[0].text())); } catch (err) { S.problems = [`not a readable JSON file (${err.message})`]; render(); } }
   if (e.target.matches('[data-edit]')) { const k = Number(e.target.dataset.edit), [t, r] = e.target.value ? e.target.value.split('|') : [null, null]; S.draft.weeks[k] = {week: k + 1, tournament: t, route: r}; }
   if (e.target.id === 'sname') S.draftName = e.target.value;
+  if (e.target.matches('[data-reserve]')) { S.reserve = Number(e.target.value); render(); }
+  if (e.target.matches('[data-ex]')) { const k = e.target.dataset.ex; S.ex = {...S.ex, [k]: k === 'reserve' ? Number(e.target.value) : e.target.value}; render(); }
 });
 root.addEventListener('click', async e => {
+  if (e.target.closest('[data-open-walkthrough]')) { openPilot(); return; }
   if (e.target.closest('[data-demo]')) { const r = await fetch('../../../../tests/fixtures/tennis/workspace-hypothetical.json', {cache: 'no-cache'}); load(await r.json()); }
   if (e.target.closest('[data-add]')) {
     const ids = new Set(S.ws.scenarios.map(s => s.id)); let n = S.ws.scenarios.length + 1; while (ids.has(`s-${n}`)) n++;
@@ -141,7 +200,6 @@ root.addEventListener('click', async e => {
     a.download = `tennis-workspace-${S.ws.player.ref}-${S.ws.classification}.json`; document.body.append(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 0);
   }
 });
-document.getElementById('ws-tabs').addEventListener('click', e => { const a = e.target.closest('[data-wtab]'); if (!a || !S.ws) return; e.preventDefault(); S.view = a.dataset.wtab; render(); });
-document.getElementById('ws-tabs').innerHTML = TABS.map(([id, l]) => `<a href="#${id}" data-wtab="${id}">${l}</a>`).join('');
-fetch('../decision/approved-models.json', {cache: 'no-cache'}).then(r => r.json()).then(m => { S.models = m; render(); if (new URLSearchParams(location.search).get('demo') === '1') root.querySelector('[data-demo]')?.click(); })
+document.getElementById('ws-tabs').addEventListener('click', e => { const a = e.target.closest('[data-wtab]'); if (!a || !(S.ws || S.pilot)) return; e.preventDefault(); S.view = a.dataset.wtab; render(); });
+fetch('../decision/approved-models.json', {cache: 'no-cache'}).then(r => r.json()).then(m => { S.models = m; render(); const q = new URLSearchParams(location.search); if (q.get('walkthrough') === '1') openPilot(); else if (q.get('demo') === '1') root.querySelector('[data-demo]')?.click(); })
   .catch(err => { root.innerHTML = `<p class="notice warn" role="alert">Workspace could not start (${esc(err.message)}).</p>`; });
