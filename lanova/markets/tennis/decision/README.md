@@ -62,6 +62,9 @@ optimisation formula.** Those arrive only as validated models, through the engin
 - Real player data, real protected-ranking parameters, and regulatory texts.
 - Server storage, accounts, deployment and Railway.
 
-## GPT Work pilot (consolidated)
+## GPT Work pilot (demonstration only)
 
-The decision pilot handed over by GPT Work (fictional walkthrough, six-week explorer, 22 reference cases, 9 gate cases) is integrated under `pilot/`. See [pilot/README.md](pilot/README.md) for the reconciliation findings, the two validation fixes, the use of the LANOVA Finance engine and the real-decision gate.
+The pilot's method (models, reference calculator, acceptance package, integration layer) is kept in LANOVA's private
+repository. This public workspace shows a frozen, fictional output snapshot (`../workspace/pilot-snapshot.json`,
+schema `lanova-tennis-pilot-snapshot-v1`) and computes nothing for it. `scripts/check_proprietary.mjs` (CI) refuses any
+private model code, reference calculator, acceptance package or source map in this repository.

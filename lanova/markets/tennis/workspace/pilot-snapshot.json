@@ -1,0 +1,385 @@
+{
+ "schema": "lanova-tennis-pilot-snapshot-v1",
+ "notice": "HYPOTHETICAL DEMONSTRATION — fictional player, events, weights and protected-use rules. Frozen outputs, not a forecast and not advice.",
+ "classification": {
+  "walkthroughWeightsAndEvents": "hypothetical-assumption",
+  "ledgerAndExpectations": "deterministic-calculation",
+  "explorerAdmissionAndRuns": "uncalibrated-model",
+  "realDecision": "blocked-pending-evidence"
+ },
+ "provenance": {
+  "produced": "private repository (method not published)",
+  "modelSha256": "ce3f3e8de57cfeed26921e263c661c7b77b88aedb8e46e6884b089037a3bf552",
+  "walkthroughSha256": "92b2dcdf6bbf5bc5b84f052d8a8be193067ecf5e733282cd63a192a99dc3dd2a",
+  "engines": [
+   "finance-1.1",
+   "finance-ledger-1.0",
+   "explorer-trace-1.0"
+  ]
+ },
+ "walkthrough": {
+  "startingCash": 4100,
+  "reserves": [
+   1500,
+   2000
+  ],
+  "byReserve": {
+   "1500": {
+    "early": {
+     "label": "Use the protected entry now",
+     "lowestCashAtCheck": 1700,
+     "expected": {
+      "points": 9.000000000000002,
+      "prize": 1650.0000000000002,
+      "expense": 1850,
+      "uses": 0.75,
+      "closingCash": 3900
+     },
+     "lateAttempt": 0,
+     "paths": [
+      {
+       "route": "early: declined",
+       "weight": 0.25,
+       "points": 0,
+       "prize": 0,
+       "cost": 200,
+       "uses": 0,
+       "closing": 3900,
+       "lowAtCheck": 3900,
+       "monthEndLow": 3900,
+       "ifPrizesSlipped": 3900
+      },
+      {
+       "route": "early: early exit",
+       "weight": 0.44999999999999996,
+       "points": 0,
+       "prize": 1000,
+       "cost": 2400,
+       "uses": 1,
+       "closing": 2700,
+       "lowAtCheck": 1700,
+       "monthEndLow": 2700,
+       "ifPrizesSlipped": 1700
+      },
+      {
+       "route": "early: deeper run",
+       "weight": 0.30000000000000004,
+       "points": 30,
+       "prize": 4000,
+       "cost": 2400,
+       "uses": 1,
+       "closing": 5700,
+       "lowAtCheck": 1700,
+       "monthEndLow": 5700,
+       "ifPrizesSlipped": 1700
+      }
+     ]
+    },
+    "preserve": {
+     "label": "Preserve it for the later event",
+     "lowestCashAtCheck": 2600,
+     "expected": {
+      "points": 11.200000000000003,
+      "prize": 1776.0000000000002,
+      "expense": 1620,
+      "uses": 0.32000000000000006,
+      "closingCash": 4256
+     },
+     "lateAttempt": 0.4,
+     "paths": [
+      {
+       "route": "local: early exit → late: held",
+       "weight": 0.6,
+       "points": 0,
+       "prize": 400,
+       "cost": 900,
+       "uses": 0,
+       "closing": 3600,
+       "lowAtCheck": 3200,
+       "monthEndLow": 3600,
+       "ifPrizesSlipped": 3200
+      },
+      {
+       "route": "local: deeper run → late: declined",
+       "weight": 0.07999999999999999,
+       "points": 12,
+       "prize": 1600,
+       "cost": 1100,
+       "uses": 0,
+       "closing": 4600,
+       "lowAtCheck": 3200,
+       "monthEndLow": 4600,
+       "ifPrizesSlipped": 3000
+      },
+      {
+       "route": "local: deeper run → late: early exit",
+       "weight": 0.16000000000000003,
+       "points": 12,
+       "prize": 2700,
+       "cost": 3100,
+       "uses": 1,
+       "closing": 3700,
+       "lowAtCheck": 2600,
+       "monthEndLow": 2600,
+       "ifPrizesSlipped": 1000
+      },
+      {
+       "route": "local: deeper run → late: deeper run",
+       "weight": 0.16000000000000003,
+       "points": 52,
+       "prize": 6100,
+       "cost": 3100,
+       "uses": 1,
+       "closing": 7100,
+       "lowAtCheck": 2600,
+       "monthEndLow": 2600,
+       "ifPrizesSlipped": 1000
+      }
+     ]
+    }
+   },
+   "2000": {
+    "early": {
+     "label": "Use the protected entry now",
+     "lowestCashAtCheck": 4100,
+     "expected": {
+      "points": 0,
+      "prize": 0,
+      "expense": 0,
+      "uses": 0,
+      "closingCash": 4100
+     },
+     "lateAttempt": 0,
+     "paths": [
+      {
+       "route": "early: held",
+       "weight": 1,
+       "points": 0,
+       "prize": 0,
+       "cost": 0,
+       "uses": 0,
+       "closing": 4100,
+       "lowAtCheck": 4100,
+       "monthEndLow": 4100,
+       "ifPrizesSlipped": 4100
+      }
+     ]
+    },
+    "preserve": {
+     "label": "Preserve it for the later event",
+     "lowestCashAtCheck": 2600,
+     "expected": {
+      "points": 11.200000000000003,
+      "prize": 1776.0000000000002,
+      "expense": 1620,
+      "uses": 0.32000000000000006,
+      "closingCash": 4256
+     },
+     "lateAttempt": 0.4,
+     "paths": [
+      {
+       "route": "local: early exit → late: held",
+       "weight": 0.6,
+       "points": 0,
+       "prize": 400,
+       "cost": 900,
+       "uses": 0,
+       "closing": 3600,
+       "lowAtCheck": 3200,
+       "monthEndLow": 3600,
+       "ifPrizesSlipped": 3200
+      },
+      {
+       "route": "local: deeper run → late: declined",
+       "weight": 0.07999999999999999,
+       "points": 12,
+       "prize": 1600,
+       "cost": 1100,
+       "uses": 0,
+       "closing": 4600,
+       "lowAtCheck": 3200,
+       "monthEndLow": 4600,
+       "ifPrizesSlipped": 3000
+      },
+      {
+       "route": "local: deeper run → late: early exit",
+       "weight": 0.16000000000000003,
+       "points": 12,
+       "prize": 2700,
+       "cost": 3100,
+       "uses": 1,
+       "closing": 3700,
+       "lowAtCheck": 2600,
+       "monthEndLow": 2600,
+       "ifPrizesSlipped": 1000
+      },
+      {
+       "route": "local: deeper run → late: deeper run",
+       "weight": 0.16000000000000003,
+       "points": 52,
+       "prize": 6100,
+       "cost": 3100,
+       "uses": 1,
+       "closing": 7100,
+       "lowAtCheck": 2600,
+       "monthEndLow": 2600,
+       "ifPrizesSlipped": 1000
+      }
+     ]
+    }
+   }
+  }
+ },
+ "explorer": {
+  "fictionalPlayer": {
+   "ranking": 245,
+   "protectedRank": 95,
+   "uses": 3,
+   "budgetUSD": 8500,
+   "reserveUSD": 2400
+  },
+  "rows": [
+   {
+    "policy": "immediate",
+    "policyLabel": "Use early",
+    "scenario": "base",
+    "points": 34.101614242445564,
+    "prize": 14253.838285219555,
+    "expense": 9875.082690693998,
+    "cash": 11495.485198883418,
+    "cashP10": 5332,
+    "cashP90": 17562,
+    "uses": 2.577225838213042,
+    "reserveBreach": 0,
+    "traceSha256": "acddfafc131c983f6bd09bb65c1f8fda4bc5a4367233f344ee3be40fea0757fe"
+   },
+   {
+    "policy": "immediate",
+    "policyLabel": "Use early",
+    "scenario": "stress",
+    "points": 15.105305646743599,
+    "prize": 8114.809199342608,
+    "expense": 8278.997079605566,
+    "cash": 5845.573153005252,
+    "cashP10": 2737,
+    "cashP90": 9502,
+    "uses": 1.709614866882936,
+    "reserveBreach": 0.07131135143857578,
+    "traceSha256": "f2c29964b012a2589fffdaf699316b8929ab1ca37540632ac813b31ff6e9b22d"
+   },
+   {
+    "policy": "immediate",
+    "policyLabel": "Use early",
+    "scenario": "favorable",
+    "points": 44.36429864036525,
+    "prize": 16565.564559334707,
+    "expense": 9691.288755036798,
+    "cash": 15374.275804297911,
+    "cashP10": 10134,
+    "cashP90": 21536,
+    "uses": 2.782572961804008,
+    "reserveBreach": 0,
+    "traceSha256": "2c730151653ac977b15597b5559a6185f61d71f1e7a830fd7f2260a3da81622b"
+   },
+   {
+    "policy": "preserve",
+    "policyLabel": "Preserve",
+    "scenario": "base",
+    "points": 29.878891368850812,
+    "prize": 11925.065832661176,
+    "expense": 8041.176718157411,
+    "cash": 10601.554146525805,
+    "cashP10": 5292,
+    "cashP90": 17133,
+    "uses": 1.5478061600274182,
+    "reserveBreach": 0,
+    "traceSha256": "daed344556ec8637e37330c27f64cb804c43dcbed3467a17bcad58ed117bbace"
+   },
+   {
+    "policy": "preserve",
+    "policyLabel": "Preserve",
+    "scenario": "stress",
+    "points": 12.708775215116264,
+    "prize": 6064.03907356322,
+    "expense": 6153.377309284143,
+    "cash": 6014.255198530684,
+    "cashP10": 3134,
+    "cashP90": 8365,
+    "uses": 0.8983485170046981,
+    "reserveBreach": 0.054348356686355015,
+    "traceSha256": "e6e85e275f6d2a12ef470d2e125f14e57a3361b0bc1453138793560fb019c37c"
+   },
+   {
+    "policy": "preserve",
+    "policyLabel": "Preserve",
+    "scenario": "favorable",
+    "points": 39.741727241333784,
+    "prize": 14385.896538074834,
+    "expense": 8150.243192997291,
+    "cash": 14735.653345077551,
+    "cashP10": 9492,
+    "cashP90": 21464,
+    "uses": 1.7338832045646149,
+    "reserveBreach": 0,
+    "traceSha256": "0a04245996009b25b5df5a52214a7d072f759e0c6e24b7759fb4d38011692acc"
+   },
+   {
+    "policy": "hybrid",
+    "policyLabel": "Hybrid",
+    "scenario": "base",
+    "points": 34.8535123034482,
+    "prize": 14852.75253046168,
+    "expense": 10114.277135111723,
+    "cash": 11456.140427372002,
+    "cashP10": 5198,
+    "cashP90": 18280,
+    "uses": 2.47393721044424,
+    "reserveBreach": 0,
+    "traceSha256": "e8f7a112d94805732e1d66fda1422d7b3fcecf3278e824b06177d9a113887330"
+   },
+   {
+    "policy": "hybrid",
+    "policyLabel": "Hybrid",
+    "scenario": "stress",
+    "points": 15.105305646743599,
+    "prize": 8114.809199342608,
+    "expense": 8278.997079605566,
+    "cash": 5845.573153005252,
+    "cashP10": 2737,
+    "cashP90": 9502,
+    "uses": 1.709614866882936,
+    "reserveBreach": 0.07131135143857578,
+    "traceSha256": "e9a10402dc39a300dd1827d9b91e05c03624c5ba957229270d998f2e92d862b6"
+   },
+   {
+    "policy": "hybrid",
+    "policyLabel": "Hybrid",
+    "scenario": "favorable",
+    "points": 45.56546977798195,
+    "prize": 17397.916131323836,
+    "expense": 9981.241929561713,
+    "cash": 15916.674201762116,
+    "cashP10": 9911,
+    "cashP90": 22582,
+    "uses": 2.6659684066248284,
+    "reserveBreach": 0,
+    "traceSha256": "e1b361f1f1d1f26bc52631d5d4d35c89a2bdf3c04e3e9184f0c8670598a4553e"
+   }
+  ]
+ },
+ "realDecision": {
+  "weeks": 6,
+  "status": "held",
+  "requiredEvidence": [
+   "effective regulation version",
+   "dated entry and withdrawal deadlines with time zone",
+   "reconciled protected-use ledger",
+   "official protected-ranking window",
+   "dated official ranking",
+   "event debit rule",
+   "no unresolved source conflict",
+   "recognised preferences and a supported six-week horizon"
+  ],
+  "hold": "Even with every fact verified, only eligibility becomes visible to an authorised reviewer: no calibrated model is approved, so no real recommendation is produced."
+ }
+}

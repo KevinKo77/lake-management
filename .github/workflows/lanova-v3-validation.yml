@@ -37,7 +37,7 @@ jobs:
           - {id: spain-clubs, name: 'Browser · Spanish clubs & squads (desktop + iPhone 13)', cmd: 'node tests/spain-clubs-e2e.mjs ci-out/spain-clubs', browser: true}
           - {id: markets-check, name: 'Markets publication check (fail closed)', cmd: 'node scripts/markets/check_markets.mjs', browser: false}
           - {id: markets, name: 'Browser · Markets V1 (desktop + iPhone 13)', cmd: 'node tests/markets-e2e.mjs ci-out/markets', browser: true}
-          - {id: tennis-check, name: 'Tennis publication gate (fail closed)', cmd: 'node scripts/markets/tennis/check_tennis.mjs && node scripts/markets/tennis/build_tennis.mjs --check && node scripts/markets/tennis/propose_manifest.mjs --check && node tests/fixtures/tennis/make-fixtures.mjs --check && node tests/fixtures/tennis/make-workspace.mjs --check', browser: false}
+          - {id: tennis-check, name: 'Tennis publication gate (fail closed)', cmd: 'node scripts/check_proprietary.mjs && node scripts/markets/tennis/check_tennis.mjs && node scripts/markets/tennis/build_tennis.mjs --check && node scripts/markets/tennis/propose_manifest.mjs --check && node tests/fixtures/tennis/make-fixtures.mjs --check && node tests/fixtures/tennis/make-workspace.mjs --check', browser: false}
           - {id: tennis, name: 'Browser · Markets Tennis (desktop + iPhone 13)', cmd: 'node tests/tennis-e2e.mjs ci-out/tennis', browser: true}
           - {id: tennis-workspace, name: 'Browser · Tennis Decision Workspace (desktop + iPhone 13)', cmd: 'node tests/tennis-workspace-e2e.mjs ci-out/tennis-workspace', browser: true}
           - {id: pi-publication-gate, name: 'Publication gate · Player Intelligence (fail closed)', cmd: 'node scripts/player-intelligence/publication_gate.mjs', browser: false}
